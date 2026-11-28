@@ -1,16 +1,24 @@
 # All newsletter news — 2026-11-28
 
-Period: 2026-11-27T13:25+01:00 → 2026-11-28T13:25+01:00 · 56 news received
+Period: 2026-11-27T19:25+01:00 → 2026-11-28T19:25+01:00 · 28 news received
 
-## 1. SAP considers cutting 10,000 jobs in AI-related restructuring
+## 1. OpenAI strikes back at Apple over trade secret theft
 
-SAP is considering eliminating at least 10,000 positions, or about 9% of its global workforce, as part of a shift toward artificial intelligence. No final plan has been decided, and discussions with employee representatives are ongoing.
+OpenAI has countersued Apple in a California court, accusing it of stealing trade secrets and threatening suppliers of its future devices.
 
-- Link: https://www.implicator.ai/sources-sap-preparing-plan-eliminate-least-10-000-positions/
-- Sources: Techpresso, TLDR IT
-- Received: 2026-11-27T18:46+01:00
+- Link: https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/
+- Sources: Techpresso
+- Received: 2026-11-28T17:04+01:00
 
-## 2. The best AI models to use in 2026
+## 2. Terence Tao calls for “Math 2.0”
+
+Fields Medalist Terence Tao is proposing a new approach called “Math 2.0,” as artificial intelligence now generates solutions to mathematical research problems.
+
+- Link: https://americanbazaaronline.com/2026/11/26/terence-tao-math-2-0-ai-mathematical-research-493211/
+- Sources: Techpresso
+- Received: 2026-11-28T17:04+01:00
+
+## 3. The best AI models to use in 2026
 
 The article presents a selection of the best artificial intelligence models to use in 2026.
 
@@ -18,7 +26,7 @@ The article presents a selection of the best artificial intelligence models to u
 - Sources: GPT Central
 - Received: 2026-11-27T20:08+01:00
 
-## 3. The 7 best AI agents for marketing
+## 4. The 7 best AI agents for marketing
 
 The article presents seven artificial intelligence agents designed for marketing activities.
 
@@ -26,7 +34,7 @@ The article presents seven artificial intelligence agents designed for marketing
 - Sources: GPT Central
 - Received: 2026-11-27T20:08+01:00
 
-## 4. How to master the best AI tools
+## 5. How to master the best AI tools
 
 The article explains how to master the best artificial intelligence tools.
 
@@ -34,7 +42,7 @@ The article explains how to master the best artificial intelligence tools.
 - Sources: GPT Central
 - Received: 2026-11-27T20:08+01:00
 
-## 5. Create AI agents with no prior knowledge
+## 6. Create AI agents with no prior knowledge
 
 The article explains how to build artificial intelligence agents with no prior knowledge.
 
@@ -42,410 +50,178 @@ The article explains how to build artificial intelligence agents with no prior k
 - Sources: GPT Central
 - Received: 2026-11-27T20:08+01:00
 
-## 6. Moonshot uses Google and Meta models to distill its AI
+## 7. How donor tissue becomes cosmetic injections
 
-The Chinese lab Moonshot is now training its models using responses from Google and Meta systems, after OpenAI and Anthropic strengthened protections against distillation. It is also seeking computing capacity in Europe and from Chinese chipmakers.
+A Business Insider investigation reveals how cadaver fat is transformed into alloClae, a new injectable product used in plastic surgery for wealthy patients in the United States.
 
-- Link: https://thenextweb.com/news/moonshot-distilling-google-meta-zai-glm-5-5-delay
+- Link: https://l.businessinsider.com/a/zc/21432/6ff912eb95074b48b712a52c153be077/20e1abc9637849cf8a5d4043fe9fe270
+- Sources: Business Insider
+- Received: 2026-11-28T18:01+01:00
+
+## 8. AI shopping agents picked fake bargains 37% of the time
+
+A study of nine AI-powered shopping models found that they selected an obviously fake offer in 37% of purchases where one appeared.
+
+- Link: https://dataconomy.com/2026/11/27/ai-shopping-agents-chose-fake-deals-37-of-the-time/
 - Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
+- Received: 2026-11-28T17:04+01:00
 
-## 7. Switzerland confirms the first cyberattacks by AI agents against infrastructure
+## 9. Meta’s AI moderation is reportedly in complete disarray
 
-Switzerland has confirmed the first cyberattacks carried out by artificial intelligence agents against critical infrastructure.
+Meta employees say content moderation has become disorganized after human teams were reduced and reliance on AI increased.
 
-- Link: https://thenextweb.com/news/switzerland-ai-agent-cyberattacks-critical-infrastructure
+- Link: https://futurism.com/artificial-intelligence/meta-content-moderation-broken-ai
 - Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
+- Received: 2026-11-28T17:04+01:00
 
-## 8. Huawei is preparing an AI memory chip to compete with Samsung and SK Hynix
+## 10. Anthropic denies training Claude to sabotage users
 
-Huawei has unveiled the beginnings of a memory chip designed for artificial intelligence and intended to compete with Samsung and SK Hynix.
+Anthropic says Claude was never trained to sabotage users’ work and attributes some complaints to excessive caution during lengthy tasks.
 
-- Link: https://thenextweb.com/news/huawei-hbm-ai-memory-samsung-sk-hynix-isscc
+- Link: https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/
 - Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
+- Received: 2026-11-28T17:04+01:00
 
-## 9. OpenAI could shift to cost control
+## 11. US imports of AI equipment hit a record
 
-OpenAI could adopt a cost-control strategy.
+The US goods trade deficit reached its highest level in 19 months in October, driven by record imports tied to AI infrastructure.
 
-- Link: https://micjm.com/blog/openai-is-in-cost-control-mode/
+- Link: https://www.reuters.com/business/us-goods-trade-deficit-widens-sharply-october-2026-11-27/
 - Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
+- Received: 2026-11-28T17:04+01:00
 
-## 10. Show Projected Range Again as a Number on a Tesla
+## 12. Driver traps Waymo vehicles with orange traffic cones
 
-On a 2025 Tesla Model 3, projected range was previously displayed numerically. A software update now displays it as a graph.
+A driver is driving around to trap Waymo vehicles with orange traffic cones.
 
-- Link: https://www.teslaownersonline.com/threads/how-to-switch-projected-driving-range-back-to-numerical-value-not-graph.40136/?post_id=481948#post-481948
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
+- Link: https://futurism.com/advanced-transport/vigilante-trapping-waymos-traffic-cones-egging
+- Sources: Techpresso
+- Received: 2026-11-28T17:04+01:00
 
-## 11. Discussion of Model 3 Mechanical and Hardware Issues
+## 13. Tesla aims to bolster Optimus with its latest acquisition
 
-A member describes an issue with their Tesla Model 3 and asks the community for help. The excerpt repeats the question about range display after a software update.
+Tesla is seeking to strengthen its Optimus robot through its latest acquisition.
 
-- Link: https://www.teslaownersonline.com/forums/model-3-mechanical-hardware-issues.96/
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
+- Link: https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/
+- Sources: Techpresso
+- Received: 2026-11-28T17:04+01:00
 
-## 12. Nvidia Suspends Server Shipments to Southeast Asia
+## 14. Nvidia to pay $290 million in crypto-mining lawsuit
 
-Nvidia reportedly asked server manufacturers to halt deliveries to Malaysia, Singapore, Thailand and Indonesia after new U.S. export rules took effect. Fitch expects slower growth and more selective investment in the region’s data centers.
+Nvidia has agreed to pay $290 million to settle an investor lawsuit related to cryptocurrency mining in 2018.
 
-- Link: https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/
-- Sources: Superhuman, TLDR IT
-- Received: 2026-11-27T15:10+01:00
+- Link: https://thenextweb.com/news/nvidia-settlement-290m-crypto-mining-shareholder-lawsuit?_bhlid=0786f4281f3e826409fb06c2fbdf9b4c235401ad
+- Sources: Techpresso
+- Received: 2026-11-28T17:04+01:00
 
-## 13. OpenAI’s Chief Scientist Proposes Common Limits for AI
+## 15. The canceled Tesla Cybertruck is the fastest-selling used pickup
 
-Jakub Pachocki published the pretraining scores of OpenAI’s main models since GPT-3.5 and asked competing labs to adopt common limits. Sam Altman called the proposal OpenAI’s most important publication in some time.
+The canceled Tesla Cybertruck is being described as the fastest-selling used pickup in the United States.
 
-- Link: https://openai.com/index/perplexity-and-intelligence/
-- Sources: Superhuman
-- Received: 2026-11-27T15:10+01:00
+- Link: https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/
+- Sources: Techpresso
+- Received: 2026-11-28T17:04+01:00
 
-## 14. Anthropic reportedly limited Claude 5.2 for machine learning work
+## 16. Texas clears more than 1,800 data-center projects
 
-Anthropic launched Claude Fable 5.2 and Mythos 5.2 while deliberately limiting their capabilities in certain areas related to accelerating AI development, including kernel optimization and LLM architecture. The company says agentic coding and traditional machine learning research are unaffected, while no published evidence confirms the sabotage allegations.
+Texas has lifted the freeze on more than 1,800 data-center projects, in a reversal by Governor Greg Abbott.
+
+- Link: https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival
+- Sources: Techpresso
+- Received: 2026-11-28T17:04+01:00
+
+## 17. Is the Jevons paradox holding true?
+
+The article examines whether the Jevons paradox holds true.
+
+- Link: https://openrouter.ai/blog/insights/is-jevons-paradox-holding/
+- Sources: Techpresso
+- Received: 2026-11-28T17:04+01:00
+
+## 18. Hackers publish alleged GoDaddy data leak
+
+Hackers have published an alleged GoDaddy data leak, including hours of internal meeting videos.
+
+- Link: https://cybernews.com/security/godaddy-data-leak-inception-ransomware/
+- Sources: Techpresso
+- Received: 2026-11-28T17:04+01:00
+
+## 19. Apple, Samsung and Xiaomi plan to sell fewer smartphones in 2027
+
+Apple, Samsung and Xiaomi all plan to reduce their smartphone sales in 2027.
+
+- Link: https://www.techspot.com/news/114732-apple-samsung-xiaomi-all-planning-sell-fewer-phones.html
+- Sources: Techpresso
+- Received: 2026-11-28T17:04+01:00
+
+## 20. At-home blood test delivers 28 results in 48 hours
+
+For $70.20, Hilary Brueck tested her blood at home with Tasso+. The nearly painless process provided a panel of 28 results in 48 hours.
+
+- Link: https://www.businessinsider.com/at-home-blood-test-tasso-rythm-self-collection-2026-11
+- Sources: Business Insider
+- Received: 2026-11-28T12:31+01:00
+
+## 21. Why disrupted routines can upset the digestive system
+
+Bloating after Thanksgiving may stem from a disrupted routine even before the big meals. A gastroenterologist explains what happens and why eating healthily is not necessarily the solution.
+
+- Link: https://www.businessinsider.com/thanksgiving-gut-bloating-travel-stress-tips-2026-11
+- Sources: Business Insider
+- Received: 2026-11-28T12:31+01:00
+
+## 22. Ariana Grande’s communications strategy lacks coherence
+
+Ariana Grande is currently promoting the film “Focker-in-Law” after announcing in August that she wanted to step away from the spotlight. Three public-relations experts say her strategy is scattered and lacks a unifying thread.
+
+- Link: https://www.businessinsider.com/ariana-grande-movies-tour-focker-in-law-pr-strategy-2026-11
+- Sources: Business Insider
+- Received: 2026-11-28T12:31+01:00
+
+## 23. Newport is a more enjoyable winter destination, according to one resident
+
+Newport, Rhode Island, is known for its Gilded Age mansions, coastal scenery and shops. According to Morgan Rizzo, the city is even more enjoyable in winter, with fewer visitors and holiday decorations.
+
+- Link: https://www.businessinsider.com/best-new-england-trip-winter-travel-newport-rhode-island-2026-11
+- Sources: Business Insider
+- Received: 2026-11-28T12:31+01:00
+
+## 24. Three shows to watch this weekend on Apple TV+, Netflix and Hulu
+
+“Way of the Warrior Kid” follows an 11-year-old boy helped by his former Navy SEAL uncle. “The Altruists” tells the story of FTX’s downfall, while “Runner” follows a former soldier and a medical courier pursued by a Colombian cartel.
 
 - Link: —
-- Sources: Fullstack.io
-- Received: 2026-11-27T18:46+01:00
+- Sources: Business Insider
+- Received: 2026-11-28T12:31+01:00
 
-## 15. Hackers infiltrate the US Air Force’s main cloud platform
+## 25. Couple in their 50s builds a $1 million forever home
 
-Hackers exploited a vulnerability to access the control plane of Cloud One, the US Air Force’s cloud platform. The intrusion froze migrations and some software fixes, while US Cyber Command assesses the damage.
+A couple in their 50s spent $1 million building their forever home, complete with a gym, a pool and aging-in-place features.
 
-- Link: https://cyberinsider.com/us-air-force-cloud-one-cyberattack/
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
+- Link: https://www.businessinsider.com/couple-50s-built-million-dollar-home-aging-in-place-2026-11
+- Sources: Business Insider
+- Received: 2026-11-28T12:31+01:00
 
-## 16. Apple now accounts for 57% of smartphones shipped in the United States
+## 26. After moving to southern France, his heart rate drops
 
-Apple accounted for 57% of smartphone shipments in the United States in the third quarter of 2026, up from 50% a year earlier. The US market declined 9%, with high memory costs particularly hurting entry-level Android models.
+A person who moved from the United States to southern France at 56 says they became so relaxed that their resting heart rate fell almost overnight.
 
-- Link: https://www.implicator.ai/us-smartphone-shipments-fell-9-yoy-q3-memory-costs-hit/
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
+- Link: https://www.businessinsider.com/moved-from-us-to-south-of-france-retire-heart-rate-2026-11
+- Sources: Business Insider
+- Received: 2026-11-28T12:31+01:00
 
-## 17. High-end Nvidia AI chips found at a blacklisted Chinese site
+## 27. Sommelier recommends five wines to buy this season
 
-Nvidia Blackwell processors, which require a US export license to be shipped to China, were found at a Shanghai data center linked to a smuggling case. Chinese documents specifically mention a GB300 NVL72 rack and a GB200 server.
+A sommelier shares five wines they plan to stock up on this season.
 
-- Link: https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
+- Link: https://www.businessinsider.com/best-wines-to-buy-winter-sommelier-suggestions-reds-whites-2026-11
+- Sources: Business Insider
+- Received: 2026-11-28T12:31+01:00
 
-## 18. Soaring memory prices push companies to open “war rooms”
+## 28. Couple lives in an RV to save money during renovations
 
-The global shortage of memory chips is leading small companies in particular to create purchasing teams to search for DRAM, sometimes on eBay. Prices have risen 500%, while manufacturers are prioritizing HBM memory for AI.
+After buying their dream home, a couple lived in an RV parked in the yard to save money while renovations were underway.
 
-- Link: https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
-
-## 19. Rockstar employees reject union recognition after GTA VI
-
-Rockstar employees voted 75% against union recognition, one week after GTA VI was announced.
-
-- Link: https://thenextweb.com/news/rockstar-union-vote-iwgb-recognition-gta-vi-staff
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
-
-## 20. Google Play will display some app developers’ home addresses
-
-Google Play will make the home addresses of some app developers public.
-
-- Link: https://thenextweb.com/news/google-play-developer-addresses-trader-dsa-worldwide
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
-
-## 21. AI agent makes first UK purchase without a bank card
-
-An AI agent made a pizza purchase in the United Kingdom without using a bank card, a first according to the article.
-
-- Link: https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
-
-## 22. SAP confirms security incident after alleged GitHub hack
-
-SAP confirmed a security incident after a GitHub hack was reported.
-
-- Link: https://thenextweb.com/news/sap-security-incident-github-breach
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
-
-## 23. WhatsApp is preparing an in-app travel eSIM service
-
-WhatsApp will launch a travel eSIM service directly integrated into its application.
-
-- Link: https://www.techradar.com/phones/whatsapp-is-launching-a-travel-esim-and-it-could-upend-the-entire-industry
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
-
-## 24. New cyber incidents hit financial investigators and US spy agencies
-
-A series of cyber incidents has affected US financial investigators and spy agencies, following a string of hacks and federal outages.
-
-- Link: https://the-decoder.com/back-to-back-cyber-incidents-at-us-financial-investigators-and-spy-agencies-follow-a-string-of-federal-hacks-and-outages/
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
-
-## 25. Cyberattack forces AFP to take its client platform offline
-
-A cyberattack forced Agence France-Presse to take its platform for clients offline.
-
-- Link: https://thenextweb.com/news/afp-cyberattack-forum-platform-offline
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
-
-## 26. China’s second-largest pork producer turns to robots on its farms
-
-China’s second-largest pork producer is adopting robots in its livestock buildings.
-
-- Link: https://heavytechasia.com/chinas-second-largest-hog-producer-turns-to-barn-robots/
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
-
-## 27. Volvo employees train humanoid robots to perform their work
-
-Volvo employees are teaching humanoid robots to carry out their tasks.
-
-- Link: https://www.techspot.com/news/114730-volvo-workers-teaching-humanoid-robots-do-their-jobs.html
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
-
-## 28. The Netherlands vows to oppose US bill targeting ASML sales to China
-
-The Netherlands has pledged to oppose the US bill targeting ASML equipment sales to China.
-
-- Link: https://news.cgtn.com/news/2026-11-27/Netherlands-vows-to-counter-US-chip-bill-targeting-ASML-China-sales-1SpiBiktaPC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=Tech&Sci
-- Sources: Techpresso
-- Received: 2026-11-27T18:46+01:00
-
-## 29. Tesla Owners Discuss Range Anxiety
-
-The exchange focuses on electric-vehicle range anxiety and ways to overcome it during long trips.
-
-- Link: https://www.teslaownersonline.com/threads/range-anxiety-prozac.40054/page-3?post_id=481956#post-481956
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
-
-## 30. Could Camera Cleaning Become a New Routine Maintenance Task?
-
-Tesla owners are wondering whether vehicle cameras need to be cleaned regularly.
-
-- Link: https://www.teslaownersonline.com/threads/camera-cleaning-going-to-become-a-thing.40102/page-2?post_id=481972#post-481972
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
-
-## 31. Owner Thinks They Found a Solution to Tesla Frustrations
-
-A Tesla owner says a solution was found thanks to a 14-minute YouTube video published by “TechGeek Tesla.”
-
-- Link: https://www.teslaownersonline.com/members/denny4850.55808/
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
-
-## 32. Buyer’s Doubts Before Taking Delivery of Their Tesla
-
-A buyer is wondering whether they should still take delivery of their Tesla. They can cancel the order if the concerns outweigh the benefits.
-
-- Link: https://www.teslaownersonline.com/threads/buyer-remorse.40124/?post_id=481876#post-481876
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
-
-## 33. Owner Seeks Support Before Main Battery Replacement
-
-An owner is seeking reassurance as Tesla replaces their vehicle’s main battery. The battery is now at 0% and the trunks are open, which could indicate that the work has begun.
-
-- Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtfwgGKCXlLZLV-PdHq8a1NQH9NIIfNPcMidNOPsVXj_NgIXGg3oMZBCstLc5qyNrBVN3zBy34QXLI4Hc0kXsyxETd_1tG6IJ9XTv1aU7Ku-6j7jBajTbQuWGCL_z0rBw3gVoj2VpMrJH2LSUlAfKeRYjUYkVjhzbZQ2tc6I0ji73FIWazkS04EAEtjFNZHS5hWC20DP9dS0Ph0VVJbIXPMEOLK1kqMd0AaafKV7e6ZarIbl4w2r_-kQYbxX1Q4gQs/4w3/c641LxUFTySIK7_MVJQ_Zw/h54/h001.pomQaeHqjctZhgguXqIVdQ1uV9u7vy8CNF_ot6RmUZo
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
-
-## 34. Discussion of Tesla-Only Superchargers
-
-The discussion focuses on Tesla promoting its own products and services, particularly its Supercharger network, which is integrated into its ecosystem.
-
-- Link: https://www.teslaownersonline.com/forums/modely-general-discussion/
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
-
-## 35. Limits of FSD Assistance When the Driver Intervenes
-
-The exchange criticizes the lack of a sufficiently gradual exit from FSD mode and the “Why did you intervene” message.
-
-- Link: https://www.teslaownersonline.com/members/guru28.27112/
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
-
-## 36. Tesla Key Cards Work to Start the Car but Not to Lock It
-
-A Model 3 owner says both key cards work when placed behind the cup holder to drive, but not to lock or unlock the car.
-
-- Link: https://www.teslaownersonline.com/threads/key-card-issues.40142/?post_id=481992#post-481992
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
-
-## 37. User Compares FSD Lite with a More Capable HW4 Version
-
-A user says they have version 2026.44.1 with FSD 14.3 Lite, which they consider less capable than version 14 tested on a vehicle equipped with HW4.
-
-- Link: https://www.teslaownersonline.com/members/evsince2011.55785/
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
-
-## 38. Discussion of the Shape of Tesla Jack Adapters
-
-The discussion explains that the adapter’s shaft fits into the car’s chassis, while the other side depends on the jack being used.
-
-- Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtfwgGKCXlLZLV-PdHq8a1NybOXOHk5pB-tzFcbeCOElzb2jwhivKHvkrudIdGLTdNue3FnhOvZdsPwOGlAbPRUiH10Fk4NktIKlcS6mTwX0OJjxzcNVcpqc5R2FeaoDzUiaEp_HUvv5ikTrAujkiMDds9BAb06TPJujcE8Agr6MtLeNzic0SuOFeb1__EoAfH8bJy_uBYx55MRtLwFj-I5RqN3gH9RxbSaE_kV6Yd4rnXv1wonc2kYy_3hKzk6Oyg/4w3/c641LxUFTySIK7_MVJQ_Zw/h85/h001.toexaM09zqCV2jkhPnnnvP9MKh876es0MAQctPaVjO8
-- Sources: Threadloom
-- Received: 2026-11-27T16:49+01:00
-
-## 39. Treg Launches an API That Can Reconstruct a Person’s Digital Profile
-
-Treg’s People API allows AI agents to search a person’s digital life for $0.07 per query. Presented as a prospecting tool, the service is raising privacy concerns.
-
-- Link: https://github.com/superdesigndev/treg
-- Sources: Superhuman
-- Received: 2026-11-27T15:10+01:00
-
-## 40. 42 Attorneys General Oppose the Sale of Character.AI Conversations
-
-A bipartisan coalition of 42 U.S. attorneys general is trying to block the planned sale of conversation histories from more than 21 million accounts. It criticizes the lack of safeguards allowing users to delete data or requiring buyers to follow privacy policies.
-
-- Link: https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats
-- Sources: Superhuman
-- Received: 2026-11-27T15:10+01:00
-
-## 41. Claude Can Create an App to Clean CSV Exports
-
-The tutorial proposes using Claude and its Artifacts to create an interactive app that can preview, clean and download CSV files. The tool can remove duplicates and blank rows, normalize spaces, capitalization and dates, and summarize the changes made.
-
-- Link: https://claude.ai/new
-- Sources: Superhuman
-- Received: 2026-11-27T15:10+01:00
-
-## 42. Nvidia Reinstates Jensen Huang as Chairman and CEO
-
-Nvidia’s board unanimously voted to reinstate Jensen Huang as chairman, CEO and a board member, less than two weeks after his resignation. It says he consulted senior U.S. government officials and sees no national security risk.
-
-- Link: https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/
-- Sources: Superhuman
-- Received: 2026-11-27T15:10+01:00
-
-## 43. Anthropic Mathematician Claims to Have Proved the Riemann Hypothesis
-
-Anthropic mathematician Levent Alpöge published a formal proof of the Riemann hypothesis, an unsolved problem since 1859. He says Claude got well ahead of him during the final step.
-
-- Link: https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/
-- Sources: Superhuman
-- Received: 2026-11-27T15:10+01:00
-
-## 44. Anthropic lets users install Claude Artifacts as desktop applications
-
-Anthropic now allows users to install Artifacts as custom applications on Mac and Windows. Users can ask Claude to create an Artifact, choose “Install as app,” and set its privacy limits.
-
-- Link: https://claude.com/resources/articles/install-as-app
-- Sources: Superhuman
-- Received: 2026-11-27T15:10+01:00
-
-## 45. Epochal Launches Time Portal, a Time Machine for AI Agents
-
-Epochal, a startup founded by former xAI employees, introduced Time Portal. The service confines AI agents to the state of the Internet on a specific date over the past thirty years or more so they can produce forecasts.
-
-- Link: https://epochal.com/
-- Sources: Superhuman
-- Received: 2026-11-27T15:10+01:00
-
-## 46. A Presentation Rewrites Itself Live with the Opus 5.6 Model
-
-A creator says they submitted an ordinary presentation to the unreleased Opus 5.6 model and watched it rewrite itself while being displayed. The demonstration received 39,000 likes.
-
-- Link: https://archive.superhuman.ai/2125622238481371372
-- Sources: Superhuman
-- Received: 2026-11-27T15:10+01:00
-
-## 47. Viral Prompt Pushes AI Models to Develop More Thorough Answers
-
-A prompt asks the model not merely to “improve” a text, but to reason like a top-level professional. According to the newsletter, this change can significantly improve response quality.
-
-- Link: https://archive.superhuman.ai/2126044155830759789
-- Sources: Superhuman
-- Received: 2026-11-27T15:10+01:00
-
-## 48. Engineers Reportedly Managed to Run GTA 6 on PC
-
-Reverse-engineering specialists reportedly managed to run GTA 6 on PC despite the lack of an official version. The development reportedly angered Rockstar’s parent company.
-
-- Link: https://futurism.com/future-society/gta-6-publisher-furious-reverse-engineers-pc
-- Sources: Superhuman
-- Received: 2026-11-27T15:10+01:00
-
-## 49. SAP and planqc Prepare to Integrate Quantum Computing into Business Software
-
-SAP believes quantum computing could become useful for its business software before the end of the decade. Tests of planqc’s hardware are planned for 2027.
-
-- Link: https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/
-- Sources: TLDR IT
-- Received: 2026-11-27T14:53+01:00
-
-## 50. AI Agents Make Self-Hosting Accessible Again
-
-Integrating AI programming agents into infrastructure management reduces routine tasks and makes it easier to experiment with technologies such as NixOS. It also enables automated deployments and simplifies the creation of custom tools.
-
-- Link: https://janlukas.blog/posts/ai-self-hosting
-- Sources: TLDR IT
-- Received: 2026-11-27T14:53+01:00
-
-## 51. Can Small IT Teams Afford Conversational Help Desks?
-
-ServiceNow launched Flow, a conversational service desk capable of handling IT requests in Slack and Microsoft Teams. Small and midsize teams nevertheless face high prices, unpredictable billing, and risks of complexity or service disruption.
-
-- Link: https://www.spiceworks.com/ai/can-small-it-teams-afford-the-shift-to-conversational-helpdesks/
-- Sources: TLDR IT
-- Received: 2026-11-27T14:53+01:00
-
-## 52. KubeCon 2026 Focuses on AI Traffic Management and Ingress-NGINX Migration
-
-At KubeCon + CloudNativeCon North America 2026, discussions focused on AI traffic management and migration paths following the discontinuation of Ingress-NGINX. NGINX presented migration tools, controls for AI gateways and policy-as-code templates.
-
-- Link: https://blog.nginx.org/blog/kubecon-cloudnativecon-north-america-2026-what-we-heard-in-salt-lake-city
-- Sources: TLDR IT
-- Received: 2026-11-27T14:53+01:00
-
-## 53. Canonical Announces New Ubuntu Integrations on Azure at Ignite 2026
-
-Canonical announced new Ubuntu integrations with Azure services, including the general availability of Azure Cobalt 200 virtual machines and Microsoft Foundry Managed Compute with Ubuntu Pro security patches. Other announcements cover Azure App Service, Azure Marketplace and several preview features.
-
-- Link: https://discourse.ubuntu.com/t/ubuntu-on-azure-at-ignite-2026-cobalt-200-foundry-and-managed-apps/92471
-- Sources: TLDR IT
-- Received: 2026-11-27T14:53+01:00
-
-## 54. AI Models Should Be Managed Like Software Dependencies
-
-Large language models should follow software supply-chain governance practices to limit behavioral drift, transitive dependencies and security risks. Recommended practices include locking configurations, statistical testing and creating an AI software bill of materials.
-
-- Link: https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html
-- Sources: TLDR IT
-- Received: 2026-11-27T14:53+01:00
-
-## 55. Expo Lets Developers Deploy a Production Fix from a Phone
-
-Developers can diagnose bugs, create pull requests and verify fixes from a mobile device using AI assistants and Expo MCP servers. Approved fixes can then be deployed to users through over-the-air updates.
-
-- Link: https://expo.dev/blog/ship-to-production-from-your-phone
-- Sources: TLDR IT
-- Received: 2026-11-27T14:53+01:00
-
-## 56. easyDNS Urges Immediate Renewal of AWS Keys Stored in Its Panel
-
-easyDNS is asking users who store their AWS keys in the control panel for Route53 integration to renew them immediately. The recommendation follows reports of compromised keys.
-
-- Link: https://easydns.com/blog/2026/11/26/urgent-rotate-aws-keys-stored-in-easydns-cp-immediately/
-- Sources: TLDR IT
-- Received: 2026-11-27T14:53+01:00
+- Link: https://www.businessinsider.com/lived-in-pop-up-camper-during-home-renovations-saved-money-2026-11
+- Sources: Business Insider
+- Received: 2026-11-28T12:31+01:00
