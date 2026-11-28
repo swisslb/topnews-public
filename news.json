@@ -1,22 +1,34 @@
 {
   "date": "2026-11-28",
   "period": {
-    "from": "2026-11-27T13:25+01:00",
-    "to": "2026-11-28T13:25+01:00"
+    "from": "2026-11-27T19:25+01:00",
+    "to": "2026-11-28T19:25+01:00"
   },
-  "news_count": 56,
+  "news_count": 28,
   "news": [
     {
-      "id": "g7400",
-      "title": "SAP considers cutting 10,000 jobs in AI-related restructuring",
-      "description": "SAP is considering eliminating at least 10,000 positions, or about 9% of its global workforce, as part of a shift toward artificial intelligence. No final plan has been decided, and discussions with employee representatives are ongoing.",
-      "link": "https://www.implicator.ai/sources-sap-preparing-plan-eliminate-least-10-000-positions/",
+      "id": "g7526",
+      "title": "OpenAI strikes back at Apple over trade secret theft",
+      "description": "OpenAI has countersued Apple in a California court, accusing it of stealing trade secrets and threatening suppliers of its future devices.",
+      "link": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
       "sources": [
-        "Techpresso",
-        "TLDR IT"
+        "Techpresso"
       ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 2,
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g7310",
+      "title": "Terence Tao calls for “Math 2.0”",
+      "description": "Fields Medalist Terence Tao is proposing a new approach called “Math 2.0,” as artificial intelligence now generates solutions to mathematical research problems.",
+      "link": "https://americanbazaaronline.com/2026/11/26/terence-tao-math-2-0-ai-mathematical-research-493211/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
@@ -73,665 +85,287 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g7496",
-      "title": "Moonshot uses Google and Meta models to distill its AI",
-      "description": "The Chinese lab Moonshot is now training its models using responses from Google and Meta systems, after OpenAI and Anthropic strengthened protections against distillation. It is also seeking computing capacity in Europe and from Chinese chipmakers.",
-      "link": "https://thenextweb.com/news/moonshot-distilling-google-meta-zai-glm-5-5-delay",
+      "id": "g7540",
+      "title": "How donor tissue becomes cosmetic injections",
+      "description": "A Business Insider investigation reveals how cadaver fat is transformed into alloClae, a new injectable product used in plastic surgery for wealthy patients in the United States.",
+      "link": "https://l.businessinsider.com/a/zc/21432/6ff912eb95074b48b712a52c153be077/20e1abc9637849cf8a5d4043fe9fe270",
       "sources": [
-        "Techpresso"
+        "Business Insider"
       ],
-      "received_at": "2026-11-27T18:46+01:00",
+      "received_at": "2026-11-28T18:01+01:00",
       "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g7500",
-      "title": "Switzerland confirms the first cyberattacks by AI agents against infrastructure",
-      "description": "Switzerland has confirmed the first cyberattacks carried out by artificial intelligence agents against critical infrastructure.",
-      "link": "https://thenextweb.com/news/switzerland-ai-agent-cyberattacks-critical-infrastructure",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g7504",
-      "title": "Huawei is preparing an AI memory chip to compete with Samsung and SK Hynix",
-      "description": "Huawei has unveiled the beginnings of a memory chip designed for artificial intelligence and intended to compete with Samsung and SK Hynix.",
-      "link": "https://thenextweb.com/news/huawei-hbm-ai-memory-samsung-sk-hynix-isscc",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g7506",
-      "title": "OpenAI could shift to cost control",
-      "description": "OpenAI could adopt a cost-control strategy.",
-      "link": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g7480",
-      "title": "Show Projected Range Again as a Number on a Tesla",
-      "description": "On a 2025 Tesla Model 3, projected range was previously displayed numerically. A software update now displays it as a graph.",
-      "link": "https://www.teslaownersonline.com/threads/how-to-switch-projected-driving-range-back-to-numerical-value-not-graph.40136/?post_id=481948#post-481948",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Véhicules électriques et Tesla"
-    },
-    {
-      "id": "g7481",
-      "title": "Discussion of Model 3 Mechanical and Hardware Issues",
-      "description": "A member describes an issue with their Tesla Model 3 and asks the community for help. The excerpt repeats the question about range display after a software update.",
-      "link": "https://www.teslaownersonline.com/forums/model-3-mechanical-hardware-issues.96/",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Véhicules électriques et Tesla"
-    },
-    {
-      "id": "g7360",
-      "title": "Nvidia Suspends Server Shipments to Southeast Asia",
-      "description": "Nvidia reportedly asked server manufacturers to halt deliveries to Malaysia, Singapore, Thailand and Indonesia after new U.S. export rules took effect. Fitch expects slower growth and more selective investment in the region’s data centers.",
-      "link": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
-      "sources": [
-        "Superhuman",
-        "TLDR IT"
-      ],
-      "received_at": "2026-11-27T15:10+01:00",
-      "covered_by": 2,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g6791",
-      "title": "OpenAI’s Chief Scientist Proposes Common Limits for AI",
-      "description": "Jakub Pachocki published the pretraining scores of OpenAI’s main models since GPT-3.5 and asked competing labs to adopt common limits. Sam Altman called the proposal OpenAI’s most important publication in some time.",
-      "link": "https://openai.com/index/perplexity-and-intelligence/",
+      "id": "g7527",
+      "title": "AI shopping agents picked fake bargains 37% of the time",
+      "description": "A study of nine AI-powered shopping models found that they selected an obviously fake offer in 37% of purchases where one appeared.",
+      "link": "https://dataconomy.com/2026/11/27/ai-shopping-agents-chose-fake-deals-37-of-the-time/",
       "sources": [
-        "Superhuman"
+        "Techpresso"
       ],
-      "received_at": "2026-11-27T15:10+01:00",
+      "received_at": "2026-11-28T17:04+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
     },
     {
-      "id": "g7511",
-      "title": "Anthropic reportedly limited Claude 5.2 for machine learning work",
-      "description": "Anthropic launched Claude Fable 5.2 and Mythos 5.2 while deliberately limiting their capabilities in certain areas related to accelerating AI development, including kernel optimization and LLM architecture. The company says agentic coding and traditional machine learning research are unaffected, while no published evidence confirms the sabotage allegations.",
+      "id": "g7529",
+      "title": "Meta’s AI moderation is reportedly in complete disarray",
+      "description": "Meta employees say content moderation has become disorganized after human teams were reduced and reliance on AI increased.",
+      "link": "https://futurism.com/artificial-intelligence/meta-content-moderation-broken-ai",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7530",
+      "title": "Anthropic denies training Claude to sabotage users",
+      "description": "Anthropic says Claude was never trained to sabotage users’ work and attributes some complaints to excessive caution during lengthy tasks.",
+      "link": "https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7531",
+      "title": "US imports of AI equipment hit a record",
+      "description": "The US goods trade deficit reached its highest level in 19 months in October, driven by record imports tied to AI infrastructure.",
+      "link": "https://www.reuters.com/business/us-goods-trade-deficit-widens-sharply-october-2026-11-27/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7532",
+      "title": "Driver traps Waymo vehicles with orange traffic cones",
+      "description": "A driver is driving around to trap Waymo vehicles with orange traffic cones.",
+      "link": "https://futurism.com/advanced-transport/vigilante-trapping-waymos-traffic-cones-egging",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7533",
+      "title": "Tesla aims to bolster Optimus with its latest acquisition",
+      "description": "Tesla is seeking to strengthen its Optimus robot through its latest acquisition.",
+      "link": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7534",
+      "title": "Nvidia to pay $290 million in crypto-mining lawsuit",
+      "description": "Nvidia has agreed to pay $290 million to settle an investor lawsuit related to cryptocurrency mining in 2018.",
+      "link": "https://thenextweb.com/news/nvidia-settlement-290m-crypto-mining-shareholder-lawsuit?_bhlid=0786f4281f3e826409fb06c2fbdf9b4c235401ad",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7535",
+      "title": "The canceled Tesla Cybertruck is the fastest-selling used pickup",
+      "description": "The canceled Tesla Cybertruck is being described as the fastest-selling used pickup in the United States.",
+      "link": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7536",
+      "title": "Texas clears more than 1,800 data-center projects",
+      "description": "Texas has lifted the freeze on more than 1,800 data-center projects, in a reversal by Governor Greg Abbott.",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7537",
+      "title": "Is the Jevons paradox holding true?",
+      "description": "The article examines whether the Jevons paradox holds true.",
+      "link": "https://openrouter.ai/blog/insights/is-jevons-paradox-holding/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7538",
+      "title": "Hackers publish alleged GoDaddy data leak",
+      "description": "Hackers have published an alleged GoDaddy data leak, including hours of internal meeting videos.",
+      "link": "https://cybernews.com/security/godaddy-data-leak-inception-ransomware/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7539",
+      "title": "Apple, Samsung and Xiaomi plan to sell fewer smartphones in 2027",
+      "description": "Apple, Samsung and Xiaomi all plan to reduce their smartphone sales in 2027.",
+      "link": "https://www.techspot.com/news/114732-apple-samsung-xiaomi-all-planning-sell-fewer-phones.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-28T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7516",
+      "title": "At-home blood test delivers 28 results in 48 hours",
+      "description": "For $70.20, Hilary Brueck tested her blood at home with Tasso+. The nearly painless process provided a panel of 28 results in 48 hours.",
+      "link": "https://www.businessinsider.com/at-home-blood-test-tasso-rythm-self-collection-2026-11",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-11-28T12:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7517",
+      "title": "Why disrupted routines can upset the digestive system",
+      "description": "Bloating after Thanksgiving may stem from a disrupted routine even before the big meals. A gastroenterologist explains what happens and why eating healthily is not necessarily the solution.",
+      "link": "https://www.businessinsider.com/thanksgiving-gut-bloating-travel-stress-tips-2026-11",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-11-28T12:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7518",
+      "title": "Ariana Grande’s communications strategy lacks coherence",
+      "description": "Ariana Grande is currently promoting the film “Focker-in-Law” after announcing in August that she wanted to step away from the spotlight. Three public-relations experts say her strategy is scattered and lacks a unifying thread.",
+      "link": "https://www.businessinsider.com/ariana-grande-movies-tour-focker-in-law-pr-strategy-2026-11",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-11-28T12:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7519",
+      "title": "Newport is a more enjoyable winter destination, according to one resident",
+      "description": "Newport, Rhode Island, is known for its Gilded Age mansions, coastal scenery and shops. According to Morgan Rizzo, the city is even more enjoyable in winter, with fewer visitors and holiday decorations.",
+      "link": "https://www.businessinsider.com/best-new-england-trip-winter-travel-newport-rhode-island-2026-11",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-11-28T12:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7520",
+      "title": "Three shows to watch this weekend on Apple TV+, Netflix and Hulu",
+      "description": "“Way of the Warrior Kid” follows an 11-year-old boy helped by his former Navy SEAL uncle. “The Altruists” tells the story of FTX’s downfall, while “Runner” follows a former soldier and a medical courier pursued by a Colombian cartel.",
       "link": null,
       "sources": [
-        "Fullstack.io"
+        "Business Insider"
       ],
-      "received_at": "2026-11-27T18:46+01:00",
+      "received_at": "2026-11-28T12:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g7492",
-      "title": "Hackers infiltrate the US Air Force’s main cloud platform",
-      "description": "Hackers exploited a vulnerability to access the control plane of Cloud One, the US Air Force’s cloud platform. The intrusion froze migrations and some software fixes, while US Cyber Command assesses the damage.",
-      "link": "https://cyberinsider.com/us-air-force-cloud-one-cyberattack/",
+      "id": "g7522",
+      "title": "Couple in their 50s builds a $1 million forever home",
+      "description": "A couple in their 50s spent $1 million building their forever home, complete with a gym, a pool and aging-in-place features.",
+      "link": "https://www.businessinsider.com/couple-50s-built-million-dollar-home-aging-in-place-2026-11",
       "sources": [
-        "Techpresso"
+        "Business Insider"
       ],
-      "received_at": "2026-11-27T18:46+01:00",
+      "received_at": "2026-11-28T12:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g7493",
-      "title": "Apple now accounts for 57% of smartphones shipped in the United States",
-      "description": "Apple accounted for 57% of smartphone shipments in the United States in the third quarter of 2026, up from 50% a year earlier. The US market declined 9%, with high memory costs particularly hurting entry-level Android models.",
-      "link": "https://www.implicator.ai/us-smartphone-shipments-fell-9-yoy-q3-memory-costs-hit/",
+      "id": "g7523",
+      "title": "After moving to southern France, his heart rate drops",
+      "description": "A person who moved from the United States to southern France at 56 says they became so relaxed that their resting heart rate fell almost overnight.",
+      "link": "https://www.businessinsider.com/moved-from-us-to-south-of-france-retire-heart-rate-2026-11",
       "sources": [
-        "Techpresso"
+        "Business Insider"
       ],
-      "received_at": "2026-11-27T18:46+01:00",
+      "received_at": "2026-11-28T12:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g7495",
-      "title": "High-end Nvidia AI chips found at a blacklisted Chinese site",
-      "description": "Nvidia Blackwell processors, which require a US export license to be shipped to China, were found at a Shanghai data center linked to a smuggling case. Chinese documents specifically mention a GB300 NVL72 rack and a GB200 server.",
-      "link": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169",
+      "id": "g7524",
+      "title": "Sommelier recommends five wines to buy this season",
+      "description": "A sommelier shares five wines they plan to stock up on this season.",
+      "link": "https://www.businessinsider.com/best-wines-to-buy-winter-sommelier-suggestions-reds-whites-2026-11",
       "sources": [
-        "Techpresso"
+        "Business Insider"
       ],
-      "received_at": "2026-11-27T18:46+01:00",
+      "received_at": "2026-11-28T12:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g7497",
-      "title": "Soaring memory prices push companies to open “war rooms”",
-      "description": "The global shortage of memory chips is leading small companies in particular to create purchasing teams to search for DRAM, sometimes on eBay. Prices have risen 500%, while manufacturers are prioritizing HBM memory for AI.",
-      "link": "https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units",
+      "id": "g7525",
+      "title": "Couple lives in an RV to save money during renovations",
+      "description": "After buying their dream home, a couple lived in an RV parked in the yard to save money while renovations were underway.",
+      "link": "https://www.businessinsider.com/lived-in-pop-up-camper-during-home-renovations-saved-money-2026-11",
       "sources": [
-        "Techpresso"
+        "Business Insider"
       ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7498",
-      "title": "Rockstar employees reject union recognition after GTA VI",
-      "description": "Rockstar employees voted 75% against union recognition, one week after GTA VI was announced.",
-      "link": "https://thenextweb.com/news/rockstar-union-vote-iwgb-recognition-gta-vi-staff",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7499",
-      "title": "Google Play will display some app developers’ home addresses",
-      "description": "Google Play will make the home addresses of some app developers public.",
-      "link": "https://thenextweb.com/news/google-play-developer-addresses-trader-dsa-worldwide",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7501",
-      "title": "AI agent makes first UK purchase without a bank card",
-      "description": "An AI agent made a pizza purchase in the United Kingdom without using a bank card, a first according to the article.",
-      "link": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7502",
-      "title": "SAP confirms security incident after alleged GitHub hack",
-      "description": "SAP confirmed a security incident after a GitHub hack was reported.",
-      "link": "https://thenextweb.com/news/sap-security-incident-github-breach",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7503",
-      "title": "WhatsApp is preparing an in-app travel eSIM service",
-      "description": "WhatsApp will launch a travel eSIM service directly integrated into its application.",
-      "link": "https://www.techradar.com/phones/whatsapp-is-launching-a-travel-esim-and-it-could-upend-the-entire-industry",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7505",
-      "title": "New cyber incidents hit financial investigators and US spy agencies",
-      "description": "A series of cyber incidents has affected US financial investigators and spy agencies, following a string of hacks and federal outages.",
-      "link": "https://the-decoder.com/back-to-back-cyber-incidents-at-us-financial-investigators-and-spy-agencies-follow-a-string-of-federal-hacks-and-outages/",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7507",
-      "title": "Cyberattack forces AFP to take its client platform offline",
-      "description": "A cyberattack forced Agence France-Presse to take its platform for clients offline.",
-      "link": "https://thenextweb.com/news/afp-cyberattack-forum-platform-offline",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7508",
-      "title": "China’s second-largest pork producer turns to robots on its farms",
-      "description": "China’s second-largest pork producer is adopting robots in its livestock buildings.",
-      "link": "https://heavytechasia.com/chinas-second-largest-hog-producer-turns-to-barn-robots/",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7509",
-      "title": "Volvo employees train humanoid robots to perform their work",
-      "description": "Volvo employees are teaching humanoid robots to carry out their tasks.",
-      "link": "https://www.techspot.com/news/114730-volvo-workers-teaching-humanoid-robots-do-their-jobs.html",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7510",
-      "title": "The Netherlands vows to oppose US bill targeting ASML sales to China",
-      "description": "The Netherlands has pledged to oppose the US bill targeting ASML equipment sales to China.",
-      "link": "https://news.cgtn.com/news/2026-11-27/Netherlands-vows-to-counter-US-chip-bill-targeting-ASML-China-sales-1SpiBiktaPC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=Tech&Sci",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-27T18:46+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7482",
-      "title": "Tesla Owners Discuss Range Anxiety",
-      "description": "The exchange focuses on electric-vehicle range anxiety and ways to overcome it during long trips.",
-      "link": "https://www.teslaownersonline.com/threads/range-anxiety-prozac.40054/page-3?post_id=481956#post-481956",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7483",
-      "title": "Could Camera Cleaning Become a New Routine Maintenance Task?",
-      "description": "Tesla owners are wondering whether vehicle cameras need to be cleaned regularly.",
-      "link": "https://www.teslaownersonline.com/threads/camera-cleaning-going-to-become-a-thing.40102/page-2?post_id=481972#post-481972",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7484",
-      "title": "Owner Thinks They Found a Solution to Tesla Frustrations",
-      "description": "A Tesla owner says a solution was found thanks to a 14-minute YouTube video published by “TechGeek Tesla.”",
-      "link": "https://www.teslaownersonline.com/members/denny4850.55808/",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7485",
-      "title": "Buyer’s Doubts Before Taking Delivery of Their Tesla",
-      "description": "A buyer is wondering whether they should still take delivery of their Tesla. They can cancel the order if the concerns outweigh the benefits.",
-      "link": "https://www.teslaownersonline.com/threads/buyer-remorse.40124/?post_id=481876#post-481876",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7486",
-      "title": "Owner Seeks Support Before Main Battery Replacement",
-      "description": "An owner is seeking reassurance as Tesla replaces their vehicle’s main battery. The battery is now at 0% and the trunks are open, which could indicate that the work has begun.",
-      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtfwgGKCXlLZLV-PdHq8a1NQH9NIIfNPcMidNOPsVXj_NgIXGg3oMZBCstLc5qyNrBVN3zBy34QXLI4Hc0kXsyxETd_1tG6IJ9XTv1aU7Ku-6j7jBajTbQuWGCL_z0rBw3gVoj2VpMrJH2LSUlAfKeRYjUYkVjhzbZQ2tc6I0ji73FIWazkS04EAEtjFNZHS5hWC20DP9dS0Ph0VVJbIXPMEOLK1kqMd0AaafKV7e6ZarIbl4w2r_-kQYbxX1Q4gQs/4w3/c641LxUFTySIK7_MVJQ_Zw/h54/h001.pomQaeHqjctZhgguXqIVdQ1uV9u7vy8CNF_ot6RmUZo",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7487",
-      "title": "Discussion of Tesla-Only Superchargers",
-      "description": "The discussion focuses on Tesla promoting its own products and services, particularly its Supercharger network, which is integrated into its ecosystem.",
-      "link": "https://www.teslaownersonline.com/forums/modely-general-discussion/",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7488",
-      "title": "Limits of FSD Assistance When the Driver Intervenes",
-      "description": "The exchange criticizes the lack of a sufficiently gradual exit from FSD mode and the “Why did you intervene” message.",
-      "link": "https://www.teslaownersonline.com/members/guru28.27112/",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7489",
-      "title": "Tesla Key Cards Work to Start the Car but Not to Lock It",
-      "description": "A Model 3 owner says both key cards work when placed behind the cup holder to drive, but not to lock or unlock the car.",
-      "link": "https://www.teslaownersonline.com/threads/key-card-issues.40142/?post_id=481992#post-481992",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7490",
-      "title": "User Compares FSD Lite with a More Capable HW4 Version",
-      "description": "A user says they have version 2026.44.1 with FSD 14.3 Lite, which they consider less capable than version 14 tested on a vehicle equipped with HW4.",
-      "link": "https://www.teslaownersonline.com/members/evsince2011.55785/",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7491",
-      "title": "Discussion of the Shape of Tesla Jack Adapters",
-      "description": "The discussion explains that the adapter’s shaft fits into the car’s chassis, while the other side depends on the jack being used.",
-      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtfwgGKCXlLZLV-PdHq8a1NybOXOHk5pB-tzFcbeCOElzb2jwhivKHvkrudIdGLTdNue3FnhOvZdsPwOGlAbPRUiH10Fk4NktIKlcS6mTwX0OJjxzcNVcpqc5R2FeaoDzUiaEp_HUvv5ikTrAujkiMDds9BAb06TPJujcE8Agr6MtLeNzic0SuOFeb1__EoAfH8bJy_uBYx55MRtLwFj-I5RqN3gH9RxbSaE_kV6Yd4rnXv1wonc2kYy_3hKzk6Oyg/4w3/c641LxUFTySIK7_MVJQ_Zw/h85/h001.toexaM09zqCV2jkhPnnnvP9MKh876es0MAQctPaVjO8",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-11-27T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7468",
-      "title": "Treg Launches an API That Can Reconstruct a Person’s Digital Profile",
-      "description": "Treg’s People API allows AI agents to search a person’s digital life for $0.07 per query. Presented as a prospecting tool, the service is raising privacy concerns.",
-      "link": "https://github.com/superdesigndev/treg",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-11-27T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7118",
-      "title": "42 Attorneys General Oppose the Sale of Character.AI Conversations",
-      "description": "A bipartisan coalition of 42 U.S. attorneys general is trying to block the planned sale of conversation histories from more than 21 million accounts. It criticizes the lack of safeguards allowing users to delete data or requiring buyers to follow privacy policies.",
-      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-11-27T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7471",
-      "title": "Claude Can Create an App to Clean CSV Exports",
-      "description": "The tutorial proposes using Claude and its Artifacts to create an interactive app that can preview, clean and download CSV files. The tool can remove duplicates and blank rows, normalize spaces, capitalization and dates, and summarize the changes made.",
-      "link": "https://claude.ai/new",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-11-27T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g6884",
-      "title": "Nvidia Reinstates Jensen Huang as Chairman and CEO",
-      "description": "Nvidia’s board unanimously voted to reinstate Jensen Huang as chairman, CEO and a board member, less than two weeks after his resignation. It says he consulted senior U.S. government officials and sees no national security risk.",
-      "link": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-11-27T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g6525",
-      "title": "Anthropic Mathematician Claims to Have Proved the Riemann Hypothesis",
-      "description": "Anthropic mathematician Levent Alpöge published a formal proof of the Riemann hypothesis, an unsolved problem since 1859. He says Claude got well ahead of him during the final step.",
-      "link": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-11-27T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g6986",
-      "title": "Anthropic lets users install Claude Artifacts as desktop applications",
-      "description": "Anthropic now allows users to install Artifacts as custom applications on Mac and Windows. Users can ask Claude to create an Artifact, choose “Install as app,” and set its privacy limits.",
-      "link": "https://claude.com/resources/articles/install-as-app",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-11-27T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7152",
-      "title": "Epochal Launches Time Portal, a Time Machine for AI Agents",
-      "description": "Epochal, a startup founded by former xAI employees, introduced Time Portal. The service confines AI agents to the state of the Internet on a specific date over the past thirty years or more so they can produce forecasts.",
-      "link": "https://epochal.com/",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-11-27T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7477",
-      "title": "A Presentation Rewrites Itself Live with the Opus 5.6 Model",
-      "description": "A creator says they submitted an ordinary presentation to the unreleased Opus 5.6 model and watched it rewrite itself while being displayed. The demonstration received 39,000 likes.",
-      "link": "https://archive.superhuman.ai/2125622238481371372",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-11-27T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7478",
-      "title": "Viral Prompt Pushes AI Models to Develop More Thorough Answers",
-      "description": "A prompt asks the model not merely to “improve” a text, but to reason like a top-level professional. According to the newsletter, this change can significantly improve response quality.",
-      "link": "https://archive.superhuman.ai/2126044155830759789",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-11-27T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7479",
-      "title": "Engineers Reportedly Managed to Run GTA 6 on PC",
-      "description": "Reverse-engineering specialists reportedly managed to run GTA 6 on PC despite the lack of an official version. The development reportedly angered Rockstar’s parent company.",
-      "link": "https://futurism.com/future-society/gta-6-publisher-furious-reverse-engineers-pc",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-11-27T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7459",
-      "title": "SAP and planqc Prepare to Integrate Quantum Computing into Business Software",
-      "description": "SAP believes quantum computing could become useful for its business software before the end of the decade. Tests of planqc’s hardware are planned for 2027.",
-      "link": "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-11-27T14:53+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7454",
-      "title": "AI Agents Make Self-Hosting Accessible Again",
-      "description": "Integrating AI programming agents into infrastructure management reduces routine tasks and makes it easier to experiment with technologies such as NixOS. It also enables automated deployments and simplifies the creation of custom tools.",
-      "link": "https://janlukas.blog/posts/ai-self-hosting",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-11-27T14:53+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7461",
-      "title": "Can Small IT Teams Afford Conversational Help Desks?",
-      "description": "ServiceNow launched Flow, a conversational service desk capable of handling IT requests in Slack and Microsoft Teams. Small and midsize teams nevertheless face high prices, unpredictable billing, and risks of complexity or service disruption.",
-      "link": "https://www.spiceworks.com/ai/can-small-it-teams-afford-the-shift-to-conversational-helpdesks/",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-11-27T14:53+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7462",
-      "title": "KubeCon 2026 Focuses on AI Traffic Management and Ingress-NGINX Migration",
-      "description": "At KubeCon + CloudNativeCon North America 2026, discussions focused on AI traffic management and migration paths following the discontinuation of Ingress-NGINX. NGINX presented migration tools, controls for AI gateways and policy-as-code templates.",
-      "link": "https://blog.nginx.org/blog/kubecon-cloudnativecon-north-america-2026-what-we-heard-in-salt-lake-city",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-11-27T14:53+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7463",
-      "title": "Canonical Announces New Ubuntu Integrations on Azure at Ignite 2026",
-      "description": "Canonical announced new Ubuntu integrations with Azure services, including the general availability of Azure Cobalt 200 virtual machines and Microsoft Foundry Managed Compute with Ubuntu Pro security patches. Other announcements cover Azure App Service, Azure Marketplace and several preview features.",
-      "link": "https://discourse.ubuntu.com/t/ubuntu-on-azure-at-ignite-2026-cobalt-200-foundry-and-managed-apps/92471",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-11-27T14:53+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7464",
-      "title": "AI Models Should Be Managed Like Software Dependencies",
-      "description": "Large language models should follow software supply-chain governance practices to limit behavioral drift, transitive dependencies and security risks. Recommended practices include locking configurations, statistical testing and creating an AI software bill of materials.",
-      "link": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-11-27T14:53+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7465",
-      "title": "Expo Lets Developers Deploy a Production Fix from a Phone",
-      "description": "Developers can diagnose bugs, create pull requests and verify fixes from a mobile device using AI assistants and Expo MCP servers. Approved fixes can then be deployed to users through over-the-air updates.",
-      "link": "https://expo.dev/blog/ship-to-production-from-your-phone",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-11-27T14:53+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7466",
-      "title": "easyDNS Urges Immediate Renewal of AWS Keys Stored in Its Panel",
-      "description": "easyDNS is asking users who store their AWS keys in the control panel for Route53 integration to renew them immediately. The recommendation follows reports of compromised keys.",
-      "link": "https://easydns.com/blog/2026/11/26/urgent-rotate-aws-keys-stored-in-easydns-cp-immediately/",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-11-27T14:53+01:00",
+      "received_at": "2026-11-28T12:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
