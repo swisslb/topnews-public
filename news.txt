@@ -1,123 +1,83 @@
 # All newsletter news — 2026-11-29
 
-Period: 2026-11-28T13:25+01:00 → 2026-11-29T13:25+01:00 · 15 news received
+Period: 2026-11-28T19:25+01:00 → 2026-11-29T19:25+01:00 · 10 news received
 
-## 1. OpenAI hits back at Apple over trade secret theft
+## 1. Original Job Applications Appeal to Recruiters
 
-OpenAI has countersued Apple in a California court, accusing it of stealing trade secrets and threatening suppliers of its future devices.
+Job applications are becoming more original, and recruiters appreciate the trend. A passion for Robert Pattinson might even help a candidate land a job.
 
-- Link: https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
-
-## 2. Terence Tao calls for “Math 2.0”
-
-Fields Medalist Terence Tao is proposing a new approach called “Math 2.0” as artificial intelligence now generates solutions to mathematical research problems.
-
-- Link: https://americanbazaaronline.com/2026/11/26/terence-tao-math-2-0-ai-mathematical-research-493211/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
-
-## 3. How donor tissue becomes cosmetic injections
-
-A Business Insider investigation reveals how cadaver fat is turned into alloClae, a new injectable product used in plastic surgery for wealthy patients in the United States.
-
-- Link: https://l.businessinsider.com/a/zc/21432/6ff912eb95074b48b712a52c153be077/20e1abc9637849cf8a5d4043fe9fe270
+- Link: https://l.businessinsider.com/a/zc/21432/e2c6cd04b1464df9b2d1d925e1f2898e/2d04c89abd1741f685290c380bf889ae
 - Sources: Business Insider
-- Received: 2026-11-28T18:01+01:00
+- Received: 2026-11-29T18:01+01:00
 
-## 4. AI shopping agents chose fake deals 37% of the time
+## 2. New York Second-Home Owners Face a New Tax
 
-A study of nine AI-powered shopping models found that they selected an obviously fake offer in 37% of purchases where one appeared.
+New York has published the property-tax amounts that the city’s wealthiest second-home owners could have to pay, including Taylor Swift, Donald Trump, Jeff Bezos and Jay-Z.
 
-- Link: https://dataconomy.com/2026/11/27/ai-shopping-agents-chose-fake-deals-37-of-the-time/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://www.businessinsider.com/new-york-pied-a-terre-tax-trump-bezos-jay-z-2026-11
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 5. Meta’s AI moderation is reportedly in disarray
+## 3. Jensen Huang’s Return Ushers in a New Era of Impunity
 
-Meta employees say content moderation has become disorganized after human teams were cut and reliance on AI increased.
+The scandal and Jensen Huang’s return highlight an unspoken rule in tech companies: executives deemed too important can escape the consequences of their actions. Shareholders are the big winners from his return, unlike the rest of America’s skilled employees.
 
-- Link: https://futurism.com/artificial-intelligence/meta-content-moderation-broken-ai
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://l.businessinsider.com/a/zc/21432/282f4183e7c14254a9355c37d39677d9/c5afde21f31941fca166928e11572601
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 6. Anthropic denies training Claude to sabotage users
+## 4. Squishies Toys Remain Popular Despite Explosions and Burns
 
-Anthropic says Claude was never trained to sabotage users’ work and attributes some complaints to excessive caution during lengthy tasks.
+Squishies toys are expected to be among the most popular gifts of the holiday season, despite reports of explosions, burns and toxic odors. U.S. authorities and parents recommend choosing these toys carefully.
 
-- Link: https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://l.businessinsider.com/a/zc/21432/282f4183e7c14254a9355c37d39677d9/ff63d639009b448e86601f48ccfcb314
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 7. US imports of AI equipment hit a record
+## 5. Silicon Valley Catches Espionage Fever
 
-The US goods trade deficit reached its highest level in 19 months in October, driven by record imports tied to AI infrastructure.
+Tech companies are strengthening their security against state-backed threats, but they must also account for human vulnerabilities. Revelations about Jensen Huang’s “honeypot” have heightened suspicion across the industry.
 
-- Link: https://www.reuters.com/business/us-goods-trade-deficit-widens-sharply-october-2026-11-27/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://l.businessinsider.com/a/zc/21432/282f4183e7c14254a9355c37d39677d9/33cd3b2f184944eaa610fe22ad2595bd
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 8. Driver tricks Waymos with orange traffic cones
+## 6. Meta’s Largest Data Center Upends a Rural Community
 
-A driver is driving around to trick Waymo vehicles with orange traffic cones.
+Meta is building its largest data center in northeastern Louisiana, near a small unincorporated town. The project brings jobs, but also noise, traffic and dust, affecting residents’ lives, housing and businesses.
 
-- Link: https://futurism.com/advanced-transport/vigilante-trapping-waymos-traffic-cones-egging
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://l.businessinsider.com/a/zc/21432/282f4183e7c14254a9355c37d39677d9/a7839fe38c2b4164a0b57c702f5e7b13
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 9. Tesla aims to bolster Optimus with its latest acquisition
+## 7. Jensen Huang’s Downfall Triggers Panic in the AI Sector
 
-Tesla is looking to strengthen its Optimus robot through its latest acquisition.
+According to AI researcher Gary Marcus, Jensen Huang’s ouster triggered panic throughout the industry and a market decline. He believes that once the hype is stripped away, the facts do not always justify the sector’s valuations and promises.
 
-- Link: https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://www.businessinsider.com/jensen-huang-nvidia-exile-ai-boom-weakness-2026-11
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 10. Nvidia will pay $290 million in crypto-mining litigation
+## 8. In San Francisco, a Real-World Test of Robotic Services
 
-Nvidia has agreed to pay $290 million to settle an investor lawsuit related to cryptocurrency mining in 2018.
+San Francisco appreciates its robotic services; the article recounts an attempt to try as many of these services as possible in twelve hours.
 
-- Link: https://thenextweb.com/news/nvidia-settlement-290m-crypto-mining-shareholder-lawsuit?_bhlid=0786f4281f3e826409fb06c2fbdf9b4c235401ad
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://www.businessinsider.com/san-francisco-robot-services-humanoids-waymo-2026-11
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 11. The canceled Tesla Cybertruck is the fastest-selling used pickup
+## 9. Donald Trump Wants to Remind Corporate America Who Holds the Power
 
-The canceled Tesla Cybertruck is being described as the fastest-selling used pickup in the United States.
+Donald Trump wants American companies to remember who their true leader is.
 
-- Link: https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://www.businessinsider.com/trump-nvidia-jensen-huang-back-ceo-call-2026-11
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 12. Texas unfreezes more than 1,800 data center projects
+## 10. Uber CEO Names a Mistake That Can Seriously Damage a Career
 
-Texas has lifted a freeze on more than 1,800 data center projects in a reversal by Governor Greg Abbott.
+Uber’s CEO describes this mistake as one of the most serious a person can make in their career.
 
-- Link: https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
-
-## 13. Is the Jevons paradox playing out?
-
-The article examines whether the Jevons paradox is playing out.
-
-- Link: https://openrouter.ai/blog/insights/is-jevons-paradox-holding/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
-
-## 14. Hackers publish alleged GoDaddy data leak
-
-Hackers have published an alleged GoDaddy data leak containing hours of internal meeting videos.
-
-- Link: https://cybernews.com/security/godaddy-data-leak-inception-ransomware/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
-
-## 15. Apple, Samsung and Xiaomi plan to sell fewer smartphones in 2027
-
-Apple, Samsung and Xiaomi all plan to reduce their smartphone sales in 2027.
-
-- Link: https://www.techspot.com/news/114732-apple-samsung-xiaomi-all-planning-sell-fewer-phones.html
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://www.businessinsider.com/uber-ceo-shares-advice-making-pivotal-career-decisions-2026-11
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
