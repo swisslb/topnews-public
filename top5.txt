@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-11-29
 
-Period: 2026-11-28T13:25+01:00 → 2026-11-29T13:25+01:00 · 15 news received
+Period: 2026-11-28T19:25+01:00 → 2026-11-29T19:25+01:00 · 10 news received
 
-## 1. OpenAI hits back at Apple over trade secret theft
+## 1. Jensen Huang’s downfall triggers panic across the AI industry
 
-**Why it matters:** OpenAI’s countersuit against Apple escalates a major strategic and legal conflict that could affect AI distribution, supplier relationships, and control of future devices.
+**Why it matters:** The reported panic and market decline after Jensen Huang’s ouster underscore how dependent AI valuations remain on hype, leadership and investor confidence.
 
-OpenAI has countersued Apple in a California court, accusing it of stealing trade secrets and threatening suppliers of its future devices.
+According to AI researcher Gary Marcus, Jensen Huang’s ouster triggered panic throughout the industry and a market decline. He believes that once the hype is stripped away, the facts do not always justify the sector’s valuations and promises.
 
-- Link: https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://www.businessinsider.com/jensen-huang-nvidia-exile-ai-boom-weakness-2026-11
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 2. US imports of AI equipment hit a record
+## 2. Meta’s largest data center upends a rural community
 
-**Why it matters:** Record US imports of AI equipment show how rapidly AI infrastructure is reshaping trade flows, supply chains, and the macroeconomic outlook.
+**Why it matters:** Meta’s massive Louisiana data center illustrates the local economic, infrastructure and social consequences of the AI industry’s rapid expansion.
 
-The US goods trade deficit reached its highest level in 19 months in October, driven by record imports tied to AI infrastructure.
+Meta is building its largest data center in northeastern Louisiana, near a small unincorporated town. The project is bringing jobs, but also noise, traffic and dust, affecting residents’ lives, housing and businesses.
 
-- Link: https://www.reuters.com/business/us-goods-trade-deficit-widens-sharply-october-2026-11-27/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://l.businessinsider.com/a/zc/21432/282f4183e7c14254a9355c37d39677d9/a7839fe38c2b4164a0b57c702f5e7b13
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 3. Meta’s AI moderation is reportedly in disarray
+## 3. Donald Trump wants to remind corporate America who is in charge
 
-**Why it matters:** Reported disorder at Meta’s content-moderation operation highlights the operational and regulatory risks of replacing human oversight with AI at scale.
+**Why it matters:** Trump’s effort to assert control over corporate America signals potentially important changes in the relationship between U.S. companies, politics and regulation.
 
-Meta employees say content moderation has become disorganized after human teams were cut and reliance on AI increased.
+Donald Trump wants American companies to remember who their true leader is.
 
-- Link: https://futurism.com/artificial-intelligence/meta-content-moderation-broken-ai
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://www.businessinsider.com/trump-nvidia-jensen-huang-back-ceo-call-2026-11
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 4. AI shopping agents chose fake deals 37% of the time
+## 4. Silicon Valley catches spy fever
 
-**Why it matters:** AI shopping agents choosing fake deals 37% of the time exposes a serious reliability problem for automated commerce and consumer trust.
+**Why it matters:** The rise in state-backed espionage concerns is forcing technology companies to treat human vulnerabilities and insider threats as strategic security risks.
 
-A study of nine AI-powered shopping models found that they selected an obviously fake offer in 37% of purchases where one appeared.
+Tech companies are strengthening security against state-backed threats, but they must also account for human vulnerabilities. Revelations about Jensen Huang’s “honeypot” have heightened suspicion across the industry.
 
-- Link: https://dataconomy.com/2026/11/27/ai-shopping-agents-chose-fake-deals-37-of-the-time/
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://l.businessinsider.com/a/zc/21432/282f4183e7c14254a9355c37d39677d9/33cd3b2f184944eaa610fe22ad2595bd
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
 
-## 5. Nvidia will pay $290 million in crypto-mining litigation
+## 5. In San Francisco, a real-world test of robotic services
 
-**Why it matters:** Nvidia’s $290 million settlement revives investor-accountability concerns over how major chipmakers disclose exposure to volatile cryptocurrency markets.
+**Why it matters:** San Francisco’s growing use of robotic services offers an early real-world test of whether autonomous technology can move beyond demos into everyday commerce.
 
-Nvidia has agreed to pay $290 million to settle an investor lawsuit related to cryptocurrency mining in 2018.
+San Francisco is embracing its robotic services; the article recounts an attempt to try as many of these services as possible in twelve hours.
 
-- Link: https://thenextweb.com/news/nvidia-settlement-290m-crypto-mining-shareholder-lawsuit?_bhlid=0786f4281f3e826409fb06c2fbdf9b4c235401ad
-- Sources: Techpresso
-- Received: 2026-11-28T17:04+01:00
+- Link: https://www.businessinsider.com/san-francisco-robot-services-humanoids-waymo-2026-11
+- Sources: Business Insider
+- Received: 2026-11-29T12:32+01:00
