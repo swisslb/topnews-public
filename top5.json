@@ -1,12 +1,12 @@
 {
   "date": "2026-11-30",
-  "news_count": 57,
+  "news_count": 130,
   "top5": [
     {
       "rank": 1,
       "id": "g7591",
       "title": "Nearly $1 billion worth of Nvidia chips allegedly diverted to China",
-      "description": "Four U.S. federal cases describe purchases of Nvidia chips banned from export, concealed through shell companies and routes including Malaysia and Thailand. Eleven people are facing charges, and the Supermicro case involves $510 million worth of servers equipped with B200 and H200 chips.",
+      "description": "Four U.S. federal cases describe purchases of Nvidia chips banned from export, concealed through shell companies and routes passing through Malaysia or Thailand, among other locations. Eleven people are charged, and the Supermicro case involves $510 million worth of servers equipped with B200 and H200 chips.",
       "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
       "sources": [
         "Vision IA"
@@ -15,10 +15,55 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Alleged diversion of nearly $1 billion in restricted Nvidia chips to China highlights major export-control enforcement, supply-chain risk, and geopolitical exposure for the AI industry."
+      "why": "U.S. cases alleging nearly $1 billion in restricted Nvidia chips was diverted to China signal intensifying export-control enforcement and risks for the semiconductor supply chain."
     },
     {
       "rank": 2,
+      "id": "g7656",
+      "title": "AI demand extends network-equipment delivery times to 18 months",
+      "description": "RETN says demand related to AI infrastructure is pushing delivery times for optical equipment to as long as 18 months. Prices have risen by about 50% this year, as telecom operators compete with data centers for components.",
+      "link": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-11-30T14:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "AI-driven demand is stretching optical-equipment lead times to 18 months and raising prices by about 50%, highlighting infrastructure constraints that could slow data-center expansion."
+    },
+    {
+      "rank": 3,
+      "id": "g7625",
+      "title": "The U.S. military wants to build data centers for AI",
+      "description": "The Department of Defense is seeking proposals to develop data centers and power-generation facilities on military bases, including Fort Bragg and Fort Rucker. Public and political opposition to new projects could benefit companies already operating there.",
+      "link": "https://www.businessinsider.com/us-army-ai-data-centers-military-bases-fort-bragg-2026-11",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-11-30T12:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "The Pentagon’s search for AI data centers and power facilities on military bases could create major demand and give incumbent operators an advantage amid permitting and public-opposition challenges."
+    },
+    {
+      "rank": 4,
+      "id": "g7322",
+      "title": "Neuralink receives authorization to launch its pivotal clinical trial",
+      "description": "The U.S. FDA authorized Neuralink to launch the LINK Pivotal Study, a pivotal clinical trial intended in part for people severely paralyzed by ALS. The implant aims to enable control of computers, phones, and digital devices through thought.",
+      "link": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-11-30T10:20+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "FDA authorization for Neuralink’s pivotal trial moves brain-computer interfaces toward a potentially transformative medical product and a crucial regulatory test."
+    },
+    {
+      "rank": 5,
       "id": "g7400",
       "title": "SAP Considers More Than 10,000 AI-Related Job Cuts",
       "description": "SAP is considering cutting at least 10,000 jobs as part of an artificial intelligence-focused restructuring, according to Bloomberg.",
@@ -30,58 +75,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "SAP’s potential 10,000-plus AI-related job cuts signal that enterprise AI adoption is beginning to drive material workforce restructuring at scale."
-    },
-    {
-      "rank": 3,
-      "id": "g7581",
-      "title": "Google DeepMind credits recent progress to AI improving AI",
-      "description": "Koray Kavukcuoglu, a Google DeepMind executive, told the Financial Times that AI helping to improve AI had driven recent capability gains and accelerated model releases.",
-      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-11-30T11:35+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Google DeepMind’s claim that AI-assisted AI development is accelerating capability gains points to a potentially compounding advantage in the race to build more capable models."
-    },
-    {
-      "rank": 4,
-      "id": "g7322",
-      "title": "Neuralink receives authorization to launch its pivotal clinical trial",
-      "description": "The U.S. FDA has authorized Neuralink to launch the LINK Pivotal Study, a pivotal clinical trial intended in part for people severely paralyzed by ALS. The implant is designed to enable control of computers, phones, and digital devices through thought.",
-      "link": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-11-30T10:20+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "FDA authorization for Neuralink’s pivotal trial moves brain-computer interfaces toward broader clinical validation and could open a significant medical-device market."
-    },
-    {
-      "rank": 5,
-      "id": "g7562",
-      "title": "TSMC Seeks Tax Break for Texas Chip Factory",
-      "description": "TSMC has requested a tax break for a planned Texas factory that would manufacture advanced chips for AI systems and phones.",
-      "link": "https://comptroller.texas.gov/economy/development/prop-tax/jeti/application-details.php?id=J0055",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "TSMC’s request for tax incentives for an advanced Texas chip factory underscores the continuing strategic push to localize AI-semiconductor manufacturing in the United States."
+      "why": "SAP’s possible elimination of at least 10,000 jobs shows how large enterprise software companies are restructuring around AI, with implications for employment and operating models."
     }
   ],
   "period": {
-    "from": "2026-11-29T13:25+01:00",
-    "to": "2026-11-30T13:25+01:00"
+    "from": "2026-11-29T19:25+01:00",
+    "to": "2026-11-30T19:25+01:00"
   },
-  "generated_at": "2026-11-30T13:25+01:00"
+  "generated_at": "2026-11-30T19:25+01:00"
 }
