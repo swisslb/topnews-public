@@ -1,53 +1,53 @@
-# Top 5 news of the day — 2026-11-29
+# Top 5 news of the day — 2026-11-30
 
-Period: 2026-11-28T19:25+01:00 → 2026-11-29T19:25+01:00 · 10 news received
+Period: 2026-11-29T06:25+01:00 → 2026-11-30T06:25+01:00 · 30 news received
 
-## 1. Jensen Huang’s downfall triggers panic across the AI industry
+## 1. SAP Considers More Than 10,000 AI-Related Job Cuts
 
-**Why it matters:** The reported panic and market decline after Jensen Huang’s ouster underscore how dependent AI valuations remain on hype, leadership and investor confidence.
+**Why it matters:** SAP’s potential elimination of more than 10,000 jobs shows how AI restructuring is already affecting a major enterprise software company and the wider labor market.
 
-According to AI researcher Gary Marcus, Jensen Huang’s ouster triggered panic throughout the industry and a market decline. He believes that once the hype is stripped away, the facts do not always justify the sector’s valuations and promises.
+SAP is considering cutting at least 10,000 jobs as part of an artificial intelligence-focused restructuring, according to Bloomberg.
 
-- Link: https://www.businessinsider.com/jensen-huang-nvidia-exile-ai-boom-weakness-2026-11
-- Sources: Business Insider
-- Received: 2026-11-29T12:32+01:00
+- Link: https://finance.yahoo.com/technology/ai/articles/sap-weighs-cutting-least-10-161548594.html
+- Sources: The Neuron
+- Received: 2026-11-29T20:34+01:00
 
-## 2. Meta’s largest data center upends a rural community
+## 2. TSMC Seeks Tax Break for Texas Chip Factory
 
-**Why it matters:** Meta’s massive Louisiana data center illustrates the local economic, infrastructure and social consequences of the AI industry’s rapid expansion.
+**Why it matters:** TSMC’s request for tax incentives for an advanced Texas fab highlights the intensifying competition to localize strategic chip capacity for AI and smartphones.
 
-Meta is building its largest data center in northeastern Louisiana, near a small unincorporated town. The project is bringing jobs, but also noise, traffic and dust, affecting residents’ lives, housing and businesses.
+TSMC has requested a tax break for a planned Texas factory that would manufacture advanced chips for AI systems and phones.
 
-- Link: https://l.businessinsider.com/a/zc/21432/282f4183e7c14254a9355c37d39677d9/a7839fe38c2b4164a0b57c702f5e7b13
-- Sources: Business Insider
-- Received: 2026-11-29T12:32+01:00
+- Link: https://comptroller.texas.gov/economy/development/prop-tax/jeti/application-details.php?id=J0055
+- Sources: The Neuron
+- Received: 2026-11-29T20:34+01:00
 
-## 3. Donald Trump wants to remind corporate America who is in charge
+## 3. FCC Conditionally Authorizes SpaceX to Deploy One Million AI Satellites
 
-**Why it matters:** Trump’s effort to assert control over corporate America signals potentially important changes in the relationship between U.S. companies, politics and regulation.
+**Why it matters:** The FCC’s conditional authorization for SpaceX to deploy up to one million AI-capable satellites could reshape orbital infrastructure, regulation and the economics of AI computing.
 
-Donald Trump wants American companies to remember who their true leader is.
+The FCC conditionally authorized SpaceX to deploy up to one million satellites designed to run AI in orbit.
 
-- Link: https://www.businessinsider.com/trump-nvidia-jensen-huang-back-ceo-call-2026-11
-- Sources: Business Insider
-- Received: 2026-11-29T12:32+01:00
+- Link: https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/
+- Sources: The Neuron
+- Received: 2026-11-29T20:34+01:00
 
-## 4. Silicon Valley catches spy fever
+## 4. Anthropic Cuts Processor Usage by 70% with Claude Rewrite
 
-**Why it matters:** The rise in state-backed espionage concerns is forcing technology companies to treat human vulnerabilities and insider threats as strategic security risks.
+**Why it matters:** Anthropic’s 70% reduction in processor usage demonstrates how software optimization can materially lower inference costs and improve the economics of AI deployment.
 
-Tech companies are strengthening security against state-backed threats, but they must also account for human vulnerabilities. Revelations about Jensen Huang’s “honeypot” have heightened suspicion across the industry.
+Anthropic used Claude to rewrite the software connecting applications to its AI models, reducing processor usage per request by about 70%.
 
-- Link: https://l.businessinsider.com/a/zc/21432/282f4183e7c14254a9355c37d39677d9/33cd3b2f184944eaa610fe22ad2595bd
-- Sources: Business Insider
-- Received: 2026-11-29T12:32+01:00
+- Link: https://www.theneuron.ai/news/anthropic-claude-api-rust-migration/
+- Sources: The Neuron
+- Received: 2026-11-29T20:34+01:00
 
-## 5. In San Francisco, a real-world test of robotic services
+## 5. New York Bans Toys Equipped with AI Chatbots for Five Years
 
-**Why it matters:** San Francisco’s growing use of robotic services offers an early real-world test of whether autonomous technology can move beyond demos into everyday commerce.
+**Why it matters:** New York’s five-year ban on AI-chatbot toys signals growing regulatory scrutiny of conversational AI products aimed at children.
 
-San Francisco is embracing its robotic services; the article recounts an attempt to try as many of these services as possible in twelve hours.
+New York passed a law that will ban the sale of toys integrating artificial intelligence chatbots for five years.
 
-- Link: https://www.businessinsider.com/san-francisco-robot-services-humanoids-waymo-2026-11
-- Sources: Business Insider
-- Received: 2026-11-29T12:32+01:00
+- Link: https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot
+- Sources: The Neuron
+- Received: 2026-11-29T20:34+01:00
