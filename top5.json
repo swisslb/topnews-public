@@ -1,86 +1,86 @@
 {
-  "date": "2026-11-29",
-  "news_count": 10,
+  "date": "2026-11-30",
+  "news_count": 30,
   "top5": [
     {
       "rank": 1,
-      "id": "g7546",
-      "title": "Jensen Huang’s downfall triggers panic across the AI industry",
-      "description": "According to AI researcher Gary Marcus, Jensen Huang’s ouster triggered panic throughout the industry and a market decline. He believes that once the hype is stripped away, the facts do not always justify the sector’s valuations and promises.",
-      "link": "https://www.businessinsider.com/jensen-huang-nvidia-exile-ai-boom-weakness-2026-11",
+      "id": "g7400",
+      "title": "SAP Considers More Than 10,000 AI-Related Job Cuts",
+      "description": "SAP is considering cutting at least 10,000 jobs as part of an artificial intelligence-focused restructuring, according to Bloomberg.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/sap-weighs-cutting-least-10-161548594.html",
       "sources": [
-        "Business Insider"
+        "The Neuron"
       ],
-      "received_at": "2026-11-29T12:32+01:00",
+      "received_at": "2026-11-29T20:34+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": null,
-      "why": "The reported panic and market decline after Jensen Huang’s ouster underscore how dependent AI valuations remain on hype, leadership and investor confidence."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "SAP’s potential elimination of more than 10,000 jobs shows how AI restructuring is already affecting a major enterprise software company and the wider labor market."
     },
     {
       "rank": 2,
-      "id": "g7545",
-      "title": "Meta’s largest data center upends a rural community",
-      "description": "Meta is building its largest data center in northeastern Louisiana, near a small unincorporated town. The project is bringing jobs, but also noise, traffic and dust, affecting residents’ lives, housing and businesses.",
-      "link": "https://l.businessinsider.com/a/zc/21432/282f4183e7c14254a9355c37d39677d9/a7839fe38c2b4164a0b57c702f5e7b13",
+      "id": "g7562",
+      "title": "TSMC Seeks Tax Break for Texas Chip Factory",
+      "description": "TSMC has requested a tax break for a planned Texas factory that would manufacture advanced chips for AI systems and phones.",
+      "link": "https://comptroller.texas.gov/economy/development/prop-tax/jeti/application-details.php?id=J0055",
       "sources": [
-        "Business Insider"
+        "The Neuron"
       ],
-      "received_at": "2026-11-29T12:32+01:00",
+      "received_at": "2026-11-29T20:34+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Meta’s massive Louisiana data center illustrates the local economic, infrastructure and social consequences of the AI industry’s rapid expansion."
+      "why": "TSMC’s request for tax incentives for an advanced Texas fab highlights the intensifying competition to localize strategic chip capacity for AI and smartphones."
     },
     {
       "rank": 3,
-      "id": "g7549",
-      "title": "Donald Trump wants to remind corporate America who is in charge",
-      "description": "Donald Trump wants American companies to remember who their true leader is.",
-      "link": "https://www.businessinsider.com/trump-nvidia-jensen-huang-back-ceo-call-2026-11",
+      "id": "g7253",
+      "title": "FCC Conditionally Authorizes SpaceX to Deploy One Million AI Satellites",
+      "description": "The FCC conditionally authorized SpaceX to deploy up to one million satellites designed to run AI in orbit.",
+      "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
       "sources": [
-        "Business Insider"
+        "The Neuron"
       ],
-      "received_at": "2026-11-29T12:32+01:00",
+      "received_at": "2026-11-29T20:34+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": null,
-      "why": "Trump’s effort to assert control over corporate America signals potentially important changes in the relationship between U.S. companies, politics and regulation."
+      "followed_topic": "SpaceX et Starlink",
+      "why": "The FCC’s conditional authorization for SpaceX to deploy up to one million AI-capable satellites could reshape orbital infrastructure, regulation and the economics of AI computing."
     },
     {
       "rank": 4,
-      "id": "g7544",
-      "title": "Silicon Valley catches spy fever",
-      "description": "Tech companies are strengthening security against state-backed threats, but they must also account for human vulnerabilities. Revelations about Jensen Huang’s “honeypot” have heightened suspicion across the industry.",
-      "link": "https://l.businessinsider.com/a/zc/21432/282f4183e7c14254a9355c37d39677d9/33cd3b2f184944eaa610fe22ad2595bd",
+      "id": "g7311",
+      "title": "Anthropic Cuts Processor Usage by 70% with Claude Rewrite",
+      "description": "Anthropic used Claude to rewrite the software connecting applications to its AI models, reducing processor usage per request by about 70%.",
+      "link": "https://www.theneuron.ai/news/anthropic-claude-api-rust-migration/",
       "sources": [
-        "Business Insider"
+        "The Neuron"
       ],
-      "received_at": "2026-11-29T12:32+01:00",
+      "received_at": "2026-11-29T20:34+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The rise in state-backed espionage concerns is forcing technology companies to treat human vulnerabilities and insider threats as strategic security risks."
+      "why": "Anthropic’s 70% reduction in processor usage demonstrates how software optimization can materially lower inference costs and improve the economics of AI deployment."
     },
     {
       "rank": 5,
-      "id": "g7548",
-      "title": "In San Francisco, a real-world test of robotic services",
-      "description": "San Francisco is embracing its robotic services; the article recounts an attempt to try as many of these services as possible in twelve hours.",
-      "link": "https://www.businessinsider.com/san-francisco-robot-services-humanoids-waymo-2026-11",
+      "id": "g7010",
+      "title": "New York Bans Toys Equipped with AI Chatbots for Five Years",
+      "description": "New York passed a law that will ban the sale of toys integrating artificial intelligence chatbots for five years.",
+      "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
       "sources": [
-        "Business Insider"
+        "The Neuron"
       ],
-      "received_at": "2026-11-29T12:32+01:00",
+      "received_at": "2026-11-29T20:34+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": null,
-      "why": "San Francisco’s growing use of robotic services offers an early real-world test of whether autonomous technology can move beyond demos into everyday commerce."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "New York’s five-year ban on AI-chatbot toys signals growing regulatory scrutiny of conversational AI products aimed at children."
     }
   ],
   "period": {
-    "from": "2026-11-28T19:25+01:00",
-    "to": "2026-11-29T19:25+01:00"
+    "from": "2026-11-29T06:25+01:00",
+    "to": "2026-11-30T06:25+01:00"
   },
-  "generated_at": "2026-11-29T19:25+01:00"
+  "generated_at": "2026-11-30T06:25+01:00"
 }
