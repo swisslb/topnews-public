@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-11-30
 
-Period: 2026-11-29T13:25+01:00 → 2026-11-30T13:25+01:00 · 57 news received
+Period: 2026-11-29T19:25+01:00 → 2026-11-30T19:25+01:00 · 130 news received
 
 ## 1. Nearly $1 billion worth of Nvidia chips allegedly diverted to China
 
-**Why it matters:** Alleged diversion of nearly $1 billion in restricted Nvidia chips to China highlights major export-control enforcement, supply-chain risk, and geopolitical exposure for the AI industry.
+**Why it matters:** U.S. cases alleging nearly $1 billion in restricted Nvidia chips was diverted to China signal intensifying export-control enforcement and risks for the semiconductor supply chain.
 
-Four U.S. federal cases describe purchases of Nvidia chips banned from export, concealed through shell companies and routes including Malaysia and Thailand. Eleven people are facing charges, and the Supermicro case involves $510 million worth of servers equipped with B200 and H200 chips.
+Four U.S. federal cases describe purchases of Nvidia chips banned from export, concealed through shell companies and routes passing through Malaysia or Thailand, among other locations. Eleven people are charged, and the Supermicro case involves $510 million worth of servers equipped with B200 and H200 chips.
 
 - Link: https://ailately.com/articles/chip-smuggling-route-to-china
 - Sources: Vision IA
 - Received: 2026-11-30T10:20+01:00
 
-## 2. SAP Considers More Than 10,000 AI-Related Job Cuts
+## 2. AI demand extends network-equipment delivery times to 18 months
 
-**Why it matters:** SAP’s potential 10,000-plus AI-related job cuts signal that enterprise AI adoption is beginning to drive material workforce restructuring at scale.
+**Why it matters:** AI-driven demand is stretching optical-equipment lead times to 18 months and raising prices by about 50%, highlighting infrastructure constraints that could slow data-center expansion.
 
-SAP is considering cutting at least 10,000 jobs as part of an artificial intelligence-focused restructuring, according to Bloomberg.
+RETN says demand related to AI infrastructure is pushing delivery times for optical equipment to as long as 18 months. Prices have risen by about 50% this year, as telecom operators compete with data centers for components.
 
-- Link: https://finance.yahoo.com/technology/ai/articles/sap-weighs-cutting-least-10-161548594.html
-- Sources: The Neuron
-- Received: 2026-11-29T20:34+01:00
+- Link: https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366
+- Sources: TLDR IT
+- Received: 2026-11-30T14:54+01:00
 
-## 3. Google DeepMind credits recent progress to AI improving AI
+## 3. The U.S. military wants to build data centers for AI
 
-**Why it matters:** Google DeepMind’s claim that AI-assisted AI development is accelerating capability gains points to a potentially compounding advantage in the race to build more capable models.
+**Why it matters:** The Pentagon’s search for AI data centers and power facilities on military bases could create major demand and give incumbent operators an advantage amid permitting and public-opposition challenges.
 
-Koray Kavukcuoglu, a Google DeepMind executive, told the Financial Times that AI helping to improve AI had driven recent capability gains and accelerated model releases.
+The Department of Defense is seeking proposals to develop data centers and power-generation facilities on military bases, including Fort Bragg and Fort Rucker. Public and political opposition to new projects could benefit companies already operating there.
 
-- Link: https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1
-- Sources: The Neuron, Vision IA
-- Received: 2026-11-30T11:35+01:00
+- Link: https://www.businessinsider.com/us-army-ai-data-centers-military-bases-fort-bragg-2026-11
+- Sources: Business Insider
+- Received: 2026-11-30T12:33+01:00
 
 ## 4. Neuralink receives authorization to launch its pivotal clinical trial
 
-**Why it matters:** FDA authorization for Neuralink’s pivotal trial moves brain-computer interfaces toward broader clinical validation and could open a significant medical-device market.
+**Why it matters:** FDA authorization for Neuralink’s pivotal trial moves brain-computer interfaces toward a potentially transformative medical product and a crucial regulatory test.
 
-The U.S. FDA has authorized Neuralink to launch the LINK Pivotal Study, a pivotal clinical trial intended in part for people severely paralyzed by ALS. The implant is designed to enable control of computers, phones, and digital devices through thought.
+The U.S. FDA authorized Neuralink to launch the LINK Pivotal Study, a pivotal clinical trial intended in part for people severely paralyzed by ALS. The implant aims to enable control of computers, phones, and digital devices through thought.
 
 - Link: https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/
 - Sources: Vision IA
 - Received: 2026-11-30T10:20+01:00
 
-## 5. TSMC Seeks Tax Break for Texas Chip Factory
+## 5. SAP Considers More Than 10,000 AI-Related Job Cuts
 
-**Why it matters:** TSMC’s request for tax incentives for an advanced Texas chip factory underscores the continuing strategic push to localize AI-semiconductor manufacturing in the United States.
+**Why it matters:** SAP’s possible elimination of at least 10,000 jobs shows how large enterprise software companies are restructuring around AI, with implications for employment and operating models.
 
-TSMC has requested a tax break for a planned Texas factory that would manufacture advanced chips for AI systems and phones.
+SAP is considering cutting at least 10,000 jobs as part of an artificial intelligence-focused restructuring, according to Bloomberg.
 
-- Link: https://comptroller.texas.gov/economy/development/prop-tax/jeti/application-details.php?id=J0055
+- Link: https://finance.yahoo.com/technology/ai/articles/sap-weighs-cutting-least-10-161548594.html
 - Sources: The Neuron
 - Received: 2026-11-29T20:34+01:00
