@@ -1,39 +1,25 @@
 {
   "date": "2026-12-01",
-  "news_count": 137,
+  "news_count": 126,
   "top5": [
     {
       "rank": 1,
-      "id": "g7591",
-      "title": "Nearly $1 billion worth of Nvidia chips allegedly diverted to China",
-      "description": "Four U.S. federal cases describe purchases of Nvidia chips banned from export, concealed through shell companies and routes passing through Malaysia or Thailand, among other locations. Eleven people are charged, and the Supermicro case involves $510 million worth of servers equipped with B200 and H200 chips.",
-      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "id": "g7697",
+      "title": "Anthropic postpones training of its next major model",
+      "description": "Anthropic is postponing training of its next model until January 2027 at the earliest, from an initial November schedule, to strengthen safety. More than 100 technical employees are assigned to this work, and a 14-day pause is planned after each new frontier model.",
+      "link": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
       "sources": [
-        "Vision IA"
+        "Vision IA",
+        "Techpresso"
       ],
-      "received_at": "2026-11-30T10:20+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-01T11:02+01:00",
+      "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Alleged diversion of nearly $1 billion in export-controlled Nvidia chips to China could trigger tougher enforcement, disrupt AI supply chains, and intensify U.S.-China technology tensions."
+      "why": "Anthropic’s decision to delay its next frontier model and impose post-training pauses signals that safety constraints are beginning to affect the pace and economics of leading AI development."
     },
     {
       "rank": 2,
-      "id": "g7697",
-      "title": "Anthropic delays training its next model by at least six weeks",
-      "description": "Anthropic is delaying training of its next model until January 2027 to strengthen its safety and security. The company plans, among other measures, a 14-day waiting period after each major training run and is reallocating more than 100 employees to alignment and safety work.",
-      "link": "https://nerds.xyz/2026/11/anthropic-ai-model-delay-losing-control/",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-11-30T18:41+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Anthropic’s six-week training delay and reassignment of more than 100 employees to safety work signal that frontier-model development is increasingly shaped by security and governance concerns."
-    },
-    {
-      "rank": 3,
       "id": "g7656",
       "title": "AI demand extends network equipment delivery times to 18 months",
       "description": "RETN says demand linked to AI infrastructure is pushing delivery times for optical equipment to as long as 18 months. Prices have risen by about 50% this year, as telecom operators compete with data centers for components.",
@@ -45,44 +31,61 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "AI-driven demand is pushing optical-equipment lead times to 18 months and prices up about 50%, exposing a growing infrastructure bottleneck for data centers and telecom operators."
+      "why": "AI-driven demand is creating an infrastructure bottleneck, with optical-equipment lead times reaching 18 months and prices rising about 50%, potentially delaying data-center expansion."
+    },
+    {
+      "rank": 3,
+      "id": "g7696",
+      "title": "AWS launches agents that directly modify Office documents",
+      "description": "AWS is adding Quick Docs, Quick Sheets and Quick Slides to AWS Quick, with agents that work directly in files and suggest changes for users to accept or reject. Quick Docs arrives in preview in December, followed by spreadsheets and presentations in January 2027.",
+      "link": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+      "sources": [
+        "Vision IA",
+        "The Neuron",
+        "Techpresso"
+      ],
+      "received_at": "2026-12-01T11:02+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "AWS is bringing agentic AI directly into documents, spreadsheets and presentations, accelerating the shift from chat assistants to software that performs and proposes business work."
     },
     {
       "rank": 4,
-      "id": "g7581",
-      "title": "DeepMind’s AI now helps design better Gemini models",
-      "description": "The head of DeepMind says the company’s AI is now helping design more capable Gemini models.",
-      "link": "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn/",
+      "id": "g7700",
+      "title": "Apple pays media outlets to update Siri AI responses",
+      "description": "Apple has signed agreements with around twenty media outlets to integrate their articles and source links into Siri AI responses. The amount has not been disclosed, and publishers are paid through a shared fund.",
+      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
       "sources": [
-        "Techpresso",
+        "Vision IA",
         "The Neuron",
-        "Vision IA"
+        "Techpresso"
       ],
-      "received_at": "2026-11-30T18:41+01:00",
+      "received_at": "2026-12-01T11:02+01:00",
       "covered_by": 3,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "DeepMind’s use of AI to help design more capable Gemini models points toward an important acceleration loop in frontier-model development and competition."
+      "followed_topic": null,
+      "why": "Apple’s deals with roughly 20 publishers show that AI search is creating a new licensing and distribution market around trusted content for Siri."
     },
     {
       "rank": 5,
-      "id": "g7322",
-      "title": "Neuralink receives authorization to launch its pivotal clinical trial",
-      "description": "The U.S. FDA authorized Neuralink to launch the LINK Pivotal Study, a pivotal clinical trial intended in part for people severely paralyzed by ALS. The implant aims to enable control of computers, phones, and digital devices through thought.",
-      "link": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+      "id": "g7010",
+      "title": "New York bans toys equipped with AI chatbots for five years",
+      "description": "New York has banned toys equipped with AI chatbots for five years starting February 22, 2027. The measure covers toys that simulate friendships for children aged 12 or under, with fines of up to 15,000 dollars per day for retailers.",
+      "link": "https://www.techrepublic.com/article/news-new-york-ai-chatbot-toy-ban/",
       "sources": [
-        "Vision IA"
+        "TechnologyAdvice"
       ],
-      "received_at": "2026-11-30T10:20+01:00",
+      "received_at": "2026-12-01T10:33+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "FDA authorization for Neuralink’s pivotal trial moves brain-computer interfaces closer to potential mainstream medical use, while initiating significant clinical and regulatory scrutiny."
+      "why": "New York’s five-year ban on AI chatbot toys for young children is a significant concrete precedent for stricter regulation of emotionally engaging AI products."
     }
   ],
   "period": {
-    "from": "2026-11-30T06:25+01:00",
-    "to": "2026-12-01T06:25+01:00"
+    "from": "2026-11-30T13:25+01:00",
+    "to": "2026-12-01T13:26+01:00"
   },
-  "generated_at": "2026-12-01T06:25+01:00"
+  "generated_at": "2026-12-01T13:26+01:00"
 }
