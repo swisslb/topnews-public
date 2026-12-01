@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-01
 
-Period: 2026-11-30T13:25+01:00 → 2026-12-01T13:26+01:00 · 126 news received
+Period: 2026-11-30T19:25+01:00 → 2026-12-01T19:25+01:00 · 103 news received
 
-## 1. Anthropic postpones training of its next major model
+## 1. SpaceX and Tesla move closer to a merger to combine Musk’s empire
 
-**Why it matters:** Anthropic’s decision to delay its next frontier model and impose post-training pauses signals that safety constraints are beginning to affect the pace and economics of leading AI development.
+**Why it matters:** A potential all-stock SpaceX–Tesla merger would reshape two major public companies and Musk’s broader corporate empire, with significant implications for shareholders, governance and capital allocation.
 
-Anthropic is postponing training of its next model until January 2027 at the earliest, from an initial November schedule, to strengthen safety. More than 100 technical employees are assigned to this work, and a 14-day pause is planned after each new frontier model.
+SpaceX and Tesla are discussing an all-stock merger that could take place before the end of the year or shortly thereafter. Analysts consider the deal likely, but it will need the support of more than half of Tesla’s shareholders.
 
-- Link: https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers
-- Sources: Vision IA, Techpresso
-- Received: 2026-12-01T11:02+01:00
+- Link: https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=Ae3QD4&reflink=desktopwebshare_permalink
+- Sources: TLDR, Vision IA
+- Received: 2026-12-01T13:12+01:00
 
-## 2. AI demand extends network equipment delivery times to 18 months
+## 2. Amazon prepares AI chip business to compete with Nvidia
 
-**Why it matters:** AI-driven demand is creating an infrastructure bottleneck, with optical-equipment lead times reaching 18 months and prices rising about 50%, potentially delaying data-center expansion.
+**Why it matters:** Amazon’s multibillion-dollar plan to sell its own AI chips directly challenges Nvidia and could alter the economics and supply structure of the rapidly expanding AI infrastructure market.
 
-RETN says demand linked to AI infrastructure is pushing delivery times for optical equipment to as long as 18 months. Prices have risen by about 50% this year, as telecom operators compete with data centers for components.
+Amazon is launching a multibillion-dollar business to sell its own artificial intelligence chips to other companies.
 
-- Link: https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366
-- Sources: TLDR IT
-- Received: 2026-11-30T14:54+01:00
+- Link: https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjEwMDczMywiZXhwIjoxNzk2NzA1NTMzLCJhcnRpY2xlSWQiOiJUUEFBRzVLR1pBSVowMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.fajJrWzQxTZNucdpoMSxwI3lXNZM7F0B4tXEz2mx-Sw
+- Sources: TLDR
+- Received: 2026-12-01T13:12+01:00
 
-## 3. AWS launches agents that directly modify Office documents
+## 3. AI leaders call for slowing model development
 
-**Why it matters:** AWS is bringing agentic AI directly into documents, spreadsheets and presentations, accelerating the shift from chat assistants to software that performs and proposes business work.
+**Why it matters:** Calls from leading AI executives to slow development and coordinate safety standards signal growing pressure for industry-wide governance as model capabilities and risks accelerate.
+
+Dario Amodei, Sam Altman and Greg Brockman are asking the AI industry to coordinate on slowing its development and strengthening safety standards. Anthropic and OpenAI say they have recently delayed some work for safety reasons.
+
+- Link: https://www.businessinsider.com/dario-amodei-essay-pacing-frontier-part-2-speed-limits-rsi-2026-11
+- Sources: Business Insider, The Neuron
+- Received: 2026-12-01T12:28+01:00
+
+## 4. Google wants to turn Search into a personal knowledge agent in 2027
+
+**Why it matters:** Google’s plan to turn Search into a proactive personal knowledge agent could fundamentally change the dominant gateway to information, advertising and online services.
+
+Google plans to evolve Search into a proactive personal agent that knows users’ interests, context, favorite creators and subscriptions. It could eventually act on their behalf and answer more personal questions.
+
+- Link: https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html
+- Sources: TLDR, Business Insider
+- Received: 2026-12-01T13:12+01:00
+
+## 5. AWS launches agents that directly modify Office documents
+
+**Why it matters:** AWS’s agents that directly edit and manage office documents show enterprise AI moving from assistance to supervised execution across core business workflows.
 
 AWS is adding Quick Docs, Quick Sheets and Quick Slides to AWS Quick, with agents that work directly in files and suggest changes for users to accept or reject. Quick Docs arrives in preview in December, followed by spreadsheets and presentations in January 2027.
 
 - Link: https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/
-- Sources: Vision IA, The Neuron, Techpresso
+- Sources: Vision IA, The Neuron
 - Received: 2026-12-01T11:02+01:00
-
-## 4. Apple pays media outlets to update Siri AI responses
-
-**Why it matters:** Apple’s deals with roughly 20 publishers show that AI search is creating a new licensing and distribution market around trusted content for Siri.
-
-Apple has signed agreements with around twenty media outlets to integrate their articles and source links into Siri AI responses. The amount has not been disclosed, and publishers are paid through a shared fund.
-
-- Link: https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/
-- Sources: Vision IA, The Neuron, Techpresso
-- Received: 2026-12-01T11:02+01:00
-
-## 5. New York bans toys equipped with AI chatbots for five years
-
-**Why it matters:** New York’s five-year ban on AI chatbot toys for young children is a significant concrete precedent for stricter regulation of emotionally engaging AI products.
-
-New York has banned toys equipped with AI chatbots for five years starting February 22, 2027. The measure covers toys that simulate friendships for children aged 12 or under, with fines of up to 15,000 dollars per day for retailers.
-
-- Link: https://www.techrepublic.com/article/news-new-york-ai-chatbot-toy-ban/
-- Sources: TechnologyAdvice
-- Received: 2026-12-01T10:33+01:00
