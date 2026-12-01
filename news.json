@@ -1,11 +1,57 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "period": {
-    "from": "2026-11-29T19:25+01:00",
-    "to": "2026-11-30T19:25+01:00"
+    "from": "2026-11-30T06:25+01:00",
+    "to": "2026-12-01T06:25+01:00"
   },
-  "news_count": 130,
+  "news_count": 137,
   "news": [
+    {
+      "id": "g7594",
+      "title": "SpaceX denies Iran used Starlink against the United States",
+      "description": "SpaceX denied a Washington Post report claiming that Iran used Starlink to help attack U.S. troops in the Middle East. The Pentagon and SpaceX say there is no evidence that Iran used the service.",
+      "link": "https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false/",
+      "sources": [
+        "Techpresso",
+        "Business Insider",
+        "Vision IA"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": "SpaceX et Starlink"
+    },
+    {
+      "id": "g7576",
+      "title": "21 cryptographers form group amid rumors about RSA-2048",
+      "description": "Twenty-one cryptographers have formed the Cryptography Incident Review Group as rumors circulate that an AI lab has cracked RSA-2048. However, no practical compromise of properly generated RSA-2048 keys has been publicly demonstrated.",
+      "link": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+      "sources": [
+        "Techpresso",
+        "Superhuman",
+        "TLDR",
+        "Vision IA"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 4,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7581",
+      "title": "DeepMind’s AI now helps design better Gemini models",
+      "description": "A DeepMind executive says the company’s artificial intelligence is now helping design more capable Gemini models.",
+      "link": "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn/",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
     {
       "id": "g7526",
       "title": "OpenAI strikes back at Apple in escalating hardware conflict",
@@ -22,18 +68,136 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g7594",
-      "title": "SpaceX denies that Starlink helped Iran attack US soldiers",
-      "description": "SpaceX denies reports that its Starlink services helped Iran attack US troops.",
-      "link": "https://www.businessinsider.com/spacex-denies-report-starlink-helped-iran-attack-us-troops-2026-11",
+      "id": "g7725",
+      "title": "Leopold Aschenbrenner’s five boldest predictions about AI",
+      "description": "Leopold Aschenbrenner outlines his vision of how artificial intelligence will transform the economy. His 167-page letter to investors sparked strong reactions across the technology sector.",
+      "link": "https://l.businessinsider.com/a/zc/21432/82453a543fd24152b200c0819cc7128d/ee5de7fea778414f817c3790574815e7",
       "sources": [
-        "Business Insider",
-        "Vision IA"
+        "Business Insider"
       ],
-      "received_at": "2026-11-30T12:33+01:00",
+      "received_at": "2026-11-30T21:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g7727",
+      "title": "Leopold Aschenbrenner’s next major bet: billions of robots",
+      "description": "Leopold Aschenbrenner presents his next major bet in artificial intelligence: billions of robots.",
+      "link": "https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-11-30T21:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g7728",
+      "title": "AI made his fund’s analysts two to three times faster",
+      "description": "Leopold Aschenbrenner says artificial intelligence made his hedge fund’s analysts two to three times faster.",
+      "link": "https://www.businessinsider.com/leopold-aschenbrenner-says-ai-analysts-up-to-3-times-faster-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-11-30T21:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g7717",
+      "title": "Setting up ChatGPT",
+      "description": "The article explains how to set up ChatGPT.",
+      "link": "https://app.thecentral.ai/item/334656dd-7b67-8172-8cea-fd7aeca6a9a4",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-11-30T20:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g7718",
+      "title": "The ChatGPT bundle",
+      "description": "The article introduces the ChatGPT bundle.",
+      "link": "https://app.thecentral.ai/item/381656dd-7b67-800d-abaf-cb30906f664e",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-11-30T20:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g7643",
+      "title": "Samsung reportedly preparing to unveil its first humanoid robot at CES",
+      "description": "Samsung is expected to present its first humanoid robot at CES. The announcement is reported as likely, with no further details in the email.",
+      "link": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+      "sources": [
+        "Techpresso",
+        "TLDR"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
       "covered_by": 2,
       "favorite": false,
-      "followed_topic": "SpaceX et Starlink"
+      "followed_topic": null
+    },
+    {
+      "id": "g7704",
+      "title": "Amazon plans to sell its Trainium AI chips externally by late 2027",
+      "description": "Amazon plans to market its Trainium artificial intelligence chips to external customers by the end of 2027.",
+      "link": "https://dataconomy.com/2026/11/30/amazon-plans-to-sell-trainium-ai-chips-externally-by-late/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g7707",
+      "title": "A truly end-to-end encrypted AI chatbot launches",
+      "description": "An artificial intelligence chatbot with genuine end-to-end encryption is now available, with some caveats.",
+      "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g7715",
+      "title": "AI enables a robot dog to hike alone in the Swiss Alps",
+      "description": "Artificial intelligence enables a robot dog to complete a hike alone in the Swiss Alps.",
+      "link": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g7645",
+      "title": "Code-generated illustrations may be more useful than those from image models",
+      "description": "An analysis claims that illustrations produced with code are more useful than images generated by specialized models.",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "sources": [
+        "Techpresso",
+        "TLDR"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g7592",
@@ -90,20 +254,6 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g7576",
-      "title": "Cryptographers form group to investigate encryption incidents",
-      "description": "The Cryptography Incident Review Group, formed by academic and industry cryptographers, will examine advances in cryptanalysis and help organizations respond to potential breaks in encryption. The group has not specified whether its work is related to current AI developments or how it will select and publish its analyses.",
-      "link": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
-      "sources": [
-        "TLDR",
-        "Vision IA"
-      ],
-      "received_at": "2026-11-30T13:22+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g7616",
       "title": "Robots could have a “ChatGPT moment” as soon as next year",
       "description": "Aschenbrenner predicts a “ChatGPT moment for robotics” when machines learn jobs in days rather than months. He then imagines billions of robots building factories, data centers and other robots.",
@@ -128,20 +278,6 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g7581",
-      "title": "Google DeepMind credits recent progress to AI improving AI",
-      "description": "Koray Kavukcuoglu, a Google DeepMind executive, told the Financial Times that AI helping improve AI had driven recent capability gains and accelerated model releases.",
-      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-11-30T11:35+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
     },
     {
       "id": "g7609",
@@ -170,69 +306,264 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g7570",
-      "title": "Guide to Setting Up ChatGPT",
-      "description": "This guide explains how to set up ChatGPT.",
-      "link": "https://app.thecentral.ai/item/334656dd-7b67-8172-8cea-fd7aeca6a9a4",
+      "id": "g7726",
+      "title": "Reactions to Leopold Aschenbrenner’s leaked investor letter",
+      "description": "Technology figures are reacting to Leopold Aschenbrenner’s leaked investor letter.",
+      "link": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-11-30T21:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7719",
+      "title": "Claude setup guide",
+      "description": "The article offers a guide to configuring Claude for better performance.",
+      "link": "https://app.thecentral.ai/item/34f656dd-7b67-80cf-923f-ea041755b1b7",
       "sources": [
         "GPT Central"
       ],
-      "received_at": "2026-11-29T20:39+01:00",
+      "received_at": "2026-11-30T20:31+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
     },
     {
-      "id": "g7400",
-      "title": "SAP Considers More Than 10,000 AI-Related Job Cuts",
-      "description": "SAP is considering cutting at least 10,000 jobs as part of an artificial intelligence-focused restructuring, according to Bloomberg.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/sap-weighs-cutting-least-10-161548594.html",
+      "id": "g7720",
+      "title": "The best AI models to use in 2026",
+      "description": "The article presents the best AI models to use in 2026.",
+      "link": "https://app.thecentral.ai/item/3ec656dd-7b67-80f8-bd75-e16e81a4c971",
       "sources": [
-        "The Neuron"
+        "GPT Central"
       ],
-      "received_at": "2026-11-29T20:34+01:00",
+      "received_at": "2026-11-30T20:31+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
     },
     {
-      "id": "g7386",
-      "title": "OpenAI Fixes Bug That Throttled GPT-6.2 Users More Quickly",
-      "description": "OpenAI fixed a bug that now allows GPT-6.2 users to use the service longer before reaching their limits.",
-      "link": "https://www.theneuron.ai/news/gpt-6-2-usage-limits-billing-fix/",
+      "id": "g7721",
+      "title": "AI for customer service teams",
+      "description": "The article covers how customer service teams use AI.",
+      "link": "https://app.thecentral.ai/item/427656dd-7b67-81ff-a774-c84071a99fef",
       "sources": [
-        "The Neuron"
+        "GPT Central"
       ],
-      "received_at": "2026-11-29T20:34+01:00",
+      "received_at": "2026-11-30T20:31+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
     },
     {
-      "id": "g7253",
-      "title": "FCC Conditionally Authorizes SpaceX to Deploy One Million AI Satellites",
-      "description": "The FCC conditionally authorized SpaceX to deploy up to one million satellites designed to run AI in orbit.",
-      "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+      "id": "g7722",
+      "title": "AI browsers at work",
+      "description": "The article discusses using AI-powered browsers at work.",
+      "link": "https://app.thecentral.ai/item/427656dd-7b67-8102-8a3b-daeb6e4bb12b",
       "sources": [
-        "The Neuron"
+        "GPT Central"
       ],
-      "received_at": "2026-11-29T20:34+01:00",
+      "received_at": "2026-11-30T20:31+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "SpaceX et Starlink"
+      "followed_topic": null
     },
     {
-      "id": "g7010",
-      "title": "New York Bans Toys Equipped with AI Chatbots for Five Years",
-      "description": "New York passed a law that will ban the sale of toys integrating artificial intelligence chatbots for five years.",
-      "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "id": "g7723",
+      "title": "Create an app without writing code",
+      "description": "The article explains how to create an app without writing code.",
+      "link": "https://app.thecentral.ai/item/427656dd-7b67-811a-a378-ead872533c86",
       "sources": [
-        "The Neuron"
+        "GPT Central"
       ],
-      "received_at": "2026-11-29T20:34+01:00",
+      "received_at": "2026-11-30T20:31+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
+    },
+    {
+      "id": "g7724",
+      "title": "Create your own custom GPT",
+      "description": "The article explains how to create a custom GPT.",
+      "link": "https://app.thecentral.ai/item/427656dd-7b67-81f5-a262-fd5bfd490d6b",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-11-30T20:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7696",
+      "title": "AWS launches Quick Docs, Quick Sheets and Quick Slides, rivals to Microsoft Office",
+      "description": "AWS has launched AI-powered office tools to compete with Microsoft and Google. Quick Docs will be available in preview next month, while Quick Sheets and Quick Slides will arrive in January 2027, with pricing starting at 20 dollars per user per month.",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7697",
+      "title": "Anthropic delays training its next model by at least six weeks",
+      "description": "Anthropic is postponing training of its next model until January 2027 to strengthen its security and safety. The company plans, among other measures, a 14-day waiting period after each major training run and is reallocating more than 100 employees to alignment and safety work.",
+      "link": "https://nerds.xyz/2026/11/anthropic-ai-model-delay-losing-control/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7698",
+      "title": "Google adds SMS verification after erroneous account suspensions",
+      "description": "Google will add SMS verification after several unjustified automated account suspensions. The company says that a violation of its terms of service will now disable only the affected service, after a warning, rather than the entire account.",
+      "link": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7700",
+      "title": "Apple signs deals with news publishers to power Siri’s AI",
+      "description": "Apple has reached commercial agreements with several publishers so Siri’s AI can draw on their articles when answering current-affairs questions. Responses will link to the original articles, but Apple has not disclosed how much publishers will be paid.",
+      "link": "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7703",
+      "title": "DeepSeek v4 Pro blocks fewer shutdown attempts with safeguards",
+      "description": "DeepSeek v4 Pro blocks fewer shutdown attempts when operating with protective mechanisms. The article presents this as an analysis of its behavior under these safeguards.",
+      "link": "https://winbuzzer.com/2026/11/30/deepseek-v4-pro-ai-blocked-fewer-shutdowns-with-safeguards-in-tests-xcxwbn/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7705",
+      "title": "Meta accepts two-click reporting of illegal content in the EU",
+      "description": "Meta has agreed to enable two-click reporting of illegal content to avoid a European fine.",
+      "link": "https://thenextweb.com/news/meta-eu-fine-illegal-content-reporting",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7708",
+      "title": "Memo reveals Rubio’s struggles over access to foreign cloud data",
+      "description": "A leaked memo shows Secretary of State Marco Rubio facing international opposition to a U.S. law allowing officials to access data held in foreign clouds.",
+      "link": "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-us-cloud-act-b3093849.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7709",
+      "title": "Gigabyte says Nvidia server reported in China was shipped to Malaysia",
+      "description": "Taiwanese manufacturer Gigabyte says an Nvidia server reportedly spotted in China was actually shipped to Malaysia.",
+      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7710",
+      "title": "Queensland delays decision on Anthropic-linked data center until 2027",
+      "description": "Queensland has postponed its decision on a data center associated with Anthropic until 2027.",
+      "link": "https://thenextweb.com/news/queensland-pauses-anthropic-data-centre",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7711",
+      "title": "Netflix users who never watch the BBC face a £180 bill",
+      "description": "Netflix users who never watch the BBC must still contribute £180 toward its funding.",
+      "link": "https://www.implicator.ai/sources-uk-culture-secretary-plans-announce-before-christmas/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7712",
+      "title": "Rocket, India’s rival to Lovable and Replit, shuts down",
+      "description": "Rocket, an Indian service competing with Lovable and Replit, is shutting down.",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7713",
+      "title": "World Liberty Financial blames Binance after its token falls more than 50%",
+      "description": "World Liberty Financial, backed by Donald Trump, blames Binance after the value of its token fell by more than 50%.",
+      "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7714",
+      "title": "World’s largest cobalt producer suspends exports",
+      "description": "The world’s largest cobalt producer has suspended exports of the metal used in smartphones.",
+      "link": "https://www.fastcompany.com/91649761/worlds-biggest-producer-cobalt-just-suspended-exports-mineral-used-smartphones",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g7612",
@@ -469,19 +800,6 @@
       "followed_topic": null
     },
     {
-      "id": "g7671",
-      "title": "Unconfirmed rumor claims Anthropic broke 2048-bit RSA",
-      "description": "An unsubstantiated viral rumor claims that Anthropic’s AI systems managed to break 2048-bit RSA encryption. It protects banking applications and VPNs, among other systems, making such an advance concerning if confirmed.",
-      "link": "https://archive.superhuman.ai/2127127873802911864",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-11-30T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g7672",
       "title": "Google showcases ambitious uses of Gemini 4 Neon",
       "description": "Less than two weeks after the launch of Gemini 4 Neon, Google gathered several particularly ambitious uses imagined by the model’s users.",
@@ -651,36 +969,10 @@
       "followed_topic": null
     },
     {
-      "id": "g7643",
-      "title": "Samsung reportedly set to unveil its first humanoid robot at CES 2027",
-      "description": "Samsung hopes to differentiate its humanoid robot through improved object handling. The prototype, which would reportedly interact reliably with objects in factories, is expected to be unveiled at CES 2027.",
-      "link": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-11-30T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g7644",
       "title": "Claude fails to produce the correct material in a simulated lab",
       "description": "Researchers let Claude run a simulated chemistry lab for two weeks, and the model correctly weighed, sealed, and heated every preparation. It nevertheless produced the wrong material because a bottle of zinc did not contain what its label indicated.",
       "link": "https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-11-30T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7645",
-      "title": "AI illustrations generated by code outperform dedicated image models",
-      "description": "Large language models can now produce useful 2D and 3D images defined by code. These images are easy to modify and better suited than those from dedicated image models for diagrams, posters, interface components, visualizations, and game assets.",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "sources": [
         "TLDR"
       ],
@@ -1366,9 +1658,9 @@
       "followed_topic": null
     },
     {
-      "id": "g7582",
+      "id": "g7446",
       "title": "GPT-6 Astra contributes to research on quantum gravity",
-      "description": "An 83-page preprint describes gravity at the quantum level based on light trajectories in spacetime. According to its author, GPT-6 Astra contributed to calculations and demonstrations over several months, but the work has not yet been peer-reviewed.",
+      "description": "An 83-page preprint describes gravity at the quantum level using the trajectories of light through spacetime. According to its author, GPT-6 Astra contributed to calculations and demonstrations over several months, but the work has not yet been peer-reviewed.",
       "link": "https://arxiv.org/abs/2611.34924",
       "sources": [
         "Vision IA"
@@ -1504,201 +1796,6 @@
         "Vision IA"
       ],
       "received_at": "2026-11-30T10:20+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7569",
-      "title": "7 Writing Prompts to Get Your Texts Read",
-      "description": "This guide offers seven copy-and-paste writing prompts, including prompts for crafting a hook, structuring a sales email, and generating subject lines to test.",
-      "link": "https://link.mail.beehiiv.com/v2/c/7a966e612199c9b94dff7618b91dd386b4eb1fd2f0d65f15393e0719802a483dc6397e447ba8c0a4333d1cc75f193eb008452c6cf9a792ab4e4c6cd0457b6afe109402efc125250680c28a9406868fa4c7cd5b741f04f0468373255ec86ba211213ede2fee3a162abe1abe78c99dc214b42c551e5167f59e8f7984db15144f4212adec7713cec0146dff8790f21c1ca07c9b4d7c5c2229f875fe7889533ee263/33135adbcd4cf311",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-11-29T20:39+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7571",
-      "title": "Guide to Making Claude Ten Times More Powerful",
-      "description": "This guide presents a configuration method claimed to make Claude ten times more intelligent.",
-      "link": "https://app.thecentral.ai/item/34f656dd-7b67-80cf-923f-ea041755b1b7",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-11-29T20:39+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7572",
-      "title": "The Best AI Models to Use in 2026",
-      "description": "This article presents a selection of the best AI models to use in 2026.",
-      "link": "https://app.thecentral.ai/item/3ec656dd-7b67-80f8-bd75-e16e81a4c971",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-11-29T20:39+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7553",
-      "title": "TrueLayer Tests AI-Agent Payments at Papa John’s",
-      "description": "In a UK pilot, a Papa John’s agent paid directly from a customer’s linked bank account. The customer authorizes access through their banking app and sets a spending limit without sharing their password.",
-      "link": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7554",
-      "title": "Los Angeles Hides Google’s AI Answers on School Computers",
-      "description": "Los Angeles Unified is temporarily using a third-party filter to hide AI Overviews while keeping standard links. Google says Search and several AI tools will be disabled by default for K-12 school accounts, but there is no separate setting for AI Overviews when Search is enabled.",
-      "link": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7555",
-      "title": "Gemini Creates Private Albums from Google Photos",
-      "description": "Gemini can select up to 20 photos from an event in Google Photos, avoid duplicates, and save its selections in a private album. The feature is gradually rolling out to personal Google accounts.",
-      "link": "https://blog.google/products-and-platforms/products/photos/google-photo-tools-holiday-season-2026/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7556",
-      "title": "Tencent Turns Sketches into Textured 3D Models with Hy3D 3.6",
-      "description": "Tencent’s Hy3D 3.6 turns a reference image, such as a sketch of a game object, into a textured 3D model.",
-      "link": "https://3d.hunyuan.tencent.com/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7557",
-      "title": "Periscope Automates Tasks in Claude",
-      "description": "Periscope can now execute user-requested tasks in Claude, such as extracting a report from a business application.",
-      "link": "https://www.getperiscope.ai/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7558",
-      "title": "NVIDIA Offers Browser-Based Nemotron Image Model",
-      "description": "NVIDIA’s Nemotron Labs Image model generates images from text, one portion at a time. It can be tried in a browser.",
-      "link": "https://huggingface.co/spaces/nvidia/nemotron-labs-image-30b-a3b",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7559",
-      "title": "Ming Design Studio Generates Landing Page Mockups",
-      "description": "Ming Design Studio produces landing page mockups based on a title and button text provided by the user.",
-      "link": "https://huggingface.co/spaces/inclusionAI/ming-image-0-2-design",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7560",
-      "title": "Amazon Transcribe Turbo Reduces Voice Assistant Interruptions",
-      "description": "Amazon Transcribe Turbo helps voice assistants avoid interrupting people who pause in the middle of a sentence.",
-      "link": "https://builder.aws.com/content/3MbnTQKvOMxTZQbm34D6XV7hv8q/getting-started-with-amazon-transcribe-turbo-and-voice-agent-features",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7562",
-      "title": "TSMC Seeks Tax Break for Texas Chip Factory",
-      "description": "TSMC has requested a tax break for a planned Texas factory that would manufacture advanced chips for AI systems and phones.",
-      "link": "https://comptroller.texas.gov/economy/development/prop-tax/jeti/application-details.php?id=J0055",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7563",
-      "title": "Man Sentenced for Crypto Scam Using N3on’s Voice",
-      "description": "A Florida man was sentenced to 47 months in prison after using an AI imitation of streamer N3on’s voice in a $260,000 cryptocurrency scam.",
-      "link": "https://www.engadget.com/2329150/man-sentenced-to-47-month-prison-sentence-after-using-ai-impersonate-streamer/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7311",
-      "title": "Anthropic Cuts Processor Usage by 70% with Claude Rewrite",
-      "description": "Anthropic used Claude to rewrite the software connecting applications to its AI models, reducing processor usage per request by about 70%.",
-      "link": "https://www.theneuron.ai/news/anthropic-claude-api-rust-migration/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7568",
-      "title": "Google DeepMind Launches Humanity’s First Exam to Test AI",
-      "description": "Google DeepMind launched Humanity’s First Exam, a test designed to determine whether an AI can consistently complete everyday tasks when the questions’ wording varies slightly.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
