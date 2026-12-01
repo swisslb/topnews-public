@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "news_count": 130,
+  "date": "2026-12-01",
+  "news_count": 137,
   "top5": [
     {
       "rank": 1,
@@ -15,13 +15,28 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "U.S. cases alleging nearly $1 billion in restricted Nvidia chips was diverted to China signal intensifying export-control enforcement and risks for the semiconductor supply chain."
+      "why": "Alleged diversion of nearly $1 billion in export-controlled Nvidia chips to China could trigger tougher enforcement, disrupt AI supply chains, and intensify U.S.-China technology tensions."
     },
     {
       "rank": 2,
+      "id": "g7697",
+      "title": "Anthropic delays training its next model by at least six weeks",
+      "description": "Anthropic is delaying training of its next model until January 2027 to strengthen its safety and security. The company plans, among other measures, a 14-day waiting period after each major training run and is reallocating more than 100 employees to alignment and safety work.",
+      "link": "https://nerds.xyz/2026/11/anthropic-ai-model-delay-losing-control/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Anthropic’s six-week training delay and reassignment of more than 100 employees to safety work signal that frontier-model development is increasingly shaped by security and governance concerns."
+    },
+    {
+      "rank": 3,
       "id": "g7656",
-      "title": "AI demand extends network-equipment delivery times to 18 months",
-      "description": "RETN says demand related to AI infrastructure is pushing delivery times for optical equipment to as long as 18 months. Prices have risen by about 50% this year, as telecom operators compete with data centers for components.",
+      "title": "AI demand extends network equipment delivery times to 18 months",
+      "description": "RETN says demand linked to AI infrastructure is pushing delivery times for optical equipment to as long as 18 months. Prices have risen by about 50% this year, as telecom operators compete with data centers for components.",
       "link": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
       "sources": [
         "TLDR IT"
@@ -30,25 +45,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "AI-driven demand is stretching optical-equipment lead times to 18 months and raising prices by about 50%, highlighting infrastructure constraints that could slow data-center expansion."
-    },
-    {
-      "rank": 3,
-      "id": "g7625",
-      "title": "The U.S. military wants to build data centers for AI",
-      "description": "The Department of Defense is seeking proposals to develop data centers and power-generation facilities on military bases, including Fort Bragg and Fort Rucker. Public and political opposition to new projects could benefit companies already operating there.",
-      "link": "https://www.businessinsider.com/us-army-ai-data-centers-military-bases-fort-bragg-2026-11",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-11-30T12:33+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "The Pentagon’s search for AI data centers and power facilities on military bases could create major demand and give incumbent operators an advantage amid permitting and public-opposition challenges."
+      "why": "AI-driven demand is pushing optical-equipment lead times to 18 months and prices up about 50%, exposing a growing infrastructure bottleneck for data centers and telecom operators."
     },
     {
       "rank": 4,
+      "id": "g7581",
+      "title": "DeepMind’s AI now helps design better Gemini models",
+      "description": "The head of DeepMind says the company’s AI is now helping design more capable Gemini models.",
+      "link": "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn/",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-11-30T18:41+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "DeepMind’s use of AI to help design more capable Gemini models points toward an important acceleration loop in frontier-model development and competition."
+    },
+    {
+      "rank": 5,
       "id": "g7322",
       "title": "Neuralink receives authorization to launch its pivotal clinical trial",
       "description": "The U.S. FDA authorized Neuralink to launch the LINK Pivotal Study, a pivotal clinical trial intended in part for people severely paralyzed by ALS. The implant aims to enable control of computers, phones, and digital devices through thought.",
@@ -60,27 +77,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "FDA authorization for Neuralink’s pivotal trial moves brain-computer interfaces toward a potentially transformative medical product and a crucial regulatory test."
-    },
-    {
-      "rank": 5,
-      "id": "g7400",
-      "title": "SAP Considers More Than 10,000 AI-Related Job Cuts",
-      "description": "SAP is considering cutting at least 10,000 jobs as part of an artificial intelligence-focused restructuring, according to Bloomberg.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/sap-weighs-cutting-least-10-161548594.html",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-11-29T20:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "SAP’s possible elimination of at least 10,000 jobs shows how large enterprise software companies are restructuring around AI, with implications for employment and operating models."
+      "why": "FDA authorization for Neuralink’s pivotal trial moves brain-computer interfaces closer to potential mainstream medical use, while initiating significant clinical and regulatory scrutiny."
     }
   ],
   "period": {
-    "from": "2026-11-29T19:25+01:00",
-    "to": "2026-11-30T19:25+01:00"
+    "from": "2026-11-30T06:25+01:00",
+    "to": "2026-12-01T06:25+01:00"
   },
-  "generated_at": "2026-11-30T19:25+01:00"
+  "generated_at": "2026-12-01T06:25+01:00"
 }
