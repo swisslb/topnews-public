@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "news_count": 103,
+  "date": "2026-12-02",
+  "news_count": 116,
   "top5": [
     {
       "rank": 1,
@@ -16,10 +16,44 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": "SpaceX et Starlink",
-      "why": "A potential all-stock SpaceX–Tesla merger would reshape two major public companies and Musk’s broader corporate empire, with significant implications for shareholders, governance and capital allocation."
+      "why": "A potential all-stock SpaceX–Tesla merger would reshape two major public companies and create a uniquely large, vertically integrated Musk-led technology and industrial group."
     },
     {
       "rank": 2,
+      "id": "g7696",
+      "title": "Amazon launches productivity tools built around AI",
+      "description": "Amazon introduces Quick Docs, Sheets, and Slides, based on an agentic architecture and capable of working with agents that use on-screen cursors. Quick Docs enters preview this month, while Sheets and Slides will arrive in January.",
+      "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "sources": [
+        "Superhuman",
+        "TLDR IT",
+        "TLDR",
+        "Vision IA",
+        "The Neuron"
+      ],
+      "received_at": "2026-12-01T15:09+01:00",
+      "covered_by": 5,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Amazon’s agentic productivity suite directly challenges Microsoft and Google in workplace software while signaling that AI agents are moving into mainstream business applications."
+    },
+    {
+      "rank": 3,
+      "id": "g7842",
+      "title": "OpenAI struggles to close its $20 billion funding round",
+      "description": "OpenAI has reportedly raised about $15 billion so far in a round that could reach $20 billion, after reducing its initial target of $30 billion. Investors are questioning its valuation and its ability to fund its computing commitments.",
+      "link": "https://techfundingnews.com/openai-struggles-to-close-20b-round-at-1-25t-valuation-after-anthropic-ipo/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-01T18:45+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "OpenAI’s difficulty closing its funding round raises questions about its valuation, capital intensity and ability to finance the computing infrastructure underpinning the AI race."
+    },
+    {
+      "rank": 4,
       "id": "g7809",
       "title": "Amazon prepares AI chip business to compete with Nvidia",
       "description": "Amazon is launching a multibillion-dollar business to sell its own artificial intelligence chips to other companies.",
@@ -31,60 +65,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Amazon’s multibillion-dollar plan to sell its own AI chips directly challenges Nvidia and could alter the economics and supply structure of the rapidly expanding AI infrastructure market."
-    },
-    {
-      "rank": 3,
-      "id": "g7732",
-      "title": "AI leaders call for slowing model development",
-      "description": "Dario Amodei, Sam Altman and Greg Brockman are asking the AI industry to coordinate on slowing its development and strengthening safety standards. Anthropic and OpenAI say they have recently delayed some work for safety reasons.",
-      "link": "https://www.businessinsider.com/dario-amodei-essay-pacing-frontier-part-2-speed-limits-rsi-2026-11",
-      "sources": [
-        "Business Insider",
-        "The Neuron"
-      ],
-      "received_at": "2026-12-01T12:28+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Calls from leading AI executives to slow development and coordinate safety standards signal growing pressure for industry-wide governance as model capabilities and risks accelerate."
-    },
-    {
-      "rank": 4,
-      "id": "g7612",
-      "title": "Google wants to turn Search into a personal knowledge agent in 2027",
-      "description": "Google plans to evolve Search into a proactive personal agent that knows users’ interests, context, favorite creators and subscriptions. It could eventually act on their behalf and answer more personal questions.",
-      "link": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html",
-      "sources": [
-        "TLDR",
-        "Business Insider"
-      ],
-      "received_at": "2026-12-01T13:12+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Google’s plan to turn Search into a proactive personal knowledge agent could fundamentally change the dominant gateway to information, advertising and online services."
+      "why": "Amazon’s multibillion-dollar plan to sell its own AI chips could intensify competition with Nvidia and give cloud customers an important alternative source of accelerators."
     },
     {
       "rank": 5,
-      "id": "g7696",
-      "title": "AWS launches agents that directly modify Office documents",
-      "description": "AWS is adding Quick Docs, Quick Sheets and Quick Slides to AWS Quick, with agents that work directly in files and suggest changes for users to accept or reject. Quick Docs arrives in preview in December, followed by spreadsheets and presentations in January 2027.",
-      "link": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+      "id": "g7771",
+      "title": "China restricts exports of its advanced robots",
+      "description": "China’s Ministry of Commerce will limit exports of high-performance robots that could be used in military operations. The restrictions notably cover quadrupeds and advanced humanoids.",
+      "link": "https://www.theinformation.com/briefings/china-imposes-export-controls-advanced-robots",
       "sources": [
-        "Vision IA",
-        "The Neuron"
+        "Vision IA"
       ],
       "received_at": "2026-12-01T11:02+01:00",
-      "covered_by": 2,
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "AWS’s agents that directly edit and manage office documents show enterprise AI moving from assistance to supervised execution across core business workflows."
+      "why": "China’s restrictions on advanced robot exports could disrupt global robotics supply chains and deepen the technology divide between China and Western markets."
     }
   ],
   "period": {
-    "from": "2026-11-30T19:25+01:00",
-    "to": "2026-12-01T19:25+01:00"
+    "from": "2026-12-01T06:25+01:00",
+    "to": "2026-12-02T06:25+01:00"
   },
-  "generated_at": "2026-12-01T19:25+01:00"
+  "generated_at": "2026-12-02T06:25+01:00"
 }
