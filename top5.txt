@@ -1,10 +1,10 @@
-# Top 5 news of the day — 2026-12-01
+# Top 5 news of the day — 2026-12-02
 
-Period: 2026-11-30T19:25+01:00 → 2026-12-01T19:25+01:00 · 103 news received
+Period: 2026-12-01T06:25+01:00 → 2026-12-02T06:25+01:00 · 116 news received
 
 ## 1. SpaceX and Tesla move closer to a merger to combine Musk’s empire
 
-**Why it matters:** A potential all-stock SpaceX–Tesla merger would reshape two major public companies and Musk’s broader corporate empire, with significant implications for shareholders, governance and capital allocation.
+**Why it matters:** A potential all-stock SpaceX–Tesla merger would reshape two major public companies and create a uniquely large, vertically integrated Musk-led technology and industrial group.
 
 SpaceX and Tesla are discussing an all-stock merger that could take place before the end of the year or shortly thereafter. Analysts consider the deal likely, but it will need the support of more than half of Tesla’s shareholders.
 
@@ -12,9 +12,29 @@ SpaceX and Tesla are discussing an all-stock merger that could take place before
 - Sources: TLDR, Vision IA
 - Received: 2026-12-01T13:12+01:00
 
-## 2. Amazon prepares AI chip business to compete with Nvidia
+## 2. Amazon launches productivity tools built around AI
 
-**Why it matters:** Amazon’s multibillion-dollar plan to sell its own AI chips directly challenges Nvidia and could alter the economics and supply structure of the rapidly expanding AI infrastructure market.
+**Why it matters:** Amazon’s agentic productivity suite directly challenges Microsoft and Google in workplace software while signaling that AI agents are moving into mainstream business applications.
+
+Amazon introduces Quick Docs, Sheets, and Slides, based on an agentic architecture and capable of working with agents that use on-screen cursors. Quick Docs enters preview this month, while Sheets and Slides will arrive in January.
+
+- Link: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work
+- Sources: Superhuman, TLDR IT, TLDR, Vision IA, The Neuron
+- Received: 2026-12-01T15:09+01:00
+
+## 3. OpenAI struggles to close its $20 billion funding round
+
+**Why it matters:** OpenAI’s difficulty closing its funding round raises questions about its valuation, capital intensity and ability to finance the computing infrastructure underpinning the AI race.
+
+OpenAI has reportedly raised about $15 billion so far in a round that could reach $20 billion, after reducing its initial target of $30 billion. Investors are questioning its valuation and its ability to fund its computing commitments.
+
+- Link: https://techfundingnews.com/openai-struggles-to-close-20b-round-at-1-25t-valuation-after-anthropic-ipo/
+- Sources: Techpresso
+- Received: 2026-12-01T18:45+01:00
+
+## 4. Amazon prepares AI chip business to compete with Nvidia
+
+**Why it matters:** Amazon’s multibillion-dollar plan to sell its own AI chips could intensify competition with Nvidia and give cloud customers an important alternative source of accelerators.
 
 Amazon is launching a multibillion-dollar business to sell its own artificial intelligence chips to other companies.
 
@@ -22,32 +42,12 @@ Amazon is launching a multibillion-dollar business to sell its own artificial in
 - Sources: TLDR
 - Received: 2026-12-01T13:12+01:00
 
-## 3. AI leaders call for slowing model development
+## 5. China restricts exports of its advanced robots
 
-**Why it matters:** Calls from leading AI executives to slow development and coordinate safety standards signal growing pressure for industry-wide governance as model capabilities and risks accelerate.
+**Why it matters:** China’s restrictions on advanced robot exports could disrupt global robotics supply chains and deepen the technology divide between China and Western markets.
 
-Dario Amodei, Sam Altman and Greg Brockman are asking the AI industry to coordinate on slowing its development and strengthening safety standards. Anthropic and OpenAI say they have recently delayed some work for safety reasons.
+China’s Ministry of Commerce will limit exports of high-performance robots that could be used in military operations. The restrictions notably cover quadrupeds and advanced humanoids.
 
-- Link: https://www.businessinsider.com/dario-amodei-essay-pacing-frontier-part-2-speed-limits-rsi-2026-11
-- Sources: Business Insider, The Neuron
-- Received: 2026-12-01T12:28+01:00
-
-## 4. Google wants to turn Search into a personal knowledge agent in 2027
-
-**Why it matters:** Google’s plan to turn Search into a proactive personal knowledge agent could fundamentally change the dominant gateway to information, advertising and online services.
-
-Google plans to evolve Search into a proactive personal agent that knows users’ interests, context, favorite creators and subscriptions. It could eventually act on their behalf and answer more personal questions.
-
-- Link: https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html
-- Sources: TLDR, Business Insider
-- Received: 2026-12-01T13:12+01:00
-
-## 5. AWS launches agents that directly modify Office documents
-
-**Why it matters:** AWS’s agents that directly edit and manage office documents show enterprise AI moving from assistance to supervised execution across core business workflows.
-
-AWS is adding Quick Docs, Quick Sheets and Quick Slides to AWS Quick, with agents that work directly in files and suggest changes for users to accept or reject. Quick Docs arrives in preview in December, followed by spreadsheets and presentations in January 2027.
-
-- Link: https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/
-- Sources: Vision IA, The Neuron
+- Link: https://www.theinformation.com/briefings/china-imposes-export-controls-advanced-robots
+- Sources: Vision IA
 - Received: 2026-12-01T11:02+01:00
