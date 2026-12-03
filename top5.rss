@@ -3,50 +3,49 @@
 <channel>
   <title>NewsCenter — Top 5 news of the day — 2026-12-03</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 118 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 96 news received.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 03 Dec 2026 12:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 18:25:00 GMT</lastBuildDate>
   <item>
-    <title>1. Anthropic carries out the largest IPO in history</title>
-    <link>https://newscenter.laurentbischoff.com</link>
-    <guid isPermaLink="false">2026-12-03:g7981</guid>
-    <description>Why it matters: Anthropic’s reported $2.1 trillion valuation after its IPO would materially reshape AI capital markets and the competitive dynamics among frontier-model companies. Anthropic went public and reached approximately 2,100 billion dollars at the peak of its first day, according to the email.</description>
-    <pubDate>Wed, 02 Dec 2026 16:46:00 GMT</pubDate>
-    <category>Fullstack.io</category>
-  </item>
-  <item>
-    <title>2. Tech giants and the NSA call for stronger encryption</title>
+    <title>1. Tech giants and the NSA call for stronger encryption</title>
     <link>https://www.businessinsider.com/cryptography-encryption-upgrade-nsa-ai-anthropic-openai-apple-google-2026-12</link>
     <guid isPermaLink="false">2026-12-03:g8055</guid>
-    <description>Why it matters: The joint push by major technology companies and the NSA for faster adoption of stronger encryption signals a significant shift in cybersecurity standards and regulatory priorities. Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and other companies have issued a rare joint statement calling for faster adoption of new encryption standards. The NSA says AI companies have shared information that could affect the security of several existing systems.</description>
+    <description>Why it matters: The NSA and leading technology companies are accelerating the transition to post-quantum encryption, creating an urgent security and compliance priority for organizations with long-lived sensitive data. Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, and other companies issued a rare joint statement calling for faster adoption of new encryption standards. The NSA says AI companies shared information that could affect the security of several current systems.</description>
     <pubDate>Thu, 03 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
     <category>The Neuron</category>
   </item>
   <item>
-    <title>3. Amazon unveils Ergo, its first open-weight AI model</title>
-    <link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>
-    <guid isPermaLink="false">2026-12-03:g7872</guid>
-    <description>Why it matters: Amazon’s release of its first open-weight, trillion-parameter model intensifies competition in AI and gives companies another powerful option to run on their own infrastructure. Amazon has launched Ergo, its first internally developed open-weight AI model, with 1,100 billion parameters and designed for long-running tasks, particularly coding and AI agents. Companies can download it and run it on their own infrastructure.</description>
-    <pubDate>Wed, 02 Dec 2026 17:54:00 GMT</pubDate>
-    <category>Techpresso</category>
+    <title>2. Meta negotiates to lease AI chips from a Google joint venture</title>
+    <link>https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI3NjU1NCwiZXhwIjoxNzk2ODgxMzU0LCJhcnRpY2xlSWQiOiJUUEY5T01LSzNOWTgwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.tUkjFtXax7_fCxh2uEaeo1lWXomIrMMj3TK3a8Zwlj4</link>
+    <guid isPermaLink="false">2026-12-03:g8091</guid>
+    <description>Why it matters: Meta’s potential multibillion-dollar agreements to lease Google-linked AI chips signal intensifying competition for compute capacity and could reshape the economics and supply chain of frontier AI. Meta is close to an agreement to lease AI chips from Crux AI, a company backed by Blackstone and Alphabet. The transaction could reach several tens of billions of dollars, as could another deal under negotiation with Google Cloud.</description>
+    <pubDate>Thu, 03 Dec 2026 12:22:00 GMT</pubDate>
+    <category>TLDR</category>
+  </item>
+  <item>
+    <title>3. AWS deploys Anthropic and OpenAI models in local datacenters</title>
+    <link>https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/</link>
+    <guid isPermaLink="false">2026-12-03:g8111</guid>
+    <description>Why it matters: AWS’s ability to run Anthropic and OpenAI models inside customer datacenters materially expands enterprise AI adoption in regulated, security-sensitive, and data-sovereignty-constrained markets. AWS AI Factories now supports Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ datacenters. The managed infrastructure targets organizations subject to strict regulatory, security, and data sovereignty requirements.</description>
+    <pubDate>Thu, 03 Dec 2026 13:53:00 GMT</pubDate>
+    <category>TLDR IT</category>
+  </item>
+  <item>
+    <title>4. Jensen Huang acknowledges that Nvidia chips were diverted to China</title>
+    <link>https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/</link>
+    <guid isPermaLink="false">2026-12-03:g8118</guid>
+    <description>Why it matters: Nvidia’s congressional testimony about chip diversion to China highlights escalating export-control, geopolitical, and supply-chain risks for the world’s most strategically important AI hardware company. During an 11-hour testimony, Nvidia CEO said he did not believe Alice Huang was a spy, but acknowledged that some chips had been diverted to China. Lawmakers said they were deeply dissatisfied with his answers and questioned his relationship with Donald Trump.</description>
+    <pubDate>Thu, 03 Dec 2026 14:08:00 GMT</pubDate>
     <category>Superhuman</category>
   </item>
   <item>
-    <title>4. Chinese giants could replace Nvidia with local chips</title>
-    <link>https://thenextweb.com/news/tencent-alibaba-bytedance-nvidia-budgets-chinese-chips</link>
-    <guid isPermaLink="false">2026-12-03:g7995</guid>
-    <description>Why it matters: Chinese technology giants’ planned shift from Nvidia toward domestic chips could reshape semiconductor demand, deepen US-China technology fragmentation and pressure Nvidia’s growth. Tencent, Alibaba and ByteDance plan to redirect part of their 2027 budgets from Nvidia to Chinese chipmakers. The shift comes after new US rules limited Chinese companies’ access to Nvidia’s most advanced chips.</description>
-    <pubDate>Wed, 02 Dec 2026 17:54:00 GMT</pubDate>
-    <category>Techpresso</category>
-  </item>
-  <item>
-    <title>5. Motional offers autonomous Uber rides in Las Vegas</title>
-    <link>https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/</link>
-    <guid isPermaLink="false">2026-12-03:g8067</guid>
-    <description>Why it matters: Motional’s driverless Uber rides in Las Vegas mark another concrete step toward commercial autonomous transportation and could accelerate regulatory and competitive pressure on mobility companies. Motional can drive Uber rides in Las Vegas around the Strip and downtown without anyone behind the wheel, but not yet from the airport.</description>
-    <pubDate>Thu, 03 Dec 2026 10:32:00 GMT</pubDate>
-    <category>The Neuron</category>
+    <title>5. CrowdStrike acquires two AI startups for 495 million dollars</title>
+    <link>https://newscenter.laurentbischoff.com</link>
+    <guid isPermaLink="false">2026-12-03:g8121</guid>
+    <description>Why it matters: CrowdStrike’s $495 million acquisition of AI observability and security-testing startups shows that protecting and governing AI agents is becoming a significant enterprise-security market. CrowdStrike agreed to acquire Fiddler AI, which specializes in AI agent observability, and Dreadnode, which specializes in security testing for AI systems, for a combined announced amount of 495 million dollars.</description>
+    <pubDate>Thu, 03 Dec 2026 15:01:00 GMT</pubDate>
+    <category>Fullstack.io</category>
   </item>
 </channel>
 </rss>
