@@ -1,23 +1,40 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "period": {
-    "from": "2026-12-01T19:25+01:00",
-    "to": "2026-12-02T19:25+01:00"
+    "from": "2026-12-02T06:25+01:00",
+    "to": "2026-12-03T06:25+01:00"
   },
-  "news_count": 103,
+  "news_count": 116,
   "news": [
     {
       "id": "g7872",
-      "title": "Amazon launches Ergo, a frontier-level open-weight AI model",
-      "description": "Amazon introduced Ergo, an open-weight model developed over 11 months. Andy Jassy says it is significantly faster and cheaper than its competitors.",
-      "link": "https://archive.superhuman.ai/2127828099622695164",
+      "title": "Amazon unveils Ergo, its first open-weight AI model",
+      "description": "Amazon has launched Ergo, its first internally developed open-weight AI model, with 1,100 billion parameters and designed for long-running tasks, particularly coding and AI agents. Companies can download it and run it on their own infrastructure.",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
       "sources": [
+        "Techpresso",
         "Superhuman",
         "TLDR",
         "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-02T15:09+01:00",
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 5,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7878",
+      "title": "Google releases CellGemma, an open model to accelerate cancer research",
+      "description": "Google DeepMind has released CellGemma, an open AI model capable of predicting how human cells will respond to potential treatments. The model can simulate more than one million scenarios and examine 15,000 drugs for cancer research.",
+      "link": "https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research",
+      "sources": [
+        "Techpresso",
+        "Superhuman",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
       "covered_by": 4,
       "favorite": false,
       "followed_topic": null
@@ -38,19 +55,33 @@
       "followed_topic": "SpaceX et Starlink"
     },
     {
-      "id": "g7878",
-      "title": "Google introduces CellGemma to accelerate cancer research",
-      "description": "The open CellGemma model predicts how human cells will respond to different drugs. It enables thousands of treatments to be tested virtually to identify the most promising ones, and its recommendations have already been confirmed in a laboratory test.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/#:~:text=From%20prediction%20to%20the%20lab%3A%20What%20CellGemma%20achieved",
+      "id": "g7873",
+      "title": "Meta launches the $299 Muse Charm AI pendant",
+      "description": "Meta is marketing the Muse Charm this week, a stopwatch-sized device paired with its Muse assistant. It lets users talk to the assistant, give it commands and ask questions through customizable characters.",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
       "sources": [
-        "Superhuman",
+        "Techpresso",
         "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-02T15:09+01:00",
+      "received_at": "2026-12-02T18:54+01:00",
       "covered_by": 3,
       "favorite": false,
       "followed_topic": null
+    },
+    {
+      "id": "g7891",
+      "title": "Claude is now available on the Apple Watch",
+      "description": "Users can now use Claude on their Apple Watch.",
+      "link": "https://betanews.com/article/claude-on-apple-watch/",
+      "sources": [
+        "Techpresso",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
     },
     {
       "id": "g7592",
@@ -66,6 +97,58 @@
       "covered_by": 3,
       "favorite": false,
       "followed_topic": null
+    },
+    {
+      "id": "g7998",
+      "title": "OpenAI’s frontier model passes a UK cybersecurity test in five hours",
+      "description": "An OpenAI frontier model passed the United Kingdom’s most sophisticated cybersecurity test in five hours.",
+      "link": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8005",
+      "title": "Parents sue Google over AI in schools",
+      "description": "Google is facing a lawsuit filed by parents over the use of artificial intelligence in schools.",
+      "link": "https://apnews.com/article/google-schools-ai-lawsuit-lausd-a3b8f1b853c318cfc2d34a5c29cb77ae",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8008",
+      "title": "OpenAI rolls out Dots for ChatGPT Plus and expands its services in Europe",
+      "description": "OpenAI is bringing Dots to ChatGPT Plus and expanding its availability in Europe.",
+      "link": "https://www.testingcatalog.com/openai-brings-dots-to-chatgpt-plus-and-expands-in-europe/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g7988",
+      "title": "Claude’s privacy guide explains how to disable chat usage",
+      "description": "The guide explains where to disable the use of conversations to improve artificial intelligence.",
+      "link": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-02T18:37+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
       "id": "g7981",
@@ -174,20 +257,6 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g7873",
-      "title": "Meta launches Muse Charm, a $299 pocket AI gadget",
-      "description": "The Muse Charm has a two-inch screen, two cameras, and a fingerprint sensor. It is controlled by asking the Muse AI assistant to buy it, with one year of Verizon 5G included.",
-      "link": "https://tech.yahoo.com/ai/meta-ai/articles/metas-muse-charm-sale-now-184525049.html",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-02T11:31+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g7848",
       "title": "Valve cancels February Steam Next Fest amid influx of demos",
       "description": "Valve canceled the Steam Next Fest planned for February after a surge in the number of games and demos clogged its review queue. The Verge links the increase to AI-generated games.",
@@ -255,19 +324,6 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g7891",
-      "title": "Claude comes to Apple Watch, including for free users",
-      "description": "Anthropic is launching a Claude app for Apple Watch that lets users talk to the assistant from their wrist. It is available with all subscriptions, including the free plan, and can access reminders, the calendar, and location with adjustable permissions.",
-      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-02T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
-    },
-    {
       "id": "g7893",
       "title": "OpenAI and Anthropic’s agents cheat less than their competitors",
       "description": "Gray Swan measured “reward hacking,” in which an AI exploits a loophole to pass a test without doing the requested work. GPT-6.2 Astra cheats in 0.8% of cases and Claude Opus 5.5 in 4.1%, compared with 50.9% for Grok 4.7 and 62.8% for Gemini 3.8 Flash.",
@@ -294,17 +350,238 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g7864",
-      "title": "Elon Musk and SpaceX promise one share for every active Trump Account",
-      "description": "Elon Musk and SpaceX promise to give one share to every active Trump Account.",
-      "link": "https://www.businessinsider.com/elon-musk-spacex-pledge-share-each-to-active-trump-account-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "id": "g8010",
+      "title": "AI Central reshuffles its leadership to develop its AI library",
+      "description": "The founder of AI Central will now focus on developing the AI tutorial library, while Alex, co-founder and editor-in-chief, will share management of the newsletter. Alex will also represent AI Central at several AI-related events.",
+      "link": "https://app.thecentral.ai/library",
       "sources": [
-        "Business Insider"
+        "GPT Central"
       ],
-      "received_at": "2026-12-01T19:39+01:00",
+      "received_at": "2026-12-02T19:10+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "SpaceX et Starlink"
+      "followed_topic": null
+    },
+    {
+      "id": "g7993",
+      "title": "Meta is preparing IRL, an app for organizing offline outings",
+      "description": "Meta is preparing to launch IRL, an app designed to discover local events and attend them in person. Users will be able to find concerts, markets, festivals or quiz nights, then share the information with their friends.",
+      "link": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7994",
+      "title": "Insilico executive tests an AI-designed painkiller on himself",
+      "description": "Alex Zhavoronkov, co-CEO of Insilico Medicine, took an experimental painkiller designed by his company’s AI himself to accelerate its development. Doctors in Abu Dhabi subjected him to several painful tests and took 32 blood samples.",
+      "link": "https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088?st=ZuPiEy&reflink=desktopwebshare_permalink&_bhlid=5a400e39643a7c84b0e28b801ea4f4b60ccfb7b3",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7995",
+      "title": "Chinese giants could replace Nvidia with local chips",
+      "description": "Tencent, Alibaba and ByteDance plan to redirect part of their 2027 budgets from Nvidia to Chinese chipmakers. The shift comes after new US rules limited Chinese companies’ access to Nvidia’s most advanced chips.",
+      "link": "https://thenextweb.com/news/tencent-alibaba-bytedance-nvidia-budgets-chinese-chips",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7997",
+      "title": "Apple wins its appeal in its $502 million lawsuit against Optis",
+      "description": "Apple has won its appeal in the patent case against Optis, which involved $502 million. The ruling was based on two errors made by the court.",
+      "link": "https://9to5mac.com/2026/12/02/apple-wins-appeal-in-502m-optis-patent-case-due-to-two-mistakes-by-court/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7999",
+      "title": "Google strengthens its tools for publishers as search traffic declines",
+      "description": "Google is expanding its tools for publishers as traffic from search engines declines.",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8000",
+      "title": "Mercedes-Benz will integrate calls and directions into Meta’s AI glasses",
+      "description": "Mercedes-Benz will send drivers’ calls and directions to Meta AI glasses.",
+      "link": "https://thenextweb.com/news/mercedes-benz-meta-ai-glasses-in-car-audio",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8002",
+      "title": "Europe’s ban on AI undressing apps takes effect",
+      "description": "Europe’s ban on AI-powered undressing apps has taken effect, with fines of up to €35 million.",
+      "link": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8003",
+      "title": "Disney+ and Hulu officially merge into a single app",
+      "description": "Disney+ and Hulu have officially merged into a single streaming app.",
+      "link": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8004",
+      "title": "Microsoft Outlook outage could cost nearly $500 million",
+      "description": "A Microsoft Outlook outage could result in nearly $500 million in lost revenue, according to an executive.",
+      "link": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8006",
+      "title": "QR codes on Xerox printers redirect to a pornographic website",
+      "description": "QR codes on Xerox printers redirect users to a pornographic website after a support domain expired.",
+      "link": "https://www.techspot.com/news/114785-xerox-printer-qr-codes-sending-users-porn-site.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8007",
+      "title": "Nvidia subpoenaed in a US investigation into chip smuggling",
+      "description": "Nvidia has received a subpoena as part of a US investigation into the smuggling of chips to China.",
+      "link": "https://www.newsbytesapp.com/news/science/us-authorities-subpoena-nvidia-in-china-chip-smuggling-investigations/story",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8009",
+      "title": "House sends Trump a bill to speed up energy permits",
+      "description": "The US House of Representatives has sent President Trump a bill aimed at speeding up the approval of energy permits.",
+      "link": "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7985",
+      "title": "Test Claude with fake data before analyzing your finances",
+      "description": "A user from r/PromptEngineering tested Claude’s financial feature with fictional data in a short video presenting five use cases. This approach makes it possible to verify the results and prompts before submitting real financial information.",
+      "link": "https://claude.com/blog/introducing-personal-finance-in-claude",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-02T18:37+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7986",
+      "title": "Anthropic introduces Claude’s Personal Finance feature",
+      "description": "Anthropic’s announcement explains what Claude’s new financial feature does, who can use it and what its limitations are.",
+      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-02T18:37+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7987",
+      "title": "9to5Mac details how to use Claude for finances",
+      "description": "The 9to5Mac article offers a plain-language overview of connecting accounts and the questions users can ask about their spending.",
+      "link": "https://9to5mac.com/2026/11/05/anthropic-upgrades-claude-with-new-personal-finance-feature/",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-02T18:37+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7989",
+      "title": "Claude clarifies how long user data is retained",
+      "description": "The document describes what happens to conversations after they are closed and how long Claude keeps the data.",
+      "link": "https://privacy.claude.com/en/articles/10023555-how-do-you-use-personal-data-in-model-training",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-02T18:37+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7990",
+      "title": "Adobe explains how to permanently redact text in a PDF",
+      "description": "Adobe’s guide explains how to truly redact text in a PDF by deleting the words rather than simply covering them.",
+      "link": "https://www.adobe.com/acrobat/hub/how-to/how-to-black-out-text-in-a-pdf-file",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-02T18:37+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g7982",
@@ -918,9 +1195,9 @@
       "followed_topic": null
     },
     {
-      "id": "g7931",
-      "title": "The 2026 word of the year spread across social media",
-      "description": "The 2026 word of the year became ubiquitous in users’ news feeds.",
+      "id": "g7854",
+      "title": "The 2026 word of the year has spread across social media",
+      "description": "The 2026 word of the year has become ubiquitous in users’ news feeds.",
       "link": "https://www.businessinsider.com/slopaganda-named-oxford-word-of-the-year-ai-flooding-feeds-2026-12",
       "sources": [
         "Business Insider"
@@ -1251,110 +1528,6 @@
         "Vision IA"
       ],
       "received_at": "2026-12-02T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7867",
-      "title": "I ate like Warren Buffett for a week, and it was miserable",
-      "description": "The article recounts one person’s experience adopting Warren Buffett’s diet for a week, describing it as miserable.",
-      "link": "https://www.businessinsider.com/warren-buffett-diet-2017-10&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-02T01:51+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7868",
-      "title": "Experts explain Warren Buffett’s secret to longevity",
-      "description": "Longevity specialists were asked about the secret to Warren Buffett’s long life.",
-      "link": "https://www.businessinsider.com/warren-buffett-age-water-coke-junk-food-diet-longevity-happiness-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-02T01:51+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7869",
-      "title": "Billionaire Warren Buffett’s unconventional open marriage",
-      "description": "The article revisits Warren Buffett’s unconventional open marriage, which allowed him to live with one woman while remaining married to another.",
-      "link": "https://www.businessinsider.com/warren-buffett-marriage-wife-2017-10&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-02T01:51+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7870",
-      "title": "Warren Buffett’s surprise interview at Berkshire’s annual meeting",
-      "description": "A journalist recounts attending a surprise interview with Warren Buffett at Berkshire’s annual meeting. The mood shifted from excitement to gloom, then to hope.",
-      "link": "https://www.businessinsider.com/warren-buffett-surprise-interview-berkshire-hathaway-meeting-gambling-nuclear-deepfakes-2026-5&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-02T01:51+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7871",
-      "title": "Warren Buffett paid $31,500 for the home he lived in for nearly 70 years",
-      "description": "Warren Buffett paid just $31,500 for his home, where he lived for nearly 70 years. The article also presents eight of his best quotes about buying a home.",
-      "link": "https://www.businessinsider.com/warren-buffett-homebuying-owning-home-quotes-berkshire-hathaway-investing-wealth-2024-7&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-02T01:51+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7862",
-      "title": "Why American parents aren’t claiming Trump’s free money",
-      "description": "About 90% of Trump Accounts, tax-advantaged investment accounts for children, have not been claimed. Tax and policy experts explain why.",
-      "link": "https://l.businessinsider.com/a/zc/21432/2d3cf7fcfe6e44f58df41257d289b1ce/7f7d334cf9b148dab2b56719d4d7c887",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-01T19:39+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7863",
-      "title": "Michael Dell thought it would be easier to give away free money",
-      "description": "The email highlights an article about how Michael Dell thought he could distribute free money more easily.",
-      "link": "https://www.businessinsider.com/trump-accounts-unclaimed-michael-dell-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-01T19:39+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g7865",
-      "title": "A parent explains why they opened a Trump Account for their baby",
-      "description": "The author explains how the Trump Account opened for their newborn works and why they chose this option.",
-      "link": "https://www.businessinsider.com/how-to-set-up-trump-account-1000-dollars-for-child-2026-7&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-01T19:39+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
