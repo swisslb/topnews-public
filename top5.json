@@ -1,31 +1,59 @@
 {
   "date": "2026-12-03",
-  "news_count": 116,
+  "news_count": 118,
   "top5": [
     {
       "rank": 1,
-      "id": "g7872",
-      "title": "Amazon unveils Ergo, its first open-weight AI model",
-      "description": "Amazon has launched Ergo, its first internally developed open-weight AI model, with 1,100 billion parameters and designed for long-running tasks, including coding and AI agents. Companies can download it and run it on their own infrastructure.",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "id": "g7981",
+      "title": "Anthropic carries out the largest IPO in history",
+      "description": "Anthropic went public and reached approximately 2,100 billion dollars at the peak of its first day, according to the email.",
+      "link": null,
       "sources": [
-        "Techpresso",
-        "Superhuman",
-        "TLDR",
-        "The Neuron",
-        "Vision IA"
+        "Fullstack.io"
       ],
-      "received_at": "2026-12-02T18:54+01:00",
-      "covered_by": 5,
+      "received_at": "2026-12-02T17:46+01:00",
+      "covered_by": 1,
       "favorite": false,
-      "followed_topic": null,
-      "why": "Amazon’s 1.1-trillion-parameter open-weight model intensifies competition in frontier AI while giving companies the option to run a powerful model on their own infrastructure."
+      "followed_topic": "Fusions-acquisitions et marchés financiers",
+      "why": "Anthropic’s reported $2.1 trillion valuation after its IPO would materially reshape AI capital markets and the competitive dynamics among frontier-model companies."
     },
     {
       "rank": 2,
+      "id": "g8055",
+      "title": "Tech giants and the NSA call for stronger encryption",
+      "description": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and other companies have issued a rare joint statement calling for faster adoption of new encryption standards. The NSA says AI companies have shared information that could affect the security of several existing systems.",
+      "link": "https://www.businessinsider.com/cryptography-encryption-upgrade-nsa-ai-anthropic-openai-apple-google-2026-12",
+      "sources": [
+        "Business Insider",
+        "The Neuron"
+      ],
+      "received_at": "2026-12-03T12:18+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "The joint push by major technology companies and the NSA for faster adoption of stronger encryption signals a significant shift in cybersecurity standards and regulatory priorities."
+    },
+    {
+      "rank": 3,
+      "id": "g7872",
+      "title": "Amazon unveils Ergo, its first open-weight AI model",
+      "description": "Amazon has launched Ergo, its first internally developed open-weight AI model, with 1,100 billion parameters and designed for long-running tasks, particularly coding and AI agents. Companies can download it and run it on their own infrastructure.",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "sources": [
+        "Techpresso",
+        "Superhuman"
+      ],
+      "received_at": "2026-12-02T18:54+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Amazon’s release of its first open-weight, trillion-parameter model intensifies competition in AI and gives companies another powerful option to run on their own infrastructure."
+    },
+    {
+      "rank": 4,
       "id": "g7995",
       "title": "Chinese giants could replace Nvidia with local chips",
-      "description": "Tencent, Alibaba and ByteDance plan to redirect part of their 2027 budgets from Nvidia to Chinese chip manufacturers. The shift comes after new US rules limited Chinese companies’ access to Nvidia’s most advanced chips.",
+      "description": "Tencent, Alibaba and ByteDance plan to redirect part of their 2027 budgets from Nvidia to Chinese chipmakers. The shift comes after new US rules limited Chinese companies’ access to Nvidia’s most advanced chips.",
       "link": "https://thenextweb.com/news/tencent-alibaba-bytedance-nvidia-budgets-chinese-chips",
       "sources": [
         "Techpresso"
@@ -34,58 +62,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Major Chinese technology companies shifting future AI spending toward domestic chips signals an accelerating decoupling of the global semiconductor market and a potential long-term threat to Nvidia’s China business."
-    },
-    {
-      "rank": 3,
-      "id": "g7952",
-      "title": "CISA reports AI-assisted attacks against infrastructure",
-      "description": "CISA says it has responded to numerous incidents involving AI-powered offensive frameworks targeting government agencies and critical infrastructure. These tools automate known attack techniques and enable more organizations and intrusion paths to be targeted simultaneously.",
-      "link": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-02T14:54+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "CISA’s report of AI-assisted attacks on government and critical infrastructure shows that AI is already increasing the scale and speed of serious cybersecurity threats."
-    },
-    {
-      "rank": 4,
-      "id": "g7911",
-      "title": "AWS introduces Greenlight to govern AI agents",
-      "description": "AWS Greenlight, currently in public preview, combines control policies with automated reasoning to limit AI agents’ actions. The service allows them to perform business tasks autonomously while enforcing restrictions on sensitive data and transactions.",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-      "sources": [
-        "TLDR IT",
-        "The Neuron"
-      ],
-      "received_at": "2026-12-02T14:54+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "AWS Greenlight addresses a central barrier to enterprise AI adoption by enforcing policies and limits on autonomous agents handling sensitive data and transactions."
+      "why": "Chinese technology giants’ planned shift from Nvidia toward domestic chips could reshape semiconductor demand, deepen US-China technology fragmentation and pressure Nvidia’s growth."
     },
     {
       "rank": 5,
-      "id": "g7612",
-      "title": "Google Wants to Turn Search Into an Agent That Can Act on Your Behalf",
-      "description": "According to an internal strategic document, Google is targeting 2027 to make Search an agent capable of sending emails, shopping online, and calling businesses. The project would bring Search, Gemini, Chrome, and Workspace closer together and raises questions about privacy and advertising.",
-      "link": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "id": "g8067",
+      "title": "Motional offers autonomous Uber rides in Las Vegas",
+      "description": "Motional can drive Uber rides in Las Vegas around the Strip and downtown without anyone behind the wheel, but not yet from the airport.",
+      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
       "sources": [
-        "Vision IA"
+        "The Neuron"
       ],
-      "received_at": "2026-12-02T11:04+01:00",
+      "received_at": "2026-12-03T11:32+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Google’s plan to make Search an agent that can transact, communicate and act for users could reshape search, advertising and the competitive landscape for consumer AI."
+      "why": "Motional’s driverless Uber rides in Las Vegas mark another concrete step toward commercial autonomous transportation and could accelerate regulatory and competitive pressure on mobility companies."
     }
   ],
   "period": {
-    "from": "2026-12-02T06:25+01:00",
-    "to": "2026-12-03T06:25+01:00"
+    "from": "2026-12-02T13:25+01:00",
+    "to": "2026-12-03T13:25+01:00"
   },
-  "generated_at": "2026-12-03T06:25+01:00"
+  "generated_at": "2026-12-03T13:25+01:00"
 }
