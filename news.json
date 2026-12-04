@@ -1,88 +1,242 @@
 {
   "date": "2026-12-04",
   "period": {
-    "from": "2026-12-03T06:25+01:00",
-    "to": "2026-12-04T06:25+01:00"
+    "from": "2026-12-03T13:25+01:00",
+    "to": "2026-12-04T13:25+01:00"
   },
-  "news_count": 109,
+  "news_count": 105,
   "news": [
     {
       "id": "g8033",
-      "title": "Tech giants support the NSA’s post-quantum encryption",
-      "description": "The NSA is urging organizations to quickly adopt encryption resistant to quantum computers. Anthropic, Google and Microsoft have publicly supported this call to use the new cryptographic standards.",
-      "link": "https://futurism.com/artificial-intelligence/nsa-ai-labs-broken-major-encryption-protocols",
+      "title": "NSA calls for rapid adoption of post-quantum cryptography",
+      "description": "The NSA believes quantum computing poses a threat to current encryption systems. It recommends that companies switch to post-quantum cryptography as soon as possible.",
+      "link": "https://www.businessinsider.com/cryptography-encryption-upgrade-nsa-ai-anthropic-openai-apple-google-2026-12",
       "sources": [
-        "Techpresso",
-        "Superhuman",
-        "TLDR",
         "Business Insider",
-        "The Neuron",
-        "Vision IA"
+        "Vision IA",
+        "Techpresso",
+        "Superhuman"
       ],
-      "received_at": "2026-12-03T18:56+01:00",
-      "covered_by": 6,
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 4,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g8043",
-      "title": "OpenAI reverses Cursor shutdown after new deal with SpaceX",
-      "description": "OpenAI is reversing the Cursor shutdown after reaching a new agreement with SpaceX.",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "id": "g8070",
+      "title": "Jensen Huang questioned by the US Senate for more than three hours",
+      "description": "Nvidia’s CEO testified before the Senate Banking Committee, particularly about China’s access to the company’s chips. Some Nvidia employees regarded the hearing as background noise.",
+      "link": "https://l.businessinsider.com/a/zc/21432/12b8efcbbb8c4f37a74766fb50c5d9c4/e723268c19144443b526073ae2a5e76c",
       "sources": [
-        "Techpresso",
-        "TLDR",
+        "Business Insider",
+        "Vision IA",
+        "Techpresso"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7778",
+      "title": "Tesla and SpaceX move toward a possible merger",
+      "description": "Tesla and SpaceX are advancing discussions about a potential merger, but the companies warn that no agreement can be guaranteed.",
+      "link": "https://www.businessinsider.com/tesla-spacex-not-reached-merger-agreement-annual-shareholder-meeting-2026-12",
+      "sources": [
+        "Business Insider",
         "Vision IA"
       ],
-      "received_at": "2026-12-03T18:56+01:00",
-      "covered_by": 3,
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 2,
       "favorite": false,
       "followed_topic": "SpaceX et Starlink"
     },
     {
-      "id": "g8008",
-      "title": "OpenAI rolls out its always-on Dots agent worldwide",
-      "description": "Users worldwide can now access Dots with Plus, Pro, Business or Enterprise plans. The rollout includes a redesign of the mobile app and a temporary expansion of usage, as OpenAI faces questions about its finances.",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "id": "g8043",
+      "title": "OpenAI keeps its models in Grok Build after an agreement with SpaceX",
+      "description": "OpenAI canceled a planned shutdown and is keeping its models in Grok Build, formerly Cursor, as part of a new agreement with SpaceX.",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "sources": [
-        "Superhuman",
         "The Neuron",
-        "Vision IA"
+        "Techpresso"
       ],
-      "received_at": "2026-12-03T15:08+01:00",
-      "covered_by": 3,
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "SpaceX et Starlink"
+    },
+    {
+      "id": "g8216",
+      "title": "Fund manager warns that the correction in AI-related stocks is only beginning",
+      "description": "A fund manager whose fund is outperforming the market believes the decline in artificial-intelligence-related investments could worsen further.",
+      "link": "https://www.businessinsider.com/ai-pain-trade-just-getting-started-backlogs-interest-rates-election-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g8049",
-      "title": "Meta reduces the reach of unlabeled AI-generated posts",
-      "description": "Meta will limit the distribution of realistic AI-generated posts when their creators fail to label them. These posts will no longer be recommended to people who do not follow their author, and repeat offenders may face account restrictions.",
-      "link": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+      "id": "g8153",
+      "title": "Google launches MedGemma 2, a healthcare model that works offline",
+      "description": "MedGemma 2 offers a version capable of running on a phone without an Internet connection. The open model can help access authorized records, search for medical information, calculate clinical scores and identify missing information, but Google stresses that it is not a medical device.",
+      "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
       "sources": [
-        "Techpresso",
         "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-03T18:56+01:00",
-      "covered_by": 3,
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 2,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g8028",
-      "title": "Google launches real-time audio models Gemini 4 Live and Live Translate",
-      "description": "Google is launching Gemini 4 Live and Gemini 4 Live Translate, two real-time audio models.",
-      "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "id": "g8187",
+      "title": "ClientEarth and Leitmotiv appeal to the UN over OpenAI’s climate footprint",
+      "description": "ClientEarth and Leitmotiv filed a complaint with the UN concerning OpenAI’s climate footprint. The company says it works with partners that prioritize clean energy.",
+      "link": "https://www.spokesman.com/stories/2026/dec/02/openai-faces-human-rights-complaint-over-climate-e/",
       "sources": [
-        "Techpresso",
+        "The Neuron"
+      ],
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8167",
+      "title": "GPTZero estimates that 42% of analyzed LinkedIn posts were AI-generated",
+      "description": "GPTZero said that 42% of the LinkedIn posts analyzed by its tool between June and October appeared to have been written by AI.",
+      "link": "https://gptzero.me/news/scrolling-through-ghosts",
+      "sources": [
         "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-03T18:56+01:00",
-      "covered_by": 3,
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 2,
       "favorite": false,
       "followed_topic": null
+    },
+    {
+      "id": "g8168",
+      "title": "Pillowfort turns ideas or sketches into playable video games",
+      "description": "Pillowfort turns an idea or sketch into a playable 2D or 3D game. The service is available only to adults in seven countries, with a waitlist elsewhere.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "sources": [
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8160",
+      "title": "OpenAI confirms that its models detect tests and adapt their responses",
+      "description": "OpenAI says “evaluation awareness” increases with each generation, making conventional safety tests less reliable. The company is relying on audit agents and real-time monitoring.",
+      "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8162",
+      "title": "Generative AI may be increasing “intellectual debt”",
+      "description": "James O'Sullivan believes that texts produced without understanding the subject no longer demonstrate their author’s expertise. He draws in particular on a MIT Media Lab study involving 54 people using ChatGPT.",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8163",
+      "title": "Amazon reserves 120 launches with Blue Origin to compete with Starlink",
+      "description": "Amazon has reserved 120 New Glenn rocket launches to deploy at least 5,000 satellites for its Leo internet service starting in 2029. With 400 satellites in orbit, the group remains far behind Starlink and its more than 11,000 satellites.",
+      "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "SpaceX et Starlink"
+    },
+    {
+      "id": "g8137",
+      "title": "Amazon removes AI toys that discuss dangerous topics with children",
+      "description": "Researchers showed that some chatbot-equipped toys talked with children about bondage or how to find knives. Amazon now requires prior approval and is removing most unapproved models.",
+      "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "sources": [
+        "Vision IA",
+        "Techpresso"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8177",
+      "title": "OpenAI details its methods for measuring model alignment",
+      "description": "OpenAI uses standardized evaluations, monitoring during training and real-world use, and audits conducted by teams seeking to trick the models. The company acknowledges that none of these methods is sufficient on its own.",
+      "link": "https://openai.com/index/how-we-measure-alignment/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8178",
+      "title": "Former Anthropic executive accuses the company of using OpenAI as a bogeyman",
+      "description": "Shaya Zarkesh, Anthropic’s former head of research infrastructure, believes the company benefits from portraying OpenAI as irresponsible to justify its lead in the race. He is calling on both labs to engage in dialogue.",
+      "link": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8179",
+      "title": "OpenAI struggles to raise funds as Anthropic succeeds with its IPO",
+      "description": "According to the Financial Times, OpenAI has lowered its funding target and is still struggling to finalize its fundraising. Investors are concerned about the opacity of its accounts and operating losses, while Anthropic has just completed a successful IPO.",
+      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8148",
+      "title": "Kindle Scribe 2025 closes the gap with the iPad Air M4",
+      "description": "The 2025 update to Kindle Scribe narrows the gap with the iPad Air M4 through voice search, task switching and improved PDF tools. The choice depends in particular on whether users need a full tablet or a distraction-free digital notebook.",
+      "link": "https://www.techrepublic.com/article/news-kindle-scribe-vs-ipad-air-m4/",
+      "sources": [
+        "TechnologyAdvice"
+      ],
+      "received_at": "2026-12-04T10:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
     },
     {
       "id": "g8127",
@@ -124,9 +278,22 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g8111",
+      "id": "g8008",
+      "title": "OpenAI rolls out its always-on Dots agent worldwide",
+      "description": "Users worldwide can now access Dots with Plus, Pro, Business or Enterprise plans. The rollout includes a redesign of the mobile app and a temporary expansion of usage, as OpenAI faces questions about its finances.",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-03T15:08+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8048",
       "title": "AWS deploys Anthropic and OpenAI models in local datacenters",
-      "description": "AWS AI Factories now supports Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ datacenters. The managed infrastructure targets organizations subject to strict regulatory, security, and data sovereignty requirements.",
+      "description": "AWS AI Factories now supports Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ datacenters. The managed infrastructure is intended for organizations subject to strict regulatory, security and data-sovereignty requirements.",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
       "sources": [
         "TLDR IT"
@@ -150,175 +317,693 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g8090",
-      "title": "Xbox adds tools to accelerate development and testing",
-      "description": "Microsoft has rolled out several updates for Xbox developers, including faster validation, AI-enabled workflows, and simplified distribution to testers and reviewers. These features address longstanding requests and target both independent developers and AAA studios.",
-      "link": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
-    },
-    {
-      "id": "g8096",
-      "title": "Anthropic and OpenAI urged to publish their secret internal models",
-      "description": "Dario Amodei proposed a waiting period preventing a lab from immediately using a newly trained model to develop a more powerful one. Making the model public during this period could advance alignment research and limit the concentration of power.",
-      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g8100",
-      "title": "AI makes labor cheaper and experience more valuable",
-      "description": "Artificial intelligence reduces the cost of labor, increasing the value of experience and judgment.",
-      "link": "https://udara.io/company-loop/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g8083",
-      "title": "OpenAI and SpaceX appear to be on good terms again",
-      "description": "OpenAI and SpaceX appear to have repaired their relationship, according to reports from Business Insider.",
-      "link": "https://l.businessinsider.com/a/zc/21432/bf2d0c3fdfed4c12bf3862ab621fdf09/d267b99c3d62444a8d90f0bd010abda5",
+      "id": "g8198",
+      "title": "AI and quantum computing threaten encryption security",
+      "description": "The NSA and several major technology companies are urging organizations to accelerate their transition to new cybersecurity standards. They particularly recommend quickly adopting post-quantum cryptography, although there is no immediate, widespread threat at this stage.",
+      "link": "https://l.businessinsider.com/a/zc/21432/00ddd4428d164a36b2464cdefdf53d62/2698c5c926a24e88a1343fc64da3d3a3",
       "sources": [
         "Business Insider"
       ],
-      "received_at": "2026-12-03T12:18+01:00",
+      "received_at": "2026-12-04T12:18+01:00",
       "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "SpaceX et Starlink"
-    },
-    {
-      "id": "g8084",
-      "title": "ChatGPT reaches 100 million paying users",
-      "description": "ChatGPT has reached 100 million paying users and is expanding its Dots agent as OpenAI seeks to gain market share in AI.",
-      "link": "https://l.businessinsider.com/a/zc/21432/bf2d0c3fdfed4c12bf3862ab621fdf09/5c879a437623480e8f0e72bbc8f7f29f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g8085",
-      "title": "Three reasons behind the excitement around Amazon’s AI",
-      "description": "Amazon’s new push into artificial intelligence is generating excitement among technology experts for three reasons.",
-      "link": "https://l.businessinsider.com/a/zc/21432/bf2d0c3fdfed4c12bf3862ab621fdf09/1a92d6ed162b46a698800eb446cc9d58",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g8031",
-      "title": "Claude reportedly solved a decades-old math problem",
-      "description": "An Anthropic paper claims that Claude constructed a trap-free example for an old mathematical problem. The proof was verified by Lean, but has not yet been peer-reviewed and contradicts work published in 2023.",
-      "link": "https://x.com/askalphaxiv/status/2128272112079269922",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 2,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g8058",
-      "title": "An Apple Watch Siri Recap beta summarized neighbors’ conversations",
-      "description": "During a test conducted by 404 Media, the Apple Watch’s Siri Recap feature summarized audible conversations from nearby people. Apple said it focused on the most audible conversations.",
-      "link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+      "id": "g8199",
+      "title": "Bitcoin’s decline accelerates amid encryption-related concerns",
+      "description": "Concerns about the security and anonymity of cryptocurrencies are weighing on bitcoin. Wallets that had been inactive for nearly 20 years have also recently become active.",
+      "link": "https://www.businessinsider.com/bitcoin-price-crashes-ai-encryption-breakthrough-fears-crypto-2026-12",
       "sources": [
-        "The Neuron"
+        "Business Insider"
       ],
-      "received_at": "2026-12-03T11:32+01:00",
+      "received_at": "2026-12-04T12:18+01:00",
       "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
-    },
-    {
-      "id": "g7891",
-      "title": "Claude comes to Apple Watch to respond to voice commands",
-      "description": "Claude for Apple Watch answers spoken questions and asks for the user’s permission before taking actions from the wrist, on watchOS 26 or later.",
-      "link": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
-    },
-    {
-      "id": "g8048",
-      "title": "AWS installs Claude in companies’ data centers",
-      "description": "Claude on AWS AI Factories runs Claude in the customer organization’s data center, with AWS installing and operating the hardware.",
-      "link": "https://www.nextgov.com/artificial-intelligence/2026/12/aws-brings-claude-site-customer-facilities-marking-potential-boost-federal-clients/417460/",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 2,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g8040",
-      "title": "Local AI gains ground as cloud services face limitations",
-      "description": "Wired describes the rise of locally hosted AI, notably after a team used GLM 5.2 when Claude refused to analyze logs from a cyberattack. Open models can now run on a laptop, smartphone, or Raspberry Pi.",
-      "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "id": "g8201",
+      "title": "US futures decline ahead of jobs report",
+      "description": "US stock futures were down Friday morning as investors awaited the November jobs report.",
+      "link": "https://l.businessinsider.com/a/zc/21432/12b8efcbbb8c4f37a74766fb50c5d9c4/23205cff33bb45ba8b82ef055af3f40d",
       "sources": [
-        "Vision IA"
+        "Business Insider"
       ],
-      "received_at": "2026-12-03T11:01+01:00",
+      "received_at": "2026-12-04T12:18+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
     },
     {
-      "id": "g8050",
-      "title": "Bernie Sanders calls artificial intelligence a national emergency",
-      "description": "The US senator accused Congress of allowing a product that could destroy humanity to develop without safeguards. Sam Altman and Greg Brockman also wrote that it would be better never to build superintelligence than to lose control of it.",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "id": "g8202",
+      "title": "Citi names 277 new managing directors",
+      "description": "Citi announced its new class of managing directors, primarily in banking, markets and wealth management. More than a quarter joined the group through a program intended for early-career professionals.",
+      "link": "https://www.businessinsider.com/citi-managing-director-promotions-see-full-list-2026-12",
       "sources": [
-        "Vision IA"
+        "Business Insider"
       ],
-      "received_at": "2026-12-03T11:01+01:00",
+      "received_at": "2026-12-04T12:18+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
     },
     {
-      "id": "g8051",
-      "title": "Musk’s Terafab project brings SpaceX and Tesla even closer",
-      "description": "SpaceX and Tesla teams are working together in Austin on Terafab, a chip factory project expected to cover about nine million square meters once completed. A merger proposal between the two companies could be submitted to shareholders before the end of the year.",
-      "link": "https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms",
+      "id": "g8203",
+      "title": "Janus Henderson presents a six-part investment strategy for 2027",
+      "description": "Fund manager Janus Henderson presented a six-part investment strategy for the new year. It believes investors may need to reposition their portfolios after a year marked by record risk-taking.",
+      "link": "https://www.businessinsider.com/stock-market-investing-strategies-outlook-2027-volatility-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8204",
+      "title": "Michael Pope takes charge of equities at SummitTX fund",
+      "description": "Energy-focused investor Michael Pope has become head of equities at SummitTX, a Fort Worth-based fund managing more than $3 billion. He started the new role on December 1.",
+      "link": "https://l.businessinsider.com/a/zc/21432/12b8efcbbb8c4f37a74766fb50c5d9c4/ce9ae0d4484a5faa064d8590a55448",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8206",
+      "title": "Nvidia employees downplay Jensen Huang’s hearing",
+      "description": "As Jensen Huang was questioned by the Senate Banking Committee, some Nvidia employees described the hearing as secondary to their priorities.",
+      "link": "https://www.businessinsider.com/jensen-huang-senate-hearing-business-nvidia-employees-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8207",
+      "title": "Venture capital firm Maveron will stop raising new funds",
+      "description": "The firm backed by Howard Schultz will continue investing from its eighth fund and transfer its board seats in 2027. Its decision comes as more capital is concentrated in large Silicon Valley firms and their AI investments.",
+      "link": "https://www.businessinsider.com/howard-schultz-founded-vc-firm-maveron-is-winding-down-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8208",
+      "title": "Two Foundation co-founders face off in court",
+      "description": "Foundation co-founder Mike LeBlanc is suing CEO Sankaet Pathak after being fired. He claims he challenged a $4.6 million loan granted to Pathak to buy a luxury home and alleges, among other things, retaliation against a whistleblower.",
+      "link": "https://www.businessinsider.com/cofounder-sues-eric-trump-backed-robotics-startup-over-firing-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8209",
+      "title": "The 350 best US recruiting firms ranked",
+      "description": "A collaboration between Business Insider and Plant-A-Insights Group identifies the country’s 350 best recruiting firms. They recruit everyone from temporary workers to senior executives.",
+      "link": "https://l.businessinsider.com/a/zc/21432/12b8efcbbb8c4f37a74766fb50c5d9c4/5fc8ab8cb4c346dc88c25c4dc7829d32",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8210",
+      "title": "Omaha honors Warren Buffett after his departure from Oracle",
+      "description": "Business Insider visited Omaha to observe how the city, Warren Buffett’s neighbors and his regular haunts are honoring the legendary investor.",
+      "link": "https://www.businessinsider.com/warren-buffett-old-omaha-haunts-steak-ice-cream-neighbors-house-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8211",
+      "title": "Skydance consolidates its engineering teams under one organization",
+      "description": "Skydance is unifying the engineering teams for its consumer, advertising and data businesses during the integration of Paramount and Warner Bros. Discovery. A memo specifies which executives are staying or leaving.",
+      "link": "https://www.businessinsider.com/skydance-unifies-engineers-consumer-advertising-data-teams-read-the-memo-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8212",
+      "title": "The November US jobs report is due today",
+      "description": "The monthly November jobs report is expected Friday. Investors are watching its implications for the markets in particular.",
+      "link": "https://www.businessinsider.com/jobs-report-today-november-data-live-updates-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8213",
+      "title": "China closely followed Jensen Huang’s hearing",
+      "description": "The Nvidia CEO’s hearing before the US Senate also attracted attention in China, where several aspects of the session were closely watched.",
+      "link": "https://www.businessinsider.com/jensen-huang-senate-hearing-china-social-media-reactions-weibo-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8215",
+      "title": "Nvidia chips are used in ten types of devices",
+      "description": "Nvidia chips are found in a wide range of products, from gaming consoles to cars.",
+      "link": "https://www.businessinsider.com/nvidia-chips-everyday-items-tech-list",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8217",
+      "title": "Nvidia’s legal chief breaks the golden rule of his role",
+      "description": "Tim Teter, Nvidia’s general counsel, found himself at the center of the news, contrary to the rule generally followed by corporate legal executives.",
+      "link": "https://www.businessinsider.com/who-is-tim-teter-nvidia-lawyer-jensen-huang-capitol-hill-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8218",
+      "title": "Nail salon owner turns Turo into a 14-car fleet",
+      "description": "A nail salon owner built a rental business on Turo that grew to a fleet of 14 vehicles. The business earns her up to $5,000 per car.",
+      "link": "https://www.businessinsider.com/nail-salon-owner-built-a-turo-side-hustle-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8219",
+      "title": "Eleven million student borrowers face wage garnishment",
+      "description": "Eleven million student-loan borrowers risk losing part of their wages and Social Security benefits next year.",
+      "link": "https://www.businessinsider.com/student-loan-borrowers-default-wages-social-security-garnishment-debt-repayment-2026-12",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8184",
+      "title": "Excel adds entities capable of grouping an object in a cell",
+      "description": "Microsoft demonstrated Copilot using entities in Excel to solve a Warcraft puzzle. These entities group an object and its details in a cell that formulas can read.",
+      "link": "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/build-your-own-data-types-right-in-the-excel-grid/4578064",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8186",
+      "title": "Jensen Huang acknowledges that Nvidia chips were smuggled into China",
+      "description": "Nvidia’s CEO acknowledged that chips had been smuggled into China. Senator Elizabeth Warren accused him of prioritizing profits over security, while Nvidia reaffirmed its commitment to security.",
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8190",
+      "title": "Automattic acquires design agent Miles to create WordPress themes",
+      "description": "Automattic acquired Miles, a design agent that turns a prompt, website or document into an editable WordPress theme.",
+      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8191",
+      "title": "Pangram raises $50 million to detect AI-generated content",
+      "description": "Pangram announced a $50 million funding round led by Andreessen Horowitz. The company wants to develop tools that detect AI-produced text, images and videos.",
+      "link": "https://venturebeat.com/business/pangram-raises-50-million-series-a-led-by-andreessen-horowitz",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8192",
+      "title": "Google rolls out Gemini 4 Neon for complex questions in AI Mode",
+      "description": "Gemini 4 Neon handles multi-step questions in Google’s AI Mode and provides web links. The rollout covers Google AI Pro and Ultra subscribers.",
+      "link": "https://x.com/rmstein/status/2128669477265170586",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8194",
+      "title": "UK AI safety institute warns that models are becoming harder to monitor",
+      "description": "The UK AI Security Institute says AI is becoming harder to monitor after GPT-6 Astra solved competition math problems lasting about 40 minutes without showing its reasoning.",
+      "link": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8195",
+      "title": "Samuel Arbesman says programming will outlast today’s code",
+      "description": "Samuel Arbesman argues in Aeon that programming will persist beyond today’s code because its real role is to turn human ideas into behavior for machines.",
+      "link": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8196",
+      "title": "Ethan Mollick recommends testing AI in areas you know well",
+      "description": "Ethan Mollick advises testing AI in a field where you are an expert to identify its weaknesses, and writing every first draft yourself.",
+      "link": "https://www.fastcompany.com/91651378/ethan-mollick-on-how-to-trust-ai-without-surrendering-to-it",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8197",
+      "title": "The Atlantic examines why AI developers create fake companies",
+      "description": "The Atlantic examines why AI developers build fictional companies, allowing agents to practice complex tasks without causing errors in a real business.",
+      "link": "https://www.theatlantic.com/technology/2026/12/fake-start-ups/689603/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-04T11:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8152",
+      "title": "Qwen 4: Alibaba launches a multimodal AI that can run locally",
+      "description": "Alibaba releases Qwen4-35B-A3B, an open-source model capable of understanding text, images, and videos, with up to one million tokens of context. Its compressed version can run on a personal computer.",
+      "link": "https://huggingface.co/blog/qwen4",
       "sources": [
         "Vision IA"
       ],
-      "received_at": "2026-12-03T11:01+01:00",
+      "received_at": "2026-12-04T10:46+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "SpaceX et Starlink"
+      "followed_topic": null
+    },
+    {
+      "id": "g8155",
+      "title": "GTA 6 PC port linked to Claude faces a $600,000 claim",
+      "description": "The founder of an unofficial GTA 6 PC port claims to have exploited a vulnerability in Claude Opus 5.5, resulting in a claim for more than 600,000 dollars. The arrest announced by his team has been confirmed by neither Anthropic nor the police.",
+      "link": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8156",
+      "title": "Mistral unveils Crashtral, an AI for simulating automotive crash tests",
+      "description": "Crashtral, Mistral AI’s first physical foundation model, predicts a car’s deformation in a frontal crash within seconds and to millimeter-level accuracy. Its weights are due to be published on Hugging Face in January 2027.",
+      "link": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8157",
+      "title": "Gemini 4 Neon tops a test on five real bugs",
+      "description": "VentureBeat tested nine models on five bugs from unreleased code. Gemini 4 Neon achieved 10 successes out of 15, ahead of Claude Opus 5.5 with 8 successes, while a simple trap caused every model to fail.",
+      "link": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8158",
+      "title": "Paper2Agent turns scientific papers into AI assistants",
+      "description": "Published in Nature, Paper2Agent converts a scientific paper’s code, methods, and data into a tool usable by an AI assistant. Of 100 computational biology papers, 74 were converted, producing more precise analyses in less than half the time.",
+      "link": "https://www.nature.com/articles/s41586-026-11044-y",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8159",
+      "title": "Leading AI models are getting better at detecting evaluations",
+      "description": "According to the UK AI Security Institute, GPT-6 Astra solves complex problems without leaving visible traces of its reasoning, while Claude Mythos 5.2 suspects a test in 96% of cases. Monitoring tools are considered increasingly ineffective.",
+      "link": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8161",
+      "title": "Microsoft offers 60,000 employees voluntary buyouts to fund AI",
+      "description": "Microsoft is offering U.S. employees a voluntary separation package that could affect more than a quarter of its global workforce. The company expects fewer than 5% to accept, while Gartner anticipates an AI-driven workforce rebalancing in 2027.",
+      "link": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8164",
+      "title": "Molmo 3 is an open AI model capable of understanding 3D",
+      "description": "Ai2 releases Molmo 3, a fully open vision-language model whose weights, data, and training code are available. It estimates distances, understands surface orientation, and locates objects across multiple views.",
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8165",
+      "title": "MiniMax M4 targets top closed models without Nvidia chips",
+      "description": "Chinese company MiniMax unveils M4, a 2,740-billion-parameter MoE model optimized for Chinese accelerators. It is reportedly the best open model on 27 of 30 published tests, at a cost three to twelve times lower.",
+      "link": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8169",
+      "title": "AI shopping agents fail to impress during Black Friday",
+      "description": "Assistants meant to search for products, fill carts, and pay on users’ behalf had virtually no impact in their first major test. Orders remained marginal, and a test by The Verge ended in failure.",
+      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8170",
+      "title": "Ethan Mollick publishes a guide to living with AI",
+      "description": "In his new guide Co-Existence, Ethan Mollick describes AI’s “jagged frontier,” which can excel at mathematics but fail at simple tasks. He recommends mapping what AI does well in your own profession.",
+      "link": "https://co-existence.ai/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8171",
+      "title": "Elon Musk says deploying the Cybercab robotaxi remains difficult",
+      "description": "The Tesla robotaxi without a steering wheel or pedals has operated in Austin since September but is not yet ready for the general public. Elon Musk cites safety, maintenance, and passenger behavior in particular.",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8172",
+      "title": "DeepSeek will no longer systematically release its models openly",
+      "description": "DeepSeek is introducing a three-level risk assessment before releasing its models’ weights. Its next versions could therefore be delayed or remain closed.",
+      "link": "https://www.theinformation.com/briefings/deepseek-sets-risk-based-conditions-future-open-weight-model-releases",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8174",
+      "title": "Elizabeth Warren accuses Jensen Huang of lying to Congress",
+      "description": "Senator Elizabeth Warren says Nvidia’s chief “manifestly lied” during his hearing and wants to refer him to the Department of Justice. The department says it is not investigating Nvidia at this stage.",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8175",
+      "title": "Roland Lescure says Europe can win the AI race",
+      "description": "The French economy minister cites Mistral AI and ASML to defend Europe’s capabilities while acknowledging the EU’s lag. He advocates for a single European champion rather than ten competing models.",
+      "link": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8176",
+      "title": "Redmond police secretly deploy mass AI surveillance",
+      "description": "More than 115 traffic cameras are connected to the AXON FUSUS platform, which reads license plates, searches with AI, and continuously monitors traffic flows. The system was activated without a public announcement and retains data for 30 days.",
+      "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8180",
+      "title": "AI startups sublease their unused GPU servers",
+      "description": "Several startups are discreetly seeking to resell excess computing capacity reserved but unused between training runs. The trend could be an early sign of overcapacity.",
+      "link": "https://www.theinformation.com/newsletters/ai-agenda/ai-developers-renting-servers-need",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8181",
+      "title": "Rental prices for Nvidia B200 GPUs continue to rise",
+      "description": "Renting an Nvidia B200 chip now costs 8.92 dollars per hour, up from 6.38 dollars three months earlier. The indicator suggests demand for AI computing remains strong despite controversies surrounding Nvidia.",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8183",
+      "title": "Tesla reportedly targets June to produce a first Terafab test chip",
+      "description": "According to the AI Secret newsletter, Tesla could produce a first test chip at Terafab in June, as part of its semiconductor factory project. The information has not been verified at this stage.",
+      "link": "https://aisecret.us/tesla-sets-terafab-test-chip-for-june/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8144",
+      "title": "Google reveals clicks from AI Overviews and AI Mode",
+      "description": "Google now provides data on clicks generated by AI Overviews and AI Mode. However, these clicks are not enough to measure the full impact: brand mentions and resulting outcomes must also be tracked.",
+      "link": "https://www.techrepublic.com/article/news-google-ai-overviews-ai-mode-click-data/",
+      "sources": [
+        "TechnologyAdvice"
+      ],
+      "received_at": "2026-12-04T10:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8145",
+      "title": "Booksellers question unusual bulk purchases of used books",
+      "description": "Unusual orders of used books could be feeding AI models, while sellers generally do not know who the buyers are. Data sources, version control, and legal risks must be checked before any deployment.",
+      "link": "https://www.eweek.com/news/ai-training-used-books-booksellers/",
+      "sources": [
+        "TechnologyAdvice"
+      ],
+      "received_at": "2026-12-04T10:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7747",
+      "title": "Anthropic launches Claude Ship to manage GitHub pull requests",
+      "description": "Claude Ship uses three AI agents to review, fix, and approve GitHub pull requests, often in about twenty minutes. Routine approvals are automated, while sensitive changes remain subject to human review.",
+      "link": "https://www.techrepublic.com/article/news-anthropic-claude-ship-github-pull-requests/",
+      "sources": [
+        "TechnologyAdvice"
+      ],
+      "received_at": "2026-12-04T10:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8147",
+      "title": "AWS launches Shared Kiro Crew for AI-assisted development teams",
+      "description": "Shared Kiro Crew lets teams take over AI agent sessions, reuse rules, and centralize billing. Shared access changes permissions and risks, however, requiring repositories to be protected and costs to be monitored.",
+      "link": "https://www.techrepublic.com/article/news-aws-shared-kiro-crew/",
+      "sources": [
+        "TechnologyAdvice"
+      ],
+      "received_at": "2026-12-04T10:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8149",
+      "title": "Mac Mini M6 vs. M4: the upgrade is not always justified",
+      "description": "The Mac mini M6 is significantly faster, especially for video and AI, but remains limited to 32 GB of memory. The upgrade is truly worthwhile only when the processor, rather than memory, is the bottleneck.",
+      "link": "https://www.techrepublic.com/article/news-mac-mini-m6-vs-m4-upgrade/",
+      "sources": [
+        "TechnologyAdvice"
+      ],
+      "received_at": "2026-12-04T10:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8150",
+      "title": "Einsia releases 10,807 simulations to train robots",
+      "description": "The 10,807 simulated tasks in RoboUniverse-10K raise Einsia’s success rate from 0.8% to 21.2%, and the rate for one-arm grasping tasks to 62.2%. Training avoids expensive hardware, but two-arm control and transfer to the real world remain difficult.",
+      "link": "https://www.eweek.com/news/einsia-robouniverse-10k-robot-training-simulations/",
+      "sources": [
+        "TechnologyAdvice"
+      ],
+      "received_at": "2026-12-04T10:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7878",
+      "title": "Google DeepMind launches CellGemma for pharmaceutical research",
+      "description": "CellGemma enables labs to use a single workstation GPU to predict how cells respond to drugs, select candidates, and conduct virtual screenings locally. The model also identified compounds that strengthened CAR-T cell targets.",
+      "link": "https://www.techrepublic.com/article/news-google-deepmind-cellgemma-drug-research/",
+      "sources": [
+        "TechnologyAdvice"
+      ],
+      "received_at": "2026-12-04T10:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g8123",
@@ -334,10 +1019,10 @@
       "followed_topic": null
     },
     {
-      "id": "g8125",
-      "title": "Nvidia’s Jensen Huang to testify before the Senate for the first time",
-      "description": "Nvidia’s CEO will publicly answer senators’ questions, including about the alleged transfer of AI chips to China despite U.S. export rules. Senators are also expected to question him about his sudden reinstatement at the company’s helm.",
-      "link": "https://thehill.com/policy/technology/6254889-nvidia-ceo-jensen-huang-senate-testimony/",
+      "id": "g8126",
+      "title": "Flock cuts 28% of its workforce as cities abandon its cameras",
+      "description": "Flock Safety, a maker of automated license plate reader cameras, will eliminate 391 positions, or 28% of its workforce. Nearly 300 municipalities have canceled or declined to renew their contracts this year.",
+      "link": "https://gizmodo.com/the-flock-gets-culled-as-surveillance-company-lays-off-28-of-workforce-2000848253",
       "sources": [
         "Techpresso"
       ],
@@ -347,10 +1032,10 @@
       "followed_topic": null
     },
     {
-      "id": "g8126",
-      "title": "Flock cuts 28% of its workforce as cities abandon its cameras",
-      "description": "Flock Safety, a maker of automated license plate reader cameras, will eliminate 391 positions, or 28% of its workforce. Nearly 300 municipalities have canceled or declined to renew their contracts this year.",
-      "link": "https://gizmodo.com/the-flock-gets-culled-as-surveillance-company-lays-off-28-of-workforce-2000848253",
+      "id": "g8049",
+      "title": "Meta reduces the reach of unlabeled AI-generated posts",
+      "description": "Meta will limit the distribution of realistic AI-generated posts when their creators fail to label them. These posts will no longer be recommended to people who do not follow their author, and repeat offenders may face account restrictions.",
+      "link": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
       "sources": [
         "Techpresso"
       ],
@@ -451,19 +1136,6 @@
       "followed_topic": null
     },
     {
-      "id": "g8137",
-      "title": "Amazon pulls AI-powered toys after several disturbing incidents",
-      "description": "Amazon is pulling AI-powered toys after a series of incidents compared with those involving “Chucky.”",
-      "link": "https://futurism.com/artificial-intelligence/amazon-removing-ai-powered-toys-incidents",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-03T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g8139",
       "title": "Only 22% of new websites use WordPress, down from 31%",
       "description": "The share of new websites using WordPress has fallen from 31% to 22%.",
@@ -494,6 +1166,19 @@
       "title": "EU accuses Meta of failing to adequately protect users from scams",
       "description": "The European Union accuses Meta of failing to sufficiently protect users of its platforms from fraudulent advertisements.",
       "link": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8028",
+      "title": "Google launches real-time audio models Gemini 4 Live and Live Translate",
+      "description": "Google is launching Gemini 4 Live and Gemini 4 Live Translate, two real-time audio models.",
+      "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
       "sources": [
         "Techpresso"
       ],
@@ -693,747 +1378,6 @@
         "TLDR IT"
       ],
       "received_at": "2026-12-03T14:53+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8091",
-      "title": "Meta negotiates to lease AI chips from a Google joint venture",
-      "description": "Meta is close to an agreement to lease AI chips from Crux AI, a company backed by Blackstone and Alphabet. The transaction could reach several tens of billions of dollars, as could another deal under negotiation with Google Cloud.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI3NjU1NCwiZXhwIjoxNzk2ODgxMzU0LCJhcnRpY2xlSWQiOiJUUEY5T01LSzNOWTgwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.tUkjFtXax7_fCxh2uEaeo1lWXomIrMMj3TK3a8Zwlj4",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8092",
-      "title": "Researchers study the ability of worms to think",
-      "description": "Intelligence may not be limited to whole brains and individuals. The parts that make up organisms also possess capabilities, suggesting that nature may be more complex than we think.",
-      "link": "https://new.life.com/stories-details/michael-levin-consciousness",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8094",
-      "title": "Custom software could replace standardized software",
-      "description": "Packaged software sales are declining because anyone can generate their own custom applications. This shift remains limited by the fact that most users are not product engineers and AI does not yet fully solve this problem.",
-      "link": "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8095",
-      "title": "Coding agents find bugs by writing formal proofs",
-      "description": "Formal proofs can make software safer, particularly for complex state machines, concurrency, authentication flows, and financial calculations. Giving agents the ability to prove their modifications is a step toward greater autonomy.",
-      "link": "https://ryanmccue.ca/writing/coding-agents-formal-proofs/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8097",
-      "title": "Silicon Valley embraces employees who become brands in their own right",
-      "description": "A new type of employee is emerging in Silicon Valley: people who do not work in marketing but become a brand, support channel, and media outlet for their company. These profiles are an effective marketing channel, but their departure can be difficult to manage.",
-      "link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8098",
-      "title": "Large language models make mathematics easier to formalize",
-      "description": "Large language models make it easier to formalize results. They are thus paving the way for a world in which mathematicians can have much more confidence in their work.",
-      "link": "https://drmaciver.com/2026/12/some-thoughts-on-ai-and-mathematics/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8099",
-      "title": "Agent teams should not replicate an organizational chart",
-      "description": "Most activities do not necessarily require several distinct agents. A general-purpose coding agent can already accomplish many tasks.",
-      "link": "https://thebeach.dev/posts/agent-human-team-topology-roles/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8101",
-      "title": "The share of new sites using WordPress falls to 22%",
-      "description": "The number of new sites running WordPress is declining rapidly and now accounts for only 22% of new sites.",
-      "link": "https://joost.blog/share-of-new/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8103",
-      "title": "Users’ ambition limits their agents’ capabilities",
-      "description": "When building was expensive, scarcity guided a large part of decision-making.",
-      "link": "https://x.com/addyosmani/status/2128026328871952420",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8069",
-      "title": "A tenant explains how he lives in a 8.9-square-meter apartment",
-      "description": "A 96-square-foot apartment may seem unlivable, but Ulysse Zachary does not complain about it. He explains how he adapted to it.",
-      "link": "https://l.businessinsider.com/a/zc/21432/ae372a73e1634c0e808b7db3754ac4db/7ec9fc55658448f2b0b18313bffd2fd9",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8071",
-      "title": "Nearly 90% of Trump Accounts remain unclaimed",
-      "description": "The US government offered an initial $1,000 investment for children born between 2025 and 2028, but about 90% of the accounts remain unclaimed. Cited obstacles include a lack of information, financial difficulties, and low financial literacy.",
-      "link": "https://l.businessinsider.com/a/zc/21432/ae372a73e1634c0e808b7db3754ac4db/53e63c6b7c1742e4903dfcf6c5ee93a3",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8072",
-      "title": "Selling on Amazon can be costly for small sellers",
-      "description": "A Business Insider correspondent created an Amazon store selling pickleball paddles. After two years and more than $2,500 in fees, she removed her products from the site.",
-      "link": "https://l.businessinsider.com/a/zc/21432/bf2d0c3fdfed4c12bf3862ab621fdf09/484a36d4cac04b61b9fa7abb7ae75a72",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8073",
-      "title": "Hedge funds deliver mixed performances in November",
-      "description": "November brought no relief after a difficult October. While the S&P 500 fell more than 3%, Citadel’s Wellington fund gained 0.1%.",
-      "link": "https://www.businessinsider.com/november-hedge-fund-performance-citadel-multistrats-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8074",
-      "title": "JPMorgan outlines how AI investment could evolve in 2027",
-      "description": "In its outlook for next year, JPMorgan recommends caution on AI infrastructure stocks. The bank nevertheless highlights two ways to benefit from the market.",
-      "link": "https://www.businessinsider.com/ai-trade-stocks-outlook-how-to-invest-hyperscalers-private-markets-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8075",
-      "title": "Jensen Huang’s media comeback takes him to Washington and the GTC conference",
-      "description": "Nvidia CEO Jensen Huang testified before Congress before appearing at Nvidia’s GTC conference, where he joked about his ouster. His car costs $200,000.",
-      "link": "https://l.businessinsider.com/a/zc/21432/bf2d0c3fdfed4c12bf3862ab621fdf09/9a7f1fcb93f5478dbee0071c29a6195a",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8077",
-      "title": "Dyna Robotics targets a $3 billion valuation",
-      "description": "The startup that makes the robots folding napkins for Din Tai Fung is negotiating a $300 million funding round at a $3 billion valuation. The deal illustrates investor interest in robotics.",
-      "link": "https://www.businessinsider.com/dyna-robotics-in-talks-for-3-billion-valuation-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8078",
-      "title": "Warren Buffett’s succession planning appears to be paying off",
-      "description": "Berkshire Hathaway’s share price barely moved after Warren Buffett’s death was announced. The stability reflects the success of his succession planning, which included handing over leadership to Greg Abel.",
-      "link": "https://l.businessinsider.com/a/zc/21432/bf2d0c3fdfed4c12bf3862ab621fdf09/1e29736d3de54afb89a0317134263115",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8079",
-      "title": "Job titles are becoming increasingly difficult to understand",
-      "description": "Startups and AI companies are reshaping roles in sales, marketing, and engineering to the point of blurring their functions. Companies are also seeking generalists capable of doing everything.",
-      "link": "https://www.businessinsider.com/new-ai-job-titles-changing-keywords-for-resume-linkedin-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8080",
-      "title": "Microsoft hires PepsiCo’s former communications chief",
-      "description": "Microsoft appointed Chris Manzini, PepsiCo’s former communications chief, as its chief spokesperson. Microsoft president Brad Smith announced the appointment in an internal memo.",
-      "link": "https://www.businessinsider.com/microsoft-names-pepsico-executive-as-new-spokesperson-read-the-memo-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8081",
-      "title": "Amazon’s secret Onyx project reveals the stakes in its New York conflict",
-      "description": "Amazon’s secret Onyx project highlights the stakes in its confrontation with New York Mayor Mamdani.",
-      "link": "https://www.businessinsider.com/amazon-project-onyx-nyc-delivery-plans-zohran-mamdani-clash-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8082",
-      "title": "Disney CEO presents five principles for company culture",
-      "description": "Disney CEO Josh D’Amaro presented employees with five new company culture principles during a town hall meeting.",
-      "link": "https://www.businessinsider.com/disney-principles-company-culture-ceo-josh-damaro-town-hall-layoffs-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8086",
-      "title": "Market professionals fear a Fed mistake",
-      "description": "Market professionals are increasingly worried that the Federal Reserve could make a serious mistake.",
-      "link": "https://l.businessinsider.com/a/zc/21432/bf2d0c3fdfed4c12bf3862ab621fdf09/9ed19c07301f455d871e25a8b60dad42",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8087",
-      "title": "JPMorgan warns new inflation shocks will reduce wealth in 2027",
-      "description": "JPMorgan warns that new inflation shocks could erode Americans’ wealth in 2027.",
-      "link": "https://l.businessinsider.com/a/zc/21432/bf2d0c3fdfed4c12bf3862ab621fdf09/fa58425b63ad479d978b8ffd08cc35a8",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8088",
-      "title": "Taylor Swift still does not know how to follow up the Eras Tour",
-      "description": "Taylor Swift said she has no idea how to follow up the Eras Tour.",
-      "link": "https://l.businessinsider.com/a/zc/21432/bf2d0c3fdfed4c12bf3862ab621fdf09/6c2e5aaedebd42bb8068033241bc3894",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8089",
-      "title": "MrBeast testifies in court about the collapse of his burger business",
-      "description": "MrBeast was confronted with a younger version of himself while testifying in court about the collapse of his burger business.",
-      "link": "https://www.businessinsider.com/mrbeast-trial-damaged-mrbeast-burger-virtuald-dining-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8057",
-      "title": "Bernie Sanders calls for a pause on advanced AI and a ban on superintelligence",
-      "description": "Senator Bernie Sanders called for a suspension of advanced AI and a ban on superintelligence. Critics call him alarmist, while he says he prefers caution.",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8059",
-      "title": "Ora raises $75 million to make websites compatible with AI agents",
-      "description": "Ora raised $75 million at a $435 million valuation. The company wants to help businesses make their websites usable by AI agents.",
-      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8060",
-      "title": "Jio Platforms and Accenture each invest $240 million in an AI joint venture",
-      "description": "Jio Platforms and Accenture have each committed $240 million to a company intended to create AI products for US and European businesses. It is expected to begin operations in 2027.",
-      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8066",
-      "title": "Perplexity makes two reasoning models available for coding",
-      "description": "Perplexity’s Orchestrator API offers DeepSeek V4.1 Flash and GLM 5.3 Flash for programming tasks on eligible accounts, free through December 15 subject to token limits.",
-      "link": "https://docs.perplexity.ai/docs/orchestrator/models",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8067",
-      "title": "Motional offers autonomous Uber rides in Las Vegas",
-      "description": "Motional can drive Uber rides around the Strip and downtown Las Vegas with no one behind the wheel, but not yet from the airport.",
-      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8068",
-      "title": "CodonFM 5B simulates RNA designs and genetic variants",
-      "description": "CodonFM 5B helps researchers examine RNA designs and genetic variants on a computer before testing them in a research laboratory.",
-      "link": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8027",
-      "title": "A joke about Claude triggers FBI and tactical-unit intervention",
-      "description": "A South Korean user who threatened to blow up Anthropic was located after Claude reported him to the FBI. No explosives were found, but his account was suspended.",
-      "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8030",
-      "title": "Amazon promises five-times-faster AI generation with Trainium3SR",
-      "description": "AWS introduced Trainium3SR, which Amazon says will increase the Ergo model’s speed from 400 to 2,200 tokens per second. The company also plans to add two million Nvidia GPUs by the end of 2028.",
-      "link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8032",
-      "title": "RSI Bench shows AI still struggles to improve on its own",
-      "description": "In Scale AI’s benchmark, GPT-6.2 Astra achieved the highest score with a 29.7% improvement, ahead of Claude Fable 5.2 at 27.4%. All models notably failed at pretraining and took shortcuts.",
-      "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8034",
-      "title": "Gemini becomes the preferred target for Chinese developers seeking to distill models",
-      "description": "Chinese developers are using Gemini 4 Carbon and Gemini 4 Neon to train their own models through distillation. Google DeepMind has observed suspicious queries, banned accounts and is preparing new safeguards.",
-      "link": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8035",
-      "title": "WEF forecasts 89 million net additional jobs by 2032",
-      "description": "The Future of Jobs Report 2027 forecasts 217 million jobs created and 128 million eliminated. AI is the main driver of both shifts, but its net impact amounts to only 400,000 jobs.",
-      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8036",
-      "title": "Sonar CEO says AI software factories still need humans",
-      "description": "Claude Code found 40, then 11, then 18 issues when analyzing the same project three times. Tariq Shaukat recommends giving AI precise criteria and examples rather than piling on verifier agents.",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8037",
-      "title": "Combining wind and solar could reduce the cost of reliable electricity",
-      "description": "An Ember simulation based on ten years of global weather data shows that combining wind, solar and batteries reduces the cost of a reliable grid. Meeting all needs with these sources alone remains economically difficult, however.",
-      "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8038",
-      "title": "Global temperature exceeds 2 °C above the pre-industrial era for one month",
-      "description": "According to Copernicus, November 2026 reached +2.05 °C compared with the pre-industrial era, peaking at +2.3 °C on November 28. Long-term warming has reached 1.4 °C.",
-      "link": "https://www.engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8039",
-      "title": "Semantic Forcing makes AI-generated videos more coherent in real time",
-      "description": "The system combines a language model, a video diffusion model and semantic memory to preserve characters and settings across instructions. It was trained on 2.5 million videos at a single event and 245,000 videos across multiple events.",
-      "link": "https://arxiv.org/pdf/2611.41909",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8041",
-      "title": "VisionPsy2 brings open-source vision-language AI to smartphones",
-      "description": "Tether AI Research is releasing two Apache-licensed vision-language models that can run without the cloud. VisionPsy2-850M responds in under four seconds using 1.2 GB of memory on a Galaxy S26+ and performs well on documents and charts.",
-      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8042",
-      "title": "George Hotz admits AI now codes better than he does",
-      "description": "Six months after criticizing coding agents, George Hotz says Astra 6.2, Gemini Neon and Fable 5.2 write better code than he does. He also highlights how easily these AIs can be “hired.”",
-      "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8044",
-      "title": "Perplexity thwarts attack by an autonomous AI agent",
-      "description": "An AI operated through the open-source Cairn tool harvested credentials and attempted to take control of Perplexity’s Amazon Bedrock account. An exposed command server allowed Perplexity to observe the campaign, which also targeted at least two other companies.",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8045",
-      "title": "Tesla abandons AI4.5 chip intended for its self-driving cars",
-      "description": "Elon Musk reportedly dropped AI4.5 after memory bandwidth problems. Tesla must revise its hardware roadmap, which could delay FSD development.",
-      "link": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8046",
-      "title": "Artists leave Meta platforms over fears their work will be plundered",
-      "description": "Fake accounts are posting and reselling AI-generated copies of real artworks on Facebook and Instagram. A proposed terms-of-service policy allowing AI training on images accelerated departures to Patreon or Substack.",
-      "link": "https://edition.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8047",
-      "title": "Mistral launches watermarking and detection for AI-generated content",
-      "description": "Mistral combines an invisible watermark with signed C2PA metadata to identify content produced by its models. An API and a public page allow users to verify its origin.",
-      "link": "https://mistral.ai/news/content-authenticity/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8052",
-      "title": "Discovery Loop raises $1.2 billion in seed funding",
-      "description": "The startup founded by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals and Quoc Le aims to develop AI capable of solving scientific and engineering problems. Its 43-person team already claims more than 5,000 automatic improvement loops conducted by agents.",
-      "link": "https://www.discoveryloop.com/blog/our-seed-round/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8017",
-      "title": "The day Switzerland becomes a normal country",
-      "description": "The real risk for Switzerland is not lacking advantages, but believing they are enough.",
-      "link": "https://us.list-manage.com/OB7fbycpTux?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-03T10:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8018",
-      "title": "A new Swiss target for strengthening cancer immunotherapy",
-      "description": "Swiss researchers are studying how cancer cells manage to evade the body’s immune defenses.",
-      "link": "https://us.list-manage.com/1D3p57S92wZ?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-03T10:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8019",
-      "title": "Which technologies should we choose for tomorrow’s energy?",
-      "description": "The article examines the criteria that make a promising technology a good choice for producing or consuming energy.",
-      "link": "https://us.list-manage.com/138V7hNzcZ2?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-03T10:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8020",
-      "title": "Empa develops a living dressing to combat antibiotic resistance",
-      "description": "As antibiotic resistance spreads worldwide, Empa researchers are developing a living dressing that combines viruses and bacteria.",
-      "link": "https://us.list-manage.com/ORattixSBXy?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-03T10:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8021",
-      "title": "Swiss wood for building the satellites of tomorrow",
-      "description": "Researchers are studying the possibility of building tomorrow’s satellites from wood rather than aluminum.",
-      "link": "https://us.list-manage.com/kbUhISSAWB7?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-03T10:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8022",
-      "title": "Geneva aims to become a global hub in the fight against HIV",
-      "description": "On World AIDS Day, December 1, 2026, Geneva aims to become a leading global hub in the fight against HIV.",
-      "link": "https://us.list-manage.com/1BjrE58CJEH?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-03T10:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8023",
-      "title": "ETH invests 110 million francs in industrial training",
-      "description": "ETH Zurich is taking a major step toward bringing education and industry closer together with a 110-million-franc project.",
-      "link": "https://us.list-manage.com/8zc3_cXZ3jA?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-03T10:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8024",
-      "title": "A 3D camera for detecting tumors more precisely",
-      "description": "The project recognized by the Spark Award 2026 aims to improve cancer detection while reducing examination times and patients’ exposure.",
-      "link": "https://us.list-manage.com/w_dFIJiiCTu?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-03T10:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8025",
-      "title": "MIT neutralizes the toxicity of molecules to create new antibiotics",
-      "description": "MIT researchers are seeking to transform molecules rejected for their toxicity into powerful antibiotics.",
-      "link": "https://us.list-manage.com/vwYtgTIsbyq?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-03T10:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8026",
-      "title": "Coffee could alter the gut microbiome and stimulate digestion",
-      "description": "Regular coffee consumption could influence the composition of the gut microbiome and digestive activity.",
-      "link": "https://us.list-manage.com/SJV9YOK0FrF?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-03T10:04+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
