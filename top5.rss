@@ -1,51 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-  <title>NewsCenter — Top 5 news of the day — 2026-12-03</title>
+  <title>NewsCenter — Top 5 news of the day — 2026-12-04</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 96 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 109 news received.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 03 Dec 2026 18:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 05:25:00 GMT</lastBuildDate>
   <item>
-    <title>1. Tech giants and the NSA call for stronger encryption</title>
-    <link>https://www.businessinsider.com/cryptography-encryption-upgrade-nsa-ai-anthropic-openai-apple-google-2026-12</link>
-    <guid isPermaLink="false">2026-12-03:g8055</guid>
-    <description>Why it matters: The NSA and leading technology companies are accelerating the transition to post-quantum encryption, creating an urgent security and compliance priority for organizations with long-lived sensitive data. Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, and other companies issued a rare joint statement calling for faster adoption of new encryption standards. The NSA says AI companies shared information that could affect the security of several current systems.</description>
-    <pubDate>Thu, 03 Dec 2026 11:18:00 GMT</pubDate>
+    <title>1. Tech giants support the NSA’s post-quantum encryption</title>
+    <link>https://futurism.com/artificial-intelligence/nsa-ai-labs-broken-major-encryption-protocols</link>
+    <guid isPermaLink="false">2026-12-04:g8033</guid>
+    <description>Why it matters: Support from the NSA and leading AI companies accelerates the transition to post-quantum encryption, with major implications for cybersecurity standards and long-term infrastructure investment. The NSA is urging organizations to quickly adopt encryption resistant to quantum computers. Anthropic, Google and Microsoft have publicly supported the call to use the new cryptographic standards.</description>
+    <pubDate>Thu, 03 Dec 2026 17:56:00 GMT</pubDate>
+    <category>Techpresso</category>
+    <category>Superhuman</category>
+    <category>TLDR</category>
     <category>Business Insider</category>
     <category>The Neuron</category>
+    <category>Vision IA</category>
   </item>
   <item>
     <title>2. Meta negotiates to lease AI chips from a Google joint venture</title>
     <link>https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI3NjU1NCwiZXhwIjoxNzk2ODgxMzU0LCJhcnRpY2xlSWQiOiJUUEY5T01LSzNOWTgwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.tUkjFtXax7_fCxh2uEaeo1lWXomIrMMj3TK3a8Zwlj4</link>
-    <guid isPermaLink="false">2026-12-03:g8091</guid>
-    <description>Why it matters: Meta’s potential multibillion-dollar agreements to lease Google-linked AI chips signal intensifying competition for compute capacity and could reshape the economics and supply chain of frontier AI. Meta is close to an agreement to lease AI chips from Crux AI, a company backed by Blackstone and Alphabet. The transaction could reach several tens of billions of dollars, as could another deal under negotiation with Google Cloud.</description>
+    <guid isPermaLink="false">2026-12-04:g8091</guid>
+    <description>Why it matters: Meta’s potential multibillion-dollar lease of Google-linked AI chips signals intensifying competition for compute and could reshape the AI infrastructure market. Meta is close to an agreement to lease AI chips from Crux AI, a company backed by Blackstone and Alphabet. The transaction could reach several tens of billions of dollars, as could another deal under negotiation with Google Cloud.</description>
     <pubDate>Thu, 03 Dec 2026 12:22:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
-    <title>3. AWS deploys Anthropic and OpenAI models in local datacenters</title>
-    <link>https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/</link>
-    <guid isPermaLink="false">2026-12-03:g8111</guid>
-    <description>Why it matters: AWS’s ability to run Anthropic and OpenAI models inside customer datacenters materially expands enterprise AI adoption in regulated, security-sensitive, and data-sovereignty-constrained markets. AWS AI Factories now supports Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ datacenters. The managed infrastructure targets organizations subject to strict regulatory, security, and data sovereignty requirements.</description>
-    <pubDate>Thu, 03 Dec 2026 13:53:00 GMT</pubDate>
-    <category>TLDR IT</category>
-  </item>
-  <item>
-    <title>4. Jensen Huang acknowledges that Nvidia chips were diverted to China</title>
+    <title>3. Jensen Huang acknowledges that Nvidia chips were diverted to China</title>
     <link>https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/</link>
-    <guid isPermaLink="false">2026-12-03:g8118</guid>
-    <description>Why it matters: Nvidia’s congressional testimony about chip diversion to China highlights escalating export-control, geopolitical, and supply-chain risks for the world’s most strategically important AI hardware company. During an 11-hour testimony, Nvidia CEO said he did not believe Alice Huang was a spy, but acknowledged that some chips had been diverted to China. Lawmakers said they were deeply dissatisfied with his answers and questioned his relationship with Donald Trump.</description>
+    <guid isPermaLink="false">2026-12-04:g8118</guid>
+    <description>Why it matters: Nvidia’s acknowledgment that chips were diverted to China raises significant questions about export-control enforcement, national security, and the company’s regulatory exposure. During an 11-hour testimony, Nvidia CEO said he did not believe Alice Huang was a spy, but acknowledged that some chips had been diverted to China. Lawmakers said they were deeply dissatisfied with his answers and questioned his relationship with Donald Trump.</description>
     <pubDate>Thu, 03 Dec 2026 14:08:00 GMT</pubDate>
     <category>Superhuman</category>
   </item>
   <item>
-    <title>5. CrowdStrike acquires two AI startups for 495 million dollars</title>
-    <link>https://newscenter.laurentbischoff.com</link>
-    <guid isPermaLink="false">2026-12-03:g8121</guid>
-    <description>Why it matters: CrowdStrike’s $495 million acquisition of AI observability and security-testing startups shows that protecting and governing AI agents is becoming a significant enterprise-security market. CrowdStrike agreed to acquire Fiddler AI, which specializes in AI agent observability, and Dreadnode, which specializes in security testing for AI systems, for a combined announced amount of 495 million dollars.</description>
-    <pubDate>Thu, 03 Dec 2026 15:01:00 GMT</pubDate>
-    <category>Fullstack.io</category>
+    <title>4. AWS deploys Anthropic and OpenAI models in local datacenters</title>
+    <link>https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/</link>
+    <guid isPermaLink="false">2026-12-04:g8111</guid>
+    <description>Why it matters: Deploying Claude and OpenAI models inside customer datacenters makes advanced AI more viable for regulated industries that cannot send sensitive data to the public cloud. AWS AI Factories now supports Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ datacenters. The managed infrastructure targets organizations subject to strict regulatory, security, and data sovereignty requirements.</description>
+    <pubDate>Thu, 03 Dec 2026 13:53:00 GMT</pubDate>
+    <category>TLDR IT</category>
+  </item>
+  <item>
+    <title>5. Amazon signs the biggest space-launch contract in its history</title>
+    <link>https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/</link>
+    <guid isPermaLink="false">2026-12-04:g8123</guid>
+    <description>Why it matters: Amazon’s contract for 120 New Glenn launches to deploy more than 5,000 satellites represents a major expansion of its Leo broadband ambitions and a substantial commercial commitment to the space sector. Amazon and Blue Origin have signed a contract to launch more than 5,000 Amazon Leo satellites on 120 New Glenn rocket flights. Launches will begin in 2029.</description>
+    <pubDate>Thu, 03 Dec 2026 17:56:00 GMT</pubDate>
+    <category>Techpresso</category>
   </item>
 </channel>
 </rss>
