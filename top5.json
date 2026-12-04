@@ -1,91 +1,92 @@
 {
   "date": "2026-12-04",
-  "news_count": 109,
+  "news_count": 105,
   "top5": [
     {
       "rank": 1,
       "id": "g8033",
-      "title": "Tech giants support the NSA’s post-quantum encryption",
-      "description": "The NSA is urging organizations to quickly adopt encryption resistant to quantum computers. Anthropic, Google and Microsoft have publicly supported the call to use the new cryptographic standards.",
-      "link": "https://futurism.com/artificial-intelligence/nsa-ai-labs-broken-major-encryption-protocols",
+      "title": "NSA calls for rapid adoption of post-quantum cryptography",
+      "description": "The NSA believes quantum computing poses a threat to current encryption systems. It recommends that companies switch to post-quantum cryptography as soon as possible.",
+      "link": "https://www.businessinsider.com/cryptography-encryption-upgrade-nsa-ai-anthropic-openai-apple-google-2026-12",
       "sources": [
-        "Techpresso",
-        "Superhuman",
-        "TLDR",
         "Business Insider",
-        "The Neuron",
-        "Vision IA"
+        "Vision IA",
+        "Techpresso",
+        "Superhuman"
       ],
-      "received_at": "2026-12-03T18:56+01:00",
-      "covered_by": 6,
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 4,
       "favorite": false,
       "followed_topic": null,
-      "why": "Support from the NSA and leading AI companies accelerates the transition to post-quantum encryption, with major implications for cybersecurity standards and long-term infrastructure investment."
+      "why": "The NSA’s call for rapid adoption of post-quantum cryptography signals that organizations should begin costly, multi-year encryption upgrades now, even before quantum computers pose an immediate threat."
     },
     {
       "rank": 2,
-      "id": "g8091",
-      "title": "Meta negotiates to lease AI chips from a Google joint venture",
-      "description": "Meta is close to an agreement to lease AI chips from Crux AI, a company backed by Blackstone and Alphabet. The transaction could reach several tens of billions of dollars, as could another deal under negotiation with Google Cloud.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI3NjU1NCwiZXhwIjoxNzk2ODgxMzU0LCJhcnRpY2xlSWQiOiJUUEY5T01LSzNOWTgwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.tUkjFtXax7_fCxh2uEaeo1lWXomIrMMj3TK3a8Zwlj4",
+      "id": "g8070",
+      "title": "Jensen Huang questioned by the U.S. Senate for more than three hours",
+      "description": "The Nvidia CEO testified before the Senate Banking Committee, notably about China’s access to the company’s chips. Some Nvidia employees viewed the hearing as background noise.",
+      "link": "https://l.businessinsider.com/a/zc/21432/12b8efcbbb8c4f37a74766fb50c5d9c4/e723268c19144443b526073ae2a5e76c",
       "sources": [
-        "TLDR"
+        "Business Insider",
+        "Vision IA",
+        "Techpresso"
       ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 3,
       "favorite": false,
       "followed_topic": null,
-      "why": "Meta’s potential multibillion-dollar lease of Google-linked AI chips signals intensifying competition for compute and could reshape the AI infrastructure market."
+      "why": "Jensen Huang’s Senate testimony highlights intensifying U.S.-China controls on advanced AI chips and could increase regulatory and geopolitical pressure on Nvidia."
     },
     {
       "rank": 3,
-      "id": "g8118",
-      "title": "Jensen Huang acknowledges that Nvidia chips were diverted to China",
-      "description": "During an 11-hour testimony, Nvidia CEO said he did not believe Alice Huang was a spy, but acknowledged that some chips had been diverted to China. Lawmakers said they were deeply dissatisfied with his answers and questioned his relationship with Donald Trump.",
-      "link": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+      "id": "g7778",
+      "title": "Tesla and SpaceX move closer to a possible merger",
+      "description": "Tesla and SpaceX are advancing discussions about a potential merger, but the companies warn that no deal is guaranteed.",
+      "link": "https://www.businessinsider.com/tesla-spacex-not-reached-merger-agreement-annual-shareholder-meeting-2026-12",
       "sources": [
-        "Superhuman"
+        "Business Insider",
+        "Vision IA"
       ],
-      "received_at": "2026-12-03T15:08+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-04T12:18+01:00",
+      "covered_by": 2,
       "favorite": false,
-      "followed_topic": null,
-      "why": "Nvidia’s acknowledgment that chips were diverted to China raises significant questions about export-control enforcement, national security, and the company’s regulatory exposure."
+      "followed_topic": "SpaceX et Starlink",
+      "why": "A potential Tesla–SpaceX merger would combine two strategically important companies under Elon Musk and could reshape the structure of the electric-vehicle, space and AI markets."
     },
     {
       "rank": 4,
-      "id": "g8111",
-      "title": "AWS deploys Anthropic and OpenAI models in local datacenters",
-      "description": "AWS AI Factories now supports Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ datacenters. The managed infrastructure targets organizations subject to strict regulatory, security, and data sovereignty requirements.",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-03T14:53+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Deploying Claude and OpenAI models inside customer datacenters makes advanced AI more viable for regulated industries that cannot send sensitive data to the public cloud."
-    },
-    {
-      "rank": 5,
-      "id": "g8123",
-      "title": "Amazon signs the biggest space-launch contract in its history",
-      "description": "Amazon and Blue Origin have signed a contract to launch more than 5,000 Amazon Leo satellites on 120 New Glenn rocket flights. Launches will begin in 2029.",
-      "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+      "id": "g8142",
+      "title": "Meta is preparing to rent tens of billions of dollars’ worth of AI chips from Google",
+      "description": "Meta is close to agreements worth tens of billions of dollars to rent Google’s artificial intelligence chips.",
+      "link": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg",
       "sources": [
         "Techpresso"
       ],
       "received_at": "2026-12-03T18:56+01:00",
       "covered_by": 1,
       "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "Meta’s planned multibillion-dollar rental of Google AI chips would materially deepen competition with Nvidia and show hyperscale companies diversifying their AI infrastructure."
+    },
+    {
+      "rank": 5,
+      "id": "g8161",
+      "title": "Microsoft offers 60,000 employees voluntary buyouts to fund AI",
+      "description": "Microsoft is offering U.S. employees voluntary severance that could affect more than a quarter of its global workforce. The company expects fewer than 5% to accept, while Gartner anticipates an AI-driven workforce rebalancing in 2027.",
+      "link": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-04T10:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
       "followed_topic": null,
-      "why": "Amazon’s contract for 120 New Glenn launches to deploy more than 5,000 satellites represents a major expansion of its Leo broadband ambitions and a substantial commercial commitment to the space sector."
+      "why": "Microsoft’s voluntary buyout offer indicates that AI-driven workforce restructuring is becoming a major operational and employment issue even at leading technology companies."
     }
   ],
   "period": {
-    "from": "2026-12-03T06:25+01:00",
-    "to": "2026-12-04T06:25+01:00"
+    "from": "2026-12-03T13:25+01:00",
+    "to": "2026-12-04T13:25+01:00"
   },
-  "generated_at": "2026-12-04T06:25+01:00"
+  "generated_at": "2026-12-04T13:25+01:00"
 }
