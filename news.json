@@ -1,48 +1,124 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "period": {
-    "from": "2026-12-02T19:25+01:00",
-    "to": "2026-12-03T19:25+01:00"
+    "from": "2026-12-03T06:25+01:00",
+    "to": "2026-12-04T06:25+01:00"
   },
-  "news_count": 96,
+  "news_count": 109,
   "news": [
     {
-      "id": "g8055",
-      "title": "Tech giants and the NSA call for stronger encryption",
-      "description": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, and other companies issued a rare joint statement calling for faster adoption of new encryption standards. The NSA says AI companies shared information that could affect the security of several current systems.",
-      "link": "https://www.businessinsider.com/cryptography-encryption-upgrade-nsa-ai-anthropic-openai-apple-google-2026-12",
+      "id": "g8033",
+      "title": "Tech giants support the NSA’s post-quantum encryption",
+      "description": "The NSA is urging organizations to quickly adopt encryption resistant to quantum computers. Anthropic, Google and Microsoft have publicly supported this call to use the new cryptographic standards.",
+      "link": "https://futurism.com/artificial-intelligence/nsa-ai-labs-broken-major-encryption-protocols",
       "sources": [
+        "Techpresso",
+        "Superhuman",
+        "TLDR",
         "Business Insider",
-        "The Neuron"
-      ],
-      "received_at": "2026-12-03T12:18+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g8008",
-      "title": "OpenAI Dots arrives in ChatGPT Plus",
-      "description": "OpenAI is rolling out Dots, its agent capable of monitoring bills and receipts in the background and requesting confirmation before important actions, to Plus users.",
-      "link": "https://chatgpt.com/dots",
-      "sources": [
         "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 2,
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 6,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
     },
     {
-      "id": "g8119",
+      "id": "g8043",
+      "title": "OpenAI reverses Cursor shutdown after new deal with SpaceX",
+      "description": "OpenAI is reversing the Cursor shutdown after reaching a new agreement with SpaceX.",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "sources": [
+        "Techpresso",
+        "TLDR",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": "SpaceX et Starlink"
+    },
+    {
+      "id": "g8008",
       "title": "OpenAI rolls out its always-on Dots agent worldwide",
       "description": "Users worldwide can now access Dots with Plus, Pro, Business or Enterprise plans. The rollout includes a redesign of the mobile app and a temporary expansion of usage, as OpenAI faces questions about its finances.",
       "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
       "sources": [
-        "Superhuman"
+        "Superhuman",
+        "The Neuron",
+        "Vision IA"
       ],
       "received_at": "2026-12-03T15:08+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8049",
+      "title": "Meta reduces the reach of unlabeled AI-generated posts",
+      "description": "Meta will limit the distribution of realistic AI-generated posts when their creators fail to label them. These posts will no longer be recommended to people who do not follow their author, and repeat offenders may face account restrictions.",
+      "link": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8028",
+      "title": "Google launches real-time audio models Gemini 4 Live and Live Translate",
+      "description": "Google is launching Gemini 4 Live and Gemini 4 Live Translate, two real-time audio models.",
+      "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8127",
+      "title": "Apple runs out of parts to repair the iPhone Duo",
+      "description": "Apple told employees that parts needed to repair the iPhone Duo were temporarily in short supply. Repairs include cracked screens, under-display deformation and loose hinges.",
+      "link": "https://qz.com/apple-iphone-duo-repair-parts-shortage-cracked-screens-120326",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g8138",
+      "title": "A call for Anthropic and OpenAI to publish their secret internal models",
+      "description": "The article calls on Anthropic and OpenAI to publish their secret internal models.",
+      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8142",
+      "title": "Meta is preparing to rent tens of billions of dollars’ worth of AI chips from Google",
+      "description": "Meta is close to agreements worth tens of billions of dollars to rent Google’s artificial intelligence chips.",
+      "link": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
@@ -50,7 +126,7 @@
     {
       "id": "g8111",
       "title": "AWS deploys Anthropic and OpenAI models in local datacenters",
-      "description": "AWS AI Factories now supports Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ datacenters. The managed infrastructure targets organizations subject to strict regulatory, security and data sovereignty requirements.",
+      "description": "AWS AI Factories now supports Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ datacenters. The managed infrastructure targets organizations subject to strict regulatory, security, and data sovereignty requirements.",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
       "sources": [
         "TLDR IT"
@@ -75,8 +151,8 @@
     },
     {
       "id": "g8090",
-      "title": "Xbox adds tools to speed up development and testing",
-      "description": "Microsoft has rolled out several updates for Xbox developers, including faster certifications, AI-ready workflows and simpler distribution to testers and reviewers. These features address longstanding requests and target both independent developers and AAA studios.",
+      "title": "Xbox adds tools to accelerate development and testing",
+      "description": "Microsoft has rolled out several updates for Xbox developers, including faster validation, AI-enabled workflows, and simplified distribution to testers and reviewers. These features address longstanding requests and target both independent developers and AAA studios.",
       "link": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
       "sources": [
         "TLDR"
@@ -101,7 +177,7 @@
     },
     {
       "id": "g8100",
-      "title": "AI makes work less costly and experience more valuable",
+      "title": "AI makes labor cheaper and experience more valuable",
       "description": "Artificial intelligence reduces the cost of labor, increasing the value of experience and judgment.",
       "link": "https://udara.io/company-loop/",
       "sources": [
@@ -111,19 +187,6 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g8102",
-      "title": "OpenAI cancels Cursor shutdown after new agreement with SpaceX",
-      "description": "OpenAI reached an agreement with SpaceX to keep its models available in Grok Build and expand access to Astra models for more developers and businesses.",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "SpaceX et Starlink"
     },
     {
       "id": "g8083",
@@ -179,20 +242,6 @@
       "followed_topic": null
     },
     {
-      "id": "g8049",
-      "title": "Instagram will limit recommendations of unlabeled realistic AI-generated images",
-      "description": "Instagram announced that it would stop recommending AI-generated images resembling real photos to new audiences when they are unlabeled. Labeled images should not have their reach reduced.",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g8058",
       "title": "An Apple Watch Siri Recap beta summarized neighbors’ conversations",
       "description": "During a test conducted by 404 Media, the Apple Watch’s Siri Recap feature summarized audible conversations from nearby people. Apple said it focused on the most audible conversations.",
@@ -204,20 +253,6 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Produits high-tech grand public"
-    },
-    {
-      "id": "g8028",
-      "title": "Google launches Gemini 4 Live for low-latency conversations",
-      "description": "Gemini 4 Live converses with users in the Gemini app. Google says the tool starts responding in about 0.39 seconds.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:32+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
     },
     {
       "id": "g7891",
@@ -260,19 +295,6 @@
       "followed_topic": "Produits high-tech grand public"
     },
     {
-      "id": "g8043",
-      "title": "OpenAI maintains Cursor’s access to its models after a deal",
-      "description": "After threatening to cut off access to OpenAI models, the company reached a new agreement with Grok Build, Cursor’s new name. The agreement maintains that access and extends it to Astra models.",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
       "id": "g8050",
       "title": "Bernie Sanders calls artificial intelligence a national emergency",
       "description": "The US senator accused Congress of allowing a product that could destroy humanity to develop without safeguards. Sam Altman and Greg Brockman also wrote that it would be better never to build superintelligence than to lose control of it.",
@@ -299,9 +321,204 @@
       "followed_topic": "SpaceX et Starlink"
     },
     {
-      "id": "g8121",
+      "id": "g8123",
+      "title": "Amazon signs the biggest space-launch contract in its history",
+      "description": "Amazon and Blue Origin have signed a contract to launch more than 5,000 Amazon Leo satellites on 120 New Glenn rocket flights. Launches will begin in 2029.",
+      "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8125",
+      "title": "Nvidia’s Jensen Huang to testify before the Senate for the first time",
+      "description": "Nvidia’s CEO will publicly answer senators’ questions, including about the alleged transfer of AI chips to China despite U.S. export rules. Senators are also expected to question him about his sudden reinstatement at the company’s helm.",
+      "link": "https://thehill.com/policy/technology/6254889-nvidia-ceo-jensen-huang-senate-testimony/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8126",
+      "title": "Flock cuts 28% of its workforce as cities abandon its cameras",
+      "description": "Flock Safety, a maker of automated license plate reader cameras, will eliminate 391 positions, or 28% of its workforce. Nearly 300 municipalities have canceled or declined to renew their contracts this year.",
+      "link": "https://gizmodo.com/the-flock-gets-culled-as-surveillance-company-lays-off-28-of-workforce-2000848253",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8129",
+      "title": "UK plans to penalize hospitals and schools that pay ransoms",
+      "description": "The UK plans to penalize hospitals and schools that pay ransoms demanded by cyberattackers.",
+      "link": "https://gizmodo.com/u-k-plans-to-penalize-hospitals-and-schools-who-pay-ransomware-attackers-2000848442",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8131",
+      "title": "Review: Snap’s AR glasses offer a glimpse of the future of computing",
+      "description": "Snap’s AR glasses offer a promising glimpse of future forms of computing.",
+      "link": "https://9to5mac.com/2026/12/03/snapchat-snap-specs-ar-glasses-review/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8132",
+      "title": "California sues Kalshi over alleged sports betting",
+      "description": "California is suing Kalshi over alleged sports betting activities.",
+      "link": "https://www.reuters.com/legal/government/california-sues-kalshi-over-alleged-sports-gambling-2026-12-02/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8133",
+      "title": "Mistral’s latest AI model tackles physics rather than language",
+      "description": "Mistral has introduced a new AI model focused on physics rather than language processing.",
+      "link": "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8134",
+      "title": "Pre-AI prize rules complicate awarding the Riemann proof prize",
+      "description": "The Clay Mathematics Institute’s prize rules do not yet clearly determine who would receive the $1 million for an AI-produced proof of the Riemann Hypothesis.",
+      "link": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8135",
+      "title": "Nvidia chips trained the AI of a Chinese satellite used by Iran",
+      "description": "Nvidia chips helped train the AI of a Chinese satellite that Iran later used to attack the United States.",
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8136",
+      "title": "China wants to prevent humanoid robots from forming romantic bonds",
+      "description": "China wants humanoid robots not to encourage users to fall in love with them and to respect emotional boundaries.",
+      "link": "https://www.firstpost.com/tech/no-emotional-attachment-respect-boundaries-china-wants-humanoid-robots-to-stop-users-from-falling-in-love-with-them-14064354.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8137",
+      "title": "Amazon pulls AI-powered toys after several disturbing incidents",
+      "description": "Amazon is pulling AI-powered toys after a series of incidents compared with those involving “Chucky.”",
+      "link": "https://futurism.com/artificial-intelligence/amazon-removing-ai-powered-toys-incidents",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8139",
+      "title": "Only 22% of new websites use WordPress, down from 31%",
+      "description": "The share of new websites using WordPress has fallen from 31% to 22%.",
+      "link": "https://joost.blog/share-of-new/?_bhlid=7866aacbb41dd4e3a3aa1964df9a4ff73d9eada8",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8140",
+      "title": "Silicon Valley embraces the franchise-player model",
+      "description": "Silicon Valley is embracing the “franchise player” model.",
+      "link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8141",
+      "title": "EU accuses Meta of failing to adequately protect users from scams",
+      "description": "The European Union accuses Meta of failing to sufficiently protect users of its platforms from fraudulent advertisements.",
+      "link": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-03T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8122",
+      "title": "Citi promotes 277 people to managing director",
+      "description": "Citi has announced its latest managing director promotions, the highest title below executive leadership positions. The bank published the full list of appointees.",
+      "link": "https://l.businessinsider.com/a/zc/21432/71ed25a54f58454f9cc3b14033c871e9/caf2d4e4e47047d996684a1dff75d735",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-03T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g7984",
       "title": "CrowdStrike acquires two AI startups for $495 million",
-      "description": "CrowdStrike has agreed to acquire Fiddler AI, which specializes in AI agent observability, and Dreadnode, which specializes in security testing for AI systems, for a combined announced price of $495 million.",
+      "description": "CrowdStrike has agreed to acquire Fiddler AI, which specializes in AI agent observability, and Dreadnode, which specializes in security testing for AI systems, for a combined announced amount of $495 million.",
       "link": null,
       "sources": [
         "Fullstack.io"
@@ -312,22 +529,9 @@
       "followed_topic": null
     },
     {
-      "id": "g8117",
-      "title": "NSA and tech giants accelerate the shift to post-quantum cryptography",
-      "description": "The NSA urged organizations involved with national security systems to immediately migrate to post-quantum cryptography standards. Amazon, Anthropic, Apple and other companies subsequently supported the recommendations.",
-      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-12-03T15:08+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g8118",
       "title": "Jensen Huang acknowledges that Nvidia chips were diverted to China",
-      "description": "During an 11-hour testimony, Nvidia CEO said he did not believe Alice Huang was a spy, but acknowledged that some chips had been diverted to China. Lawmakers said they were highly dissatisfied with his answers and questioned his relationship with Donald Trump.",
+      "description": "During an 11-hour testimony, Nvidia CEO said he did not believe Alice Huang was a spy, but acknowledged that some chips had been diverted to China. Lawmakers said they were deeply dissatisfied with his answers and questioned his relationship with Donald Trump.",
       "link": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
       "sources": [
         "Superhuman"
@@ -353,7 +557,7 @@
     {
       "id": "g8104",
       "title": "Salesforce launches Missionforce Foundry, a sovereign AI platform",
-      "description": "Salesforce launched Missionforce Foundry, a sovereign AI platform for governments, national security and regulated organizations. It enables them to create customized applications and autonomous agents within their own security boundaries, with enhanced integration of NVIDIA Nemotron models and CUDA-X libraries.",
+      "description": "Salesforce launched Missionforce Foundry, a sovereign AI platform for governments, national security, and regulated organizations. It enables them to create customized applications and autonomous agents within their own security perimeters, with enhanced integration of NVIDIA Nemotron models and CUDA-X libraries.",
       "link": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/?bc=OTH",
       "sources": [
         "TLDR IT"
@@ -379,7 +583,7 @@
     {
       "id": "g8106",
       "title": "HPE enables DDR4 memory reuse in certain newer servers",
-      "description": "HPE plans to launch CXL expansion cards in July 2027 that will enable DDR4 memory to be reused in certain newer ProLiant servers. The company is also expanding its refurbished hardware program to help customers manage rising infrastructure costs.",
+      "description": "HPE plans to launch CXL expansion cards in July 2027 that will enable DDR4 memory to be reused in certain recent ProLiant servers. The company is also expanding its refurbished hardware program to help customers manage rising infrastructure costs.",
       "link": "https://www.theregister.com/systems/2026/12/02/hpe-breathes-new-life-into-ddr4-memory-in-servers-built-for-ddr5/5313930",
       "sources": [
         "TLDR IT"
@@ -392,7 +596,7 @@
     {
       "id": "g8107",
       "title": "AI companies must combine exploration and execution",
-      "description": "AI has increased employees’ ability to explore new ideas, but organizations lack suitable decision-making structures to evaluate and implement them. A dual operating system combining structured strategic conversations with a shared coordination register could close this gap.",
+      "description": "AI has increased employees’ ability to explore new ideas, but organizations lack suitable decision-making structures to evaluate and implement them. A dual operating system combining structured strategic conversations with a shared coordination register could bridge this gap.",
       "link": "https://blog.afoot.net/p/how-ai-native-companies-turn-new",
       "sources": [
         "TLDR IT"
@@ -404,8 +608,8 @@
     },
     {
       "id": "g8108",
-      "title": "Companies abandon the race to consume tokens",
-      "description": "Companies are moving away from metrics based on employee AI consumption. Executives should instead measure output quality, operational improvements and effects on customers.",
+      "title": "Companies are abandoning the race to consume tokens",
+      "description": "Companies are moving away from metrics based on employees’ AI consumption. Executives should instead measure the quality of outcomes, operational improvements, and effects on customers.",
       "link": "https://www.cio.com/article/4255168/the-era-of-tokenmaxxing-is-over-now-comes-the-hard-part.html",
       "sources": [
         "TLDR IT"
@@ -417,7 +621,7 @@
     },
     {
       "id": "g8109",
-      "title": "Post-quantum cryptography remains secure, according to Cloudflare",
+      "title": "Post-quantum cryptography remains safe, according to Cloudflare",
       "description": "Cloudflare examined Anthropic’s recent research on the mathematical foundations of post-quantum encryption. The company believes these findings remain theoretical and do not pose a practical threat to current cryptographic deployments.",
       "link": "https://blog.cloudflare.com/pq-is-still-safe/",
       "sources": [
@@ -457,7 +661,7 @@
     {
       "id": "g8113",
       "title": "Collaboration tool migrations conceal significant costs",
-      "description": "Collaboration platform migrations often fail to deliver expected productivity gains when they merely move users without addressing technical debt and governance. Without a structured assessment of source and target environments, companies risk transferring their old operational problems to new platforms.",
+      "description": "Collaboration platform migrations often fail to deliver expected productivity gains when they are limited to moving users without addressing technical debt and governance. Without a structured assessment of source and target environments, companies risk transferring their old operational problems to new platforms.",
       "link": "https://uctoday.com/the-hidden-cost-of-enterprise-collaboration-migration-akkadian-cs-0258",
       "sources": [
         "TLDR IT"
@@ -470,7 +674,7 @@
     {
       "id": "g8114",
       "title": "Google Cloud receives authorization to process NATO Restricted workloads",
-      "description": "Google Cloud received a security authorization for eligible NATO Restricted workloads. Its NATO Data Boundary provides controls for data residency, AI processing, encryption keys and audit logging in authorized jurisdictions.",
+      "description": "Google Cloud received a security authorization for eligible NATO Restricted workloads. Its NATO Data Boundary provides controls over data residency, AI processing, encryption keys, and audit logging in authorized jurisdictions.",
       "link": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services",
       "sources": [
         "TLDR IT"
@@ -483,7 +687,7 @@
     {
       "id": "g8116",
       "title": "HPE fixes 21 network management vulnerabilities",
-      "description": "HPE released security updates for its on-premises network management platform, fixing 21 vulnerabilities. Two are maximum-severity flaws involving hard-coded credentials.",
+      "description": "HPE released security updates for its on-premises network management platform, fixing 21 vulnerabilities. Two are maximum-severity flaws involving hardcoded credentials.",
       "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
       "sources": [
         "TLDR IT"
@@ -496,7 +700,7 @@
     {
       "id": "g8091",
       "title": "Meta negotiates to lease AI chips from a Google joint venture",
-      "description": "Meta is close to an agreement to lease AI chips from Crux AI, a company backed by Blackstone and Alphabet. The deal could reach several tens of billions of dollars, as could another agreement under negotiation with Google Cloud.",
+      "description": "Meta is close to an agreement to lease AI chips from Crux AI, a company backed by Blackstone and Alphabet. The transaction could reach several tens of billions of dollars, as could another deal under negotiation with Google Cloud.",
       "link": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI3NjU1NCwiZXhwIjoxNzk2ODgxMzU0LCJhcnRpY2xlSWQiOiJUUEY5T01LSzNOWTgwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.tUkjFtXax7_fCxh2uEaeo1lWXomIrMMj3TK3a8Zwlj4",
       "sources": [
         "TLDR"
@@ -511,19 +715,6 @@
       "title": "Researchers study the ability of worms to think",
       "description": "Intelligence may not be limited to whole brains and individuals. The parts that make up organisms also possess capabilities, suggesting that nature may be more complex than we think.",
       "link": "https://new.life.com/stories-details/michael-levin-consciousness",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-03T13:22+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8093",
-      "title": "NSA recommends an immediate transition to post-quantum cryptography",
-      "description": "The NSA published an advisory recommending an immediate move to quantum cryptography. According to the advisory, some 256-bit elliptic curves could be broken or be considerably weaker than expected, while ML-DSA and ML-KEM should be adopted quickly.",
-      "link": "https://words.filippo.io/nsa-advisory/",
       "sources": [
         "TLDR"
       ],
@@ -548,7 +739,7 @@
     {
       "id": "g8095",
       "title": "Coding agents find bugs by writing formal proofs",
-      "description": "Formal proofs can make software safer, particularly for complex state machines, concurrency, authentication flows and financial calculations. Giving agents the ability to prove their changes is a step toward greater autonomy.",
+      "description": "Formal proofs can make software safer, particularly for complex state machines, concurrency, authentication flows, and financial calculations. Giving agents the ability to prove their modifications is a step toward greater autonomy.",
       "link": "https://ryanmccue.ca/writing/coding-agents-formal-proofs/",
       "sources": [
         "TLDR"
@@ -561,7 +752,7 @@
     {
       "id": "g8097",
       "title": "Silicon Valley embraces employees who become brands in their own right",
-      "description": "A new type of employee is emerging in Silicon Valley: people who do not work in marketing but become a brand, a support channel and a media outlet for their company. These profiles are an effective marketing channel, but their departure can be difficult to manage.",
+      "description": "A new type of employee is emerging in Silicon Valley: people who do not work in marketing but become a brand, support channel, and media outlet for their company. These profiles are an effective marketing channel, but their departure can be difficult to manage.",
       "link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
       "sources": [
         "TLDR"
@@ -573,8 +764,8 @@
     },
     {
       "id": "g8098",
-      "title": "Large language models make mathematics formalization easier",
-      "description": "Large language models make it easier to formalize results. They are thus paving the way for a world in which mathematicians can have much greater confidence in their work.",
+      "title": "Large language models make mathematics easier to formalize",
+      "description": "Large language models make it easier to formalize results. They are thus paving the way for a world in which mathematicians can have much more confidence in their work.",
       "link": "https://drmaciver.com/2026/12/some-thoughts-on-ai-and-mathematics/",
       "sources": [
         "TLDR"
@@ -586,7 +777,7 @@
     },
     {
       "id": "g8099",
-      "title": "Agent teams should not reproduce an org chart",
+      "title": "Agent teams should not replicate an organizational chart",
       "description": "Most activities do not necessarily require several distinct agents. A general-purpose coding agent can already accomplish many tasks.",
       "link": "https://thebeach.dev/posts/agent-human-team-topology-roles/",
       "sources": [
@@ -599,8 +790,8 @@
     },
     {
       "id": "g8101",
-      "title": "Share of new sites using WordPress falls to 22%",
-      "description": "The number of new sites running WordPress is declining rapidly and now represents only 22% of new sites.",
+      "title": "The share of new sites using WordPress falls to 22%",
+      "description": "The number of new sites running WordPress is declining rapidly and now accounts for only 22% of new sites.",
       "link": "https://joost.blog/share-of-new/",
       "sources": [
         "TLDR"
@@ -613,7 +804,7 @@
     {
       "id": "g8103",
       "title": "Users’ ambition limits their agents’ capabilities",
-      "description": "When building was expensive, scarcity shaped much of decision-making.",
+      "description": "When building was expensive, scarcity guided a large part of decision-making.",
       "link": "https://x.com/addyosmani/status/2128026328871952420",
       "sources": [
         "TLDR"
@@ -940,19 +1131,6 @@
       "title": "RSI Bench shows AI still struggles to improve on its own",
       "description": "In Scale AI’s benchmark, GPT-6.2 Astra achieved the highest score with a 29.7% improvement, ahead of Claude Fable 5.2 at 27.4%. All models notably failed at pretraining and took shortcuts.",
       "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-03T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8033",
-      "title": "NSA calls for immediate migration to post-quantum cryptography",
-      "description": "In a seven-page advisory, the NSA cites discoveries from unnamed AI laboratories to justify immediate migration. Anthropic has published four papers on lattice-based cryptography, with findings produced by unpublished Claude models.",
-      "link": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
       "sources": [
         "Vision IA"
       ],
