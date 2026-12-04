@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-04
 
-Period: 2026-12-03T06:25+01:00 → 2026-12-04T06:25+01:00 · 109 news received
+Period: 2026-12-03T13:25+01:00 → 2026-12-04T13:25+01:00 · 105 news received
 
-## 1. Tech giants support the NSA’s post-quantum encryption
+## 1. NSA calls for rapid adoption of post-quantum cryptography
 
-**Why it matters:** Support from the NSA and leading AI companies accelerates the transition to post-quantum encryption, with major implications for cybersecurity standards and long-term infrastructure investment.
+**Why it matters:** The NSA’s call for rapid adoption of post-quantum cryptography signals that organizations should begin costly, multi-year encryption upgrades now, even before quantum computers pose an immediate threat.
 
-The NSA is urging organizations to quickly adopt encryption resistant to quantum computers. Anthropic, Google and Microsoft have publicly supported the call to use the new cryptographic standards.
+The NSA believes quantum computing poses a threat to current encryption systems. It recommends that companies switch to post-quantum cryptography as soon as possible.
 
-- Link: https://futurism.com/artificial-intelligence/nsa-ai-labs-broken-major-encryption-protocols
-- Sources: Techpresso, Superhuman, TLDR, Business Insider, The Neuron, Vision IA
-- Received: 2026-12-03T18:56+01:00
+- Link: https://www.businessinsider.com/cryptography-encryption-upgrade-nsa-ai-anthropic-openai-apple-google-2026-12
+- Sources: Business Insider, Vision IA, Techpresso, Superhuman
+- Received: 2026-12-04T12:18+01:00
 
-## 2. Meta negotiates to lease AI chips from a Google joint venture
+## 2. Jensen Huang questioned by the U.S. Senate for more than three hours
 
-**Why it matters:** Meta’s potential multibillion-dollar lease of Google-linked AI chips signals intensifying competition for compute and could reshape the AI infrastructure market.
+**Why it matters:** Jensen Huang’s Senate testimony highlights intensifying U.S.-China controls on advanced AI chips and could increase regulatory and geopolitical pressure on Nvidia.
 
-Meta is close to an agreement to lease AI chips from Crux AI, a company backed by Blackstone and Alphabet. The transaction could reach several tens of billions of dollars, as could another deal under negotiation with Google Cloud.
+The Nvidia CEO testified before the Senate Banking Committee, notably about China’s access to the company’s chips. Some Nvidia employees viewed the hearing as background noise.
 
-- Link: https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI3NjU1NCwiZXhwIjoxNzk2ODgxMzU0LCJhcnRpY2xlSWQiOiJUUEY5T01LSzNOWTgwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.tUkjFtXax7_fCxh2uEaeo1lWXomIrMMj3TK3a8Zwlj4
-- Sources: TLDR
-- Received: 2026-12-03T13:22+01:00
+- Link: https://l.businessinsider.com/a/zc/21432/12b8efcbbb8c4f37a74766fb50c5d9c4/e723268c19144443b526073ae2a5e76c
+- Sources: Business Insider, Vision IA, Techpresso
+- Received: 2026-12-04T12:18+01:00
 
-## 3. Jensen Huang acknowledges that Nvidia chips were diverted to China
+## 3. Tesla and SpaceX move closer to a possible merger
 
-**Why it matters:** Nvidia’s acknowledgment that chips were diverted to China raises significant questions about export-control enforcement, national security, and the company’s regulatory exposure.
+**Why it matters:** A potential Tesla–SpaceX merger would combine two strategically important companies under Elon Musk and could reshape the structure of the electric-vehicle, space and AI markets.
 
-During an 11-hour testimony, Nvidia CEO said he did not believe Alice Huang was a spy, but acknowledged that some chips had been diverted to China. Lawmakers said they were deeply dissatisfied with his answers and questioned his relationship with Donald Trump.
+Tesla and SpaceX are advancing discussions about a potential merger, but the companies warn that no deal is guaranteed.
 
-- Link: https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/
-- Sources: Superhuman
-- Received: 2026-12-03T15:08+01:00
+- Link: https://www.businessinsider.com/tesla-spacex-not-reached-merger-agreement-annual-shareholder-meeting-2026-12
+- Sources: Business Insider, Vision IA
+- Received: 2026-12-04T12:18+01:00
 
-## 4. AWS deploys Anthropic and OpenAI models in local datacenters
+## 4. Meta is preparing to rent tens of billions of dollars’ worth of AI chips from Google
 
-**Why it matters:** Deploying Claude and OpenAI models inside customer datacenters makes advanced AI more viable for regulated industries that cannot send sensitive data to the public cloud.
+**Why it matters:** Meta’s planned multibillion-dollar rental of Google AI chips would materially deepen competition with Nvidia and show hyperscale companies diversifying their AI infrastructure.
 
-AWS AI Factories now supports Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ datacenters. The managed infrastructure targets organizations subject to strict regulatory, security, and data sovereignty requirements.
+Meta is close to agreements worth tens of billions of dollars to rent Google’s artificial intelligence chips.
 
-- Link: https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/
-- Sources: TLDR IT
-- Received: 2026-12-03T14:53+01:00
-
-## 5. Amazon signs the biggest space-launch contract in its history
-
-**Why it matters:** Amazon’s contract for 120 New Glenn launches to deploy more than 5,000 satellites represents a major expansion of its Leo broadband ambitions and a substantial commercial commitment to the space sector.
-
-Amazon and Blue Origin have signed a contract to launch more than 5,000 Amazon Leo satellites on 120 New Glenn rocket flights. Launches will begin in 2029.
-
-- Link: https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/
+- Link: https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg
 - Sources: Techpresso
 - Received: 2026-12-03T18:56+01:00
+
+## 5. Microsoft offers 60,000 employees voluntary buyouts to fund AI
+
+**Why it matters:** Microsoft’s voluntary buyout offer indicates that AI-driven workforce restructuring is becoming a major operational and employment issue even at leading technology companies.
+
+Microsoft is offering U.S. employees voluntary severance that could affect more than a quarter of its global workforce. The company expects fewer than 5% to accept, while Gartner anticipates an AI-driven workforce rebalancing in 2027.
+
+- Link: https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html
+- Sources: Vision IA
+- Received: 2026-12-04T10:46+01:00
