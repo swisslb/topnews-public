@@ -1,44 +1,73 @@
 {
   "date": "2026-12-05",
-  "news_count": 80,
+  "news_count": 41,
   "top5": [
     {
       "rank": 1,
-      "id": "g7592",
-      "title": "Nvidia CEO questioned by Senate over chips arriving in China",
-      "description": "Jensen Huang was sharply questioned by the Senate Banking Committee about restricted Nvidia chips that allegedly arrived in China. He said he had never believed a customer was diverting them, while banned Blackwell chips were reportedly found in 28 servers linked to Alice Huang’s family.",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "sources": [
-        "Techpresso",
-        "Business Insider"
-      ],
-      "received_at": "2026-12-04T18:43+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Nvidia’s Senate questioning over restricted chips reaching China highlights escalating U.S.-China technology controls and potential consequences for Nvidia’s business and supply chain."
-    },
-    {
-      "rank": 2,
-      "id": "g8285",
-      "title": "OpenAI revenue stagnates at an annualized $50 billion",
-      "description": "OpenAI ended November with $50 billion in annualized revenue, nearly 20% below its own quarterly forecasts. The shortfall complicates its plans for an IPO next year.",
-      "link": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=ANibLe&reflink=desktopwebshare_permalink&_bhlid=76048b5e1c4d930fd76d551aaa04bc5802a9242d",
+      "id": "g8334",
+      "title": "TSMC adds $100 billion to its Arizona investment",
+      "description": "TSMC will invest an additional $100 billion in its chip-manufacturing campus in Arizona, bringing its total commitment to the Phoenix site to $265 billion. The announcement was made at a livestreamed groundbreaking ceremony for the campus’s fifth wafer fab.",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "sources": [
         "Techpresso"
       ],
-      "received_at": "2026-12-04T18:43+01:00",
+      "received_at": "2026-12-05T18:21+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI’s revenue shortfall against its own forecast raises questions about demand, valuation and the feasibility of a major IPO."
+      "followed_topic": null,
+      "why": "TSMC’s additional $100 billion U.S. investment significantly strengthens America’s semiconductor manufacturing capacity and reinforces the strategic shift of chip production away from Taiwan."
+    },
+    {
+      "rank": 2,
+      "id": "g8333",
+      "title": "China-linked hackers suspected of breaching the CIA and FBI",
+      "description": "China-linked hackers are suspected of infiltrating several U.S. government networks, including sensitive CIA and FBI systems, using AI tools. The attacks reportedly relied on Artex, a tool capable of automating cyberattacks against numerous organizations.",
+      "link": "https://www.reuters.com/legal/litigation/anthropic-openai-systems-vulnerable-chinese-state-hackers-ft-reports-2026-12-04/?_bhlid=1314d0ee955fa9d9d5a864754cb11a7f4403b24f",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-05T18:21+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "The suspected China-linked breaches of CIA and FBI networks highlight an escalating national-security threat amplified by AI-enabled cyberattack automation."
     },
     {
       "rank": 3,
-      "id": "g7697",
-      "title": "Anthropic slows release of its most advanced AI models",
-      "description": "Anthropic has announced that it will slow the release of its most advanced AI models to ensure their safety.",
-      "link": "https://appleinsider.com/articles/26/11/30/anthropic-pauses-advanced-ai-model-release-to-enhance-safety-security",
+      "id": "g8339",
+      "title": "European Union reportedly preparing formal investigations into OpenAI and Anthropic",
+      "description": "The European Union is reportedly preparing to launch formal investigations into OpenAI and Anthropic.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/eu-reportedly-open-formal-probes-183716237.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-05T18:21+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "Formal EU investigations into OpenAI and Anthropic could produce major precedents for how powerful AI companies are regulated and held accountable in Europe."
+    },
+    {
+      "rank": 4,
+      "id": "g8329",
+      "title": "YouTube removes revenue sharing for fully AI-generated songs",
+      "description": "YouTube will no longer share Music and Premium revenue with fully AI-generated songs, although uploaders can still earn money from ads. The platform will also reduce recommendations for low-quality AI tracks and roll out a tool to detect vocal imitations.",
+      "link": "https://www.digitaltrends.com/computing/youtube-just-made-mass-producing-ai-songs-a-whole-lot-less-profitable-and-real-artists-should-be-cheering/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-05T18:21+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "YouTube’s decision to deny revenue sharing to fully AI-generated music signals a major platform-policy shift that could reshape incentives for synthetic content creators."
+    },
+    {
+      "rank": 5,
+      "id": "g7866",
+      "title": "Warren Buffett, major Apple investor, dies at 96",
+      "description": "Warren Buffett, former CEO of Berkshire Hathaway and a major Apple investor, has died at 96. Apple had long been among Berkshire Hathaway’s largest holdings.",
+      "link": "https://us.list-manage.com/CPep2xpDaR1?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
       "sources": [
         "AppleInsider"
       ],
@@ -46,42 +75,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Anthropic’s decision to slow its most advanced model releases signals that frontier-AI safety concerns are beginning to shape commercial deployment timelines."
-    },
-    {
-      "rank": 4,
-      "id": "g8033",
-      "title": "Tech giants accelerate the adoption of post-quantum encryption",
-      "description": "Eight major technology companies support U.S. government recommendations to accelerate the transition to post-quantum cryptography. Cloudflare has moved up its migration deadline from 2029 to 2027, even though authorities have not identified an immediate widespread threat.",
-      "link": "https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-04T14:53+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Major technology companies are accelerating post-quantum encryption migration, creating an important, near-term security and infrastructure obligation for enterprises."
-    },
-    {
-      "rank": 5,
-      "id": "g8290",
-      "title": "DoorDash data breach exposes customers’ contact details",
-      "description": "DoorDash says attackers used automated AI tools to access its systems for more than a month. The exposed data includes names, email addresses, phone numbers and delivery addresses, but not bank accounts, payment cards, IDs or passwords.",
-      "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-04T18:43+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "The DoorDash breach exposed customers’ contact information and shows how attackers are using automation to sustain large-scale access to corporate systems."
+      "why": "Warren Buffett’s death matters to markets because Berkshire’s investment strategy and large Apple stake could influence investor expectations and corporate capital allocation."
     }
   ],
   "period": {
-    "from": "2026-12-04T13:25+01:00",
-    "to": "2026-12-05T13:25+01:00"
+    "from": "2026-12-04T19:25+01:00",
+    "to": "2026-12-05T19:25+01:00"
   },
-  "generated_at": "2026-12-05T13:25+01:00"
+  "generated_at": "2026-12-05T19:25+01:00"
 }
