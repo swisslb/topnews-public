@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-05
 
-Period: 2026-12-04T06:25+01:00 → 2026-12-05T06:25+01:00 · 156 news received
+Period: 2026-12-04T13:25+01:00 → 2026-12-05T13:25+01:00 · 80 news received
 
 ## 1. Nvidia CEO questioned by Senate over chips arriving in China
 
-**Why it matters:** Nvidia’s Senate hearing highlights escalating scrutiny of chip diversion to China, with potential consequences for export controls, Nvidia’s sales and U.S.-China technology policy.
+**Why it matters:** Nvidia’s Senate questioning over restricted chips reaching China highlights escalating U.S.-China technology controls and potential consequences for Nvidia’s business and supply chain.
 
-Jensen Huang was grilled by the Senate Banking Committee over restricted Nvidia chips that allegedly arrived in China. He said he had never thought a customer was diverting them, while banned Blackwell chips were reportedly found in 28 servers linked to Alice Huang’s family.
+Jensen Huang was sharply questioned by the Senate Banking Committee about restricted Nvidia chips that allegedly arrived in China. He said he had never believed a customer was diverting them, while banned Blackwell chips were reportedly found in 28 servers linked to Alice Huang’s family.
 
 - Link: https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
-- Sources: Techpresso, Business Insider, The Neuron, Vision IA
+- Sources: Techpresso, Business Insider
 - Received: 2026-12-04T18:43+01:00
 
-## 2. Tech giants accelerate the adoption of post-quantum encryption
+## 2. OpenAI revenue stagnates at an annualized $50 billion
 
-**Why it matters:** Major technology companies are accelerating post-quantum cryptography migration, turning a long-term security risk into an immediate infrastructure and compliance priority.
+**Why it matters:** OpenAI’s revenue shortfall against its own forecast raises questions about demand, valuation and the feasibility of a major IPO.
+
+OpenAI ended November with $50 billion in annualized revenue, nearly 20% below its own quarterly forecasts. The shortfall complicates its plans for an IPO next year.
+
+- Link: https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=ANibLe&reflink=desktopwebshare_permalink&_bhlid=76048b5e1c4d930fd76d551aaa04bc5802a9242d
+- Sources: Techpresso
+- Received: 2026-12-04T18:43+01:00
+
+## 3. Anthropic slows release of its most advanced AI models
+
+**Why it matters:** Anthropic’s decision to slow its most advanced model releases signals that frontier-AI safety concerns are beginning to shape commercial deployment timelines.
+
+Anthropic has announced that it will slow the release of its most advanced AI models to ensure their safety.
+
+- Link: https://appleinsider.com/articles/26/11/30/anthropic-pauses-advanced-ai-model-release-to-enhance-safety-security
+- Sources: AppleInsider
+- Received: 2026-12-04T22:17+01:00
+
+## 4. Tech giants accelerate the adoption of post-quantum encryption
+
+**Why it matters:** Major technology companies are accelerating post-quantum encryption migration, creating an important, near-term security and infrastructure obligation for enterprises.
 
 Eight major technology companies support U.S. government recommendations to accelerate the transition to post-quantum cryptography. Cloudflare has moved up its migration deadline from 2029 to 2027, even though authorities have not identified an immediate widespread threat.
 
 - Link: https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf
-- Sources: TLDR IT, Business Insider, Vision IA
+- Sources: TLDR IT
 - Received: 2026-12-04T14:53+01:00
 
-## 3. Amazon and Blue Origin sign record contract to launch satellites
+## 5. DoorDash data breach exposes customers’ contact details
 
-**Why it matters:** Amazon and Blue Origin’s more-than-$10 billion deal for 120 New Glenn launches materially strengthens the commercial space-launch market and Amazon’s satellite-internet ambitions.
+**Why it matters:** The DoorDash breach exposed customers’ contact information and shows how attackers are using automation to sustain large-scale access to corporate systems.
 
-Amazon and Blue Origin have reached an agreement to launch more than 5,000 next-generation broadband satellites on 120 New Glenn rocket flights. Launches will begin in 2029, and the deal is estimated to be worth more than $10 billion.
+DoorDash says attackers used automated AI tools to access its systems for more than a month. The exposed data includes names, email addresses, phone numbers and delivery addresses, but not bank accounts, payment cards, IDs or passwords.
 
-- Link: https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/
-- Sources: TLDR, Vision IA
-- Received: 2026-12-04T13:09+01:00
-
-## 4. OpenAI struggles to raise funds as Anthropic makes a successful IPO debut
-
-**Why it matters:** OpenAI’s reduced fundraising target and investor concerns over losses and opaque accounts could affect its valuation, expansion plans and prospects for an IPO.
-
-According to the Financial Times, OpenAI has lowered its funding target and is still struggling to finalize its fundraising. Investors are concerned about the opacity of its accounts and operating losses, while Anthropic has just made a successful IPO debut.
-
-- Link: https://futurism.com/artificial-intelligence/openai-financial-trouble
-- Sources: Vision IA
-- Received: 2026-12-04T10:46+01:00
-
-## 5. Microsoft offers 60,000 employees voluntary buyouts to fund AI
-
-**Why it matters:** Microsoft’s large voluntary-buyout offer signals that AI-driven productivity gains are beginning to reshape workforce planning and employment across the technology sector.
-
-Microsoft is offering U.S. employees voluntary severance that could affect more than a quarter of its global workforce. The company expects fewer than 5% to accept, while Gartner anticipates an AI-driven workforce rebalancing in 2027.
-
-- Link: https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html
-- Sources: Vision IA
-- Received: 2026-12-04T10:46+01:00
+- Link: https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
+- Sources: Techpresso
+- Received: 2026-12-04T18:43+01:00
