@@ -1,10 +1,20 @@
-# Top 5 news of the day — 2026-12-04
+# Top 5 news of the day — 2026-12-05
 
-Period: 2026-12-03T19:25+01:00 → 2026-12-04T19:25+01:00 · 126 news received
+Period: 2026-12-04T06:25+01:00 → 2026-12-05T06:25+01:00 · 156 news received
 
-## 1. Tech giants accelerate the adoption of post-quantum encryption
+## 1. Nvidia CEO questioned by Senate over chips arriving in China
 
-**Why it matters:** Eight major technology companies are accelerating post-quantum cryptography migration, signaling an important strategic shift in cybersecurity standards and infrastructure planning despite no immediate widespread threat.
+**Why it matters:** Nvidia’s Senate hearing highlights escalating scrutiny of chip diversion to China, with potential consequences for export controls, Nvidia’s sales and U.S.-China technology policy.
+
+Jensen Huang was grilled by the Senate Banking Committee over restricted Nvidia chips that allegedly arrived in China. He said he had never thought a customer was diverting them, while banned Blackwell chips were reportedly found in 28 servers linked to Alice Huang’s family.
+
+- Link: https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
+- Sources: Techpresso, Business Insider, The Neuron, Vision IA
+- Received: 2026-12-04T18:43+01:00
+
+## 2. Tech giants accelerate the adoption of post-quantum encryption
+
+**Why it matters:** Major technology companies are accelerating post-quantum cryptography migration, turning a long-term security risk into an immediate infrastructure and compliance priority.
 
 Eight major technology companies support U.S. government recommendations to accelerate the transition to post-quantum cryptography. Cloudflare has moved up its migration deadline from 2029 to 2027, even though authorities have not identified an immediate widespread threat.
 
@@ -12,9 +22,9 @@ Eight major technology companies support U.S. government recommendations to acce
 - Sources: TLDR IT, Business Insider, Vision IA
 - Received: 2026-12-04T14:53+01:00
 
-## 2. Amazon and Blue Origin sign record contract to launch satellites
+## 3. Amazon and Blue Origin sign record contract to launch satellites
 
-**Why it matters:** Amazon and Blue Origin’s estimated $10 billion contract for more than 5,000 satellite launches materially strengthens Amazon’s broadband ambitions and Blue Origin’s commercial launch business.
+**Why it matters:** Amazon and Blue Origin’s more-than-$10 billion deal for 120 New Glenn launches materially strengthens the commercial space-launch market and Amazon’s satellite-internet ambitions.
 
 Amazon and Blue Origin have reached an agreement to launch more than 5,000 next-generation broadband satellites on 120 New Glenn rocket flights. Launches will begin in 2029, and the deal is estimated to be worth more than $10 billion.
 
@@ -22,9 +32,9 @@ Amazon and Blue Origin have reached an agreement to launch more than 5,000 next-
 - Sources: TLDR, Vision IA
 - Received: 2026-12-04T13:09+01:00
 
-## 3. OpenAI struggles to raise funds as Anthropic makes a successful IPO debut
+## 4. OpenAI struggles to raise funds as Anthropic makes a successful IPO debut
 
-**Why it matters:** OpenAI’s difficulty raising funds while Anthropic makes a successful IPO debut signals growing investor scrutiny of AI economics, governance and capital intensity.
+**Why it matters:** OpenAI’s reduced fundraising target and investor concerns over losses and opaque accounts could affect its valuation, expansion plans and prospects for an IPO.
 
 According to the Financial Times, OpenAI has lowered its funding target and is still struggling to finalize its fundraising. Investors are concerned about the opacity of its accounts and operating losses, while Anthropic has just made a successful IPO debut.
 
@@ -32,22 +42,12 @@ According to the Financial Times, OpenAI has lowered its funding target and is s
 - Sources: Vision IA
 - Received: 2026-12-04T10:46+01:00
 
-## 4. Microsoft offers 60,000 employees voluntary buyouts to fund AI
+## 5. Microsoft offers 60,000 employees voluntary buyouts to fund AI
 
-**Why it matters:** Microsoft’s offer of voluntary buyouts to as many as 60,000 U.S. employees shows how AI-driven productivity expectations are beginning to reshape workforce strategy at major technology companies.
+**Why it matters:** Microsoft’s large voluntary-buyout offer signals that AI-driven productivity gains are beginning to reshape workforce planning and employment across the technology sector.
 
 Microsoft is offering U.S. employees voluntary severance that could affect more than a quarter of its global workforce. The company expects fewer than 5% to accept, while Gartner anticipates an AI-driven workforce rebalancing in 2027.
 
 - Link: https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html
-- Sources: Vision IA
-- Received: 2026-12-04T10:46+01:00
-
-## 5. Qwen 4: Alibaba launches a multimodal AI that runs locally
-
-**Why it matters:** Alibaba’s open, multimodal Qwen4 model with a million-token context and local-computer deployment intensifies competition between Chinese and U.S. AI ecosystems while expanding access to capable models.
-
-Alibaba releases Qwen4-35B-A3B, an open-source model that understands text, images and videos, with up to one million tokens of context. Its compressed version can run on a personal computer.
-
-- Link: https://huggingface.co/blog/qwen4
 - Sources: Vision IA
 - Received: 2026-12-04T10:46+01:00
