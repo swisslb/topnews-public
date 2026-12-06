@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-05",
-  "news_count": 41,
+  "date": "2026-12-06",
+  "news_count": 25,
   "top5": [
     {
       "rank": 1,
       "id": "g8334",
-      "title": "TSMC adds $100 billion to its Arizona investment",
-      "description": "TSMC will invest an additional $100 billion in its chip-manufacturing campus in Arizona, bringing its total commitment to the Phoenix site to $265 billion. The announcement was made at a livestreamed groundbreaking ceremony for the campus’s fifth wafer fab.",
+      "title": "TSMC adds 100 billion dollars to its Arizona investment",
+      "description": "TSMC will invest an additional 100 billion dollars in its chip manufacturing campus in Arizona, bringing its total commitment to the Phoenix site to 265 billion dollars. The announcement was made during a livestreamed groundbreaking ceremony for the campus’s fifth wafer fab.",
       "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "sources": [
         "Techpresso"
@@ -15,7 +15,7 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "TSMC’s additional $100 billion U.S. investment significantly strengthens America’s semiconductor manufacturing capacity and reinforces the strategic shift of chip production away from Taiwan."
+      "why": "TSMC’s additional $100 billion U.S. investment reinforces Arizona as a critical semiconductor hub and has major implications for chip supply chains, jobs, and geopolitics."
     },
     {
       "rank": 2,
@@ -30,13 +30,13 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The suspected China-linked breaches of CIA and FBI networks highlight an escalating national-security threat amplified by AI-enabled cyberattack automation."
+      "why": "The suspected China-linked breaches of sensitive CIA and FBI networks highlight the accelerating national-security risks of AI-assisted cyberattacks."
     },
     {
       "rank": 3,
       "id": "g8339",
       "title": "European Union reportedly preparing formal investigations into OpenAI and Anthropic",
-      "description": "The European Union is reportedly preparing to launch formal investigations into OpenAI and Anthropic.",
+      "description": "The European Union is reportedly preparing to open formal investigations targeting OpenAI and Anthropic.",
       "link": "https://finance.yahoo.com/technology/ai/articles/eu-reportedly-open-formal-probes-183716237.html",
       "sources": [
         "Techpresso"
@@ -45,13 +45,28 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Formal EU investigations into OpenAI and Anthropic could produce major precedents for how powerful AI companies are regulated and held accountable in Europe."
+      "why": "Potential EU investigations into OpenAI and Anthropic could establish important precedents for how regulators apply competition, safety, and AI rules to leading model providers."
     },
     {
       "rank": 4,
+      "id": "g7592",
+      "title": "Jensen Huang said “I don’t remember” 138 times to Congress",
+      "description": "Nvidia CEO Jensen Huang said “I don’t remember” 138 times and “I don’t know” 122 times during a private congressional interview about national security risks linked to his company and its ties to an alleged Chinese spy. Lawmakers accuse him of “willful blindness” and want devices containing Nvidia’s nonpublic information erased.",
+      "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-05T18:21+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Congressional scrutiny of Nvidia’s national-security exposure shows that the company’s chips and China ties are becoming a major regulatory and geopolitical liability."
+    },
+    {
+      "rank": 5,
       "id": "g8329",
       "title": "YouTube removes revenue sharing for fully AI-generated songs",
-      "description": "YouTube will no longer share Music and Premium revenue with fully AI-generated songs, although uploaders can still earn money from ads. The platform will also reduce recommendations for low-quality AI tracks and roll out a tool to detect vocal imitations.",
+      "description": "YouTube will no longer share Music and Premium revenue with fully AI-generated songs, although uploaders can still earn money from ads. The platform will also reduce recommendations for low-quality AI tracks and roll out a tool to detect voice imitations.",
       "link": "https://www.digitaltrends.com/computing/youtube-just-made-mass-producing-ai-songs-a-whole-lot-less-profitable-and-real-artists-should-be-cheering/",
       "sources": [
         "Techpresso"
@@ -60,27 +75,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "YouTube’s decision to deny revenue sharing to fully AI-generated music signals a major platform-policy shift that could reshape incentives for synthetic content creators."
-    },
-    {
-      "rank": 5,
-      "id": "g7866",
-      "title": "Warren Buffett, major Apple investor, dies at 96",
-      "description": "Warren Buffett, former CEO of Berkshire Hathaway and a major Apple investor, has died at 96. Apple had long been among Berkshire Hathaway’s largest holdings.",
-      "link": "https://us.list-manage.com/CPep2xpDaR1?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-04T22:17+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Warren Buffett’s death matters to markets because Berkshire’s investment strategy and large Apple stake could influence investor expectations and corporate capital allocation."
+      "why": "YouTube’s decision to restrict monetization and recommendations for fully AI-generated music signals a significant platform-policy shift that could reshape the economics of synthetic media."
     }
   ],
   "period": {
-    "from": "2026-12-04T19:25+01:00",
-    "to": "2026-12-05T19:25+01:00"
+    "from": "2026-12-05T06:25+01:00",
+    "to": "2026-12-06T06:25+01:00"
   },
-  "generated_at": "2026-12-05T19:25+01:00"
+  "generated_at": "2026-12-06T06:25+01:00"
 }
