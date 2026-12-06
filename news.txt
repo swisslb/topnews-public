@@ -1,6 +1,6 @@
-# All newsletter news — 2026-12-05
+# All newsletter news — 2026-12-06
 
-Period: 2026-12-04T19:25+01:00 → 2026-12-05T19:25+01:00 · 41 news received
+Period: 2026-12-05T06:25+01:00 → 2026-12-06T06:25+01:00 · 25 news received
 
 ## 1. OpenAI makes revenue its new strategic priority
 
@@ -26,63 +26,7 @@ An executive at Apollo Research says OpenAI is restricting access for its indepe
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 4. Apple relaunches its Product(Red) collection to fight AIDS
-
-Apple has resumed its partnership with Product(Red) after a two-year interruption. New color options for several products, including the HomePod mini 2 and AirPods Max 2, will support the fight against AIDS.
-
-- Link: https://appleinsider.com/articles/26/11/30/apple-revives-productred-collection-to-help-fight-aids
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 5. iPhone 18 and 18e could include 9GB of RAM
-
-New rumors indicate that the iPhone 18 and iPhone 18e could come with 9GB of RAM.
-
-- Link: https://appleinsider.com/articles/26/12/01/iphone-18-and-iphone-18e-again-rumored-to-have-9gb-ram
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 6. iPhone 20 Pro could return to a titanium chassis
-
-According to a rumor, the iPhone 20 Pro could adopt a titanium chassis after the lineup switched to aluminum.
-
-- Link: https://appleinsider.com/articles/26/12/03/iphone-20-pro-rumor-points-to-a-titanium-comeback-after-the-switch-to-aluminum
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 7. Apple cannot make the anniversary iPhone completely bezel-free
-
-Apple may be unable to make the 20th-anniversary iPhone completely bezel-free, but is still trying to do so.
-
-- Link: https://appleinsider.com/articles/26/12/02/apple-cant-make-the-20th-anniversary-iphone-completely-bezel-free-but-its-trying
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 8. Apple details alleged theft of trade secrets by OpenAI
-
-Apple accuses OpenAI of stealing trade secrets. According to a recent filing, former employees allegedly used a personal MacBook Air and an external hard drive to access the information.
-
-- Link: https://appleinsider.com/articles/26/11/30/blatant-theft-of-apples-trade-secrets-by-openai-detailed-in-latest-suit-filing
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 9. One-month review: iPhone Duo fails to convince as a foldable iPhone
-
-The iPhone Duo works well as a foldable iPad, but its narrow interface makes it a less convincing foldable iPhone. AppleInsider gives it a score of 3.5 out of 5.
-
-- Link: https://us.list-manage.com/109hD1Buvx9?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 10. AI Central launches certificate for its artificial intelligence bootcamp
-
-AI Central is launching a certificate for its AI bootcamp, attended by more than 30,000 people. Participants must score at least 60% on the test to download their PDF certificate and add it to their résumé or LinkedIn.
-
-- Link: https://quiz.thecentral.ai/certificate/bootcampcertificate?nl=
-- Sources: GPT Central
-- Received: 2026-12-04T20:31+01:00
-
-## 11. YouTube removes revenue sharing for fully AI-generated songs
+## 4. YouTube removes revenue sharing for fully AI-generated songs
 
 YouTube will no longer share Music and Premium revenue with fully AI-generated songs, although uploaders can still earn money from ads. The platform will also reduce recommendations for low-quality AI tracks and roll out a tool to detect voice imitations.
 
@@ -90,7 +34,7 @@ YouTube will no longer share Music and Premium revenue with fully AI-generated s
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 12. Jensen Huang said “I don’t remember” 138 times to Congress
+## 5. Jensen Huang said “I don’t remember” 138 times to Congress
 
 Nvidia CEO Jensen Huang said “I don’t remember” 138 times and “I don’t know” 122 times during a private congressional interview about national security risks linked to his company and its ties to an alleged Chinese spy. Lawmakers accuse him of “willful blindness” and want devices containing Nvidia’s nonpublic information erased.
 
@@ -98,7 +42,7 @@ Nvidia CEO Jensen Huang said “I don’t remember” 138 times and “I don’t
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 13. Google releases the first Android 18 beta early
+## 6. Google releases the first Android 18 beta early
 
 Google has released the first Android 18 beta for Pixel smartphones, about two months earlier than the Android 17 beta, with a stable release still scheduled for the second quarter of 2027. The version supports only the Pixel 7 and later models and contains bugs affecting app compilation and the Microsoft Teams home screen, among other features.
 
@@ -106,7 +50,7 @@ Google has released the first Android 18 beta for Pixel smartphones, about two m
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 14. China-linked hackers suspected of breaching the CIA and FBI
+## 7. China-linked hackers suspected of breaching the CIA and FBI
 
 China-linked hackers are suspected of infiltrating several U.S. government networks, including sensitive CIA and FBI systems, using AI tools. The attacks reportedly relied on Artex, a tool capable of automating cyberattacks against numerous organizations.
 
@@ -114,7 +58,7 @@ China-linked hackers are suspected of infiltrating several U.S. government netwo
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 15. TSMC adds 100 billion dollars to its Arizona investment
+## 8. TSMC adds 100 billion dollars to its Arizona investment
 
 TSMC will invest an additional 100 billion dollars in its chip manufacturing campus in Arizona, bringing its total commitment to the Phoenix site to 265 billion dollars. The announcement was made during a livestreamed groundbreaking ceremony for the campus’s fifth wafer fab.
 
@@ -122,7 +66,7 @@ TSMC will invest an additional 100 billion dollars in its chip manufacturing cam
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 16. Alan Dye explains why he left Apple to join Meta
+## 9. Alan Dye explains why he left Apple to join Meta
 
 Apple’s former head of software design, Alan Dye, explains why he joined Meta.
 
@@ -130,7 +74,7 @@ Apple’s former head of software design, Alan Dye, explains why he joined Meta.
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 17. Alibaba’s Qwen4 model leads its category but uses more tokens
+## 10. Alibaba’s Qwen4 model leads its category but uses more tokens
 
 Alibaba’s open-weight Qwen4 model is being described as the best-performing model in its size category, but it uses far more tokens.
 
@@ -138,7 +82,7 @@ Alibaba’s open-weight Qwen4 model is being described as the best-performing mo
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 18. Foundation fires its co-founder after a dispute over a 4.6 million dollar loan
+## 11. Foundation fires its co-founder after a dispute over a 4.6 million dollar loan
 
 The CEO of robotics startup Foundation fired co-founder Mike LeBlanc after a dispute involving a 4.6 million dollar loan.
 
@@ -146,7 +90,7 @@ The CEO of robotics startup Foundation fired co-founder Mike LeBlanc after a dis
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 19. Bitcoin’s drop puts Trump Media’s new 200 million dollar loan to the test
+## 12. Bitcoin’s drop puts Trump Media’s new 200 million dollar loan to the test
 
 The decline in bitcoin is putting Trump Media’s new 200 million dollar loan to the test.
 
@@ -154,7 +98,7 @@ The decline in bitcoin is putting Trump Media’s new 200 million dollar loan to
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 20. The Oscars would accept a pay cut to move from Disney to YouTube
+## 13. The Oscars would accept a pay cut to move from Disney to YouTube
 
 The Oscars would accept a pay cut to leave Disney and move to YouTube.
 
@@ -162,7 +106,7 @@ The Oscars would accept a pay cut to leave Disney and move to YouTube.
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 21. A driver uses Claude to diagnose a breakdown from an audio recording
+## 14. A driver uses Claude to diagnose a breakdown from an audio recording
 
 A car owner used Claude to diagnose a mechanical problem from a two-minute audio recording.
 
@@ -170,7 +114,7 @@ A car owner used Claude to diagnose a mechanical problem from a two-minute audio
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 22. A new permitting law could reshape data centers and startups
+## 15. A new permitting law could reshape data centers and startups
 
 A new permitting law could bring significant changes for data centers and startups.
 
@@ -178,7 +122,7 @@ A new permitting law could bring significant changes for data centers and startu
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 23. Meta removes 1.8 million accounts suspected of sextortion
+## 16. Meta removes 1.8 million accounts suspected of sextortion
 
 Meta has removed 1.8 million accounts suspected of being linked to sextortion activities.
 
@@ -186,7 +130,7 @@ Meta has removed 1.8 million accounts suspected of being linked to sextortion ac
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 24. Anthropic publishes a loss curve and proposes several AI metrics
+## 17. Anthropic publishes a loss curve and proposes several AI metrics
 
 Anthropic has published a loss curve and proposed an approach to measuring the pace of AI development based on several metrics.
 
@@ -194,7 +138,7 @@ Anthropic has published a loss curve and proposed an approach to measuring the p
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 25. A Japanese artist creates 600 million fake documents with AI
+## 18. A Japanese artist creates 600 million fake documents with AI
 
 A Japanese artist created 600 million fake records with AI to poison stolen data sold online.
 
@@ -202,7 +146,7 @@ A Japanese artist created 600 million fake records with AI to poison stolen data
 - Sources: Techpresso
 - Received: 2026-12-05T18:21+01:00
 
-## 26. Disney unveils five new corporate culture principles
+## 19. Disney unveils five new corporate culture principles
 
 At a meeting this week, Disney CEO Josh D’Amaro presented a five-point plan to strengthen the company’s culture. BI obtained exclusive details and gathered employee reactions.
 
@@ -210,7 +154,7 @@ At a meeting this week, Disney CEO Josh D’Amaro presented a five-point plan to
 - Sources: Business Insider
 - Received: 2026-12-05T18:00+01:00
 
-## 27. Improve Claude prompting by briefing it like a new colleague
+## 20. Improve Claude prompting by briefing it like a new colleague
 
 The author explains that vague prompts produce generic answers and recommends specifying the context, audience, format, and elements to exclude. The article presents 30 tips based on Anthropic’s recommendations, including explaining the reason behind an instruction and placing long documents before the question.
 
@@ -218,7 +162,7 @@ The author explains that vague prompts produce generic answers and recommends sp
 - Sources: Cyber Corsairs
 - Received: 2026-12-05T16:07+01:00
 
-## 28. Anthropic’s best practices for prompting
+## 21. Anthropic’s best practices for prompting
 
 This guide presents Anthropic’s recommendations for writing better prompts, including the read-aloud example and the value of explaining the reason for an instruction rather than giving only the rule.
 
@@ -226,7 +170,7 @@ This guide presents Anthropic’s recommendations for writing better prompts, in
 - Sources: Cyber Corsairs
 - Received: 2026-12-05T16:07+01:00
 
-## 29. Use varied examples to guide a response’s style
+## 22. Use varied examples to guide a response’s style
 
 This section explains that three to five varied examples placed in dedicated tags are more effective than a long description of the desired style. The tags help the model imitate the tone without reusing the examples’ subject matter.
 
@@ -234,7 +178,7 @@ This section explains that three to five varied examples placed in dedicated tag
 - Sources: Cyber Corsairs
 - Received: 2026-12-05T16:07+01:00
 
-## 30. Anthropic recommends placing long documents before the question
+## 23. Anthropic recommends placing long documents before the question
 
 Anthropic says that placing long documents before the question can improve responses by up to 30% on complex tasks. The guide also recommends asking for relevant quotes first and separating instructions, context, and data into distinct blocks.
 
@@ -242,7 +186,7 @@ Anthropic says that placing long documents before the question can improve respo
 - Sources: Cyber Corsairs
 - Received: 2026-12-05T16:07+01:00
 
-## 31. An overview of prompt engineering principles
+## 24. An overview of prompt engineering principles
 
 This page presents the basics of prompt engineering and explains when better wording may be the right solution for improving results.
 
@@ -250,82 +194,10 @@ This page presents the basics of prompt engineering and explains when better wor
 - Sources: Cyber Corsairs
 - Received: 2026-12-05T16:07+01:00
 
-## 32. Anthropic offers a free interactive prompting tutorial
+## 25. Anthropic offers a free interactive prompting tutorial
 
 The free tutorial presents these practices one lesson at a time and offers exercises to complete independently.
 
 - Link: https://github.com/anthropics/prompt-eng-interactive-tutorial
 - Sources: Cyber Corsairs
 - Received: 2026-12-05T16:07+01:00
-
-## 33. Warren Buffett, major Apple investor, dies at 96
-
-Warren Buffett, former CEO of Berkshire Hathaway and a major Apple investor, has died at 96. Apple had long been among Berkshire Hathaway’s largest holdings.
-
-- Link: https://us.list-manage.com/CPep2xpDaR1?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 34. QuickTime paved the way for modern video streaming
-
-Apple’s video player, launched in 1991, played a major role in shaping what we watch online today. Microsoft reportedly even tried to hinder its development.
-
-- Link: https://us.list-manage.com/El6sCM39ITj?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 35. Apple’s lawsuit against Jon Prosser could be delayed until 2028
-
-YouTuber Jon Prosser is requesting an additional year to prepare his defense in Apple’s lawsuit over leaks related to iOS 26. Apple wants a trial by June 2027.
-
-- Link: https://us.list-manage.com/QG260i4bWbd?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 36. Class action over Apple Pay fees remains in place
-
-A class action concerning Apple Pay fees retains its status despite Apple’s attempt to appeal.
-
-- Link: https://appleinsider.com/articles/26/12/01/apple-pay-fee-lawsuit-retains-class-action-status-despite-apples-attempt-to-appeal
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 37. A British court rejects Optis in its patent dispute with Apple
-
-British courts ruled against Optis in a 502 million dollar patent case involving Apple. However, Apple will not have to pay those damages.
-
-- Link: https://appleinsider.com/articles/26/12/02/uk-rules-against-optis-in-502-patent-case-against-apple
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 38. Apple removes 19 fake Meta Ads Manager apps from the App Store
-
-Apple removed 19 apps that impersonated Meta Ads Manager using a bait-and-switch technique. Reviewers saw generic professional tools, while users were shown genuine Facebook login screens.
-
-- Link: https://us.list-manage.com/P9eudMU80cQ?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 39. Government spyware remained on the App Store for six months
-
-The government spyware UltraMob remained on the App Store for six months under the vague name MySupport.
-
-- Link: https://appleinsider.com/articles/26/11/30/government-malware-app-was-on-app-store-for-six-months
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 40. Anthropic slows release of its most advanced AI models
-
-Anthropic has announced that it will slow the release of its most advanced AI models to ensure their safety.
-
-- Link: https://appleinsider.com/articles/26/11/30/anthropic-pauses-advanced-ai-model-release-to-enhance-safety-security
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
-
-## 41. UV exposure tracker created with Apple Shortcuts
-
-AppleInsider created a tool with the Shortcuts app that estimates exposure to ultraviolet rays during outdoor activities.
-
-- Link: https://appleinsider.com/articles/26/12/04/how-i-built-a-uv-exposure-tracker-with-apple-shortcuts-in-ipados-27
-- Sources: AppleInsider
-- Received: 2026-12-04T22:17+01:00
