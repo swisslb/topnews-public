@@ -1,6 +1,6 @@
 # All newsletter news — 2026-12-06
 
-Period: 2026-12-05T06:25+01:00 → 2026-12-06T06:25+01:00 · 25 news received
+Period: 2026-12-05T13:25+01:00 → 2026-12-06T13:25+01:00 · 25 news received
 
 ## 1. OpenAI makes revenue its new strategic priority
 
