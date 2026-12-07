@@ -1,12 +1,27 @@
 {
-  "date": "2026-12-06",
-  "news_count": 19,
+  "date": "2026-12-07",
+  "news_count": 32,
   "top5": [
     {
       "rank": 1,
+      "id": "g8372",
+      "title": "Cognition raises more than $3 billion at a $78 billion valuation",
+      "description": "Cognition, the maker of Devin, has raised more than $3 billion. Its valuation has reached $78 billion, up from $48 billion three months earlier.",
+      "link": "https://cognition.com/blog/cognition-at-78b",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-06T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Cognition’s $3 billion-plus raise at a $78 billion valuation underscores the enormous capital still flowing into AI coding agents and raises the stakes for competition in enterprise software development."
+    },
+    {
+      "rank": 2,
       "id": "g8169",
       "title": "AI agents are taking over Black Friday shopping",
-      "description": "Traffic from AI tools to retail websites doubled on Black Friday, while agent traffic to cart and checkout pages rose 517%. Visitors coming from an AI tool convert 68% better than others, and agents are expected to influence $75.8 billion in sales during Cyber Week.",
+      "description": "Traffic from AI tools to retail websites doubled on Black Friday, while agent traffic to cart and checkout pages increased by 517%. Visitors coming from an AI tool convert 68% better than others, and agents are expected to influence $75.8 billion in sales during Cyber Week.",
       "link": null,
       "sources": [
         "Techpresso"
@@ -15,72 +30,57 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "AI agents are already reshaping e-commerce, with referral traffic doubling, checkout activity up 517%, and the technology expected to influence $75.8 billion in Cyber Week sales."
-    },
-    {
-      "rank": 2,
-      "id": "g8359",
-      "title": "SpaceX wants to install data centers in a dangerous area of space",
-      "description": "SpaceX is considering installing data centers in space, in an area described as particularly dangerous.",
-      "link": "https://www.businessinsider.com/spacex-orbital-data-center-space-collision-starlink-starmind-elon-musk-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-06T12:30+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "SpaceX et Starlink",
-      "why": "SpaceX’s possible deployment of data centers in orbit signals a potentially transformative direction for cloud infrastructure, while highlighting major technical and safety risks."
+      "why": "AI-driven traffic and checkout activity surged during Black Friday, showing that shopping agents are beginning to influence billions of dollars in retail sales and reshape customer acquisition."
     },
     {
       "rank": 3,
-      "id": "g8355",
-      "title": "Nearly 90% of Trump Accounts have not yet been claimed",
-      "description": "Trump Accounts are tax-advantaged investment accounts for children. According to Brad Gerstner, about 90% of them have not been claimed, notably for three reasons identified by experts.",
-      "link": "https://l.businessinsider.com/a/zc/21432/0416f2f9bd5e4e0d897121844e536bd6/bf950031adaa458dae16a357c6ce58a1",
+      "id": "g8369",
+      "title": "Amazon requires preapproval for AI-powered toys",
+      "description": "Amazon has begun requiring preapproval for toys that use AI, after safety tests showed that some gave children dangerous advice. New requirements include content filters and parental controls.",
+      "link": "https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/",
       "sources": [
-        "Business Insider"
+        "The Neuron"
       ],
-      "received_at": "2026-12-06T12:30+01:00",
+      "received_at": "2026-12-06T19:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The extremely low uptake of Trump Accounts suggests substantial implementation or communication problems for a major child-investment policy."
+      "why": "Amazon’s preapproval rules for AI-powered toys signal that child-safety concerns are pushing AI oversight into consumer products and could set a precedent for broader regulation."
     },
     {
       "rank": 4,
-      "id": "g8352",
-      "title": "Cybersecurity experts become indispensable amid new risks",
-      "description": "Recent outages and concerns about encryption have put cybersecurity professionals at the center of attention. This challenging period could also increase demand for workers in the field.",
-      "link": "https://l.businessinsider.com/z/c/21432/0416f2f9bd5e4e0d897121844e536bd6/6a493781178e43f2ba325a5d392bcda4",
+      "id": "g8153",
+      "title": "Google launches MedGemma 2, an open model for healthcare applications",
+      "description": "Google has launched MedGemma 2, an open model designed to create healthcare applications. A smaller version can run offline on a phone.",
+      "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
       "sources": [
-        "Business Insider"
+        "The Neuron"
       ],
-      "received_at": "2026-12-06T12:30+01:00",
+      "received_at": "2026-12-06T19:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Recent outages and emerging encryption threats are increasing the strategic importance of cybersecurity expertise and could drive demand for security talent."
+      "why": "Google’s open MedGemma 2, including a phone-capable version, could accelerate healthcare AI adoption by lowering the cost and infrastructure requirements for developers."
     },
     {
       "rank": 5,
-      "id": "g8360",
-      "title": "Artificial intelligence is moving into the real world",
-      "description": "AI is no longer limited to software and is beginning to spread into the physical world.",
-      "link": "https://www.businessinsider.com/ai-real-world-physical-restaurants-recipes-knitting-books-2026-12",
+      "id": "g8329",
+      "title": "YouTube excludes fully AI-generated songs from subscription revenue",
+      "description": "YouTube will no longer pay subscription revenue for songs generated entirely by AI, although they can still generate advertising revenue. Artists can report tracks that imitate their voices and request their removal.",
+      "link": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
       "sources": [
-        "Business Insider"
+        "The Neuron"
       ],
-      "received_at": "2026-12-06T12:30+01:00",
+      "received_at": "2026-12-06T19:31+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "AI’s expansion from software into the physical world points to a broader technology shift affecting robotics, industrial systems, and real-world operations."
+      "followed_topic": null,
+      "why": "YouTube’s decision to exclude fully AI-generated songs from subscription revenue establishes an important platform precedent for how generative AI content will be monetized and governed."
     }
   ],
   "period": {
-    "from": "2026-12-05T19:25+01:00",
-    "to": "2026-12-06T19:25+01:00"
+    "from": "2026-12-06T06:25+01:00",
+    "to": "2026-12-07T06:25+01:00"
   },
-  "generated_at": "2026-12-06T19:25+01:00"
+  "generated_at": "2026-12-07T06:25+01:00"
 }
