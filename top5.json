@@ -1,12 +1,27 @@
 {
   "date": "2026-12-07",
-  "news_count": 32,
+  "news_count": 81,
   "top5": [
     {
       "rank": 1,
+      "id": "g8414",
+      "title": "Taiwan investigates suspected exports of AI servers to China",
+      "description": "Taiwan’s Ministry of Economic Affairs is working with US authorities on an investigation into possible illegal shipments of advanced AI servers to China through third countries, according to Reuters.",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-07T11:47+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Taiwan’s investigation into suspected third-country shipments of advanced AI servers to China highlights escalating enforcement and geopolitical risks around the AI hardware supply chain."
+    },
+    {
+      "rank": 2,
       "id": "g8372",
-      "title": "Cognition raises more than $3 billion at a $78 billion valuation",
-      "description": "Cognition, the maker of Devin, has raised more than $3 billion. Its valuation has reached $78 billion, up from $48 billion three months earlier.",
+      "title": "Cognition raises more than 3 billion dollars at a 78-billion-dollar valuation",
+      "description": "Cognition, the developer of Devin, has raised more than 3 billion dollars. Its valuation has reached 78 billion dollars, up from 48 billion three months earlier.",
       "link": "https://cognition.com/blog/cognition-at-78b",
       "sources": [
         "The Neuron"
@@ -15,10 +30,26 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Cognition’s $3 billion-plus raise at a $78 billion valuation underscores the enormous capital still flowing into AI coding agents and raises the stakes for competition in enterprise software development."
+      "why": "Cognition’s reported $3 billion-plus financing at a $78 billion valuation signals exceptionally high investor expectations for autonomous software-development agents and intensifies competition in enterprise AI."
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "id": "g8405",
+      "title": "NSA considers restricting AI research on encryption",
+      "description": "According to Reuters, the NSA is studying new rules for AI-related cryptography research that could require security clearances and priority access to important discoveries. These restrictions are not official, and their details remain unknown.",
+      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "sources": [
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-07T11:47+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Possible NSA restrictions on AI-related cryptography research could reshape access to cybersecurity breakthroughs and impose significant compliance constraints on companies and researchers."
+    },
+    {
+      "rank": 4,
       "id": "g8169",
       "title": "AI agents are taking over Black Friday shopping",
       "description": "Traffic from AI tools to retail websites doubled on Black Friday, while agent traffic to cart and checkout pages increased by 517%. Visitors coming from an AI tool convert 68% better than others, and agents are expected to influence $75.8 billion in sales during Cyber Week.",
@@ -30,57 +61,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "AI-driven traffic and checkout activity surged during Black Friday, showing that shopping agents are beginning to influence billions of dollars in retail sales and reshape customer acquisition."
-    },
-    {
-      "rank": 3,
-      "id": "g8369",
-      "title": "Amazon requires preapproval for AI-powered toys",
-      "description": "Amazon has begun requiring preapproval for toys that use AI, after safety tests showed that some gave children dangerous advice. New requirements include content filters and parental controls.",
-      "link": "https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-06T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Amazon’s preapproval rules for AI-powered toys signal that child-safety concerns are pushing AI oversight into consumer products and could set a precedent for broader regulation."
-    },
-    {
-      "rank": 4,
-      "id": "g8153",
-      "title": "Google launches MedGemma 2, an open model for healthcare applications",
-      "description": "Google has launched MedGemma 2, an open model designed to create healthcare applications. A smaller version can run offline on a phone.",
-      "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-06T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Google’s open MedGemma 2, including a phone-capable version, could accelerate healthcare AI adoption by lowering the cost and infrastructure requirements for developers."
+      "why": "The sharp rise in AI-agent shopping traffic and checkout activity suggests that autonomous agents are beginning to influence retail economics, conversion rates, and customer-acquisition strategies."
     },
     {
       "rank": 5,
-      "id": "g8329",
-      "title": "YouTube excludes fully AI-generated songs from subscription revenue",
-      "description": "YouTube will no longer pay subscription revenue for songs generated entirely by AI, although they can still generate advertising revenue. Artists can report tracks that imitate their voices and request their removal.",
-      "link": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "id": "g8412",
+      "title": "DeepMind converts nearly 28,000 mathematics papers into verifiable code",
+      "description": "Google DeepMind has released Formal Papers, a collection of 27,939 mathematics and computer science papers rewritten in Lean so that every step of their reasoning can be verified by computer. The 1,109 results flagged as refuted should be treated as leads, since the errors may come from the translation into Lean rather than the original papers.",
+      "link": "https://github.com/google-deepmind/formal-papers",
       "sources": [
         "The Neuron"
       ],
-      "received_at": "2026-12-06T19:31+01:00",
+      "received_at": "2026-12-07T11:47+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "YouTube’s decision to exclude fully AI-generated songs from subscription revenue establishes an important platform precedent for how generative AI content will be monetized and governed."
+      "why": "DeepMind’s conversion of nearly 28,000 mathematics and computer-science papers into Lean code could accelerate the verification, reuse, and discovery of formal mathematical knowledge."
     }
   ],
   "period": {
-    "from": "2026-12-06T06:25+01:00",
-    "to": "2026-12-07T06:25+01:00"
+    "from": "2026-12-06T13:25+01:00",
+    "to": "2026-12-07T13:25+01:00"
   },
-  "generated_at": "2026-12-07T06:25+01:00"
+  "generated_at": "2026-12-07T13:25+01:00"
 }
