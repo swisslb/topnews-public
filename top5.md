@@ -1,53 +1,53 @@
-# Top 5 news of the day — 2026-12-06
+# Top 5 news of the day — 2026-12-07
 
-Period: 2026-12-05T19:25+01:00 → 2026-12-06T19:25+01:00 · 19 news received
+Period: 2026-12-06T06:25+01:00 → 2026-12-07T06:25+01:00 · 32 news received
 
-## 1. AI agents are taking over Black Friday shopping
+## 1. Cognition raises more than $3 billion at a $78 billion valuation
 
-**Why it matters:** AI agents are already reshaping e-commerce, with referral traffic doubling, checkout activity up 517%, and the technology expected to influence $75.8 billion in Cyber Week sales.
+**Why it matters:** Cognition’s $3 billion-plus raise at a $78 billion valuation underscores the enormous capital still flowing into AI coding agents and raises the stakes for competition in enterprise software development.
 
-Traffic from AI tools to retail websites doubled on Black Friday, while agent traffic to cart and checkout pages rose 517%. Visitors coming from an AI tool convert 68% better than others, and agents are expected to influence $75.8 billion in sales during Cyber Week.
+Cognition, the maker of Devin, has raised more than $3 billion. Its valuation has reached $78 billion, up from $48 billion three months earlier.
+
+- Link: https://cognition.com/blog/cognition-at-78b
+- Sources: The Neuron
+- Received: 2026-12-06T19:31+01:00
+
+## 2. AI agents are taking over Black Friday shopping
+
+**Why it matters:** AI-driven traffic and checkout activity surged during Black Friday, showing that shopping agents are beginning to influence billions of dollars in retail sales and reshape customer acquisition.
+
+Traffic from AI tools to retail websites doubled on Black Friday, while agent traffic to cart and checkout pages increased by 517%. Visitors coming from an AI tool convert 68% better than others, and agents are expected to influence $75.8 billion in sales during Cyber Week.
 
 - Link: —
 - Sources: Techpresso
 - Received: 2026-12-06T17:32+01:00
 
-## 2. SpaceX wants to install data centers in a dangerous area of space
+## 3. Amazon requires preapproval for AI-powered toys
 
-**Why it matters:** SpaceX’s possible deployment of data centers in orbit signals a potentially transformative direction for cloud infrastructure, while highlighting major technical and safety risks.
+**Why it matters:** Amazon’s preapproval rules for AI-powered toys signal that child-safety concerns are pushing AI oversight into consumer products and could set a precedent for broader regulation.
 
-SpaceX is considering installing data centers in space, in an area described as particularly dangerous.
+Amazon has begun requiring preapproval for toys that use AI, after safety tests showed that some gave children dangerous advice. New requirements include content filters and parental controls.
 
-- Link: https://www.businessinsider.com/spacex-orbital-data-center-space-collision-starlink-starmind-elon-musk-2026-12
-- Sources: Business Insider
-- Received: 2026-12-06T12:30+01:00
+- Link: https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/
+- Sources: The Neuron
+- Received: 2026-12-06T19:31+01:00
 
-## 3. Nearly 90% of Trump Accounts have not yet been claimed
+## 4. Google launches MedGemma 2, an open model for healthcare applications
 
-**Why it matters:** The extremely low uptake of Trump Accounts suggests substantial implementation or communication problems for a major child-investment policy.
+**Why it matters:** Google’s open MedGemma 2, including a phone-capable version, could accelerate healthcare AI adoption by lowering the cost and infrastructure requirements for developers.
 
-Trump Accounts are tax-advantaged investment accounts for children. According to Brad Gerstner, about 90% of them have not been claimed, notably for three reasons identified by experts.
+Google has launched MedGemma 2, an open model designed to create healthcare applications. A smaller version can run offline on a phone.
 
-- Link: https://l.businessinsider.com/a/zc/21432/0416f2f9bd5e4e0d897121844e536bd6/bf950031adaa458dae16a357c6ce58a1
-- Sources: Business Insider
-- Received: 2026-12-06T12:30+01:00
+- Link: https://blog.google/innovation-and-ai/technology/health/medgemma-2/
+- Sources: The Neuron
+- Received: 2026-12-06T19:31+01:00
 
-## 4. Cybersecurity experts become indispensable amid new risks
+## 5. YouTube excludes fully AI-generated songs from subscription revenue
 
-**Why it matters:** Recent outages and emerging encryption threats are increasing the strategic importance of cybersecurity expertise and could drive demand for security talent.
+**Why it matters:** YouTube’s decision to exclude fully AI-generated songs from subscription revenue establishes an important platform precedent for how generative AI content will be monetized and governed.
 
-Recent outages and concerns about encryption have put cybersecurity professionals at the center of attention. This challenging period could also increase demand for workers in the field.
+YouTube will no longer pay subscription revenue for songs generated entirely by AI, although they can still generate advertising revenue. Artists can report tracks that imitate their voices and request their removal.
 
-- Link: https://l.businessinsider.com/z/c/21432/0416f2f9bd5e4e0d897121844e536bd6/6a493781178e43f2ba325a5d392bcda4
-- Sources: Business Insider
-- Received: 2026-12-06T12:30+01:00
-
-## 5. Artificial intelligence is moving into the real world
-
-**Why it matters:** AI’s expansion from software into the physical world points to a broader technology shift affecting robotics, industrial systems, and real-world operations.
-
-AI is no longer limited to software and is beginning to spread into the physical world.
-
-- Link: https://www.businessinsider.com/ai-real-world-physical-restaurants-recipes-knitting-books-2026-12
-- Sources: Business Insider
-- Received: 2026-12-06T12:30+01:00
+- Link: https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/
+- Sources: The Neuron
+- Received: 2026-12-06T19:31+01:00
