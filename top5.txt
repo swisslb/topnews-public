@@ -1,10 +1,30 @@
 # Top 5 news of the day — 2026-12-07
 
-Period: 2026-12-06T13:25+01:00 → 2026-12-07T13:25+01:00 · 81 news received
+Period: 2026-12-06T19:25+01:00 → 2026-12-07T19:25+01:00 · 121 news received
 
-## 1. Taiwan investigates suspected exports of AI servers to China
+## 1. TSMC adds $100 billion to its Arizona expansion
 
-**Why it matters:** Taiwan’s investigation into suspected third-country shipments of advanced AI servers to China highlights escalating enforcement and geopolitical risks around the AI hardware supply chain.
+**Why it matters:** TSMC’s additional $100 billion U.S. investment reinforces the strategic shift of advanced semiconductor manufacturing toward America and signals sustained demand for AI chips.
+
+TSMC will invest an additional $100 billion to expand its manufacturing capacity in Arizona amid growing demand for semiconductors.
+
+- Link: https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
+- Sources: TLDR IT
+- Received: 2026-12-07T14:56+01:00
+
+## 2. Nvidia delays quarterly report due to internal control weaknesses
+
+**Why it matters:** Nvidia’s delayed filing and alleged internal-control weaknesses could materially affect investor confidence, financial reporting, and scrutiny of the AI chip leader.
+
+Nvidia is delaying its quarterly report because of significant weaknesses in its internal controls. The conduct of CEO Jensen Huang and another executive means that previous audit reports can no longer be considered reliable.
+
+- Link: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=kA9Aet&reflink=desktopwebshare_permalink
+- Sources: TLDR
+- Received: 2026-12-07T13:28+01:00
+
+## 3. Taiwan investigates suspected exports of AI servers to China
+
+**Why it matters:** Taiwan’s investigation into possible rerouting of advanced AI servers to China highlights intensifying export-control enforcement and geopolitical risks across the semiconductor supply chain.
 
 Taiwan’s Ministry of Economic Affairs is working with US authorities on an investigation into possible illegal shipments of advanced AI servers to China through third countries, according to Reuters.
 
@@ -12,42 +32,22 @@ Taiwan’s Ministry of Economic Affairs is working with US authorities on an inv
 - Sources: The Neuron
 - Received: 2026-12-07T11:47+01:00
 
-## 2. Cognition raises more than 3 billion dollars at a 78-billion-dollar valuation
+## 4. AWS launches its European sovereign cloud
 
-**Why it matters:** Cognition’s reported $3 billion-plus financing at a $78 billion valuation signals exceptionally high investor expectations for autonomous software-development agents and intensifies competition in enterprise AI.
+**Why it matters:** AWS’s launch of an isolated EU-operated sovereign cloud gives regulated European customers a major new option for data residency, operational autonomy, and compliance.
 
-Cognition, the developer of Devin, has raised more than 3 billion dollars. Its valuation has reached 78 billion dollars, up from 48 billion three months earlier.
+AWS launched a fully isolated infrastructure located and operated within the European Union. The service aims to strengthen data residency, operational autonomy, and European governance for regulated industries and the public sector.
 
-- Link: https://cognition.com/blog/cognition-at-78b
-- Sources: The Neuron
-- Received: 2026-12-06T19:31+01:00
+- Link: https://www.infoworld.com/article/4256672/evaluating-sovereign-cloud-a-complete-overview.html
+- Sources: TLDR IT
+- Received: 2026-12-07T14:56+01:00
 
-## 3. NSA considers restricting AI research on encryption
+## 5. OpenAI and Anthropic warn of weaknesses in cryptography
 
-**Why it matters:** Possible NSA restrictions on AI-related cryptography research could reshape access to cybersecurity breakthroughs and impose significant compliance constraints on companies and researchers.
+**Why it matters:** OpenAI and Anthropic’s reported cryptographic findings accelerate the need for organizations to plan post-quantum migration before currently deployed protections become vulnerable.
 
-According to Reuters, the NSA is studying new rules for AI-related cryptography research that could require security clearances and priority access to important discoveries. These restrictions are not official, and their details remain unknown.
+The two labs confirmed that their researchers had discovered weaknesses in some cryptography protecting the Internet and had reported them to the U.S. government. With no immediate threat, they support accelerating the transition to post-quantum cryptography and are strengthening their own systems in 2027.
 
-- Link: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
-- Sources: The Neuron, Vision IA
-- Received: 2026-12-07T11:47+01:00
-
-## 4. AI agents are taking over Black Friday shopping
-
-**Why it matters:** The sharp rise in AI-agent shopping traffic and checkout activity suggests that autonomous agents are beginning to influence retail economics, conversion rates, and customer-acquisition strategies.
-
-Traffic from AI tools to retail websites doubled on Black Friday, while agent traffic to cart and checkout pages increased by 517%. Visitors coming from an AI tool convert 68% better than others, and agents are expected to influence $75.8 billion in sales during Cyber Week.
-
-- Link: —
-- Sources: Techpresso
-- Received: 2026-12-06T17:32+01:00
-
-## 5. DeepMind converts nearly 28,000 mathematics papers into verifiable code
-
-**Why it matters:** DeepMind’s conversion of nearly 28,000 mathematics and computer-science papers into Lean code could accelerate the verification, reuse, and discovery of formal mathematical knowledge.
-
-Google DeepMind has released Formal Papers, a collection of 27,939 mathematics and computer science papers rewritten in Lean so that every step of their reasoning can be verified by computer. The 1,109 results flagged as refuted should be treated as leads, since the errors may come from the translation into Lean rather than the original papers.
-
-- Link: https://github.com/google-deepmind/formal-papers
-- Sources: The Neuron
-- Received: 2026-12-07T11:47+01:00
+- Link: https://www.anthropic.com/news/joint-statement-cryptography
+- Sources: Superhuman
+- Received: 2026-12-07T15:10+01:00
