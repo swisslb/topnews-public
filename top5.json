@@ -1,9 +1,39 @@
 {
   "date": "2026-12-07",
-  "news_count": 81,
+  "news_count": 121,
   "top5": [
     {
       "rank": 1,
+      "id": "g8334",
+      "title": "TSMC adds $100 billion to its Arizona expansion",
+      "description": "TSMC will invest an additional $100 billion to expand its manufacturing capacity in Arizona amid growing demand for semiconductors.",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-07T14:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "TSMC’s additional $100 billion U.S. investment reinforces the strategic shift of advanced semiconductor manufacturing toward America and signals sustained demand for AI chips."
+    },
+    {
+      "rank": 2,
+      "id": "g8462",
+      "title": "Nvidia delays quarterly report due to internal control weaknesses",
+      "description": "Nvidia is delaying its quarterly report because of significant weaknesses in its internal controls. The conduct of CEO Jensen Huang and another executive means that previous audit reports can no longer be considered reliable.",
+      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=kA9Aet&reflink=desktopwebshare_permalink",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-07T13:28+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Nvidia’s delayed filing and alleged internal-control weaknesses could materially affect investor confidence, financial reporting, and scrutiny of the AI chip leader."
+    },
+    {
+      "rank": 3,
       "id": "g8414",
       "title": "Taiwan investigates suspected exports of AI servers to China",
       "description": "Taiwan’s Ministry of Economic Affairs is working with US authorities on an investigation into possible illegal shipments of advanced AI servers to China through third countries, according to Reuters.",
@@ -15,73 +45,42 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Taiwan’s investigation into suspected third-country shipments of advanced AI servers to China highlights escalating enforcement and geopolitical risks around the AI hardware supply chain."
-    },
-    {
-      "rank": 2,
-      "id": "g8372",
-      "title": "Cognition raises more than 3 billion dollars at a 78-billion-dollar valuation",
-      "description": "Cognition, the developer of Devin, has raised more than 3 billion dollars. Its valuation has reached 78 billion dollars, up from 48 billion three months earlier.",
-      "link": "https://cognition.com/blog/cognition-at-78b",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-06T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Cognition’s reported $3 billion-plus financing at a $78 billion valuation signals exceptionally high investor expectations for autonomous software-development agents and intensifies competition in enterprise AI."
-    },
-    {
-      "rank": 3,
-      "id": "g8405",
-      "title": "NSA considers restricting AI research on encryption",
-      "description": "According to Reuters, the NSA is studying new rules for AI-related cryptography research that could require security clearances and priority access to important discoveries. These restrictions are not official, and their details remain unknown.",
-      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-07T11:47+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Possible NSA restrictions on AI-related cryptography research could reshape access to cybersecurity breakthroughs and impose significant compliance constraints on companies and researchers."
+      "why": "Taiwan’s investigation into possible rerouting of advanced AI servers to China highlights intensifying export-control enforcement and geopolitical risks across the semiconductor supply chain."
     },
     {
       "rank": 4,
-      "id": "g8169",
-      "title": "AI agents are taking over Black Friday shopping",
-      "description": "Traffic from AI tools to retail websites doubled on Black Friday, while agent traffic to cart and checkout pages increased by 517%. Visitors coming from an AI tool convert 68% better than others, and agents are expected to influence $75.8 billion in sales during Cyber Week.",
-      "link": null,
+      "id": "g8474",
+      "title": "AWS launches its European sovereign cloud",
+      "description": "AWS launched a fully isolated infrastructure located and operated within the European Union. The service aims to strengthen data residency, operational autonomy, and European governance for regulated industries and the public sector.",
+      "link": "https://www.infoworld.com/article/4256672/evaluating-sovereign-cloud-a-complete-overview.html",
       "sources": [
-        "Techpresso"
+        "TLDR IT"
       ],
-      "received_at": "2026-12-06T17:32+01:00",
+      "received_at": "2026-12-07T14:56+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The sharp rise in AI-agent shopping traffic and checkout activity suggests that autonomous agents are beginning to influence retail economics, conversion rates, and customer-acquisition strategies."
+      "why": "AWS’s launch of an isolated EU-operated sovereign cloud gives regulated European customers a major new option for data residency, operational autonomy, and compliance."
     },
     {
       "rank": 5,
-      "id": "g8412",
-      "title": "DeepMind converts nearly 28,000 mathematics papers into verifiable code",
-      "description": "Google DeepMind has released Formal Papers, a collection of 27,939 mathematics and computer science papers rewritten in Lean so that every step of their reasoning can be verified by computer. The 1,109 results flagged as refuted should be treated as leads, since the errors may come from the translation into Lean rather than the original papers.",
-      "link": "https://github.com/google-deepmind/formal-papers",
+      "id": "g8482",
+      "title": "OpenAI and Anthropic warn of weaknesses in cryptography",
+      "description": "The two labs confirmed that their researchers had discovered weaknesses in some cryptography protecting the Internet and had reported them to the U.S. government. With no immediate threat, they support accelerating the transition to post-quantum cryptography and are strengthening their own systems in 2027.",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "sources": [
-        "The Neuron"
+        "Superhuman"
       ],
-      "received_at": "2026-12-07T11:47+01:00",
+      "received_at": "2026-12-07T15:10+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": null,
-      "why": "DeepMind’s conversion of nearly 28,000 mathematics and computer-science papers into Lean code could accelerate the verification, reuse, and discovery of formal mathematical knowledge."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "OpenAI and Anthropic’s reported cryptographic findings accelerate the need for organizations to plan post-quantum migration before currently deployed protections become vulnerable."
     }
   ],
   "period": {
-    "from": "2026-12-06T13:25+01:00",
-    "to": "2026-12-07T13:25+01:00"
+    "from": "2026-12-06T19:25+01:00",
+    "to": "2026-12-07T19:25+01:00"
   },
-  "generated_at": "2026-12-07T13:25+01:00"
+  "generated_at": "2026-12-07T19:25+01:00"
 }
