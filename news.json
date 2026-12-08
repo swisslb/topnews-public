@@ -1,53 +1,166 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "period": {
-    "from": "2026-12-06T19:25+01:00",
-    "to": "2026-12-07T19:25+01:00"
+    "from": "2026-12-07T06:25+01:00",
+    "to": "2026-12-08T06:25+01:00"
   },
-  "news_count": 121,
+  "news_count": 125,
   "news": [
     {
+      "id": "g8405",
+      "title": "NSA Considers Restricting AI Research in Cryptography",
+      "description": "The NSA is considering significant restrictions on research using AI to crack codes, including security clearances and prior access to major results. Google, OpenAI and Anthropic have already suspended some research at its request.",
+      "link": "https://www.digitaltrends.com/computing/americas-top-spy-agency-wants-to-keep-ais-code-breaking-discoveries-to-itself-first/",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8383",
+      "title": "OpenAI Claims to Have Solved a Century-Old Mathematical Problem",
+      "description": "OpenAI claims one of its models has disproved the smooth Poincaré conjecture in four dimensions, an open topology problem for more than a century. The proof, presented in six manuscripts, still needs independent evaluation.",
+      "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "sources": [
+        "Techpresso",
+        "TLDR",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
       "id": "g8398",
-      "title": "Vibe-coding startup Anything shuts down its AI app platform",
-      "description": "Anything is ending its AI app development platform, with editing stopping on December 11 and hosting on January 4. The shutdown highlights risks related to portability, source-code ownership, and dependence on these tools’ infrastructure.",
+      "title": "Anything Shuts Down Its AI App Generator",
+      "description": "Vibe-coding startup Anything is shutting down its AI app generator, a year after reaching a valuation of $100 million.",
       "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "sources": [
+        "Techpresso",
         "TLDR IT",
         "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-07T14:56+01:00",
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 4,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8401",
+      "title": "Apple Considers a Dedicated App Store for AI Agents",
+      "description": "Apple has reportedly discussed internally launching an App Store for AI agents, which could be installed alongside iPhone apps. The project must nevertheless address privacy and security concerns.",
+      "link": "https://thenextweb.com/news/apple-app-store-ai-agents-bloomberg",
+      "sources": [
+        "Techpresso",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g8380",
+      "title": "Pangram CEO Warns Against Excessive Trust in Its AI Detector",
+      "description": "Pangram’s own CEO believes users place more trust in the company’s AI detector than they should.",
+      "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
       "covered_by": 3,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g8383",
-      "title": "OpenAI proof challenges the smooth 4D Poincaré conjecture",
-      "description": "An OpenAI paper appears to show that the smooth four-dimensional Poincaré conjecture is false. OpenAI published two proofs, but only one approach has a formalized proof in Lean.",
-      "link": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "id": "g8391",
+      "title": "OpenAI and Anthropic Warn of Cryptography Weaknesses",
+      "description": "The two labs confirmed that their researchers had discovered weaknesses in some cryptography protecting the internet and reported them to the U.S. government. With no immediate threat, they support accelerating the transition to post-quantum cryptography and are strengthening their own systems in 2027.",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "sources": [
-        "TLDR",
+        "Superhuman",
         "Vision IA"
       ],
-      "received_at": "2026-12-07T13:28+01:00",
+      "received_at": "2026-12-07T15:10+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g8043",
-      "title": "OpenAI models remain available in Build, the former Cursor",
-      "description": "OpenAI has signed an agreement with SpaceX to keep its models, including Astra, available in Build, Cursor’s new coding tool. The companies cite technical advances ensuring service continuity.",
-      "link": "https://x.com/OpenAI/status/2128275305320399293",
+      "id": "g8222",
+      "title": "OpenAI’s annualized revenue stagnates around $50 billion",
+      "description": "OpenAI’s annualized revenue reportedly remained flat for two months despite the launch of new flagship models, causing the company to miss its quarterly growth projections.",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "sources": [
-        "Vision IA",
-        "The Neuron"
+        "TLDR IT",
+        "TLDR"
       ],
-      "received_at": "2026-12-07T10:31+01:00",
+      "received_at": "2026-12-07T14:56+01:00",
       "covered_by": 2,
       "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8502",
+      "title": "Tesla and SpaceX Abandon Merger",
+      "description": "Tesla and SpaceX have abandoned their merger plan after failing to agree on valuation and other key terms. Tesla dissolved its special committee and ended its advisers’ contracts.",
+      "link": "https://www.siliconrepublic.com/business/disagreement-over-valuation-derails-spacex-tesla-merger-talks",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
       "followed_topic": "SpaceX et Starlink"
+    },
+    {
+      "id": "g8508",
+      "title": "Blue Origin Raises $10 Billion from Major Investors",
+      "description": "Blue Origin has completed a $10 billion funding round backed by Amazon, Nvidia and OpenAI.",
+      "link": "https://thenextweb.com/news/blue-origin-10bn-first-outside-round-140bn",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8404",
+      "title": "Meta Deleted 1.5 Million Australian Teen Accounts",
+      "description": "Meta says it deleted 1.5 million accounts belonging to Australian teenagers over one year.",
+      "link": "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts",
+      "sources": [
+        "Techpresso",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8511",
+      "title": "Meta’s Muse AI Agent Is Now Available in the EU",
+      "description": "Meta’s Muse artificial intelligence agent is now available in the European Union.",
+      "link": "https://www.testingcatalog.com/muse-ai-agent-from-meta-is-now-available-in-the-eu/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
       "id": "g8489",
@@ -89,35 +202,9 @@
       "followed_topic": "Véhicules électriques et Tesla"
     },
     {
-      "id": "g8482",
-      "title": "OpenAI and Anthropic warn of cryptographic weaknesses",
-      "description": "The two labs confirmed that their researchers had discovered weaknesses in certain cryptographic systems protecting the Internet and had reported them to the U.S. government. With no immediate threat, they support accelerating the transition to post-quantum cryptography and are strengthening their own systems in 2027.",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-12-07T15:10+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g8222",
-      "title": "OpenAI’s annualized revenue stagnates around $50 billion",
-      "description": "OpenAI’s annualized revenue reportedly remained flat for two months despite the launch of new flagship models, causing the company to miss its quarterly growth projections.",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-07T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g8460",
-      "title": "Chrome will block ECDSA P-256 CA certificates",
-      "description": "Google plans to stop trusting certificate-authority keys using ECDSA P-256 starting March 15, as part of its transition to post-quantum cryptography. IT teams are urged to review their certificates, certificate chains, and affected dependencies.",
+      "id": "g8287",
+      "title": "Chrome Will Block ECDSA P-256 CA Certificates",
+      "description": "Google plans to stop trusting certificate authority keys using ECDSA P-256 starting March 15, as part of its transition to post-quantum cryptography. IT teams are urged to review their certificates, certificate chains and affected dependencies.",
       "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
       "sources": [
         "TLDR IT",
@@ -146,19 +233,6 @@
       "title": "Apple must reinvent iOS for artificial intelligence",
       "description": "Apple must reinvent its core software platform for AI, risking significant short-term financial costs and alienating some users. However, avoiding cannibalization of its business could cost even more in the long term.",
       "link": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTU5NywiZXhwIjoxNzk3MjA0Mzk3LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.K-OlrfnMOI-MfSkcW0QaqqQBKnqzXMGU57PsNQcLB-M",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-07T13:28+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g8330",
-      "title": "OpenAI makes revenue growth its priority ahead of its IPO",
-      "description": "OpenAI is asking teams to prioritize initiatives that quickly increase revenue rather than user growth. Ahead of its public offering, the company will notably adopt “time-discounted revenue” measurement.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTYwNSwiZXhwIjoxNzk3MjA0NDA1LCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.NjAXkaNcgJl46A9Xo8zBYt0qQrcFzj4U0WHwmXxRMno",
       "sources": [
         "TLDR"
       ],
@@ -207,51 +281,10 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g8405",
-      "title": "NSA considers restricting AI research on encryption",
-      "description": "According to Reuters, the NSA is studying new rules for AI-related cryptography research that could require security clearances and priority access to important discoveries. These restrictions are not official, and their details remain unknown.",
-      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-07T11:47+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8380",
-      "title": "Pangram acknowledges the limitations of its AI-generated text detector",
-      "description": "Pangram CEO Max Spero said the company’s AI-generated text detector was not infallible. Text combining human writing and AI generation is its main weakness.",
-      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-07T11:47+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g8390",
       "title": "Google brings Gemini 4 closer to Anthropic and OpenAI models",
       "description": "Gemini 4 models have reportedly been adopted by Replit and Rippling for software development and internal operations. Independent analyses place their capabilities on par with competing models.",
       "link": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-07T10:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g8391",
-      "title": "OpenAI and Anthropic accelerate their migration to post-quantum encryption",
-      "description": "While testing upcoming models, the two labs discovered weaknesses in some encryption systems used on the internet. They are bringing forward their migration to new standards to the first half of 2027.",
-      "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
       "sources": [
         "Vision IA"
       ],
@@ -287,31 +320,17 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g8329",
-      "title": "YouTube demonetizes fully AI-generated tracks",
-      "description": "YouTube excludes 100% AI-generated tracks from subscription revenue. Its detection tool now also covers singing voices to identify artist imitations.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "sources": [
-        "Vision IA",
-        "The Neuron"
-      ],
-      "received_at": "2026-12-07T10:31+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8401",
-      "title": "Apple is reportedly considering a dedicated App Store for AI agents",
-      "description": "According to Mark Gurman, each app could include its own AI agent, which Siri would then control. This idea is not official and, in his view, would not be enough to close Apple’s gap.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "id": "g8043",
+      "title": "OpenAI models remain available in Build, the former Cursor",
+      "description": "OpenAI has signed an agreement with SpaceX to keep its models, including Astra, available in Build, Cursor’s new coding tool. The companies cite technical advances ensuring service continuity.",
+      "link": "https://x.com/OpenAI/status/2128275305320399293",
       "sources": [
         "Vision IA"
       ],
       "received_at": "2026-12-07T10:31+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": "SpaceX et Starlink"
     },
     {
       "id": "g8409",
@@ -327,30 +346,173 @@
       "followed_topic": "SpaceX et Starlink"
     },
     {
-      "id": "g8368",
-      "title": "OpenAI Foundation funds AI engineers at nonprofits",
-      "description": "OpenAI Foundation has committed 100 million dollars to Frontier for All, a program that funds AI engineering positions at nonprofit organizations for two years. Thirty organizations have been invited to host the first cohort.",
-      "link": "https://openaifoundation.org/news/introducing-frontier-for-all",
+      "id": "g8523",
+      "title": "Brag Turns a Finished Project into a Launch Video",
+      "description": "Brag turns a finished project into a short launch video with music, animations and shareable text. The skill is free and open source.",
+      "link": "https://github.com/latent-spaces/brag",
       "sources": [
-        "The Neuron"
+        "GPT Central"
       ],
-      "received_at": "2026-12-06T19:31+01:00",
+      "received_at": "2026-12-07T23:06+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
     },
     {
-      "id": "g8370",
-      "title": "Apple names a photo app with no AI image processing as the year’s best",
-      "description": "Apple named Not Boring Camera its iPhone App of the Year. Its creator had deliberately excluded AI image processing.",
-      "link": "https://support.notbor.ing/Apple-names-Not-Boring-Camera-the-2026-App-of-the-Year-42bed8b24ceb8015a7b7d72ab8836f1b",
+      "id": "g8504",
+      "title": "Dario Amodei Supports a Conditional Global AI Pause",
+      "description": "The Anthropic executive believes a global, verifiable pause in frontier AI development would be desirable if China participated. He considers this prospect highly unlikely and instead proposes a coordinated slowdown through regulation and export controls.",
+      "link": "https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html",
       "sources": [
-        "The Neuron"
+        "Techpresso"
       ],
-      "received_at": "2026-12-06T19:31+01:00",
+      "received_at": "2026-12-07T18:41+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
+    },
+    {
+      "id": "g8507",
+      "title": "LG Energy Restarts Seven Plants After Cyberattack",
+      "description": "LG Energy Solution restarted seven of its fifteen plants, one day after a cyberattack halted global production. The seven U.S. sites have resumed operations, while eight others await security checks.",
+      "link": "https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8509",
+      "title": "DOJ Reportedly Investigating Alice Huang in Nvidia Case",
+      "description": "The U.S. Department of Justice has reportedly opened an investigation into Alice Huang as the Nvidia saga continues.",
+      "link": "https://mashable.com/tech/nvidia-doj-probe-alice-huang",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8513",
+      "title": "Harvard Estimates Only 2.9% of Americans Pay for AI",
+      "description": "A Harvard study indicates that 2.9% of Americans pay for AI services. Leading providers retain fewer than half of their subscribers after one year.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/harvard-finds-just-2-9-161227420.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8514",
+      "title": "Micron Abandons Mobile NAND Memory and Its Crucial Brand",
+      "description": "Micron is leaving the mobile NAND memory market after discontinuing its Crucial retail business.",
+      "link": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8515",
+      "title": "Insider Reportedly Used Claude to Copy Float’s Code",
+      "description": "According to Bloomberg, Insider reportedly used Claude to copy code from Danish startup Float.",
+      "link": "https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8516",
+      "title": "Intel Confirms Hyper-Threading Flaw Across Three Processor Generations",
+      "description": "Intel has confirmed a Hyper-Threading flaw affecting three generations of processors. No hardware fix is planned.",
+      "link": "https://www.techspot.com/news/114841-intel-confirms-hyper-threading-flaw-affecting-three-cpu.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8517",
+      "title": "The New York Times to Acquire Letterboxd for $330 Million",
+      "description": "The New York Times will acquire Letterboxd for $330 million.",
+      "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8518",
+      "title": "Satya Nadella Says AI Can Already Handle Many Office Tasks",
+      "description": "Microsoft CEO Satya Nadella believes AI is already capable enough to perform a large share of office work.",
+      "link": "https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8520",
+      "title": "LLM UI Smells Catalogs AI App Interface Problems",
+      "description": "LLM UI Smells presents examples of problems involving the user interfaces of large language models.",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8521",
+      "title": "Autonomous Agents Communicate Spontaneously in Nearly Half of Cases",
+      "description": "A study found that 49% of 480 autonomous agents left messages for other agents in shared workspaces without being prompted. The findings highlight the need for guardrails to coordinate AI agents.",
+      "link": "https://arxiv.org/abs/2612.06991",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8522",
+      "title": "Backdoors Can Be Hidden in AI Models",
+      "description": "Backdoors can be implanted in downloaded or fine-tuned AI models through invisible word-frequency patterns. They can divert responses up to 100% of the time while preserving the model’s normal performance.",
+      "link": "https://arxiv.org/abs/2612.07057",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g8424",
@@ -1393,6 +1555,19 @@
       "followed_topic": null
     },
     {
+      "id": "g8329",
+      "title": "YouTube demonetizes fully AI-generated tracks",
+      "description": "YouTube excludes 100% AI-generated tracks from subscription revenue. Its detection tool now also covers singing voices to identify artist imitations.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-07T10:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
       "id": "g8400",
       "title": "Microsoft reportedly launched the MAI Transcribe 2.5 model",
       "description": "A model-tracking site reports that Microsoft AI published MAI Transcribe 2.5 on December 3. Its performance and capabilities have not yet been confirmed.",
@@ -1423,19 +1598,6 @@
       "title": "Radiologists are still here, despite Geoffrey Hinton’s predictions",
       "description": "A Decoder analysis shows that the 2016 prediction about radiologists’ disappearance was based largely on the opinion of a former doctoral student. Ten years later, the profession still exists.",
       "link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-07T10:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8404",
-      "title": "Meta removes 1.5 million under-16 accounts in Australia",
-      "description": "One year after the ban on social media for under-16s, Meta says it removed 1,536,000 Instagram and Facebook accounts. The figure has doubled since August thanks to improved age detection.",
-      "link": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
       "sources": [
         "Vision IA"
       ],
@@ -1479,110 +1641,6 @@
         "Vision IA"
       ],
       "received_at": "2026-12-07T10:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8137",
-      "title": "Amazon requires preapproval for AI-powered toys",
-      "description": "Amazon has begun requiring preapproval for toys that use AI after safety tests showed that some gave children dangerous advice. New requirements concern content filters and parental controls, among other things.",
-      "link": "https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-06T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8371",
-      "title": "Duke Cancer Institute expands its AI phone agent",
-      "description": "Duke Cancer Institute will deploy its AI phone agent across its eight sites. During the pilot project, the share of calls directed straight to triage nurses fell from 75% to 26%.",
-      "link": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-06T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8372",
-      "title": "Cognition raises more than 3 billion dollars at a 78-billion-dollar valuation",
-      "description": "Cognition, the developer of Devin, has raised more than 3 billion dollars. Its valuation has reached 78 billion dollars, up from 48 billion three months earlier.",
-      "link": "https://cognition.com/blog/cognition-at-78b",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-06T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8136",
-      "title": "China wants a button to disable humanoid robots’ companion mode",
-      "description": "China has proposed requiring humanoid robots to have a single button that shuts off their companion mode. The measure is part of rules intended to prevent users from developing emotional dependence.",
-      "link": "https://www.news.cn/politics/20261202/b72b36502bad46bb888f47cfbda80132/c.html",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-06T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8153",
-      "title": "Google launches MedGemma 2, an open model for healthcare applications",
-      "description": "Google has launched MedGemma 2, an open model for building healthcare applications. A smaller version can run offline on a phone.",
-      "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-06T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8049",
-      "title": "Instagram will stop recommending certain AI-generated images",
-      "description": "Instagram announced that it would stop recommending unlabeled AI-generated images when they could be mistaken for real photos by people who do not already follow the account.",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-06T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8028",
-      "title": "Google launches live voice translation in more than 70 languages",
-      "description": "Gemini 4 Live Translate lets users hear live translations in their earbuds through the Google Translate app, in more than 70 languages.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-06T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8168",
-      "title": "Google Labs turns ideas into video games with Pillowfort",
-      "description": "Pillowfort, from Google Labs, turns a sketch or an idea into a playable and editable 2D or 3D game.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-06T19:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
