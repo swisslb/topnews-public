@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-07",
-  "news_count": 121,
+  "date": "2026-12-08",
+  "news_count": 125,
   "top5": [
     {
       "rank": 1,
       "id": "g8334",
       "title": "TSMC adds $100 billion to its Arizona expansion",
-      "description": "TSMC will invest an additional $100 billion to expand its manufacturing capacity in Arizona amid growing demand for semiconductors.",
+      "description": "TSMC will invest an additional $100 billion to expand its production capacity in Arizona amid growing demand for semiconductors.",
       "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "sources": [
         "TLDR IT"
@@ -15,37 +15,40 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "TSMC’s additional $100 billion U.S. investment reinforces the strategic shift of advanced semiconductor manufacturing toward America and signals sustained demand for AI chips."
+      "why": "TSMC’s additional $100 billion U.S. investment will reshape advanced-chip capacity, supply-chain resilience, and the geopolitical semiconductor race."
     },
     {
       "rank": 2,
-      "id": "g8462",
-      "title": "Nvidia delays quarterly report due to internal control weaknesses",
-      "description": "Nvidia is delaying its quarterly report because of significant weaknesses in its internal controls. The conduct of CEO Jensen Huang and another executive means that previous audit reports can no longer be considered reliable.",
-      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=kA9Aet&reflink=desktopwebshare_permalink",
+      "id": "g8405",
+      "title": "NSA Considers Restricting AI Research in Cryptography",
+      "description": "The NSA is considering significant restrictions on research using AI to crack codes, including security clearances and prior access to major findings. Google, OpenAI and Anthropic have already suspended some research at its request.",
+      "link": "https://www.digitaltrends.com/computing/americas-top-spy-agency-wants-to-keep-ais-code-breaking-discoveries-to-itself-first/",
       "sources": [
-        "TLDR"
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
       ],
-      "received_at": "2026-12-07T13:28+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-07T18:41+01:00",
+      "covered_by": 3,
       "favorite": false,
-      "followed_topic": null,
-      "why": "Nvidia’s delayed filing and alleged internal-control weaknesses could materially affect investor confidence, financial reporting, and scrutiny of the AI chip leader."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "Potential NSA restrictions on AI-driven cryptography research signal a major national-security intervention that could affect frontier AI labs, security clearances, and open scientific collaboration."
     },
     {
       "rank": 3,
-      "id": "g8414",
-      "title": "Taiwan investigates suspected exports of AI servers to China",
-      "description": "Taiwan’s Ministry of Economic Affairs is working with US authorities on an investigation into possible illegal shipments of advanced AI servers to China through third countries, according to Reuters.",
-      "link": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794",
+      "id": "g8222",
+      "title": "OpenAI’s annualized revenue stagnates around $50 billion",
+      "description": "OpenAI’s annualized revenue reportedly remained flat for two months despite the launch of new flagship models, causing the company to miss its quarterly growth projections.",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "sources": [
-        "The Neuron"
+        "TLDR IT",
+        "TLDR"
       ],
-      "received_at": "2026-12-07T11:47+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-07T14:56+01:00",
+      "covered_by": 2,
       "favorite": false,
-      "followed_topic": null,
-      "why": "Taiwan’s investigation into possible rerouting of advanced AI servers to China highlights intensifying export-control enforcement and geopolitical risks across the semiconductor supply chain."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "OpenAI’s reported revenue stagnation despite new flagship models challenges assumptions about AI monetization and could pressure the sector’s valuations and spending plans."
     },
     {
       "rank": 4,
@@ -60,27 +63,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "AWS’s launch of an isolated EU-operated sovereign cloud gives regulated European customers a major new option for data residency, operational autonomy, and compliance."
+      "why": "AWS’s sovereign European cloud gives regulated industries and governments a new infrastructure option designed around EU data residency and operational independence."
     },
     {
       "rank": 5,
-      "id": "g8482",
-      "title": "OpenAI and Anthropic warn of weaknesses in cryptography",
-      "description": "The two labs confirmed that their researchers had discovered weaknesses in some cryptography protecting the Internet and had reported them to the U.S. government. With no immediate threat, they support accelerating the transition to post-quantum cryptography and are strengthening their own systems in 2027.",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "id": "g8414",
+      "title": "Taiwan investigates suspected exports of AI servers to China",
+      "description": "Taiwan’s Ministry of Economic Affairs is working with US authorities on an investigation into possible illegal shipments of advanced AI servers to China through third countries, according to Reuters.",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794",
       "sources": [
-        "Superhuman"
+        "The Neuron"
       ],
-      "received_at": "2026-12-07T15:10+01:00",
+      "received_at": "2026-12-07T11:47+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI and Anthropic’s reported cryptographic findings accelerate the need for organizations to plan post-quantum migration before currently deployed protections become vulnerable."
+      "followed_topic": null,
+      "why": "Taiwan’s investigation into possible third-country shipments of advanced AI servers to China could trigger tighter export controls and further disrupt the global AI hardware supply chain."
     }
   ],
   "period": {
-    "from": "2026-12-06T19:25+01:00",
-    "to": "2026-12-07T19:25+01:00"
+    "from": "2026-12-07T06:25+01:00",
+    "to": "2026-12-08T06:25+01:00"
   },
-  "generated_at": "2026-12-07T19:25+01:00"
+  "generated_at": "2026-12-08T06:25+01:00"
 }
