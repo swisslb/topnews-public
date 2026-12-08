@@ -3,51 +3,52 @@
 <channel>
   <title>NewsCenter — Top 5 news of the day — 2026-12-08</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 125 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 119 news received.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 05:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 12:25:00 GMT</lastBuildDate>
   <item>
-    <title>1. TSMC adds $100 billion to its Arizona expansion</title>
-    <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
-    <guid isPermaLink="false">2026-12-08:g8334</guid>
-    <description>Why it matters: TSMC’s additional $100 billion U.S. investment will reshape advanced-chip capacity, supply-chain resilience, and the geopolitical semiconductor race. TSMC will invest an additional $100 billion to expand its production capacity in Arizona amid growing demand for semiconductors.</description>
-    <pubDate>Mon, 07 Dec 2026 13:56:00 GMT</pubDate>
-    <category>TLDR IT</category>
-  </item>
-  <item>
-    <title>2. NSA Considers Restricting AI Research in Cryptography</title>
-    <link>https://www.digitaltrends.com/computing/americas-top-spy-agency-wants-to-keep-ais-code-breaking-discoveries-to-itself-first/</link>
-    <guid isPermaLink="false">2026-12-08:g8405</guid>
-    <description>Why it matters: Potential NSA restrictions on AI-driven cryptography research signal a major national-security intervention that could affect frontier AI labs, security clearances, and open scientific collaboration. The NSA is considering significant restrictions on research using AI to crack codes, including security clearances and prior access to major findings. Google, OpenAI and Anthropic have already suspended some research at its request.</description>
-    <pubDate>Mon, 07 Dec 2026 17:41:00 GMT</pubDate>
-    <category>Techpresso</category>
-    <category>The Neuron</category>
-    <category>Vision IA</category>
-  </item>
-  <item>
-    <title>3. OpenAI’s annualized revenue stagnates around $50 billion</title>
-    <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
-    <guid isPermaLink="false">2026-12-08:g8222</guid>
-    <description>Why it matters: OpenAI’s reported revenue stagnation despite new flagship models challenges assumptions about AI monetization and could pressure the sector’s valuations and spending plans. OpenAI’s annualized revenue reportedly remained flat for two months despite the launch of new flagship models, causing the company to miss its quarterly growth projections.</description>
-    <pubDate>Mon, 07 Dec 2026 13:56:00 GMT</pubDate>
-    <category>TLDR IT</category>
+    <title>1. Nvidia delays quarterly report بسبب internal control weaknesses</title>
+    <link>https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=kA9Aet&amp;reflink=desktopwebshare_permalink</link>
+    <guid isPermaLink="false">2026-12-08:g8462</guid>
+    <description>Why it matters: Nvidia’s delayed quarterly report and alleged internal-control weaknesses could undermine confidence in the AI market’s most important company and trigger significant financial and regulatory scrutiny. Nvidia is delaying its quarterly report because of significant weaknesses in its internal controls. The behavior of CEO Jensen Huang and another executive means that previous audit reports can no longer be considered reliable.</description>
+    <pubDate>Mon, 07 Dec 2026 12:28:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
-    <title>4. AWS launches its European sovereign cloud</title>
-    <link>https://www.infoworld.com/article/4256672/evaluating-sovereign-cloud-a-complete-overview.html</link>
-    <guid isPermaLink="false">2026-12-08:g8474</guid>
-    <description>Why it matters: AWS’s sovereign European cloud gives regulated industries and governments a new infrastructure option designed around EU data residency and operational independence. AWS launched a fully isolated infrastructure located and operated within the European Union. The service aims to strengthen data residency, operational autonomy, and European governance for regulated industries and the public sector.</description>
+    <title>2. TSMC adds $100 billion to its Arizona expansion</title>
+    <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
+    <guid isPermaLink="false">2026-12-08:g8334</guid>
+    <description>Why it matters: TSMC’s additional $100 billion U.S. investment will materially expand semiconductor capacity, reshape supply-chain geopolitics and reinforce Arizona’s strategic role in advanced chip production. TSMC will invest an additional $100 billion to expand its production capacity in Arizona amid growing demand for semiconductors.</description>
     <pubDate>Mon, 07 Dec 2026 13:56:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
-    <title>5. Taiwan investigates suspected exports of AI servers to China</title>
-    <link>https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794</link>
-    <guid isPermaLink="false">2026-12-08:g8414</guid>
-    <description>Why it matters: Taiwan’s investigation into possible third-country shipments of advanced AI servers to China could trigger tighter export controls and further disrupt the global AI hardware supply chain. Taiwan’s Ministry of Economic Affairs is working with US authorities on an investigation into possible illegal shipments of advanced AI servers to China through third countries, according to Reuters.</description>
-    <pubDate>Mon, 07 Dec 2026 10:47:00 GMT</pubDate>
-    <category>The Neuron</category>
+    <title>3. OpenAI and Anthropic identify flaws in Internet encryption</title>
+    <link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link>
+    <guid isPermaLink="false">2026-12-08:g8227</guid>
+    <description>Why it matters: OpenAI and Anthropic’s discovery of weaknesses in web encryption highlights an emerging cybersecurity and national-security risk that could require urgent changes to widely used cryptographic systems. Researchers at the two labs discovered weaknesses in certain cryptographic methods that protect the web while testing models that have not yet been released. The findings were shared with the U.S. government.</description>
+    <pubDate>Tue, 08 Dec 2026 10:01:00 GMT</pubDate>
+    <category>Vision IA</category>
+    <category>Superhuman</category>
+    <category>TLDR</category>
+  </item>
+  <item>
+    <title>4. Tesla and SpaceX merger abandoned, at least temporarily</title>
+    <link>https://l.businessinsider.com/a/zc/21432/2326db628c674626845e6416bf5f3b66/d4b9a95fa1ee4f0f9a86279d32cb69a9</link>
+    <guid isPermaLink="false">2026-12-08:g8502</guid>
+    <description>Why it matters: The abandoned Tesla–SpaceX merger removes a potentially transformative corporate combination while exposing valuation, governance and strategic pressures facing Elon Musk’s companies. Tesla and SpaceX failed to agree on the terms of a combination, partly because of Tesla’s share valuation. The two companies and Elon Musk must now contend with their respective challenges and the possibility of resuming talks later.</description>
+    <pubDate>Tue, 08 Dec 2026 11:12:00 GMT</pubDate>
+    <category>Business Insider</category>
+    <category>Vision IA</category>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>5. AWS launches its European sovereign cloud</title>
+    <link>https://www.infoworld.com/article/4256672/evaluating-sovereign-cloud-a-complete-overview.html</link>
+    <guid isPermaLink="false">2026-12-08:g8474</guid>
+    <description>Why it matters: AWS’s isolated European sovereign cloud responds to growing data-residency and digital-sovereignty demands, potentially changing how regulated organizations select cloud infrastructure. AWS launched a fully isolated infrastructure located and operated within the European Union. The service aims to strengthen data residency, operational autonomy, and European governance for regulated industries and the public sector.</description>
+    <pubDate>Mon, 07 Dec 2026 13:56:00 GMT</pubDate>
+    <category>TLDR IT</category>
   </item>
 </channel>
 </rss>
