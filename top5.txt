@@ -1,40 +1,40 @@
-# Top 5 news of the day — 2026-12-08
+# Top 5 news of the day — 2026-12-09
 
-Period: 2026-12-07T19:25+01:00 → 2026-12-08T19:25+01:00 · 93 news received
+Period: 2026-12-08T06:25+01:00 → 2026-12-09T06:25+01:00 · 110 news received
 
-## 1. Microsoft reveals active exploitation of an Exchange OWA flaw
+## 1. Nvidia reportedly reached a secret deal with China over Mellanox
 
-**Why it matters:** An actively exploited Microsoft Exchange vulnerability lets unauthenticated attackers read and send victims’ emails, requiring immediate patching and incident-response attention.
+**Why it matters:** Nvidia’s reported 2020 commitment to China over Mellanox could trigger major scrutiny of its acquisition, export-control compliance and the effectiveness of U.S. chip restrictions.
 
-An actively exploited Microsoft Exchange flaw allows unauthenticated attackers to read and send a victim’s emails when the victim views a malicious message in Outlook on the web.
-
-- Link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693
-- Sources: TLDR IT
-- Received: 2026-12-08T14:56+01:00
-
-## 2. Nvidia’s secret deal with Beijing bypassed U.S. controls
-
-**Why it matters:** Nvidia’s undisclosed arrangement with Beijing reportedly helped Chinese companies bypass U.S. export controls, creating major regulatory, geopolitical and investor-disclosure risks.
-
-In 2020, Nvidia reached an agreement with the Chinese government that helped state-controlled companies bypass U.S. export controls. The deal remained secret from investors for more than three years, and some details are still unknown.
+Nvidia reportedly promised Chinese authorities in 2020 that it would not transfer Mellanox technology to the United States in order to obtain approval for its acquisition. Chinese companies reportedly later used this technology to connect Nvidia chips subject to US restrictions.
 
 - Link: https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/
-- Sources: TLDR, The Neuron
-- Received: 2026-12-08T13:07+01:00
+- Sources: Techpresso, TLDR, The Neuron, Vision IA
+- Received: 2026-12-08T18:43+01:00
 
-## 3. Notion, Nvidia, Microsoft and OpenAI want to make agents interoperable
+## 2. Nvidia, Microsoft, OpenAI and Notion are preparing a standard for AI agents
 
-**Why it matters:** Notion, Nvidia, Microsoft and OpenAI are backing interoperable AI agents, potentially reducing platform lock-in and reshaping how enterprise AI tools share context.
+**Why it matters:** A common agent standard backed by Nvidia, Microsoft, OpenAI and Notion could accelerate interoperability and determine how enterprise agents share context, documents and instructions.
 
-The four companies are joining forces to let users share context across different AI tools. The goal is to move from one platform to another without constantly transferring instructions, plugins and skills.
+The four companies want to define common standards allowing AI agents to exchange documents, instructions and work context. Conversation histories, memories and personalization data could nevertheless remain specific to each provider.
 
-- Link: https://interoperable-context.org/letter
-- Sources: Superhuman, TLDR IT, The Neuron
-- Received: 2026-12-08T15:09+01:00
+- Link: https://www.cryptopolitan.com/openai-microsoft-and-nvidia-back-shared-standards-for-ai-agent-interoperability/?_bhlid=921afe6904bbaeaccd81b83bb06821e6583eb369
+- Sources: Techpresso, Superhuman, TLDR IT, The Neuron
+- Received: 2026-12-08T18:43+01:00
+
+## 3. The EU designates AWS and Azure as its first cloud gatekeepers under the DMA
+
+**Why it matters:** The EU’s designation of AWS and Azure as cloud gatekeepers brings the sector under heightened Digital Markets Act obligations, with potentially significant effects on cloud competition and business models.
+
+The European Union has designated AWS and Azure as its first cloud gatekeepers under the Digital Markets Act.
+
+- Link: https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma
+- Sources: Techpresso
+- Received: 2026-12-08T18:43+01:00
 
 ## 4. Cyberattack halts production at 15 LG battery plants
 
-**Why it matters:** A cyberattack forced LG Energy Solution to halt production at 15 battery plants worldwide, highlighting the operational and supply-chain exposure of industrial cyberattacks.
+**Why it matters:** The cyberattack that halted production at 15 LG Energy Solution plants demonstrates the growing operational and supply-chain impact of attacks on critical industrial infrastructure.
 
 LG Energy Solution disconnected its networks after a cyberattack, halting production at its 15 plants worldwide. Seven sites had resumed operations by Monday afternoon in South Korea, while the others were awaiting security checks.
 
@@ -42,12 +42,12 @@ LG Energy Solution disconnected its networks after a cyberattack, halting produc
 - Sources: TLDR IT
 - Received: 2026-12-08T14:56+01:00
 
-## 5. Tesla and SpaceX abandon merger talks
+## 5. Microsoft reveals active exploitation of an Exchange OWA flaw
 
-**Why it matters:** Tesla and SpaceX abandoned merger talks over valuation, ending a potentially transformative combination involving two of Elon Musk’s most strategically important companies.
+**Why it matters:** An actively exploited Microsoft Exchange vulnerability enabling unauthenticated email access requires urgent patching because attackers can read and send messages through Outlook on the web.
 
-Tesla and SpaceX failed to agree on the terms of a merger, particularly the valuation. Discussions about an all-stock merger have ended.
+An actively exploited Microsoft Exchange flaw allows unauthenticated attackers to read and send a victim’s emails when the victim views a malicious message in Outlook on the web.
 
-- Link: https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV
-- Sources: TLDR, Business Insider, Vision IA
-- Received: 2026-12-08T13:07+01:00
+- Link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693
+- Sources: TLDR IT
+- Received: 2026-12-08T14:56+01:00
