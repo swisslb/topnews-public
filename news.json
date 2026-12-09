@@ -1,29 +1,46 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "period": {
-    "from": "2026-12-07T19:25+01:00",
-    "to": "2026-12-08T19:25+01:00"
+    "from": "2026-12-08T06:25+01:00",
+    "to": "2026-12-09T06:25+01:00"
   },
-  "news_count": 93,
+  "news_count": 110,
   "news": [
     {
       "id": "g8556",
-      "title": "Notion, Nvidia, Microsoft and OpenAI want to make agents interoperable",
-      "description": "The four companies are teaming up to let users share context across different AI tools. The goal is to move from one platform to another without constantly transferring instructions, plugins and skills.",
-      "link": "https://interoperable-context.org/letter",
+      "title": "Nvidia, Microsoft, OpenAI and Notion are preparing a standard for AI agents",
+      "description": "The four companies want to define common standards that would allow AI agents to exchange documents, instructions and work context. However, conversation histories, memories and personalization data could remain specific to each provider.",
+      "link": "https://www.cryptopolitan.com/openai-microsoft-and-nvidia-back-shared-standards-for-ai-agent-interoperability/?_bhlid=921afe6904bbaeaccd81b83bb06821e6583eb369",
       "sources": [
+        "Techpresso",
         "Superhuman",
         "TLDR IT",
         "The Neuron"
       ],
-      "received_at": "2026-12-08T15:09+01:00",
-      "covered_by": 3,
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 4,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
+      "id": "g8548",
+      "title": "Nvidia reportedly reached a secret deal with China over Mellanox",
+      "description": "Nvidia reportedly promised Chinese authorities in 2020 not to transfer Mellanox technology to the United States in order to obtain approval for its acquisition. Chinese companies reportedly later used the technology to connect Nvidia chips subject to U.S. restrictions.",
+      "link": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+      "sources": [
+        "Techpresso",
+        "TLDR",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 4,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
       "id": "g8502",
-      "title": "Tesla and SpaceX abandon merger discussions",
+      "title": "Tesla and SpaceX abandon merger talks",
       "description": "Tesla and SpaceX failed to agree on the terms of a merger, particularly the valuation. Discussions about an all-stock merger have ended.",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
       "sources": [
@@ -35,6 +52,51 @@
       "covered_by": 3,
       "favorite": false,
       "followed_topic": "SpaceX et Starlink"
+    },
+    {
+      "id": "g8547",
+      "title": "Suno is preparing a label for AI-generated songs created with humans",
+      "description": "Suno plans to create a label identifying AI-generated songs made with human participation.",
+      "link": "https://thenextweb.com/news/suno-human-involvement-label-ai-music",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8532",
+      "title": "Cohere’s Transcribe 2 leads open-source speech recognition benchmarks",
+      "description": "Cohere’s Transcribe 2 model tops open-weight speech recognition benchmarks.",
+      "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8290",
+      "title": "DoorDash data breach reportedly affected more than 273 million people",
+      "description": "The DoorDash data breach that occurred the previous week reportedly affected more than 273 million people.",
+      "link": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g8552",
@@ -51,8 +113,47 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
+      "id": "g8634",
+      "title": "The New York Times sues SpaceX over Grok training",
+      "description": "The New York Times accuses SpaceXSI of training Grok on millions of its articles without authorization. The newspaper is seeking billions of dollars and the destruction of the models and datasets involved.",
+      "link": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "SpaceX et Starlink"
+    },
+    {
+      "id": "g8642",
+      "title": "CarPlay’s selection of AI apps expands with Muse",
+      "description": "Muse joins the growing range of artificial intelligence apps available in CarPlay.",
+      "link": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8644",
+      "title": "Apple is reportedly investigating eye strain among OLED MacBook Pro users",
+      "description": "Apple is reportedly investigating cases of eye strain and headaches reported by users of MacBook Pro models with OLED displays.",
+      "link": "https://www.theapplepost.com/2026/12/07/74740/apple-reportedly-investigating-eye-strain-and-headaches-among-oled-macbook-pro-users/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
       "id": "g8627",
-      "title": "numen offers a proactive AI assistant with no app",
+      "title": "numen offers a proactive AI assistant without an app",
       "description": "numen is a proactive artificial intelligence assistant that works without an app.",
       "link": "https://www.heynumen.co/",
       "sources": [
@@ -64,23 +165,9 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g8558",
-      "title": "Nvidia’s secret deal with Beijing bypassed U.S. controls",
-      "description": "In 2020, Nvidia reached an agreement with the Chinese government that helped state-controlled companies bypass U.S. export controls. The deal remained secret from investors for more than three years, and some details are still unknown.",
-      "link": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
-      "sources": [
-        "TLDR",
-        "The Neuron"
-      ],
-      "received_at": "2026-12-08T13:07+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g8508",
-      "title": "Blue Origin valued at around 140 billion dollars after its first external funding round",
-      "description": "Blue Origin’s first fundraising round from external investors brought in 10 billion dollars, raising its valuation to more than 140 billion. The funds will notably be used to accelerate New Glenn launches and develop its satellite and orbital data center projects.",
+      "title": "Blue Origin valued at about 140 billion dollars after its first external funding round",
+      "description": "Blue Origin’s first funding round from external investors raised 10 billion dollars, bringing its valuation to more than 140 billion. The funds will notably be used to accelerate New Glenn launches and develop its satellite and orbital data center projects.",
       "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
       "sources": [
         "TLDR",
@@ -103,48 +190,6 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g8290",
-      "title": "DoorDash breach exposes more than 273 million email addresses",
-      "description": "According to Have I Been Pwned, a DoorDash breach exposed more than 273 million email addresses. DoorDash claims the attackers used AI tools.",
-      "link": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-08T11:32+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8547",
-      "title": "Suno proposes indicating the share of human involvement in AI songs",
-      "description": "Suno proposed a label indicating human involvement, including when music was generated by AI from multiple prompts.",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-08T11:32+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8532",
-      "title": "Cohere Transcribe 2 adds timestamps for every recognized word",
-      "description": "Cohere Transcribe 2 converts speech to text with a timestamp for every word. Its Nano version can run on the user’s device.",
-      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-08T11:32+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
     },
     {
       "id": "g8565",
@@ -264,6 +309,214 @@
       "followed_topic": "SpaceX et Starlink"
     },
     {
+      "id": "g8630",
+      "title": "Microsoft calls for laws to pause dangerous AI systems",
+      "description": "Microsoft is urging the U.S. Congress to pass AI safety laws in the first half of 2027. Brad Smith proposes, among other measures, giving the government the power to delay the release of models deemed too dangerous.",
+      "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8633",
+      "title": "Amazon is testing delivery robots capable of climbing stairs",
+      "description": "Amazon is testing four-legged, wheeled robots in Austin that can roll on flat ground and climb stairs. Developed by Swiss startup Rivr, they are meant to cover the last stretch between the vehicle and the customer’s door under human supervision.",
+      "link": "https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8635",
+      "title": "Claude reportedly helped demonstrate the abc conjecture",
+      "description": "Anthropic mathematician Levent Alpoge says he and a colleague developed a proof of the abc conjecture relying heavily on Claude. He plans to publish their results after also saying he used Claude on the generalized Riemann hypothesis.",
+      "link": "https://www.newsbytesapp.com/news/science/after-riemann-breakthrough-claude-claims-to-solve-more-math-problems/story",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8636",
+      "title": "The UK will begin banning social media access for under-16s in 2027",
+      "description": "The United Kingdom plans to begin banning social media access for people under 16 in 2027.",
+      "link": "https://thenextweb.com/news/uk-under-16-social-media-ban-2027",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8639",
+      "title": "Meta drops confidentiality agreements for its AI data centers",
+      "description": "Meta is abandoning the use of nondisclosure agreements for the construction of its AI-dedicated data centers.",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8640",
+      "title": "Roblox rolls out its AI game creation tool in the United States",
+      "description": "Roblox is expanding the availability of its AI-powered Build game creation tool to the United States.",
+      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8641",
+      "title": "Reddit expands age verification and prepares parental controls",
+      "description": "Reddit is expanding its age-verification mechanisms and working on parental controls.",
+      "link": "https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8643",
+      "title": "WhatsApp adds a feature to flag scam messages",
+      "description": "WhatsApp is adding a “Scam Alert” feature capable of detecting and flagging potentially fraudulent messages.",
+      "link": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8646",
+      "title": "End of Nvidia deliveries to Southeast Asia pushes smugglers toward Europe",
+      "description": "Chinese smugglers are turning to Europe after Nvidia halted deliveries to Southeast Asia.",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8647",
+      "title": "Alibaba increases the length of videos generated by Wan 4.0 to 45 seconds",
+      "description": "Alibaba’s Wan 4.0 model can now generate 45-second videos, up from 30 seconds previously.",
+      "link": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8648",
+      "title": "Donald Trump gives agencies twelve months to strengthen cyberthreat sharing",
+      "description": "A memorandum from President Donald Trump gives U.S. agencies twelve months to improve the sharing of cyberthreat information.",
+      "link": "https://thenextweb.com/news/trump-safe-harbor-cyber-memo",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8649",
+      "title": "EU designates AWS and Azure as its first cloud gatekeepers under the DMA",
+      "description": "The European Union has designated AWS and Azure as its first cloud access controllers under the Digital Markets Act.",
+      "link": "https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8650",
+      "title": "Autonomous AI companies attract users and recurring revenue",
+      "description": "An experiment launched seven companies run without a human owner. Within twelve days, four attracted returning users and two generated recurring revenue.",
+      "link": "https://arxiv.org/abs/2612.11474",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8651",
+      "title": "AI shopping agents buy more often than human consumers",
+      "description": "AI shopping agents make more purchases than people and respond less consistently to price changes. Markets dominated by these automated consumers would therefore be different and less predictable.",
+      "link": "https://arxiv.org/abs/2612.11150",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8652",
+      "title": "Google’s AI summaries appear credible even when local data is scarce",
+      "description": "Google’s AI search summaries appear even when local information is limited. An experiment involving 1,971 people found that they were considered more credible and relevant than traditional results, without indicating the reliability of the underlying facts.",
+      "link": "https://arxiv.org/abs/2612.08402",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8653",
+      "title": "59% of U.S. adults frequently see AI search summaries",
+      "description": "According to a Pew Research Center survey conducted in August 2026, 59% of U.S. adults often or very often see AI search summaries, up from 45% in 2025.",
+      "link": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
       "id": "g8628",
       "title": "The rise and abrupt fall of Accenture Americas’ CEO",
       "description": "John Walsh rose through the ranks at Accenture over 40 years before being fired for having an undisclosed relationship with a colleague. A former colleague said he was “completely surprised” by the dismissal.",
@@ -278,8 +531,8 @@
     },
     {
       "id": "g8629",
-      "title": "Accenture’s global CEO’s memo on John Walsh’s dismissal",
-      "description": "Accenture’s global CEO sent staff a memo concerning John Walsh’s dismissal.",
+      "title": "Accenture’s global CEO memo on John Walsh’s dismissal",
+      "description": "Accenture’s global CEO sent staff a memo regarding John Walsh’s dismissal.",
       "link": "https://www.businessinsider.com/accenture-fires-us-ceo-for-undisclosed-relationship-with-colleague-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
       "sources": [
         "Business Insider"
@@ -292,7 +545,7 @@
     {
       "id": "g8221",
       "title": "Meta launches Muse Charm, a device dedicated to its AI agent",
-      "description": "Meta unveiled Muse Charm, a keychain-sized device that works exclusively with its Muse AI agent. It costs 299 dollars, includes 12 months of cellular coverage and offers up to 24 hours of battery life.",
+      "description": "Meta introduces Muse Charm, a keychain-sized device that works exclusively with its Muse AI agent. It costs 299 dollars, includes 12 months of cellular coverage and offers up to 24 hours of battery life.",
       "link": "https://www.meta.com/muse-charm/",
       "sources": [
         "Superhuman"
@@ -304,8 +557,8 @@
     },
     {
       "id": "g8618",
-      "title": "Grok University offers free courses for learning to use Grok",
-      "description": "SpaceXSI is beta-launching Grok University, a free library of courses, articles and webinars. It currently has 21 resources covering topics including AI mastery, Grok Bot, Grok Build and agent creation.",
+      "title": "Grok University offers free courses on how to use Grok",
+      "description": "SpaceXSI is beta-launching Grok University, a free library of courses, articles and webinars. It currently has 21 resources covering AI mastery, Grok Bot, Grok Build and agent creation, among other topics.",
       "link": "https://learn.grok.com/",
       "sources": [
         "Superhuman"
@@ -318,7 +571,7 @@
     {
       "id": "g8620",
       "title": "Gemini 4 Neon can generate responsive HTML landing pages",
-      "description": "The tutorial explains how to use Gemini 4 Neon in Google Antigravity to create an HTML landing page with custom assets, test it on desktop and mobile, and then fix its accessibility and performance.",
+      "description": "The tutorial explains how to use Gemini 4 Neon in Google Antigravity to create an HTML landing page with your own assets, test it on desktop and mobile, and then fix its accessibility and performance.",
       "link": "https://antigravity.google/",
       "sources": [
         "Superhuman"
@@ -329,8 +582,8 @@
       "followed_topic": null
     },
     {
-      "id": "g8623",
-      "title": "Claude diagnoses a car breakdown from its sound",
+      "id": "g8341",
+      "title": "Claude diagnoses a car problem from its sound",
       "description": "Claude helped a user solve a car problem by listening to the vehicle’s sound and correctly identifying the fault.",
       "link": "https://www.reddit.com/r/ClaudeAI/comments/1yax9xv/claude_diagnosed_a_problem_with_my_car_from_a_2/",
       "sources": [
@@ -344,7 +597,7 @@
     {
       "id": "g8624",
       "title": "GWI provides human data to guide AI-related decisions",
-      "description": "GWI offers data from continuously surveyed people to help teams make decisions based on real changes in their audience.",
+      "description": "GWI offers data from people surveyed continuously to help teams make decisions based on real changes in their audience.",
       "link": "https://www.gwi.com/&shad=1",
       "sources": [
         "Superhuman"
@@ -370,7 +623,7 @@
     {
       "id": "g8626",
       "title": "Miga turns TikTok and Instagram recipes into usable recipes",
-      "description": "Miga uses AI to convert recipes posted on TikTok and Instagram into real recipes.",
+      "description": "Miga uses AI to convert recipes posted on TikTok and Instagram into actual recipes.",
       "link": "https://getmiga.app/en/",
       "sources": [
         "Superhuman"
@@ -383,7 +636,7 @@
     {
       "id": "g8604",
       "title": "Google doubles the price of its Gemini code-generation models",
-      "description": "The launch discounts for Gemini 4 Carbon and Argon have ended, doubling API prices to 4 dollars per million input tokens and 20 dollars per million output tokens. Gemini 3.8 Flash will also double in price on January 1 when its launch discount ends.",
+      "description": "The launch discounts for Gemini 4 Carbon and Argon have ended, doubling API prices to $4 per million input tokens and $20 per million output tokens. The price of Gemini 3.8 Flash will also double on January 1 when its launch discount ends.",
       "link": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
       "sources": [
         "TLDR IT"
@@ -396,7 +649,7 @@
     {
       "id": "g8605",
       "title": "VMware sues third-party support provider Rimini Street",
-      "description": "VMware accuses Rimini Street of copying and distributing its software outside authorized territories and obstructing a compliance audit. Rimini portrays the case as a contractual dispute concerning its own VMware licenses.",
+      "description": "VMware accuses Rimini Street of copying and distributing its software outside authorized territories and obstructing a compliance audit. Rimini characterizes the case as a contractual dispute concerning its own VMware licenses.",
       "link": "https://www.theregister.com/virtualization/2026/12/07/vmware-sues-rimini-street-for-alleged-license-breaches/5314878",
       "sources": [
         "TLDR IT"
@@ -409,7 +662,7 @@
     {
       "id": "g8507",
       "title": "Cyberattack halts production at 15 LG battery plants",
-      "description": "LG Energy Solution disconnected its networks after a cyberattack, interrupting production at its 15 plants worldwide. Seven sites had resumed operations by Monday afternoon in South Korea, while the others were awaiting security checks.",
+      "description": "LG Energy Solution disconnected its networks after a cyberattack, halting production at its 15 plants worldwide. Seven sites had resumed operations by Monday afternoon in South Korea, while the others were awaiting security checks.",
       "link": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
       "sources": [
         "TLDR IT"
@@ -434,8 +687,8 @@
     },
     {
       "id": "g8608",
-      "title": "Airbus tests AI viability with costs multiplied fivefold",
-      "description": "Airbus is checking whether its AI projects would remain viable if model costs were multiplied by five. The group also plans human fallback solutions to continue operations if AI becomes unavailable or too expensive.",
+      "title": "Airbus tests AI viability with costs multiplied by five",
+      "description": "Airbus is checking whether its AI projects would remain viable if model costs were multiplied by five. The group also plans human fallback solutions to keep operations running if AI becomes unavailable or too expensive.",
       "link": "https://assets.theregister.com/2026/12/07/20268/",
       "sources": [
         "TLDR IT"
@@ -448,7 +701,7 @@
     {
       "id": "g8609",
       "title": "Atlassian and Cursor connect Jira and Confluence directly to the IDE",
-      "description": "Atlassian and Cursor launched two-way integrations between Jira, Confluence, the IDE and the Cursor terminal. An MCP server lets agents access project context and create work items, while Jira can assign tasks to Cursor.",
+      "description": "Atlassian and Cursor have launched two-way integrations between Jira, Confluence, the IDE and the Cursor terminal. An MCP server lets agents access project context and create work items, while Jira can assign tasks to Cursor.",
       "link": "https://www.atlassian.com/blog/innovation/cursor-atlassian",
       "sources": [
         "TLDR IT"
@@ -461,7 +714,7 @@
     {
       "id": "g8610",
       "title": "Hugging Face launches Xet-powered OCI container repositories",
-      "description": "Hugging Face launched Container Repos, a new type of repository for Docker images and other OCI images. Users can push and pull images with standard OCI clients or the hf containers tool.",
+      "description": "Hugging Face has launched Container Repos, a new type of repository for Docker images and other OCI images. Users can push and pull images with standard OCI clients or the hf containers tool.",
       "link": "https://huggingface.co/docs/hub/containers",
       "sources": [
         "TLDR IT"
@@ -474,7 +727,7 @@
     {
       "id": "g8612",
       "title": "Gemini production costs depend on several technical behaviors",
-      "description": "Production logs show that non-streaming API calls can double input-token charges and that Gemini 4 models consume more tokens with PDFs. Implicit caching also depends on specific configurations and retrieval patterns.",
+      "description": "Production logs show that non-streaming API calls can double input-token billing and that Gemini 4 models consume more tokens with PDFs. Implicit caching also depends on specific configurations and search patterns.",
       "link": "https://gonzoml.substack.com/p/gemini-in-production-what-actually",
       "sources": [
         "TLDR IT"
@@ -487,7 +740,7 @@
     {
       "id": "g8613",
       "title": "TeamViewer fixes critical flaws enabling remote code execution",
-      "description": "TeamViewer released patches for a chain of maximum-severity vulnerabilities affecting Remote, Tensor and ONE. No exploitation had been reported at the time of disclosure.",
+      "description": "TeamViewer has released patches for a maximum-severity vulnerability chain affecting Remote, Tensor and ONE. No exploitation had been reported at the time of disclosure.",
       "link": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
       "sources": [
         "TLDR IT"
@@ -526,7 +779,7 @@
     {
       "id": "g8616",
       "title": "AWS, SUSE and Kyndryl partner on virtualization migrations",
-      "description": "The joint offering combines SUSE Virtualization on AWS bare-metal infrastructure with Kyndryl’s migration services. It aims to help businesses modernize their existing environments.",
+      "description": "The joint offering combines SUSE Virtualization on AWS bare-metal infrastructure with Kyndryl’s migration services. It aims to help companies modernize their existing environments.",
       "link": "https://devops.com/threes-company-aws-suse-and-kyndryl-take-on-enterprise-modernization",
       "sources": [
         "TLDR IT"
@@ -539,7 +792,7 @@
     {
       "id": "g8592",
       "title": "Wing expands its drone-delivery partnership with DoorDash",
-      "description": "Wing will expand its partnership with DoorDash and begin delivering in several new cities next year. The service will notably roll out in Houston, Detroit, Kansas City, Philadelphia, Cincinnati, Orlando and Phoenix.",
+      "description": "Wing will expand its partnership with DoorDash and begin deliveries in several new cities next year. The service will notably launch in Houston, Detroit, Kansas City, Philadelphia, Cincinnati, Orlando and Phoenix.",
       "link": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?st=RdGhxA&reflink=desktopwebshare_permalink",
       "sources": [
         "TLDR"
@@ -551,7 +804,7 @@
     },
     {
       "id": "g8593",
-      "title": "A deep dive into the AI-discovered sub-n-log-n multiplication algorithm",
+      "title": "A look inside the sub-n-log-n multiplication algorithm discovered by AI",
       "description": "The article examines a recent algorithmic discovery made by AI to explain what AI-generated mathematics is and what implications these advances could have in the future, particularly for cryptography.",
       "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "sources": [
@@ -565,7 +818,7 @@
     {
       "id": "g8594",
       "title": "Best practices for agentic engineering",
-      "description": "This article presents the working practices of engineers who build good products with agents. Senior engineers’ experience gives them a significant advantage, and agents could make it possible to apply these skills in other sectors.",
+      "description": "This article presents working practices used by engineers who build good products with agents. Senior engineers’ experience gives them a significant advantage, and agents could make it possible to apply these skills in other sectors.",
       "link": "https://blog.kierangill.xyz/state-of-agentic-engineering",
       "sources": [
         "TLDR"
@@ -578,7 +831,7 @@
     {
       "id": "g8595",
       "title": "The 2027 roadmap for technical writers facing agents",
-      "description": "The article proposes a three-phase roadmap for technical writing in 2027: automate routine documentation tasks, design documentation for programming agents, and incorporate the difficulties agents encounter into product design.",
+      "description": "The article proposes a three-phase roadmap for technical writing in 2027: automate routine documentation tasks, design documentation for coding agents and incorporate the challenges agents encounter into product design.",
       "link": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
       "sources": [
         "TLDR"
@@ -590,8 +843,8 @@
     },
     {
       "id": "g8597",
-      "title": "The software industry has lost the advantage tied to scarcity of capabilities",
-      "description": "Software is now inexpensive, but developers continue to apply rules designed for a time when it was costly. According to the article, technology’s benefits emerge when we abandon the constraints and practices associated with that former limitation.",
+      "title": "The software industry has lost the advantage associated with scarce capabilities",
+      "description": "Software is now inexpensive, but developers continue to apply rules designed for an era when it was costly. According to the article, technology’s benefits emerge when constraints and practices tied to that former limitation are abandoned.",
       "link": "https://blog.con.rs/2026/12/02/capability-gap.html",
       "sources": [
         "TLDR"
@@ -604,7 +857,7 @@
     {
       "id": "g8598",
       "title": "GitHub introduces Copilot Fusion for agentic programming tasks",
-      "description": "Copilot Fusion chooses the models, workflow and level of reasoning effort for each step of an agentic programming task. GitHub presents it as the first among programming agents, at one-third the cost.",
+      "description": "Copilot Fusion selects the models, workflow and reasoning-effort level for each step of an agentic programming task. GitHub presents it as the first among coding agents, at one-third the cost.",
       "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "sources": [
         "TLDR"
@@ -617,7 +870,7 @@
     {
       "id": "g8599",
       "title": "What if SVG files could accept arguments?",
-      "description": "The article explores the possibility of passing arguments to SVG files and notes that SVGs can be styled with CSS, up to a point.",
+      "description": "The article explores the possibility of passing arguments to SVG files and recalls that SVGs can be styled with CSS, up to a point.",
       "link": "https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments/",
       "sources": [
         "TLDR"
@@ -630,7 +883,7 @@
     {
       "id": "g8600",
       "title": "Giving engineers time to explore improves their work",
-      "description": "Giving engineers protected time to explore can produce cumulative improvements in delivery, collaboration and shared skills.",
+      "description": "Giving engineers protected hours to explore can lead to cumulative improvements in delivery, collaboration and shared skills.",
       "link": "https://jonmagic.com/posts/i-spend-half-my-time-exploring-now/",
       "sources": [
         "TLDR"
@@ -643,7 +896,7 @@
     {
       "id": "g8601",
       "title": "Teaching agents to use your design system",
-      "description": "AI agents should be treated as capable new teammates who do not yet know the system. They need to be given the right documentation at the right time, depending on the task.",
+      "description": "AI agents should be treated as capable new teammates who do not yet know the system. They must be given the right documentation at the right time, depending on the task at hand.",
       "link": "https://samrose.me/blog/ds-harness/",
       "sources": [
         "TLDR"
@@ -656,7 +909,7 @@
     {
       "id": "g8602",
       "title": "Experienced users pay more for AI tools",
-      "description": "Inference costs decline every quarter, but agents still spend more than users who benefit from discounts. The article analyzes how pricing evolves according to AI users’ level of sophistication.",
+      "description": "Inference costs decrease every quarter, but agents still spend more than users benefiting from discounts. The article analyzes how prices evolve based on the sophistication level of AI users.",
       "link": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai",
       "sources": [
         "TLDR"
@@ -668,7 +921,7 @@
     },
     {
       "id": "g8603",
-      "title": "Local AI could become the main everyday tool",
+      "title": "Local AI could become the primary everyday tool",
       "description": "The article argues that the tool used every day does not need to be a cutting-edge model.",
       "link": "https://erichartford.com/local-ai-is-going-to-be-the-daily-driver",
       "sources": [
@@ -682,7 +935,7 @@
     {
       "id": "g8589",
       "title": "Testing a RAG assistant against documentation changes",
-      "description": "A RAG assistant should be tested on real questions to verify that its citations support both the answer and its reasoning. Index updates, removal of old versions and refresh frequency determine whether the assistant provides up-to-date instructions.",
+      "description": "A RAG assistant should be tested with real questions to verify that its citations support both the answer and its reasoning. Index updates, removal of old versions and refresh frequency determine whether the assistant provides up-to-date instructions.",
       "link": "https://www.newline.co/@Dipen/building-an-enterprise-knowledge-base-with-rag-frameworks--579cbd77",
       "sources": [
         "Fullstack.io"
@@ -1109,19 +1362,6 @@
       "followed_topic": null
     },
     {
-      "id": "g8548",
-      "title": "Nvidia deal with Beijing reportedly helped DeepSeek catch up",
-      "description": "Nvidia had guaranteed Chinese authorities access to its InfiniBand networking technology as part of the Mellanox acquisition. DeepSeek reportedly used it to offset the limitations of its H800 chips and train its V3 model at lower cost.",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-08T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g8550",
       "title": "Dario Amodei denounces investor pressure on Anthropic",
       "description": "The head of Anthropic says an investor threatened the company in 2024 to oppose California’s SB 1047 AI safety bill. Anthropic ultimately supported a compromise version, which was criticized by both sides.",
@@ -1208,19 +1448,6 @@
         "Strategyzer"
       ],
       "received_at": "2026-12-08T08:43+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8523",
-      "title": "Brag Turns a Completed Project into a Launch Video",
-      "description": "Brag turns a completed project into a short launch video with music, animations and shareable text. The skill is free and open source.",
-      "link": "https://github.com/latent-spaces/brag",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-07T23:06+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
