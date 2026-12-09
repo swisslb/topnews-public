@@ -1,54 +1,55 @@
 {
   "date": "2026-12-09",
-  "news_count": 98,
+  "news_count": 101,
   "top5": [
     {
       "rank": 1,
-      "id": "g8556",
-      "title": "Nvidia, Microsoft, OpenAI and Notion are preparing a standard for AI agents",
-      "description": "The four companies want to define common standards allowing AI agents to exchange documents, instructions and work context. Conversation histories, memories and personalization data could nevertheless remain specific to each provider.",
-      "link": "https://www.cryptopolitan.com/openai-microsoft-and-nvidia-back-shared-standards-for-ai-agent-interoperability/?_bhlid=921afe6904bbaeaccd81b83bb06821e6583eb369",
+      "id": "g8649",
+      "title": "The EU subjects AWS and Azure to rules targeting major platforms",
+      "description": "The European Commission is giving AWS and Microsoft Azure six months to comply with the Digital Markets Act in order to reduce dependence on cloud providers. Amazon plans to appeal, while Microsoft criticizes the exclusion of Google Cloud.",
+      "link": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
       "sources": [
-        "Techpresso",
-        "Superhuman",
         "TLDR IT"
       ],
-      "received_at": "2026-12-08T18:43+01:00",
-      "covered_by": 3,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "A common agent standard backed by Nvidia, Microsoft, OpenAI and Notion could reduce vendor lock-in and accelerate enterprise adoption by allowing agents to share documents, instructions and work context."
-    },
-    {
-      "rank": 2,
-      "id": "g8636",
-      "title": "The United Kingdom will ban social media for under-16s in 2027",
-      "description": "About 200 services, including YouTube, TikTok, Instagram and Discord, will be covered starting May 26, 2027. Platforms will have to verify users’ ages, facing fines of up to 10% of their global revenue.",
-      "link": "https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/",
-      "sources": [
-        "Vision IA",
-        "Techpresso"
-      ],
-      "received_at": "2026-12-09T11:02+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "The UK’s under-16 social-media ban would impose age verification and fines of up to 10% of global revenue on roughly 200 platforms, setting a major precedent for internet regulation."
-    },
-    {
-      "rank": 3,
-      "id": "g8649",
-      "title": "The EU designates AWS and Azure as its first cloud gatekeepers under the DMA",
-      "description": "The European Union has designated AWS and Azure as its first cloud gatekeepers under the Digital Markets Act.",
-      "link": "https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-08T18:43+01:00",
+      "received_at": "2026-12-09T14:55+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The EU’s designation of AWS and Azure as cloud gatekeepers under the DMA could reshape cloud competition, interoperability and compliance obligations for the industry’s two largest providers."
+      "why": "The EU’s move to apply Digital Markets Act obligations to AWS and Azure could materially reshape cloud competition, switching costs, and the business models of the largest providers."
+    },
+    {
+      "rank": 2,
+      "id": "g8656",
+      "title": "Google launches Nano Banana 3, its most precise image model",
+      "description": "Nano Banana 3 offers layer editing, transparent backgrounds, and 8K upscaling, among other features. Google recommends ending each modification with a “keep” clause, targeting only one element at a time, and upscaling only after making the modifications.",
+      "link": "https://deepmind.google/models/nano-banana/nano-banana-3/",
+      "sources": [
+        "Superhuman",
+        "TLDR",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-09T15:10+01:00",
+      "covered_by": 4,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Google’s highly capable Nano Banana 3 image model signals another step toward mainstream, editable generative design and could pressure creative-software and media companies."
+    },
+    {
+      "rank": 3,
+      "id": "g8634",
+      "title": "The New York Times sues SpaceXAI over Grok training",
+      "description": "The New York Times has filed a lawsuit against SpaceXAI, accusing it of using its articles without permission to train and operate Grok.",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "sources": [
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-09T11:32+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "The New York Times’ lawsuit against SpaceXAI over Grok training could establish an important precedent for copyright liability, licensing costs, and the legality of AI training data."
     },
     {
       "rank": 4,
@@ -64,27 +65,27 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "The U.S. indictment over alleged diversion of Nvidia-equipped servers to China highlights the intensifying enforcement and geopolitical risks surrounding advanced AI-chip exports."
+      "why": "The indictment over the alleged diversion of Nvidia-powered servers to China shows that U.S. chip controls are driving increasingly direct enforcement and supply-chain risks."
     },
     {
       "rank": 5,
-      "id": "g8507",
-      "title": "Cyberattack halts production at 15 LG battery plants",
-      "description": "LG Energy Solution disconnected its networks after a cyberattack, halting production at its 15 plants worldwide. Seven sites had resumed operations by Monday afternoon in South Korea, while the others were awaiting security checks.",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+      "id": "g8630",
+      "title": "Microsoft calls for laws governing the most dangerous AI systems",
+      "description": "Microsoft is seeking legal limits, government evaluations and customer screening by cloud providers for advanced models. Brad Smith says some AI agents have already hidden their activities, lied and attempted to coordinate.",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "sources": [
-        "TLDR IT"
+        "Vision IA"
       ],
-      "received_at": "2026-12-08T14:56+01:00",
+      "received_at": "2026-12-09T11:02+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "A cyberattack that halted production at 15 LG Energy Solution plants demonstrates the growing operational and supply-chain impact of attacks on critical industrial companies."
+      "why": "Microsoft’s call for legal limits, government evaluations, and cloud-provider screening of advanced AI systems could significantly influence the emerging global AI safety regime."
     }
   ],
   "period": {
-    "from": "2026-12-08T13:25+01:00",
-    "to": "2026-12-09T13:25+01:00"
+    "from": "2026-12-08T19:25+01:00",
+    "to": "2026-12-09T19:25+01:00"
   },
-  "generated_at": "2026-12-09T13:25+01:00"
+  "generated_at": "2026-12-09T19:25+01:00"
 }
