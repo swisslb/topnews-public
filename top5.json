@@ -1,27 +1,9 @@
 {
   "date": "2026-12-09",
-  "news_count": 110,
+  "news_count": 98,
   "top5": [
     {
       "rank": 1,
-      "id": "g8548",
-      "title": "Nvidia reportedly reached a secret deal with China over Mellanox",
-      "description": "Nvidia reportedly promised Chinese authorities in 2020 that it would not transfer Mellanox technology to the United States in order to obtain approval for its acquisition. Chinese companies reportedly later used this technology to connect Nvidia chips subject to US restrictions.",
-      "link": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
-      "sources": [
-        "Techpresso",
-        "TLDR",
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-08T18:43+01:00",
-      "covered_by": 4,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Nvidia’s reported 2020 commitment to China over Mellanox could trigger major scrutiny of its acquisition, export-control compliance and the effectiveness of U.S. chip restrictions."
-    },
-    {
-      "rank": 2,
       "id": "g8556",
       "title": "Nvidia, Microsoft, OpenAI and Notion are preparing a standard for AI agents",
       "description": "The four companies want to define common standards allowing AI agents to exchange documents, instructions and work context. Conversation histories, memories and personalization data could nevertheless remain specific to each provider.",
@@ -29,14 +11,29 @@
       "sources": [
         "Techpresso",
         "Superhuman",
-        "TLDR IT",
-        "The Neuron"
+        "TLDR IT"
       ],
       "received_at": "2026-12-08T18:43+01:00",
-      "covered_by": 4,
+      "covered_by": 3,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "A common agent standard backed by Nvidia, Microsoft, OpenAI and Notion could accelerate interoperability and determine how enterprise agents share context, documents and instructions."
+      "why": "A common agent standard backed by Nvidia, Microsoft, OpenAI and Notion could reduce vendor lock-in and accelerate enterprise adoption by allowing agents to share documents, instructions and work context."
+    },
+    {
+      "rank": 2,
+      "id": "g8636",
+      "title": "The United Kingdom will ban social media for under-16s in 2027",
+      "description": "About 200 services, including YouTube, TikTok, Instagram and Discord, will be covered starting May 26, 2027. Platforms will have to verify users’ ages, facing fines of up to 10% of their global revenue.",
+      "link": "https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/",
+      "sources": [
+        "Vision IA",
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T11:02+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "The UK’s under-16 social-media ban would impose age verification and fines of up to 10% of global revenue on roughly 200 platforms, setting a major precedent for internet regulation."
     },
     {
       "rank": 3,
@@ -51,10 +48,26 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The EU’s designation of AWS and Azure as cloud gatekeepers brings the sector under heightened Digital Markets Act obligations, with potentially significant effects on cloud competition and business models."
+      "why": "The EU’s designation of AWS and Azure as cloud gatekeepers under the DMA could reshape cloud competition, interoperability and compliance obligations for the industry’s two largest providers."
     },
     {
       "rank": 4,
+      "id": "g8678",
+      "title": "U.S. prosecutors accuse three people of diverting Nvidia servers",
+      "description": "U.S. prosecutors have unsealed a new indictment targeting three people suspected of conspiring to divert servers equipped with Nvidia chips to China.",
+      "link": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "sources": [
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-09T11:32+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "The U.S. indictment over alleged diversion of Nvidia-equipped servers to China highlights the intensifying enforcement and geopolitical risks surrounding advanced AI-chip exports."
+    },
+    {
+      "rank": 5,
       "id": "g8507",
       "title": "Cyberattack halts production at 15 LG battery plants",
       "description": "LG Energy Solution disconnected its networks after a cyberattack, halting production at its 15 plants worldwide. Seven sites had resumed operations by Monday afternoon in South Korea, while the others were awaiting security checks.",
@@ -66,27 +79,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The cyberattack that halted production at 15 LG Energy Solution plants demonstrates the growing operational and supply-chain impact of attacks on critical industrial infrastructure."
-    },
-    {
-      "rank": 5,
-      "id": "g8614",
-      "title": "Microsoft reveals active exploitation of an Exchange OWA flaw",
-      "description": "An actively exploited Microsoft Exchange flaw allows unauthenticated attackers to read and send a victim’s emails when the victim views a malicious message in Outlook on the web.",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-08T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "An actively exploited Microsoft Exchange vulnerability enabling unauthenticated email access requires urgent patching because attackers can read and send messages through Outlook on the web."
+      "why": "A cyberattack that halted production at 15 LG Energy Solution plants demonstrates the growing operational and supply-chain impact of attacks on critical industrial companies."
     }
   ],
   "period": {
-    "from": "2026-12-08T06:25+01:00",
-    "to": "2026-12-09T06:25+01:00"
+    "from": "2026-12-08T13:25+01:00",
+    "to": "2026-12-09T13:25+01:00"
   },
-  "generated_at": "2026-12-09T06:25+01:00"
+  "generated_at": "2026-12-09T13:25+01:00"
 }
