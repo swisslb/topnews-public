@@ -1,54 +1,57 @@
 {
-  "date": "2026-12-08",
-  "news_count": 93,
+  "date": "2026-12-09",
+  "news_count": 110,
   "top5": [
     {
       "rank": 1,
-      "id": "g8614",
-      "title": "Microsoft reveals active exploitation of an Exchange OWA flaw",
-      "description": "An actively exploited Microsoft Exchange flaw allows unauthenticated attackers to read and send a victim’s emails when the victim views a malicious message in Outlook on the web.",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+      "id": "g8548",
+      "title": "Nvidia reportedly reached a secret deal with China over Mellanox",
+      "description": "Nvidia reportedly promised Chinese authorities in 2020 that it would not transfer Mellanox technology to the United States in order to obtain approval for its acquisition. Chinese companies reportedly later used this technology to connect Nvidia chips subject to US restrictions.",
+      "link": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
       "sources": [
-        "TLDR IT"
+        "Techpresso",
+        "TLDR",
+        "The Neuron",
+        "Vision IA"
       ],
-      "received_at": "2026-12-08T14:56+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 4,
       "favorite": false,
       "followed_topic": null,
-      "why": "An actively exploited Microsoft Exchange vulnerability lets unauthenticated attackers read and send victims’ emails, requiring immediate patching and incident-response attention."
+      "why": "Nvidia’s reported 2020 commitment to China over Mellanox could trigger major scrutiny of its acquisition, export-control compliance and the effectiveness of U.S. chip restrictions."
     },
     {
       "rank": 2,
-      "id": "g8558",
-      "title": "Nvidia’s secret deal with Beijing bypassed U.S. controls",
-      "description": "In 2020, Nvidia reached an agreement with the Chinese government that helped state-controlled companies bypass U.S. export controls. The deal remained secret from investors for more than three years, and some details are still unknown.",
-      "link": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
-      "sources": [
-        "TLDR",
-        "The Neuron"
-      ],
-      "received_at": "2026-12-08T13:07+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Nvidia’s undisclosed arrangement with Beijing reportedly helped Chinese companies bypass U.S. export controls, creating major regulatory, geopolitical and investor-disclosure risks."
-    },
-    {
-      "rank": 3,
       "id": "g8556",
-      "title": "Notion, Nvidia, Microsoft and OpenAI want to make agents interoperable",
-      "description": "The four companies are joining forces to let users share context across different AI tools. The goal is to move from one platform to another without constantly transferring instructions, plugins and skills.",
-      "link": "https://interoperable-context.org/letter",
+      "title": "Nvidia, Microsoft, OpenAI and Notion are preparing a standard for AI agents",
+      "description": "The four companies want to define common standards allowing AI agents to exchange documents, instructions and work context. Conversation histories, memories and personalization data could nevertheless remain specific to each provider.",
+      "link": "https://www.cryptopolitan.com/openai-microsoft-and-nvidia-back-shared-standards-for-ai-agent-interoperability/?_bhlid=921afe6904bbaeaccd81b83bb06821e6583eb369",
       "sources": [
+        "Techpresso",
         "Superhuman",
         "TLDR IT",
         "The Neuron"
       ],
-      "received_at": "2026-12-08T15:09+01:00",
-      "covered_by": 3,
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 4,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Notion, Nvidia, Microsoft and OpenAI are backing interoperable AI agents, potentially reducing platform lock-in and reshaping how enterprise AI tools share context."
+      "why": "A common agent standard backed by Nvidia, Microsoft, OpenAI and Notion could accelerate interoperability and determine how enterprise agents share context, documents and instructions."
+    },
+    {
+      "rank": 3,
+      "id": "g8649",
+      "title": "The EU designates AWS and Azure as its first cloud gatekeepers under the DMA",
+      "description": "The European Union has designated AWS and Azure as its first cloud gatekeepers under the Digital Markets Act.",
+      "link": "https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-08T18:43+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "The EU’s designation of AWS and Azure as cloud gatekeepers brings the sector under heightened Digital Markets Act obligations, with potentially significant effects on cloud competition and business models."
     },
     {
       "rank": 4,
@@ -63,29 +66,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "A cyberattack forced LG Energy Solution to halt production at 15 battery plants worldwide, highlighting the operational and supply-chain exposure of industrial cyberattacks."
+      "why": "The cyberattack that halted production at 15 LG Energy Solution plants demonstrates the growing operational and supply-chain impact of attacks on critical industrial infrastructure."
     },
     {
       "rank": 5,
-      "id": "g8502",
-      "title": "Tesla and SpaceX abandon merger talks",
-      "description": "Tesla and SpaceX failed to agree on the terms of a merger, particularly the valuation. Discussions about an all-stock merger have ended.",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "id": "g8614",
+      "title": "Microsoft reveals active exploitation of an Exchange OWA flaw",
+      "description": "An actively exploited Microsoft Exchange flaw allows unauthenticated attackers to read and send a victim’s emails when the victim views a malicious message in Outlook on the web.",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
       "sources": [
-        "TLDR",
-        "Business Insider",
-        "Vision IA"
+        "TLDR IT"
       ],
-      "received_at": "2026-12-08T13:07+01:00",
-      "covered_by": 3,
+      "received_at": "2026-12-08T14:56+01:00",
+      "covered_by": 1,
       "favorite": false,
-      "followed_topic": "SpaceX et Starlink",
-      "why": "Tesla and SpaceX abandoned merger talks over valuation, ending a potentially transformative combination involving two of Elon Musk’s most strategically important companies."
+      "followed_topic": null,
+      "why": "An actively exploited Microsoft Exchange vulnerability enabling unauthenticated email access requires urgent patching because attackers can read and send messages through Outlook on the web."
     }
   ],
   "period": {
-    "from": "2026-12-07T19:25+01:00",
-    "to": "2026-12-08T19:25+01:00"
+    "from": "2026-12-08T06:25+01:00",
+    "to": "2026-12-09T06:25+01:00"
   },
-  "generated_at": "2026-12-08T19:25+01:00"
+  "generated_at": "2026-12-09T06:25+01:00"
 }
