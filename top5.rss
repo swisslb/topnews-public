@@ -3,49 +3,53 @@
 <channel>
   <title>NewsCenter — Top 5 news of the day — 2026-12-10</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 128 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 102 news received.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 12:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 18:25:00 GMT</lastBuildDate>
   <item>
     <title>1. The Fed raises rates by 25 basis points</title>
     <link>https://www.businessinsider.com/fed-rate-hike-interest-rate-decision-fomc-meeting-2026-12</link>
     <guid isPermaLink="false">2026-12-10:g8854</guid>
-    <description>Why it matters: The Federal Reserve’s 25-basis-point rate hike and divided 2027 rate outlook will directly affect borrowing costs, equity valuations and investment decisions. At its final meeting of the year, the Federal Reserve raised rates by 25 basis points in response to persistent inflation. Its “dot plot” shows members divided between two and three rate cuts in 2027.</description>
+    <description>Why it matters: The Federal Reserve’s rate hike and divided outlook for 2027 cuts will affect borrowing costs, valuations and investment decisions across the economy. At its final meeting of the year, the Federal Reserve raised rates by 25 basis points amid persistent inflation. Its “dot plot” shows members split between two and three rate cuts in 2027.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
   </item>
   <item>
-    <title>2. Broadcom announces a 245% increase in AI-chip sales</title>
+    <title>2. Broadcom announces a 245% increase in AI chip sales</title>
     <link>https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html</link>
     <guid isPermaLink="false">2026-12-10:g8836</guid>
-    <description>Why it matters: Broadcom’s 245% surge in AI-chip sales and $125 billion 2027 target confirm the rapid expansion of custom AI silicon and intensifying competition with Nvidia. Broadcom reported $22.3 billion in AI-chip sales for the quarter and raised its 2027 AI target to $125 billion. The company designs custom chips for Anthropic, OpenAI, Meta and Google.</description>
+    <description>Why it matters: Broadcom’s 245% surge in AI-chip sales and $125 billion 2027 target show that custom silicon is becoming a major competitive force alongside Nvidia. Broadcom reported $22.3 billion in AI chip sales for the quarter and raised its 2027 AI target to $125 billion. The company designs custom chips for Anthropic, OpenAI, Meta and Google.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>3. The CIA may be sharing classified intelligence with AI labs</title>
-    <link>https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/</link>
-    <guid isPermaLink="false">2026-12-10:g8762</guid>
-    <description>Why it matters: The reported sharing of classified Chinese AI intelligence with major labs would mark a major shift in the U.S. government’s relationship with the private AI sector and national-security policy. According to the Washington Post, a specialized unit is reportedly providing OpenAI, Anthropic and Google with classified intelligence on Chinese AI research. The initiative would break with the long-standing rule barring this type of sharing with the private sector.</description>
-    <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
-    <category>Vision IA</category>
-    <category>Techpresso</category>
-  </item>
-  <item>
-    <title>4. The EU subjects AWS and Azure to rules targeting major platforms</title>
-    <link>https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268</link>
-    <guid isPermaLink="false">2026-12-10:g8649</guid>
-    <description>Why it matters: The EU’s move to subject AWS and Azure to Digital Markets Act obligations could reshape cloud competition, customer switching costs and the market power of hyperscalers. The European Commission is giving AWS and Microsoft Azure six months to comply with the Digital Markets Act in order to reduce dependence on cloud providers. Amazon plans to appeal, while Microsoft criticizes the exclusion of Google Cloud.</description>
-    <pubDate>Wed, 09 Dec 2026 13:55:00 GMT</pubDate>
+    <title>3. Google rolls out a Gemini agent compatible with Claude and ChatGPT</title>
+    <link>https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace</link>
+    <guid isPermaLink="false">2026-12-10:g8846</guid>
+    <description>Why it matters: Google’s multi-model Gemini agent, which can delegate tasks to Claude and ChatGPT, signals a shift toward interoperable autonomous agents in enterprise software. Google is beginning to roll out a Gemini agent capable of continuously performing complex tasks across different devices and systems. It supports multiple model providers, including Anthropic and OpenAI, and comes with specialized agents called minis.</description>
+    <pubDate>Thu, 10 Dec 2026 14:09:00 GMT</pubDate>
+    <category>Superhuman</category>
     <category>TLDR IT</category>
+    <category>TLDR</category>
+    <category>The Neuron</category>
   </item>
   <item>
-    <title>5. FBI warns of cyber intrusions carried out in under three hours</title>
-    <link>https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html</link>
-    <guid isPermaLink="false">2026-12-10:g8832</guid>
-    <description>Why it matters: The FBI’s warning that AI-assisted cyber intrusions can steal data in under three hours signals a sharp escalation in the speed and operational risk of attacks. The FBI’s cyber division is observing attacks that can result in data theft in under three hours, compared with several weeks previously. Attackers are using ARTEX, among other tools, an open-source tool based on LLMs.</description>
-    <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
+    <title>4. Josh Hawley proposes a one-year pause on new AI data centers</title>
+    <link>https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/</link>
+    <guid isPermaLink="false">2026-12-10:g8831</guid>
+    <description>Why it matters: A proposed one-year U.S. pause on new AI data centers could constrain the infrastructure buildout and force operators to absorb more local utility and consultation costs. Senator Josh Hawley has introduced a bill to suspend the construction and expansion of AI data centers for one year. Otherwise, operators would have to cover utility costs and hold local consultations.</description>
+    <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
+    <category>The Neuron</category>
     <category>Vision IA</category>
+  </item>
+  <item>
+    <title>5. Rivian unveils the D2, an autonomous R2 intended for Uber trips</title>
+    <link>https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/</link>
+    <guid isPermaLink="false">2026-12-10:g8778</guid>
+    <description>Why it matters: Rivian’s agreement to supply up to 50,000 autonomous vehicles for Uber by 2028 gives the robotaxi market a concrete deployment path and major commercial customer. Rivian’s D2 autonomous robotaxi will begin operating for Uber in 2028. The agreement covers up to 50,000 autonomous vehicles, with a launch in San Francisco and Miami before a planned rollout in 25 cities.</description>
+    <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
+    <category>TLDR</category>
+    <category>Business Insider</category>
   </item>
 </channel>
 </rss>
