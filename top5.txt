@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-10
 
-Period: 2026-12-09T13:25+01:00 → 2026-12-10T13:25+01:00 · 128 news received
+Period: 2026-12-09T19:25+01:00 → 2026-12-10T19:25+01:00 · 102 news received
 
 ## 1. The Fed raises rates by 25 basis points
 
-**Why it matters:** The Federal Reserve’s 25-basis-point rate hike and divided 2027 rate outlook will directly affect borrowing costs, equity valuations and investment decisions.
+**Why it matters:** The Federal Reserve’s rate hike and divided outlook for 2027 cuts will affect borrowing costs, valuations and investment decisions across the economy.
 
-At its final meeting of the year, the Federal Reserve raised rates by 25 basis points in response to persistent inflation. Its “dot plot” shows members divided between two and three rate cuts in 2027.
+At its final meeting of the year, the Federal Reserve raised rates by 25 basis points amid persistent inflation. Its “dot plot” shows members split between two and three rate cuts in 2027.
 
 - Link: https://www.businessinsider.com/fed-rate-hike-interest-rate-decision-fomc-meeting-2026-12
 - Sources: Business Insider
 - Received: 2026-12-10T12:11+01:00
 
-## 2. Broadcom announces a 245% increase in AI-chip sales
+## 2. Broadcom announces a 245% increase in AI chip sales
 
-**Why it matters:** Broadcom’s 245% surge in AI-chip sales and $125 billion 2027 target confirm the rapid expansion of custom AI silicon and intensifying competition with Nvidia.
+**Why it matters:** Broadcom’s 245% surge in AI-chip sales and $125 billion 2027 target show that custom silicon is becoming a major competitive force alongside Nvidia.
 
-Broadcom reported $22.3 billion in AI-chip sales for the quarter and raised its 2027 AI target to $125 billion. The company designs custom chips for Anthropic, OpenAI, Meta and Google.
+Broadcom reported $22.3 billion in AI chip sales for the quarter and raised its 2027 AI target to $125 billion. The company designs custom chips for Anthropic, OpenAI, Meta and Google.
 
 - Link: https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
 - Sources: Vision IA
 - Received: 2026-12-10T10:21+01:00
 
-## 3. The CIA may be sharing classified intelligence with AI labs
+## 3. Google rolls out a Gemini agent compatible with Claude and ChatGPT
 
-**Why it matters:** The reported sharing of classified Chinese AI intelligence with major labs would mark a major shift in the U.S. government’s relationship with the private AI sector and national-security policy.
+**Why it matters:** Google’s multi-model Gemini agent, which can delegate tasks to Claude and ChatGPT, signals a shift toward interoperable autonomous agents in enterprise software.
 
-According to the Washington Post, a specialized unit is reportedly providing OpenAI, Anthropic and Google with classified intelligence on Chinese AI research. The initiative would break with the long-standing rule barring this type of sharing with the private sector.
+Google is beginning to roll out a Gemini agent capable of continuously performing complex tasks across different devices and systems. It supports multiple model providers, including Anthropic and OpenAI, and comes with specialized agents called minis.
 
-- Link: https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/
-- Sources: Vision IA, Techpresso
-- Received: 2026-12-10T10:21+01:00
+- Link: https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace
+- Sources: Superhuman, TLDR IT, TLDR, The Neuron
+- Received: 2026-12-10T15:09+01:00
 
-## 4. The EU subjects AWS and Azure to rules targeting major platforms
+## 4. Josh Hawley proposes a one-year pause on new AI data centers
 
-**Why it matters:** The EU’s move to subject AWS and Azure to Digital Markets Act obligations could reshape cloud competition, customer switching costs and the market power of hyperscalers.
+**Why it matters:** A proposed one-year U.S. pause on new AI data centers could constrain the infrastructure buildout and force operators to absorb more local utility and consultation costs.
 
-The European Commission is giving AWS and Microsoft Azure six months to comply with the Digital Markets Act in order to reduce dependence on cloud providers. Amazon plans to appeal, while Microsoft criticizes the exclusion of Google Cloud.
+Senator Josh Hawley has introduced a bill to suspend the construction and expansion of AI data centers for one year. Otherwise, operators would have to cover utility costs and hold local consultations.
 
-- Link: https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268
-- Sources: TLDR IT
-- Received: 2026-12-09T14:55+01:00
+- Link: https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/
+- Sources: The Neuron, Vision IA
+- Received: 2026-12-10T12:04+01:00
 
-## 5. FBI warns of cyber intrusions carried out in under three hours
+## 5. Rivian unveils the D2, an autonomous R2 intended for Uber trips
 
-**Why it matters:** The FBI’s warning that AI-assisted cyber intrusions can steal data in under three hours signals a sharp escalation in the speed and operational risk of attacks.
+**Why it matters:** Rivian’s agreement to supply up to 50,000 autonomous vehicles for Uber by 2028 gives the robotaxi market a concrete deployment path and major commercial customer.
 
-The FBI’s cyber division is observing attacks that can result in data theft in under three hours, compared with several weeks previously. Attackers are using ARTEX, among other tools, an open-source tool based on LLMs.
+Rivian’s D2 autonomous robotaxi will begin operating for Uber in 2028. The agreement covers up to 50,000 autonomous vehicles, with a launch in San Francisco and Miami before a planned rollout in 25 cities.
 
-- Link: https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html
-- Sources: Vision IA
-- Received: 2026-12-10T10:21+01:00
+- Link: https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/
+- Sources: TLDR, Business Insider
+- Received: 2026-12-10T13:23+01:00
