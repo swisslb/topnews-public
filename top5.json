@@ -1,27 +1,55 @@
 {
   "date": "2026-12-10",
-  "news_count": 120,
+  "news_count": 128,
   "top5": [
     {
       "rank": 1,
-      "id": "g8382",
-      "title": "U.S. indicts Chinese executive over Nvidia chip smuggling",
-      "description": "The U.S. Department of Justice has accused Shuwei “Sam” Shao, an executive at a Chinese electronics company, of helping illegally ship $2.5 billion worth of Nvidia chips to China. He allegedly financed and shipped Super Micro servers equipped with the chips and used dummy servers to evade inspections.",
-      "link": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
+      "id": "g8854",
+      "title": "The Fed raises rates by 25 basis points",
+      "description": "At its final meeting of the year, the Federal Reserve raised rates by 25 basis points in response to persistent inflation. Its “dot plot” shows members divided between two and three rate cuts in 2027.",
+      "link": "https://www.businessinsider.com/fed-rate-hike-interest-rate-decision-fomc-meeting-2026-12",
       "sources": [
-        "Techpresso",
-        "Business Insider",
-        "The Neuron",
-        "Vision IA"
+        "Business Insider"
       ],
-      "received_at": "2026-12-09T18:52+01:00",
-      "covered_by": 4,
+      "received_at": "2026-12-10T12:11+01:00",
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The indictment over $2.5 billion in allegedly smuggled Nvidia chips highlights escalating U.S.-China technology controls and the risk of harsher enforcement across the semiconductor supply chain."
+      "why": "The Federal Reserve’s 25-basis-point rate hike and divided 2027 rate outlook will directly affect borrowing costs, equity valuations and investment decisions."
     },
     {
       "rank": 2,
+      "id": "g8836",
+      "title": "Broadcom announces a 245% increase in AI-chip sales",
+      "description": "Broadcom reported $22.3 billion in AI-chip sales for the quarter and raised its 2027 AI target to $125 billion. The company designs custom chips for Anthropic, OpenAI, Meta and Google.",
+      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-10T10:21+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "Broadcom’s 245% surge in AI-chip sales and $125 billion 2027 target confirm the rapid expansion of custom AI silicon and intensifying competition with Nvidia."
+    },
+    {
+      "rank": 3,
+      "id": "g8762",
+      "title": "The CIA may be sharing classified intelligence with AI labs",
+      "description": "According to the Washington Post, a specialized unit is reportedly providing OpenAI, Anthropic and Google with classified intelligence on Chinese AI research. The initiative would break with the long-standing rule barring this type of sharing with the private sector.",
+      "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+      "sources": [
+        "Vision IA",
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T10:21+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "The reported sharing of classified Chinese AI intelligence with major labs would mark a major shift in the U.S. government’s relationship with the private AI sector and national-security policy."
+    },
+    {
+      "rank": 4,
       "id": "g8649",
       "title": "The EU subjects AWS and Azure to rules targeting major platforms",
       "description": "The European Commission is giving AWS and Microsoft Azure six months to comply with the Digital Markets Act in order to reduce dependence on cloud providers. Amazon plans to appeal, while Microsoft criticizes the exclusion of Google Cloud.",
@@ -33,57 +61,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The EU’s move to apply Digital Markets Act obligations to AWS and Azure could reshape cloud competition, switching costs and the economics of enterprise infrastructure."
-    },
-    {
-      "rank": 3,
-      "id": "g8787",
-      "title": "Amazon announces Trainium4 and Trainium3SR",
-      "description": "Amazon says Trainium4 will deliver ten times more compute and five times more memory bandwidth than Trainium3. The announcement also introduces Trainium3SR, paired with Trainium3 to speed up model responses in the Ergo Turbo preview.",
-      "link": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-09T22:12+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Amazon’s Trainium4 and Trainium3SR announcements show hyperscalers accelerating investment in proprietary AI chips to reduce dependence on Nvidia and lower inference costs."
-    },
-    {
-      "rank": 4,
-      "id": "g8636",
-      "title": "The United Kingdom will ban social media for under-16s in 2027",
-      "description": "About 200 services, including YouTube, TikTok, Instagram and Discord, will be covered starting May 26, 2027. Platforms will have to verify users’ ages, facing fines of up to 10% of their global revenue.",
-      "link": "https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-09T11:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "The United Kingdom’s planned under-16 social-media ban would impose large-scale age verification and fines of up to 10% of global revenue, setting a significant precedent for platform regulation."
+      "why": "The EU’s move to subject AWS and Azure to Digital Markets Act obligations could reshape cloud competition, customer switching costs and the market power of hyperscalers."
     },
     {
       "rank": 5,
-      "id": "g8762",
-      "title": "CIA provides major U.S. labs with secret intelligence on Chinese AI",
-      "description": "The CIA has begun sharing secret intelligence about Chinese artificial intelligence programs with OpenAI, Anthropic, Google, Meta, and xAI. The initiative breaks with U.S. rules prohibiting espionage on behalf of private companies, although officials believe the Chinese case is different.",
-      "link": "https://www.techspot.com/news/114884-cia-now-briefing-openai-anthropic-google-china-ai.html",
+      "id": "g8832",
+      "title": "FBI warns of cyber intrusions carried out in under three hours",
+      "description": "The FBI’s cyber division is observing attacks that can result in data theft in under three hours, compared with several weeks previously. Attackers are using ARTEX, among other tools, an open-source tool based on LLMs.",
+      "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
       "sources": [
-        "Techpresso"
+        "Vision IA"
       ],
-      "received_at": "2026-12-09T18:52+01:00",
+      "received_at": "2026-12-10T10:21+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "The CIA’s reported intelligence-sharing initiative with leading AI companies would deepen the integration of national security and commercial AI development while raising major legal and governance questions."
+      "followed_topic": null,
+      "why": "The FBI’s warning that AI-assisted cyber intrusions can steal data in under three hours signals a sharp escalation in the speed and operational risk of attacks."
     }
   ],
   "period": {
-    "from": "2026-12-09T06:25+01:00",
-    "to": "2026-12-10T06:25+01:00"
+    "from": "2026-12-09T13:25+01:00",
+    "to": "2026-12-10T13:25+01:00"
   },
-  "generated_at": "2026-12-10T06:25+01:00"
+  "generated_at": "2026-12-10T13:25+01:00"
 }
