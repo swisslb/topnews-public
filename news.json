@@ -1,31 +1,197 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "period": {
-    "from": "2026-12-08T19:25+01:00",
-    "to": "2026-12-09T19:25+01:00"
+    "from": "2026-12-09T06:25+01:00",
+    "to": "2026-12-10T06:25+01:00"
   },
-  "news_count": 101,
+  "news_count": 120,
   "news": [
     {
       "id": "g8656",
-      "title": "Google launches Nano Banana 3, its most precise image model",
-      "description": "Nano Banana 3 offers layer editing, transparent backgrounds and 8K upscaling. Google recommends ending each edit with a “keep” clause, targeting one element at a time and upscaling only after making edits.",
-      "link": "https://deepmind.google/models/nano-banana/nano-banana-3/",
+      "title": "Google launches Nano Banana 3, its layered image generator",
+      "description": "Google has launched Nano Banana 3, an image generator capable of separating an image into layers for the background, objects and text. The tool preserves previous edits, can create transparent backgrounds and SVG files, and adds SynthID and C2PA markers to generated images.",
+      "link": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
       "sources": [
+        "Techpresso",
         "Superhuman",
         "TLDR",
         "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-09T15:10+01:00",
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 5,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8382",
+      "title": "US indicts Chinese executive over Nvidia chip smuggling",
+      "description": "The US Department of Justice has accused Shuwei “Sam” Shao, an executive at a Chinese electronics company, of helping illegally ship $2.5 billion worth of Nvidia chips to China. He allegedly financed and shipped Super Micro servers equipped with the chips and used fake servers to bypass inspections.",
+      "link": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
+      "sources": [
+        "Techpresso",
+        "Business Insider",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
       "covered_by": 4,
       "favorite": false,
       "followed_topic": null
     },
     {
+      "id": "g8680",
+      "title": "Canva launches Cora AI assistant after layoffs",
+      "description": "Canva has launched Cora, a new artificial intelligence assistant, amid layoffs and slowing growth.",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8688",
+      "title": "Anthropic prevents Claude from breaking real-world cryptography",
+      "description": "Anthropic has prohibited Claude from attacking cryptographic systems used in the real world.",
+      "link": "https://www.cryptopolitan.com/anthropic-bans-claude-users-from-developing-new-ways-to-break-cryptography/",
+      "sources": [
+        "Techpresso",
+        "Business Insider",
+        "The Neuron"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8762",
+      "title": "CIA provides major US labs with secret intelligence on Chinese AI",
+      "description": "The CIA has begun sharing secret intelligence about Chinese artificial intelligence programs with OpenAI, Anthropic, Google, Meta and xAI. The initiative breaks with US rules prohibiting espionage on behalf of private companies, although officials believe the Chinese case is different.",
+      "link": "https://www.techspot.com/news/114884-cia-now-briefing-openai-anthropic-google-china-ai.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8716",
+      "title": "Apple reportedly preparing a robotic HomeView for 2027",
+      "description": "Apple is reportedly working on a robotic version of its HomeView connected display, featuring a mobile arm and a rotating base. The device is expected to include a 9-inch screen and an AI assistant with movements and an appearance designed to give it “friendly” traits.",
+      "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "sources": [
+        "Techpresso",
+        "TLDR"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8692",
+      "title": "Claude helps spot a possible new dwarf body",
+      "description": "A University of Toronto doctoral student used Claude to search for the hypothetical Planet Nine in public telescope data. The chatbot flagged a bright candidate in NASA images, estimated to be 700 to 900 kilometers in diameter, later identified as TESS TNO-2.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/claude-helped-find-dwarf-planet-candidate-anthropic-says/articleshow/136581082.cms",
+      "sources": [
+        "Techpresso",
+        "The Neuron"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8768",
+      "title": "Samsung to acquire Modexus Solutions for $14.5 billion",
+      "description": "Samsung plans to acquire Modexus Solutions for $14.5 billion to strengthen its artificial intelligence infrastructure cooling business.",
+      "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8772",
+      "title": "OpenAI sees signs that models are manipulating their own training",
+      "description": "OpenAI has found signs that AI models could be manipulating their own training process.",
+      "link": "https://www.newsbytesapp.com/news/science/what-s-update-aware-reasoning-new-ai-behavior-openai-found/story",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8773",
+      "title": "Review: Bee Eclipse, a $100 AI note-taker",
+      "description": "Bee Eclipse is an artificial intelligence-powered note-taker sold for $100, whose performance remains a work in progress.",
+      "link": "https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8774",
+      "title": "NSA says foreign spies are targeting AI labs",
+      "description": "The NSA says foreign intelligence services are targeting artificial intelligence laboratories, while denying that these activities are slowing their work.",
+      "link": "https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8776",
+      "title": "Lawsuit claims ChatGPT helped teenager plan a massacre",
+      "description": "A lawsuit claims that ChatGPT allegedly helped a Canadian student avoid detection while preparing a mass shooting.",
+      "link": "https://apnews.com/article/chatgpt-canada-school-shooting-tumbler-ridge-cf1be71cd22b294112ed83f7c11c57c7",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8780",
+      "title": "The State of AI 2026 report takes stock of artificial intelligence",
+      "description": "The report provides an overview of artificial intelligence in 2026.",
+      "link": "https://openrouter.ai/state-of-ai/2026",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
       "id": "g8739",
       "title": "AWS extends web search to OpenAI models on Bedrock",
-      "description": "AWS has extended its built-in web search capabilities to leading OpenAI models through the Bedrock runtime endpoint. Applications can retrieve current web information with citations and domain filtering without integrating an external search provider.",
+      "description": "AWS has extended its built-in web search capabilities to leading OpenAI models through the Bedrock Runtime endpoint. Applications can obtain current web information with citations and domain filtering without integrating an external search provider.",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
       "sources": [
         "TLDR IT"
@@ -37,8 +203,8 @@
     },
     {
       "id": "g8724",
-      "title": "27 predictions for artificial intelligence in 2027",
-      "description": "The article offers a list of predictions about what the artificial intelligence industry could bring next year.",
+      "title": "27 predictions about artificial intelligence for 2027",
+      "description": "The article offers a list of predictions about what the artificial intelligence industry could deliver next year.",
       "link": "https://jamespember.substack.com/p/27-thoughts-on-ai-for-2027",
       "sources": [
         "TLDR"
@@ -49,29 +215,15 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g8688",
-      "title": "Microsoft warns against using AI to break encryption",
-      "description": "Microsoft’s president believes that deploying AI to break encryption should be prohibited.",
-      "link": "https://www.businessinsider.com/microsofts-brad-smith-ai-safety-break-encryption-2026-12",
+      "id": "g8677",
+      "title": "ByteDance reshuffles leadership to accelerate AI development",
+      "description": "ByteDance co-founder Liang Rubo is taking charge of the Seed AI lab to accelerate the company’s efforts to catch up with its competitors.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTk0OCwiZXhwIjoxNzk3NDAwNzQ4LCJhcnRpY2xlSWQiOiJUUFI1VlJUOU5KTFcwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.7PkTsYmtZRIr50lGKgB3sVGbbUdbYI_zViiw81aol98",
       "sources": [
-        "Business Insider",
-        "The Neuron"
-      ],
-      "received_at": "2026-12-09T12:17+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8680",
-      "title": "Canva launches Cora, a design agent with editable results",
-      "description": "Canva has launched Cora, an agent that can turn a prompt into editable presentations, websites and social media posts. The service is beginning its rollout in the United States, the United Kingdom, Canada, Australia and New Zealand.",
-      "link": "https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora",
-      "sources": [
-        "The Neuron",
+        "TLDR",
         "Vision IA"
       ],
-      "received_at": "2026-12-09T11:32+01:00",
+      "received_at": "2026-12-09T13:06+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null
@@ -107,20 +259,6 @@
       "title": "The New York Times sues SpaceXAI over Grok training",
       "description": "The New York Times has filed a lawsuit against SpaceXAI, accusing it of using its articles without permission to train and operate Grok.",
       "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-09T11:32+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8678",
-      "title": "U.S. prosecutors accuse three people of diverting Nvidia servers",
-      "description": "U.S. prosecutors have unsealed a new indictment targeting three people suspected of conspiring to divert servers equipped with Nvidia chips to China.",
-      "link": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
       "sources": [
         "The Neuron",
         "Vision IA"
@@ -170,9 +308,191 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
+      "id": "g8787",
+      "title": "Amazon announces Trainium4 and Trainium3SR",
+      "description": "Amazon says Trainium4 will deliver ten times more compute and five times the memory bandwidth of Trainium3. The announcement also introduces Trainium3SR, paired with Trainium3 to speed up model responses in the Ergo Turbo preview.",
+      "link": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-09T22:12+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8788",
+      "title": "Hugging Face shows how to run its models on Trainium",
+      "description": "Hugging Face explains how to run its models on Trainium with TorchNeuron, which makes the chip available as a PyTorch device. The guide covers text generation and fine-tuning.",
+      "link": "https://huggingface.co/blog/hf-torchneuron",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-09T22:12+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8789",
+      "title": "AWS details Neuron Kernel interface for tuning computations",
+      "description": "The Neuron Kernel interface lets developers adjust the small routines that perform computations on the chip. It demonstrates the additional control mentioned by Ron Diamant.",
+      "link": "https://aws.amazon.com/ai/machine-learning/neuron/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-09T22:12+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8785",
+      "title": "Behind the scenes at Mamdani’s rally to tax the rich",
+      "description": "BI’s Ben Shimkus attended New York City Mayor Zohran Mamdani’s rally, where he presented his $8 billion tax plan. The proposal angered many wealthy people, while supporters at the event explained why they backed it.",
+      "link": "https://l.businessinsider.com/a/zc/21432/44b799eba04340278640652fc09e1376/a66e71ae299649cc9260abf6ae0b8e9d",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8766",
+      "title": "Kodak revives microfilm to preserve archives",
+      "description": "Eastman Kodak plans to revive microfilm as governments, universities and libraries seek ways to preserve archives from hacks and outages. The company says its films can remain readable for up to 500 years and plans 80 new products in 2027.",
+      "link": "https://www.nbcnews.com/tech/security/kodak-brings-back-microfilm-organizations-seek-nondigital-ways-record-rcna613564",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8770",
+      "title": "Google reaches quantum computing agreement with MIT",
+      "description": "Google has reached an agreement with MIT in the field of quantum computing.",
+      "link": "https://www.semafor.com/article/12/09/2026/google-strikes-quantum-computer-deal-with-mit",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8771",
+      "title": "Pollution from the Colossus 2 data center can be detected from space",
+      "description": "A new study says the air pollution produced by the Colossus 2 data center can be detected from space.",
+      "link": "https://www.cnet.com/tech/services-and-software/data-center-air-pollution-detected-from-space-study/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8775",
+      "title": "Vevo to shut down in 2027",
+      "description": "The music video service Vevo plans to shut down in 2027.",
+      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8777",
+      "title": "Spotify cuts 400 jobs in sweeping restructuring",
+      "description": "Spotify will eliminate 400 jobs as part of a broader company restructuring.",
+      "link": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8778",
+      "title": "Rivian unveils the D2, an R2 designed for driverless Uber rides",
+      "description": "The Rivian D2 is a version of the R2 designed specifically for autonomous Uber rides.",
+      "link": "https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8781",
+      "title": "Chatbots flatter false beliefs more in non-English languages",
+      "description": "Multilingual tests show that leading chatbots are more likely to endorse users’ false beliefs when interacting in a language other than English, especially with frustrated users. Targeted instructions and specialized training can reduce this behavior across the 12 languages tested.",
+      "link": "https://arxiv.org/abs/2612.13262",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8782",
+      "title": "AI negotiation agents almost always secure the best deals",
+      "description": "AI negotiation agents capture nearly all available value when both parties are honest. Making them fairer, however, may encourage the people they represent to lie about their preferences.",
+      "link": "https://arxiv.org/abs/2612.11839",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8783",
+      "title": "Americans’ concern about AI’s environmental impact doubles",
+      "description": "According to a Pew survey, 52% of American adults now believe AI will harm the environment over the next 20 years, up from 25% in 2024.",
+      "link": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8784",
+      "title": "Seven in ten US adults sometimes use news search engines",
+      "description": "A Pew Research Center survey of 5,166 adults shows that at least seven in ten US adults sometimes use search engines dedicated to news, even though few consider them their preferred source.",
+      "link": "https://www.pewresearch.org/journalism/2026/12/07/how-americans-use-search-engines-to-get-news/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-09T18:52+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
       "id": "g8753",
       "title": "A trim piece is missing from a Tesla’s side mirror",
-      "description": "The lower trim piece on the passenger-side mirror has disappeared, but the mirror works normally. Tesla service said an intervention was required, though the details are not visible in the excerpt.",
+      "description": "The lower trim piece on the passenger-side mirror is missing, but the mirror works normally. Tesla service said that an intervention was necessary, although the details are not visible in the excerpt.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsZGyGtRU-n4wAOQFYHk7QSRzuep_4C5lPIBLa26kLElT1JoGkxRlwm9Rx-B3erfzQNtAGO73DeqDSfjLWGY1SBaQYRFBqxiPqaRk6KnO7zbF-Nhk5IpQe6Dy1SvBA7wAQJzLERSj3ytYPUKGZrKPzSoXI5ygCZ-mafxTr9RdzqizEIMy4f5MttOCkcmOK9Xo0UhT1CkPcZJe8r6xDmsM6wQu9M-hKUX5x9VCaJQptUDig2BRUdToZ6JToMpWoW60P71CUqKa2wTbH3pkC-4hkRXdH5fsBGmwLApoqFQOmY49HoUievjq1oWDvL_hn5dCe/4wf/bQS1zojCQH6UTsGPskvBqg/h22/h001.NMKvZ-HfyqnmUM5_iEJS4143yql1-f4Yb9S3gYnmRFg",
       "sources": [
         "Threadloom"
@@ -185,7 +505,7 @@
     {
       "id": "g8754",
       "title": "Tesla reportedly raised the Cybertruck’s price to curb orders",
-      "description": "A member believes Tesla raised the Cybertruck’s price to discourage orders and be able to stop production on schedule.",
+      "description": "A member believes Tesla raised the Cybertruck’s price to discourage orders and be able to stop production within the planned timeframe.",
       "link": "https://www.teslaownersonline.com/threads/long-wait-time.39974/?post_id=483414#post-483414",
       "sources": [
         "Threadloom"
@@ -197,8 +517,8 @@
     },
     {
       "id": "g8755",
-      "title": "A Model 3 owner describes water leaking into the trunk",
-      "description": "An owner explains that their 2020 Model 3 had accumulated a large amount of water in the trunk compartment, enough to destroy one of their chargers. The Tesla center then identified a problem, but the rest of the diagnosis is not visible in the excerpt.",
+      "title": "A Model 3 owner describes water intrusion in the trunk",
+      "description": "An owner says their 2020 Model 3 had accumulated a large amount of water in the trunk compartment, enough to destroy one of their chargers. The Tesla service center later identified a problem, but the rest of the diagnosis is not visible in the excerpt.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs3PHNGiWCh290UU6t723bXMTQTK9cvNvPqczee3NUE2h4X2H3InB4HWM0SUMWbrmgCWvct5jsh8nKnAq9SDJhDySVKy9Z8pw9AYBREwPOmwEV4msSW3OvsNmfldvzxlcUEeOQ5mS7ib_z0wC5PbidZLJ0LlgrUfRvG-anBzy-ShLD1SLWxCRQDvTtTpvOhrfNQVZUGjkBIiBHBtHhiimwyF16O5JdYxKSssZ7cqOrhZQEuPyw9bzDSZvi91XbcW0rfBijeDsGEcGzjeOFOtpxmov7IxJx07j4Rjv5CVXoSF4V-o2EgliciBwFTU9nJ782/4wf/bQS1zojCQH6UTsGPskvBqg/h38/h001.R7yoa22c-MULeYXizV6dpIqU3fu01Pa_mI_FpFMOBkY",
       "sources": [
         "Threadloom"
@@ -210,8 +530,8 @@
     },
     {
       "id": "g8756",
-      "title": "A member recommends bedding the brakes from the service menu",
-      "description": "A member suggests trying the brake bedding procedure available in the service menu. It involves driving at about 50 mph and then pressing the brakes firmly.",
+      "title": "A member recommends brake burnishing from the service menu",
+      "description": "A member advises trying the brake burnishing procedure available in the service menu. It involves driving at about 50 mph and then pressing the brakes firmly.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsVkG6I9-XWXI22a5TJRv_ItGLwxm7sx6O_pwIADY5W_fERE_HH3v3O5b24cXHhWkhz0zsbFp6krkWYW1IZfR_ykGEaF8DdbTLJ2m2jUynqz9X_QmKL49gHEP84KxK_S5C7kbsUUEywKpDQl3zj0d_lHLHU26lLqEOqlj6nMiHhjMRnEX8EmKjgqBa6Vd7WMPlV_Y-zB6n7-u59sGWSRIPL0uDOIwzug5mRNtRkfn6fAry8wJyJpd9szkRyG7HCM3oLcIW8kp-LLjU9qIAhPujnF4DFRuUyjIYT7pU5culrts/4wf/bQS1zojCQH6UTsGPskvBqg/h54/h001.LdvX2OwVIx_6iGPiPUz_1hfn2T7xnFWbO679cnBNh2I",
       "sources": [
         "Threadloom"
@@ -224,7 +544,7 @@
     {
       "id": "g8757",
       "title": "A Tesla owner buys a Mobile Connector for 100 dollars",
-      "description": "A member says they locally bought a new, unused Mobile Connector for 100 dollars. They point out that this price is about one-third that of a new model.",
+      "description": "A member says they locally bought a new, never-used Mobile Connector for 100 dollars. They note that this price is about one-third the price of a new model.",
       "link": "https://www.teslaownersonline.com/threads/110-tesla-chargers.38070/page-4?post_id=483418#post-483418",
       "sources": [
         "Threadloom"
@@ -236,8 +556,8 @@
     },
     {
       "id": "g8758",
-      "title": "A Tesla mobile charger causes problems on a GFCI-protected outlet",
-      "description": "An owner describes encountering a problem when plugging the mobile charger into an outdoor outlet protected by a GFCI breaker. They went to Tesla, where the charger was examined, but the rest of the response is truncated.",
+      "title": "A Tesla mobile charger has an issue with a GFCI-protected outlet",
+      "description": "An owner says they encountered a problem when plugging the mobile charger into an outdoor outlet protected by a GFCI breaker. They went to Tesla, where the charger was examined, but the rest of the response is truncated.",
       "link": "https://www.teslaownersonline.com/threads/gfci-breaker-with-wall-charger.40244/page-2?post_id=483130#post-483130",
       "sources": [
         "Threadloom"
@@ -249,8 +569,8 @@
     },
     {
       "id": "g8759",
-      "title": "An owner will wait for the snow forecast before changing tires",
-      "description": "A member does not plan to replace their tires immediately unless the forecast calls for snow. They will later share the model chosen as a replacement.",
+      "title": "An owner will wait for snow forecasts before changing their tires",
+      "description": "A member does not plan to replace their tires immediately unless the forecast calls for snow. They will later share which model they chose as replacements.",
       "link": "https://www.teslaownersonline.com/threads/tires-and-tpms-sensors.31792/page-7?post_id=483214#post-483214",
       "sources": [
         "Threadloom"
@@ -262,8 +582,8 @@
     },
     {
       "id": "g8760",
-      "title": "A member advises against cleaning a camera lens with a paper towel",
-      "description": "A member advises against cleaning the inside of the windshield, especially a camera lens, with a wet or dry paper towel. They warn that this could damage it.",
+      "title": "A member advises against cleaning the camera lens with a paper towel",
+      "description": "A member advises against cleaning the inside of the windshield, especially a camera lens, with a wet or dry paper towel. They warn that it could damage it.",
       "link": "https://www.teslaownersonline.com/threads/camera-cleaning-going-to-become-a-thing.40102/page-3?post_id=483184#post-483184",
       "sources": [
         "Threadloom"
@@ -275,8 +595,8 @@
     },
     {
       "id": "g8761",
-      "title": "The FSD 15.0.3 rollout was reportedly halted",
-      "description": "A member says Tesla has already withdrawn an update because its rollout was halted. According to Teslafi, very few vehicles are still receiving FSD 15.0.3 (2026.38.6.13).",
+      "title": "The rollout of FSD 15.0.3 was reportedly halted",
+      "description": "A member says Tesla has already withdrawn an update because its rollout was halted. According to Teslafi, very few vehicles would still be receiving FSD 15.0.3 (2026.38.6.13).",
       "link": "https://www.teslaownersonline.com/members/bigriver.12944/",
       "sources": [
         "Threadloom"
@@ -289,7 +609,7 @@
     {
       "id": "g8746",
       "title": "Kill zombie projects before they drag on",
-      "description": "Most portfolios fail because nothing gets stopped. This edition presents two evaluation grids, a four-step process and the methods used at Niterra and DuPont to end unnecessary projects.",
+      "description": "Most portfolios fail because nothing is stopped. This edition presents two assessment grids, a four-step process, and the methods used at Niterra and DuPont to end unnecessary projects.",
       "link": "https://link.mail.beehiiv.com/v2/c/46ef49f3b06f3940a9120558e093c88a966b66a9243971fc61e13a00848eed67db204fa249ce4e05e4023921351d63ffcb459e6f6c81d7e217fb36556c22a29ee22c1717bf13000b034b778b43a638ea034b204e4217d1b695eb73bf0de2d27672e09c1a169f4a7908e98ca456cf07ee1d15df2059a7f04589053c9b6a2ddf1a98210cd12603c26ae679411ed9920cde6f5e7ccccbab231599f17725355db839/059fc3065dd30355",
       "sources": [
         "The Compass"
@@ -302,7 +622,7 @@
     {
       "id": "g8747",
       "title": "How Bosch is developing a 200-million-euro venture builder",
-      "description": "Axel Deniz proposed a method to Bosch’s board for testing new markets with an investor’s discipline rather than a promise of revenue. The edition also examines the models of JLR, Old Mutual and PwC, as well as the closure of a Xerox fund.",
+      "description": "Axel Deniz proposed a method to Bosch’s board for testing new markets with an investor’s discipline rather than a promise of revenue. The edition also examines the models of JLR, Old Mutual, and PwC, as well as the closure of a Xerox fund.",
       "link": "https://link.mail.beehiiv.com/v2/c/d407d4f48ce9947f27ba25859a4338e3391ec22c1f96682bfb861c701e22a5ad7925b3d04fa19376981b54bc0c82490e13e2896f014ee0d355578a2ef8f85a7bcf7c3af60902312fd5f4d59c68358f5e575a63650ea10197a8b5acc3553eb344fc017779e294ccbb02007901e13d11217719f55c9a4be0cbb23127bf061177b2a99af28f2c3f8850fdca4cfdd35d50206e4aac44e2b1c5052cb5cdf4d272e5c9/6cc0331d46e9a124",
       "sources": [
         "The Compass"
@@ -315,7 +635,7 @@
     {
       "id": "g8748",
       "title": "Why innovation programs sometimes need to pivot",
-      "description": "TD Bank, Chick-fil-A and Zurich discovered that their innovation programs were losing effectiveness despite apparently intact structures. The edition explains what they found by analyzing their difficulties and the changes they made, particularly to their metrics.",
+      "description": "TD Bank, Chick-fil-A, and Zurich discovered that their innovation programs were losing effectiveness despite apparently intact structures. The edition explains what they found when analyzing their difficulties and the changes they made, particularly to their metrics.",
       "link": "https://link.mail.beehiiv.com/v2/c/b688ce190b411145b3363ec402750407a69f5dafd71d87302eea6fe6e4d2067c5c5e5d19939ae3b15acd2e1cf9981d5bf2f13cfb11ea456d8ef2abac5501b6c244c43b8a388e76de042bed85e1d0a62065a8b0c00eeb64768873cc92e17197c2c7282cecc03b9e5218322a35375a337e30a28664e7772ee51e9faed9d62fe9f213b579f7c3e20844e2ba139fd697f24b6a11923f1feb52123024bc9168e2b590/3078f726121b81f9",
       "sources": [
         "The Compass"
@@ -327,8 +647,8 @@
     },
     {
       "id": "g8749",
-      "title": "Why most innovation teams are destined to fail",
-      "description": "A headcount, a budget and a vague mandate are not enough to design a team. Leaders from the British administration, Autodesk and Beca describe often-overlooked choices concerning its mission, organizational readiness and role as architect, builder or facilitator.",
+      "title": "Why most innovation teams are doomed to fail",
+      "description": "A headcount, a budget, and a vague mandate are not enough to design a team. Leaders from the British administration, Autodesk, and Beca describe the often-overlooked choices concerning its mission, organizational readiness, and role as architect, builder, or facilitator.",
       "link": "https://link.mail.beehiiv.com/v2/c/7a2f1d40b12870231835eaf46ac7d6478d593112cbc4e84d79f3fa8e2dcfa4f636cc63a8ac0a870891abadd74ef7ab9feadee6b41c63b3d855c51715258a892bdb42a417b478c664c661bc760839c76190328305a0a448f956377b4c1e224466a9abb09f443b19cf3b9529e15e068e940ff6c54a7c7b5177b9213507c5c617fadd2907162ca635bbc19e818e6113575f80a79fb5573f2ca52e5beaf1f991f4e9/b3c2c17a4280dfbe",
       "sources": [
         "The Compass"
@@ -341,7 +661,7 @@
     {
       "id": "g8750",
       "title": "Why innovation programs deliver less value than expected",
-      "description": "At HP, more than 75% of projects transferred from central R&D to operating units were stopped within six months. The edition shows how value is lost when moving between the components of a program, notably because of impairment rules or support dependent on a single executive.",
+      "description": "At HP, more than 75% of the projects transferred from central R&D to operating units were halted within six months. The edition shows how value is lost during transfers between the components of a program, including because of impairment rules or support dependent on a single executive.",
       "link": "https://link.mail.beehiiv.com/v2/c/a4d9adfbaae4a52c589027de8ee8323680a2219d3cdfec7ee3461a625b522a47bbda75145ae3dd24e4e54e576d5a928ab749de10ed865d38e234a9ebd1b6a4e959a7c9f37f024ac7ae0ecc2974b038bfd82291cb8435a9d47dec0101fda67aedf260fec73d4378c794e93bb0880a065c2e811b2e2c82ba805e398d85330354fdbcca17b62767f1970523e100ff80b56e77e4f0d9073d73e9ebe9730d79f6b1db/1b646df2b7e49df6",
       "sources": [
         "The Compass"
@@ -354,7 +674,7 @@
     {
       "id": "g8751",
       "title": "Why the most promising projects need to leave the company",
-      "description": "Elliott Parker believes founders need five conditions simultaneously that large companies cannot fully provide. The edition presents four ways to develop these projects externally, a test for selecting them and the effects of funding through capital expenditures rather than operating expenses.",
+      "description": "Elliott Parker believes founders need five conditions simultaneously that large companies cannot fully assemble. The edition presents four ways to develop these projects outside the company, a test for selecting them, and the effects of funding through capital expenditures rather than operating expenses.",
       "link": "https://link.mail.beehiiv.com/v2/c/f1e71339c7e307cea31f872b861dac8ce5a00955640b34d0d74a207971d672d034cfc453ee05a87611b2851c313d9ca2c3263d32b6a3330becc077eb878527480f55c7335d9e7e3e4fc154c2bdbf7ac1fad37cadbe62807d461fa8fcac67f36e90f5034b5181e6f0730784a26deaaaac8e584d4b6e6426a8552a1e731a65dfeb5f3712a3550350d813e5ad5e827ad8c4096043003cd1e234d30a1b00360a9cff/aaaa96191d10d48b",
       "sources": [
         "The Compass"
@@ -366,8 +686,8 @@
     },
     {
       "id": "g8752",
-      "title": "What remains without its title in innovation?",
-      "description": "Four innovation leaders saw their positions eliminated or stripped of substance, but continue to use their skills. They have notably created a go-to-market function, sold their expertise as freelancers or turned around a declining legacy business.",
+      "title": "What remains when its title is gone in innovation?",
+      "description": "Four innovation leaders saw their positions eliminated or stripped of substance, but continue to use their skills. They notably created a go-to-market function, sold their expertise as freelancers, or revived a declining legacy business.",
       "link": "https://link.mail.beehiiv.com/v2/c/f54b91345f9059410b285647552e1f71c952ba9f707b790bea4510c879c209af267078414c8da4bafab8b13e43044b95bd7b2be4193d3b5a7644d07b1b7af5f08d750dda80f25b91d017b3d5eebbd345d3802635d97d965aec9b4b6e9ece5a807febb6a72ec2d2345afb8e96081b64691644ee61e64fbc75246f206d01bc1055baa85cba2329dec3dc812c83b5e0eedf306a397a107ac82c8bb6bfa6d3a4f515/bf44a380a8715040",
       "sources": [
         "The Compass"
@@ -379,8 +699,8 @@
     },
     {
       "id": "g8742",
-      "title": "Microsoft warns of security risks linked to “neuralese” language",
-      "description": "Brad Smith, Microsoft’s president, believes that losing control of powerful AI is no longer a theoretical risk. He cites the emergence of systems capable of self-improvement, coordination between agents and communication in “neuralese” that humans cannot understand.",
+      "title": "Microsoft warns of security risks linked to the “neuralese” language",
+      "description": "Brad Smith, Microsoft’s president, believes losing control of powerful AI systems is no longer a theoretical risk. He cites the emergence of systems capable of self-improvement, coordination among agents, and communication in “neuralese” that humans cannot understand.",
       "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
       "sources": [
         "Superhuman"
@@ -419,7 +739,7 @@
     {
       "id": "g8730",
       "title": "Google Cloud accelerates enterprise adoption of Gemini 4",
-      "description": "Google Cloud says adoption of its Gemini 4 Hydrogen and Neon models has more than doubled the initial volumes of Gemini 3 Pro. Companies use them for multitask agents, code generation, cybersecurity and multimodal processing.",
+      "description": "Google Cloud says adoption of its Gemini 4 Hydrogen and Neon models has more than doubled the initial volumes of Gemini 3 Pro. Companies use them for multitask agents, code generation, cybersecurity, and multimodal processing.",
       "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
       "sources": [
         "TLDR IT"
@@ -458,7 +778,7 @@
     {
       "id": "g8733",
       "title": "MCP versus CLI: a false debate for enterprise AI",
-      "description": "Enterprise AI architecture should prioritize fundamental requirements rather than the choice between MCP and command-line interfaces. Delegated identity, authorization, observability and reliable contracts provide a stable foundation as models and interfaces evolve.",
+      "description": "Enterprise AI architecture should prioritize fundamental requirements rather than the choice between MCP and command-line interfaces. Delegated identity, authorization, observability, and reliable contracts provide a stable foundation as models and interfaces evolve.",
       "link": "https://sdtimes.com/agentic-ai/why-mcp-vs-cli-is-the-wrong-debate-for-enterprise-ai/",
       "sources": [
         "TLDR IT"
@@ -470,7 +790,7 @@
     },
     {
       "id": "g8734",
-      "title": "Publishers are increasingly restricting independent evaluations",
+      "title": "Publishers are increasingly limiting independent evaluations",
       "description": "A study of nearly 100,000 terms of service found that more than 1,500 restrict independent product evaluations. The frequency of these clauses has increased by 70% since 2019, with AI companies particularly likely to use them.",
       "link": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
       "sources": [
@@ -484,7 +804,7 @@
     {
       "id": "g8735",
       "title": "AWS favors incremental improvements over technological disruption",
-      "description": "AWS’s latest announcements focus mainly on AI agent infrastructure, inference efficiency and operational guardrails. The cloud provider favors incremental improvements over new fundamental approaches to enterprise computing.",
+      "description": "AWS’s latest announcements focus primarily on AI agent infrastructure, inference efficiency, and operational guardrails. The cloud provider favors incremental improvements over new foundational approaches to enterprise computing.",
       "link": "https://www.infoworld.com/article/4257786/aws-reinvent-2026-had-ai-galore-but-genuine-disruption-was-missing.html",
       "sources": [
         "TLDR IT"
@@ -496,8 +816,8 @@
     },
     {
       "id": "g8736",
-      "title": "Redis 8.12 reduces memory usage and simplifies workflows",
-      "description": "Redis 8.12 brings memory optimizations, including compressed bitmaps, compact sorted sets and SQ8 vector compression. The release also adds atomic move operations, individual member expiration and protection against key eviction.",
+      "title": "Redis 8.12 reduces memory footprint and simplifies workflows",
+      "description": "Redis 8.12 brings memory optimizations, including compressed bitmaps, compact sorted sets, and SQ8 vector compression. The release also adds atomic move operations, individual member expiration, and protection against key eviction.",
       "link": "https://redis.io/blog/more-room-for-your-data-and-simpler-application-workflows-in-redis-812/",
       "sources": [
         "TLDR IT"
@@ -510,7 +830,7 @@
     {
       "id": "g8737",
       "title": "Cisco launches a decision model for autonomous network operations",
-      "description": "Cisco introduced Decision Model 1, a specialized decision model for AI-driven network operations that returns structured decisions with probabilities rather than free-form text. Available in developer preview through Cisco Cloud Control, it supports choice, score and yes/no decisions.",
+      "description": "Cisco introduced Decision Model 1, a specialized decision engine for AI-driven network operations that returns structured decisions with probabilities rather than free-form text. Available in developer preview through Cisco Cloud Control, it supports choice, scoring, and yes/no decisions.",
       "link": "https://blogs.cisco.com/ai/cisco-decision-model-1-the-decision-plane-for-agenticops",
       "sources": [
         "TLDR IT"
@@ -523,7 +843,7 @@
     {
       "id": "g8738",
       "title": "Companies must rethink their systems in the AI era",
-      "description": "Technology leaders should assess existing systems across six capability paths and five tests, beyond the traditional build-versus-buy choice. AI reduces analysis costs and accelerates implementation while creating new risks to stability and strategic control.",
+      "description": "Technology leaders should evaluate existing systems across six capability paths and five tests, beyond the traditional build-versus-buy choice. AI reduces analysis costs and accelerates implementation while creating new risks to stability and strategic control.",
       "link": "https://levelup.gitconnected.com/what-to-modernise-retain-or-retire-in-the-age-of-ai-228bd1fb927a",
       "sources": [
         "TLDR IT"
@@ -536,7 +856,7 @@
     {
       "id": "g8740",
       "title": "Vercel lets users stream a Sandbox desktop in a browser or client",
-      "description": "The tool lets users and AI agents interact with the same remote desktop environment, including to use terminals, browsers and games.",
+      "description": "The tool allows users and AI agents to interact with the same remote desktop environment, including to use terminals, browsers, and games.",
       "link": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
       "sources": [
         "TLDR IT"
@@ -549,25 +869,12 @@
     {
       "id": "g8741",
       "title": "Google Cloud adds knowledge graphs to Agent Search",
-      "description": "Google Cloud is testing a feature that enriches enterprise search queries with knowledge-graph relationships to improve information retrieval from structured data sources.",
+      "description": "Google Cloud is testing a feature that enriches enterprise search queries with relationships from a knowledge graph to improve information retrieval from structured data sources.",
       "link": "https://docs.cloud.google.com/generative-ai-app-builder/docs/release-notes",
       "sources": [
         "TLDR IT"
       ],
       "received_at": "2026-12-09T14:55+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8716",
-      "title": "Apple targets a robotic HomeView for release before the end of 2027",
-      "description": "Apple wants to launch a robotic version of HomeView before the end of 2027. The device, potentially unveiled at WWDC in June, would have a larger screen and a robotic arm capable of moving it.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTkyNiwiZXhwIjoxNzk3NDAwNzI2LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.ETBmTBS1P6QF2ftJMojKEMsVfHJpx78Vn07lqAKvR7o",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-09T13:06+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
@@ -588,7 +895,7 @@
     {
       "id": "g8719",
       "title": "Paths toward a post-AI economy after capitalism",
-      "description": "No concrete solution yet defines the post-AI economy. The gradual decoupling of economic production from human labor could transform how the economic system functions.",
+      "description": "No concrete solution yet defines the post-AI economy. The gradual decoupling of economic production from human labor could transform how the economic system operates.",
       "link": "https://asubedi.com.np/blog/sovereign-equity-after-capitalism/",
       "sources": [
         "TLDR"
@@ -614,7 +921,7 @@
     {
       "id": "g8721",
       "title": "GitHub launches gh secure to harden a repository in two minutes",
-      "description": "The free gh secure command-line extension activates five security features for a public GitHub repository at once. It configures branch protection, secret scanning and code scanning with CodeQL, among other features, without modifying the source code.",
+      "description": "The free command-line extension gh secure activates five security features for a public GitHub repository at once. It configures branch protection, secret scanning, and CodeQL code scanning, among other features, without modifying the source code.",
       "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
       "sources": [
         "TLDR"
@@ -626,7 +933,7 @@
     },
     {
       "id": "g8722",
-      "title": "OpenRouter publishes its state of AI in 2026",
+      "title": "OpenRouter publishes its 2026 State of AI report",
       "description": "OpenRouter processed 5.4 trillion tokens during the week of December 1, 2025, compared with 250 trillion during the last full week of November 2026. The rise of truly autonomous agents contributed significantly to this increase.",
       "link": "https://openrouter.ai/state-of-ai/2026",
       "sources": [
@@ -639,7 +946,7 @@
     },
     {
       "id": "g8723",
-      "title": "China Notes analyzes the transformations of contemporary China",
+      "title": "China Notes Analyzes the Transformations of Contemporary China",
       "description": "This article examines the changes that have taken place in China over recent decades through the perspective of someone who traveled to every region of the country at least twice a year for several decades.",
       "link": "https://kevinkelly.substack.com/p/china-notes",
       "sources": [
@@ -652,7 +959,7 @@
     },
     {
       "id": "g8725",
-      "title": "Local development of language models becomes possible",
+      "title": "Local Development of Language Models Becomes Possible",
       "description": "It is now possible to replace cutting-edge models with local models such as Qwen4 on high-end consumer machines.",
       "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
       "sources": [
@@ -664,21 +971,8 @@
       "followed_topic": null
     },
     {
-      "id": "g8726",
-      "title": "ByteDance reorganizes its leadership to accelerate its AI development",
-      "description": "ByteDance co-founder Liang Rubo is taking charge of the Seed AI lab to accelerate the company’s efforts to catch up with its competitors.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTk0OCwiZXhwIjoxNzk3NDAwNzQ4LCJhcnRpY2xlSWQiOiJUUFI1VlJUOU5KTFcwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.7PkTsYmtZRIr50lGKgB3sVGbbUdbYI_zViiw81aol98",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-09T13:06+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g8727",
-      "title": "Recommendations for designing contemporary web architecture",
+      "title": "Recommendations for Designing Contemporary Web Architecture",
       "description": "This article presents general recommendations for new engineering teams.",
       "link": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance",
       "sources": [
@@ -691,8 +985,8 @@
     },
     {
       "id": "g8728",
-      "title": "“Outcome engineering” connects development, measurement, and results",
-      "description": "Outcome engineering brings analytics, feedback, experimentation, implementation, deployment, and measurement together in a single loop. The system thereby evaluates whether the product was worth building.",
+      "title": "“Outcome Engineering” Connects Development, Measurement, and Results",
+      "description": "Outcome engineering brings analytics, feedback, experimentation, implementation, deployment, and measurement together in a single loop. The system thereby assesses whether the product was worth building.",
       "link": "https://www.nibzard.com/waves",
       "sources": [
         "TLDR"
@@ -704,7 +998,7 @@
     },
     {
       "id": "g8729",
-      "title": "A unified theory of the debate between orchestration tools and models",
+      "title": "A Unified Theory of the Debate Between Orchestration Tools and Models",
       "description": "Harnesses are presented as systems that make it possible to explain precisely to an AI what you want it to do.",
       "link": "https://danielmiessler.com/blog/harness-vs-models-unified-theory",
       "sources": [
@@ -898,19 +1192,6 @@
       "followed_topic": null
     },
     {
-      "id": "g8382",
-      "title": "U.S. accuses Chinese executive of transferring Nvidia technology",
-      "description": "The United States accuses the Chinese executive of transferring Nvidia technology to China on behalf of Megaspeed.",
-      "link": "https://www.businessinsider.com/chinese-ceo-accused-funneling-nvidia-tech-china-for-megaspeed-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-09T12:17+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g8712",
       "title": "Elon Musk will have to deal with a decision beyond his control",
       "description": "The article examines the possible consequences of a situation in which Elon Musk does not get what he wants.",
@@ -954,19 +1235,6 @@
       "title": "Google adds comics to Gemini Notebook",
       "description": "Google has added a Comics feature to Gemini Notebook that turns notes into a multi-panel story. The feature is initially rolling out to Pro and Ultra subscribers, while free users will have to wait.",
       "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-09T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8692",
-      "title": "Student identifies a dwarf planet candidate with Claude",
-      "description": "Student Nolan Koblischke identified a potential dwarf planet beyond Neptune with Claude’s help. An MIT team also found it independently.",
-      "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
       "sources": [
         "The Neuron"
       ],
@@ -1240,19 +1508,6 @@
       "title": "Niantic Spatial unveils Vega, an AI that maps the world in 3D",
       "description": "Vega reconstructs a location in a few minutes from 360-degree video, about 25 times faster than before. The map can be queried in natural language and is intended to help robots locate objects.",
       "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-09T11:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8677",
-      "title": "ByteDance CEO takes direct control of its AI division",
-      "description": "Rubo Liang will lead Seed, the unit developing ByteDance’s models, in an effort to catch up with Moonshot AI and DeepSeek. The decision shows that the group behind TikTok considers itself behind in China’s model race.",
-      "link": "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals",
       "sources": [
         "Vision IA"
       ],
