@@ -1,12 +1,12 @@
 {
   "date": "2026-12-10",
-  "news_count": 128,
+  "news_count": 102,
   "top5": [
     {
       "rank": 1,
       "id": "g8854",
       "title": "The Fed raises rates by 25 basis points",
-      "description": "At its final meeting of the year, the Federal Reserve raised rates by 25 basis points in response to persistent inflation. Its “dot plot” shows members divided between two and three rate cuts in 2027.",
+      "description": "At its final meeting of the year, the Federal Reserve raised rates by 25 basis points amid persistent inflation. Its “dot plot” shows members split between two and three rate cuts in 2027.",
       "link": "https://www.businessinsider.com/fed-rate-hike-interest-rate-decision-fomc-meeting-2026-12",
       "sources": [
         "Business Insider"
@@ -15,13 +15,13 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The Federal Reserve’s 25-basis-point rate hike and divided 2027 rate outlook will directly affect borrowing costs, equity valuations and investment decisions."
+      "why": "The Federal Reserve’s rate hike and divided outlook for 2027 cuts will affect borrowing costs, valuations and investment decisions across the economy."
     },
     {
       "rank": 2,
       "id": "g8836",
-      "title": "Broadcom announces a 245% increase in AI-chip sales",
-      "description": "Broadcom reported $22.3 billion in AI-chip sales for the quarter and raised its 2027 AI target to $125 billion. The company designs custom chips for Anthropic, OpenAI, Meta and Google.",
+      "title": "Broadcom announces a 245% increase in AI chip sales",
+      "description": "Broadcom reported $22.3 billion in AI chip sales for the quarter and raised its 2027 AI target to $125 billion. The company designs custom chips for Anthropic, OpenAI, Meta and Google.",
       "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
       "sources": [
         "Vision IA"
@@ -30,58 +30,62 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Broadcom’s 245% surge in AI-chip sales and $125 billion 2027 target confirm the rapid expansion of custom AI silicon and intensifying competition with Nvidia."
+      "why": "Broadcom’s 245% surge in AI-chip sales and $125 billion 2027 target show that custom silicon is becoming a major competitive force alongside Nvidia."
     },
     {
       "rank": 3,
-      "id": "g8762",
-      "title": "The CIA may be sharing classified intelligence with AI labs",
-      "description": "According to the Washington Post, a specialized unit is reportedly providing OpenAI, Anthropic and Google with classified intelligence on Chinese AI research. The initiative would break with the long-standing rule barring this type of sharing with the private sector.",
-      "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+      "id": "g8846",
+      "title": "Google rolls out a Gemini agent compatible with Claude and ChatGPT",
+      "description": "Google is beginning to roll out a Gemini agent capable of continuously performing complex tasks across different devices and systems. It supports multiple model providers, including Anthropic and OpenAI, and comes with specialized agents called minis.",
+      "link": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
       "sources": [
-        "Vision IA",
-        "Techpresso"
+        "Superhuman",
+        "TLDR IT",
+        "TLDR",
+        "The Neuron"
       ],
-      "received_at": "2026-12-10T10:21+01:00",
-      "covered_by": 2,
+      "received_at": "2026-12-10T15:09+01:00",
+      "covered_by": 4,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "The reported sharing of classified Chinese AI intelligence with major labs would mark a major shift in the U.S. government’s relationship with the private AI sector and national-security policy."
+      "why": "Google’s multi-model Gemini agent, which can delegate tasks to Claude and ChatGPT, signals a shift toward interoperable autonomous agents in enterprise software."
     },
     {
       "rank": 4,
-      "id": "g8649",
-      "title": "The EU subjects AWS and Azure to rules targeting major platforms",
-      "description": "The European Commission is giving AWS and Microsoft Azure six months to comply with the Digital Markets Act in order to reduce dependence on cloud providers. Amazon plans to appeal, while Microsoft criticizes the exclusion of Google Cloud.",
-      "link": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+      "id": "g8831",
+      "title": "Josh Hawley proposes a one-year pause on new AI data centers",
+      "description": "Senator Josh Hawley has introduced a bill to suspend the construction and expansion of AI data centers for one year. Otherwise, operators would have to cover utility costs and hold local consultations.",
+      "link": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
       "sources": [
-        "TLDR IT"
+        "The Neuron",
+        "Vision IA"
       ],
-      "received_at": "2026-12-09T14:55+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-10T12:04+01:00",
+      "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "The EU’s move to subject AWS and Azure to Digital Markets Act obligations could reshape cloud competition, customer switching costs and the market power of hyperscalers."
+      "why": "A proposed one-year U.S. pause on new AI data centers could constrain the infrastructure buildout and force operators to absorb more local utility and consultation costs."
     },
     {
       "rank": 5,
-      "id": "g8832",
-      "title": "FBI warns of cyber intrusions carried out in under three hours",
-      "description": "The FBI’s cyber division is observing attacks that can result in data theft in under three hours, compared with several weeks previously. Attackers are using ARTEX, among other tools, an open-source tool based on LLMs.",
-      "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+      "id": "g8778",
+      "title": "Rivian unveils the D2, an autonomous R2 intended for Uber trips",
+      "description": "Rivian’s D2 autonomous robotaxi will begin operating for Uber in 2028. The agreement covers up to 50,000 autonomous vehicles, with a launch in San Francisco and Miami before a planned rollout in 25 cities.",
+      "link": "https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/",
       "sources": [
-        "Vision IA"
+        "TLDR",
+        "Business Insider"
       ],
-      "received_at": "2026-12-10T10:21+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-10T13:23+01:00",
+      "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "The FBI’s warning that AI-assisted cyber intrusions can steal data in under three hours signals a sharp escalation in the speed and operational risk of attacks."
+      "why": "Rivian’s agreement to supply up to 50,000 autonomous vehicles for Uber by 2028 gives the robotaxi market a concrete deployment path and major commercial customer."
     }
   ],
   "period": {
-    "from": "2026-12-09T13:25+01:00",
-    "to": "2026-12-10T13:25+01:00"
+    "from": "2026-12-09T19:25+01:00",
+    "to": "2026-12-10T19:25+01:00"
   },
-  "generated_at": "2026-12-10T13:25+01:00"
+  "generated_at": "2026-12-10T19:25+01:00"
 }
