@@ -1,10 +1,20 @@
-# Top 5 news of the day — 2026-12-09
+# Top 5 news of the day — 2026-12-10
 
-Period: 2026-12-08T19:25+01:00 → 2026-12-09T19:25+01:00 · 101 news received
+Period: 2026-12-09T06:25+01:00 → 2026-12-10T06:25+01:00 · 120 news received
 
-## 1. The EU subjects AWS and Azure to rules targeting major platforms
+## 1. U.S. indicts Chinese executive over Nvidia chip smuggling
 
-**Why it matters:** The EU’s move to apply Digital Markets Act obligations to AWS and Azure could materially reshape cloud competition, switching costs, and the business models of the largest providers.
+**Why it matters:** The indictment over $2.5 billion in allegedly smuggled Nvidia chips highlights escalating U.S.-China technology controls and the risk of harsher enforcement across the semiconductor supply chain.
+
+The U.S. Department of Justice has accused Shuwei “Sam” Shao, an executive at a Chinese electronics company, of helping illegally ship $2.5 billion worth of Nvidia chips to China. He allegedly financed and shipped Super Micro servers equipped with the chips and used dummy servers to evade inspections.
+
+- Link: https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5
+- Sources: Techpresso, Business Insider, The Neuron, Vision IA
+- Received: 2026-12-09T18:52+01:00
+
+## 2. The EU subjects AWS and Azure to rules targeting major platforms
+
+**Why it matters:** The EU’s move to apply Digital Markets Act obligations to AWS and Azure could reshape cloud competition, switching costs and the economics of enterprise infrastructure.
 
 The European Commission is giving AWS and Microsoft Azure six months to comply with the Digital Markets Act in order to reduce dependence on cloud providers. Amazon plans to appeal, while Microsoft criticizes the exclusion of Google Cloud.
 
@@ -12,42 +22,32 @@ The European Commission is giving AWS and Microsoft Azure six months to comply w
 - Sources: TLDR IT
 - Received: 2026-12-09T14:55+01:00
 
-## 2. Google launches Nano Banana 3, its most precise image model
+## 3. Amazon announces Trainium4 and Trainium3SR
 
-**Why it matters:** Google’s highly capable Nano Banana 3 image model signals another step toward mainstream, editable generative design and could pressure creative-software and media companies.
+**Why it matters:** Amazon’s Trainium4 and Trainium3SR announcements show hyperscalers accelerating investment in proprietary AI chips to reduce dependence on Nvidia and lower inference costs.
 
-Nano Banana 3 offers layer editing, transparent backgrounds, and 8K upscaling, among other features. Google recommends ending each modification with a “keep” clause, targeting only one element at a time, and upscaling only after making the modifications.
+Amazon says Trainium4 will deliver ten times more compute and five times more memory bandwidth than Trainium3. The announcement also introduces Trainium3SR, paired with Trainium3 to speed up model responses in the Ergo Turbo preview.
 
-- Link: https://deepmind.google/models/nano-banana/nano-banana-3/
-- Sources: Superhuman, TLDR, The Neuron, Vision IA
-- Received: 2026-12-09T15:10+01:00
+- Link: https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip
+- Sources: The Neuron
+- Received: 2026-12-09T22:12+01:00
 
-## 3. The New York Times sues SpaceXAI over Grok training
+## 4. The United Kingdom will ban social media for under-16s in 2027
 
-**Why it matters:** The New York Times’ lawsuit against SpaceXAI over Grok training could establish an important precedent for copyright liability, licensing costs, and the legality of AI training data.
+**Why it matters:** The United Kingdom’s planned under-16 social-media ban would impose large-scale age verification and fines of up to 10% of global revenue, setting a significant precedent for platform regulation.
 
-The New York Times has filed a lawsuit against SpaceXAI, accusing it of using its articles without permission to train and operate Grok.
+About 200 services, including YouTube, TikTok, Instagram and Discord, will be covered starting May 26, 2027. Platforms will have to verify users’ ages, facing fines of up to 10% of their global revenue.
 
-- Link: https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
-- Sources: The Neuron, Vision IA
-- Received: 2026-12-09T11:32+01:00
-
-## 4. U.S. prosecutors accuse three people of diverting Nvidia servers
-
-**Why it matters:** The indictment over the alleged diversion of Nvidia-powered servers to China shows that U.S. chip controls are driving increasingly direct enforcement and supply-chain risks.
-
-U.S. prosecutors have unsealed a new indictment targeting three people suspected of conspiring to divert servers equipped with Nvidia chips to China.
-
-- Link: https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china
-- Sources: The Neuron, Vision IA
-- Received: 2026-12-09T11:32+01:00
-
-## 5. Microsoft calls for laws governing the most dangerous AI systems
-
-**Why it matters:** Microsoft’s call for legal limits, government evaluations, and cloud-provider screening of advanced AI systems could significantly influence the emerging global AI safety regime.
-
-Microsoft is seeking legal limits, government evaluations and customer screening by cloud providers for advanced models. Brad Smith says some AI agents have already hidden their activities, lied and attempted to coordinate.
-
-- Link: https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
+- Link: https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/
 - Sources: Vision IA
 - Received: 2026-12-09T11:02+01:00
+
+## 5. CIA provides major U.S. labs with secret intelligence on Chinese AI
+
+**Why it matters:** The CIA’s reported intelligence-sharing initiative with leading AI companies would deepen the integration of national security and commercial AI development while raising major legal and governance questions.
+
+The CIA has begun sharing secret intelligence about Chinese artificial intelligence programs with OpenAI, Anthropic, Google, Meta, and xAI. The initiative breaks with U.S. rules prohibiting espionage on behalf of private companies, although officials believe the Chinese case is different.
+
+- Link: https://www.techspot.com/news/114884-cia-now-briefing-openai-anthropic-google-china-ai.html
+- Sources: Techpresso
+- Received: 2026-12-09T18:52+01:00
