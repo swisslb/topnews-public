@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-11
 
-Period: 2026-12-10T13:25+01:00 → 2026-12-11T13:25+01:00 · 99 news received
+Period: 2026-12-10T19:25+01:00 → 2026-12-11T19:25+01:00 · 131 news received
 
-## 1. Google launches “minis,” small Gemini agents for businesses
+## 1. Nvidia Wants to Control Ownership and Use of Its AI Infrastructure
 
-**Why it matters:** Google’s rollout of configurable Gemini agents signals that autonomous workflow automation is moving into mainstream enterprise deployment, with approval controls addressing a key adoption barrier.
+**Why it matters:** Nvidia’s plan to retain ownership of AI infrastructure abroad and inspect its location signals tighter control over the global supply and use of advanced computing capacity.
 
-Google is rolling out its Gemini agent to businesses and adding “minis,” small agents configurable in natural language to automate repetitive tasks. They are available in personal and team versions and require human approval before sensitive actions.
+Nvidia will retain ownership of the computers supplied to foreign cloud operators and conduct regular physical inspections to verify their location. These new rules will not apply to hyperscalers.
 
-- Link: https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers
-- Sources: Techpresso, Superhuman, TLDR IT
-- Received: 2026-12-10T18:48+01:00
+- Link: https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk2ODcwNiwiZXhwIjoxNzk3NTczNTA2LCJhcnRpY2xlSWQiOiJUUFVEQklUM0JaTVkwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.lzqDOOtyiRk_Nvbr-ePlAPnELBwmz9h7p4fsNFl2IRY
+- Sources: TLDR, Vision IA
+- Received: 2026-12-11T13:08+01:00
 
-## 2. Nscale suspends data center planned for Anthropic
+## 2. Google expands the Gemini agent to businesses worldwide
 
-**Why it matters:** The suspension of Anthropic’s planned data center points to slower AI-infrastructure financing and could challenge the pace of capacity expansion across the sector.
+**Why it matters:** Google’s worldwide expansion of Gemini agents inside Workspace intensifies enterprise competition and gives businesses a direct path to connect AI with internal data and applications.
 
-Nscale has suspended work on a data center in West Virginia intended to serve Anthropic. The company cited slower funding, as Nvidia reconsiders its support for this type of deal.
+Google is expanding global access to its Gemini agent for businesses, integrating it directly into Workspace and enabling it to work with internal data and connected business applications. The company is also introducing reusable “minis” for recurring team tasks.
 
-- Link: https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
-- Sources: The Neuron, Techpresso
-- Received: 2026-12-11T11:34+01:00
+- Link: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
+- Sources: TLDR IT
+- Received: 2026-12-11T14:56+01:00
 
-## 3. Google reveals the impact of its AI summaries on website traffic
+## 3. The European Union wants to prevent AI from deciding a firing on its own
 
-**Why it matters:** Google’s own data confirms that AI summaries are reducing traffic to informational websites, threatening the economics of publishers and search-dependent businesses.
+**Why it matters:** The EU’s proposed Quality Jobs Act would make human oversight mandatory for AI-driven firings and allow employees to challenge AI performance evaluations, creating a significant labor-governance precedent.
 
-Google’s data shows that clicks to websites still occur, but are often below their pre-AI-summary levels. Informational content, such as recipes, appears to lose more clicks than pages requiring a secondary action.
-
-- Link: https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12
-- Sources: Business Insider
-- Received: 2026-12-11T12:22+01:00
-
-## 4. Nvidia wants to retain its AI chips and monitor their users
-
-**Why it matters:** Nvidia’s reported plan to retain ownership of AI systems and monitor their users would reshape cloud-provider economics while strengthening export-control enforcement.
-
-Nvidia would reportedly stop shipping standalone chips and instead provide complete systems that it would continue to own. Cloud providers would have to disclose their users, accept inspections, and install tracking software outside the United States.
-
-- Link: https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
-- Sources: Vision IA
-- Received: 2026-12-11T11:03+01:00
-
-## 5. The European Union wants to prevent AI from making dismissal decisions on its own
-
-**Why it matters:** The EU’s proposed requirement for human involvement in dismissals and disciplinary decisions could establish a major precedent for regulating AI in employment.
-
-A proposed Quality Jobs Act would require a human to make every dismissal or equivalent disciplinary decision. Employees could also challenge performance evaluations conducted by AI.
+A proposed Quality Jobs Act would require a human to make any decision to fire or impose an equivalent sanction. Employees could also challenge performance evaluations conducted by AI.
 
 - Link: https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html
 - Sources: Vision IA
 - Received: 2026-12-11T11:03+01:00
+
+## 4. Broadcom Believes Custom Chips Will Surpass GPUs
+
+**Why it matters:** Broadcom’s expectation that custom AI accelerators will overtake GPUs, alongside 245% growth in AI semiconductor revenue, points to a potentially major shift in the infrastructure market.
+
+According to Broadcom’s CEO, custom accelerators can reduce wasted computation and energy enough to justify their development costs. The company’s AI semiconductor revenue rose 245% year over year, but its custom-chip business remains concentrated among a few major customers.
+
+- Link: https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779
+- Sources: TLDR IT
+- Received: 2026-12-11T14:56+01:00
+
+## 5. Anthropic Opens Claude Duet to All Paid Subscribers
+
+**Why it matters:** Anthropic’s release of Claude Duet to all paid subscribers in 150 countries turns a tool-connected, partially autonomous agent into a mainstream consumer and business product.
+
+Claude Duet is now available on iOS and Android in 150 countries for all paid plans. Powered by Opus 5.5, it can connect to more than 15,000 tools and proactively perform certain tasks, with approval required for critical actions.
+
+- Link: https://claude.com/changelog
+- Sources: Superhuman, The Neuron, Vision IA
+- Received: 2026-12-11T15:11+01:00
