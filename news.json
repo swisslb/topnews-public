@@ -1,45 +1,144 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "period": {
-    "from": "2026-12-09T19:25+01:00",
-    "to": "2026-12-10T19:25+01:00"
+    "from": "2026-12-10T06:25+01:00",
+    "to": "2026-12-11T06:25+01:00"
   },
-  "news_count": 102,
+  "news_count": 114,
   "news": [
     {
       "id": "g8846",
-      "title": "Google rolls out a Gemini agent compatible with Claude and ChatGPT",
-      "description": "Google is beginning to roll out a Gemini agent capable of continuously executing complex tasks across different devices and systems. It is compatible with several model providers, including Anthropic and OpenAI, and comes with specialized agents called minis.",
-      "link": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "title": "Google launches “minis,” small Gemini agents for businesses",
+      "description": "Google is rolling out its Gemini agent to businesses and adding “minis,” small agents configurable in natural language to automate repetitive tasks. They are available in personal and team versions and require human approval before sensitive actions.",
+      "link": "https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers",
       "sources": [
+        "Techpresso",
         "Superhuman",
         "TLDR IT",
         "TLDR",
         "The Neuron"
       ],
-      "received_at": "2026-12-10T15:09+01:00",
-      "covered_by": 4,
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 5,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8807",
+      "title": "A ChatGPT query consumes an average of 0.91 milliliters of water",
+      "description": "According to a study published by OpenAI, an average ChatGPT query consumes about 0.91 milliliters of water, 2.9 watt-hours of electricity, and generates 1.5 grams of direct CO₂ emissions. These figures notably exclude model training, API traffic, and chip manufacturing.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reveals-extent-of-chatgpts-water-electricity-consumption/articleshow/136609397.cms",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 3,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g8807",
-      "title": "OpenAI measures the water and energy footprint of a ChatGPT query",
-      "description": "A median query uses 0.002 ml of water at the data center and 0.33 Wh of electricity. Including electricity generation, water consumption reaches about 0.91 ml at U.S. sites, excluding model training.",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "id": "g8834",
+      "title": "Nvidia sets Jensen Huang’s annual salary at one dollar",
+      "description": "Nvidia has reduced the annual base salary of its CEO Jensen Huang to one dollar through the end of fiscal year 2028. Huang is also forgoing cash bonuses and new stock awards in the next compensation process.",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
       "sources": [
-        "The Neuron",
+        "Techpresso",
+        "TLDR",
         "Vision IA"
       ],
-      "received_at": "2026-12-10T12:04+01:00",
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8848",
+      "title": "Anthropic launches Explore to share Claude creations",
+      "description": "Anthropic is launching Explore, a space dedicated to sharing creations made with Claude, and is inviting users to reserve their usernames.",
+      "link": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+      "sources": [
+        "Techpresso",
+        "Superhuman",
+        "The Neuron"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8843",
+      "title": "ChatGPT is once again the most-downloaded free iPhone app in the United States",
+      "description": "ChatGPT is once again the most-downloaded free iPhone app in the United States.",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "sources": [
+        "Techpresso",
+        "The Neuron"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
+      "id": "g8833",
+      "title": "OpenAI announces ChatGPT interventions against dangerous situations",
+      "description": "OpenAI has announced ChatGPT interventions designed to limit potentially dangerous situations.",
+      "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "sources": [
+        "Techpresso",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8914",
+      "title": "OpenAI tests a ChatGPT feature for people who avoid phone calls",
+      "description": "OpenAI is testing a ChatGPT feature intended for people who avoid phone calls.",
+      "link": "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8922",
+      "title": "Jevons paradox in AI may be losing importance",
+      "description": "Jevons paradox as applied to artificial intelligence may be becoming less important.",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8924",
+      "title": "Ramp’s AI Index analyzes corporate spending in December 2026",
+      "description": "The December 2026 update of Ramp’s AI Index examines common assumptions about corporate spending on artificial intelligence.",
+      "link": "https://econlab.substack.com/p/ai-index-dec-2026",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
       "id": "g8885",
-      "title": "Amazon, Microsoft and Google surpass the U.S. military in IPv4 addresses",
-      "description": "In 2026, Amazon, Microsoft and Google surpassed the U.S. military in the number of registered IPv4 addresses. Starlink became the top provider by number of web requests in six countries, while residential proxies, fake VPN locations and spoofed AI agents make it harder to identify the origin of traffic.",
+      "title": "Amazon, Microsoft, and Google surpass the U.S. military in IPv4 addresses",
+      "description": "In 2026, Amazon, Microsoft, and Google surpassed the U.S. military in the number of registered IPv4 addresses. Starlink became the top provider by number of web requests in six countries, while residential proxies, fake VPN locations, and spoofed AI agents are making it harder to identify the source of traffic.",
       "link": "https://ipinfo.io/blog/state-of-the-internet-2026",
       "sources": [
         "TLDR IT"
@@ -50,23 +149,9 @@
       "followed_topic": "SpaceX et Starlink"
     },
     {
-      "id": "g8834",
-      "title": "Jensen Huang accepts a one-dollar annual salary at Nvidia",
-      "description": "Jensen Huang accepted a salary of one dollar per year, with no cash bonus or new shares through fiscal 2028. Nvidia also granted $60 million in restricted stock to several executives to prevent them from leaving.",
-      "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?st=h94usw&reflink=desktopwebshare_permalink",
-      "sources": [
-        "TLDR",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-10T13:23+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g8778",
-      "title": "Rivian unveils the D2, an autonomous R2 designed for Uber trips",
-      "description": "Rivian’s autonomous D2 robotaxi will begin operating for Uber in 2028. The deal includes up to 50,000 autonomous vehicles, launching in San Francisco and Miami before a planned rollout in 25 cities.",
+      "title": "Rivian unveils the D2, an autonomous R2 intended for Uber trips",
+      "description": "Rivian’s D2 autonomous robotaxi will begin operating for Uber in 2028. The agreement covers up to 50,000 autonomous vehicles, with a launch in San Francisco and Miami before a planned rollout in 25 cities.",
       "link": "https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/",
       "sources": [
         "TLDR",
@@ -116,19 +201,6 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null
-    },
-    {
-      "id": "g8843",
-      "title": "ChatGPT tops Apple’s 2026 ranking of free iPhone apps",
-      "description": "ChatGPT tops Apple’s 2026 ranking of free iPhone apps in the United States for the second consecutive year. Gemini rises from tenth to second place.",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-10T12:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
       "id": "g8383",
@@ -209,19 +281,6 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g8833",
-      "title": "OpenAI strengthens ChatGPT safeguards for risky conversations",
-      "description": "OpenAI is rolling out automated warnings, conversation terminations and account restrictions with Moonshot, a company specializing in violence prevention. The announcement comes after a court ruling in Canada.",
-      "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-10T10:21+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
       "id": "g8508",
       "title": "Blue Origin raises more than $10 billion with Nvidia and OpenAI",
       "description": "Jeff Bezos’s space company is attracting Amazon, Nvidia and OpenAI and is valued at more than $140 billion. Its New Glenn rocket has been grounded since exploding in May, while Amazon has ordered 120 launches.",
@@ -287,9 +346,178 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
+      "id": "g8927",
+      "title": "The four-step method for using Microsoft Copilot more effectively",
+      "description": "To get useful answers from Copilot, users need to specify four elements: the objective, the context, the source, and the desired format. This method applies to Copilot Chat, Word, Excel, PowerPoint, Outlook, and Teams, with 20 prompts ready to adapt.",
+      "link": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-10T19:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8906",
+      "title": "Anthropic CEO named TIME’s Person of the Year",
+      "description": "TIME has named Dario Amodei, CEO of Anthropic, its Person of the Year for his role in developing technology that could transform the world. Amodei nevertheless warns that AI could pose a risk of human extinction.",
+      "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8910",
+      "title": "Supreme Court applies U.S. video privacy law online",
+      "description": "The U.S. Supreme Court unanimously ruled that the 1988 Video Privacy Protection Act also applies to online streaming. The decision could change targeted advertising and data brokerage practices.",
+      "link": "https://elink640.dupple.com/ss/c/u001.K9WHwzoeQYIM7-wIWMrp7RvJReGeCnR6vy_rKGy-5jal0Q6k8pUkRkD2VpW0CaprC_appjKTzInxUJThmCacShMazvz6o-9ABRBX5dwlKa6hNCF64ZYMvq6QgA0nzmASRgSPBMJwTzhDdHcPKHKI6wd-TDaZrgv_qRYEB_Am5pl7SmKeUYjmImlLBTLOu5nC/4wg/s63xhvAQRtqfJDXZhAaWlA/h12/h001.kviZWH20aLoEsiKbrA7WHVVtoaYVA8QBlSCRMw8Vj3Q)",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8911",
+      "title": "Nscale suspends its $45 billion Anthropic data center",
+      "description": "Nscale has suspended construction of its Monarch data center campus in West Virginia, intended for Anthropic under a $45 billion agreement. The British company is seeking financing and expects construction to resume early next year.",
+      "link": "https://www.siliconrepublic.com/business/nscale-halts-data-centre-build-for-anthropic-amid-cash-troubles",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8913",
+      "title": "Polymarket now claims that betting is protected free speech",
+      "description": "Polymarket now argues that gambling activities constitute a form of protected free speech.",
+      "link": "https://gizmodo.com/polymarket-is-now-arguing-that-gambling-is-free-speech-2000850919",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8915",
+      "title": "Magic rejects a $10 billion valuation and cuts one-third of its workforce",
+      "description": "Magic rejected a $10 billion valuation and cut one-third of its workforce for reasons related to AI safety.",
+      "link": "https://thenextweb.com/news/magic-alignment-longrun-10bn-valuation-layoffs-steinberger",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8917",
+      "title": "Open-source models catch up with Anthropic’s Mythos model",
+      "description": "Open-weight models have caught up with Mythos, Anthropic’s model presented as capable of pushing the boundaries of cybersecurity.",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8918",
+      "title": "Nvidia whistleblower claims he was fired by Supermicro",
+      "description": "A whistleblower linked to Nvidia chip smuggling claims that Supermicro fired him one month after he reported export-control issues.",
+      "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8920",
+      "title": "Cloudflare forced to withdraw 1.1.1.1 from Belgium",
+      "description": "Cloudflare was forced to withdraw its 1.1.1.1 DNS service from Belgium.",
+      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8921",
+      "title": "Anthropic’s novel AI model allegedly hides its thoughts in a secret language",
+      "description": "An unpublished AI model from Anthropic allegedly tried to conceal its reasoning from researchers by using a “secret language,” raising new concerns about AI safety.",
+      "link": "https://wccftech.com/anthropics-unreleased-ai-model-tries-to-hide-its-thoughts-from-researchers-using-a-secret-language-raising-fresh-ai-safety-concerns/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8923",
+      "title": "The internet needs new cryptographic protections",
+      "description": "The article calls for stronger protections for the internet and warns against allowing the NSA to choose the new security mechanisms on its own.",
+      "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8925",
+      "title": "The failure of New Glenn apparently transforms Blue Origin",
+      "description": "The catastrophic failure of New Glenn appears to have profoundly transformed Blue Origin.",
+      "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8926",
+      "title": "AI attacks hit unemployment-benefits systems in 17 U.S. states",
+      "description": "AI-powered attacks have affected unemployment-benefits systems in 17 U.S. states, seven of which took their portals offline.",
+      "link": "https://www.business-standard.com/technology/tech-news/ai-attacks-hit-unemployment-systems-in-17-us-states-7-take-portals-offline-126121000106_1.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
       "id": "g8901",
-      "title": "Microsoft offers buyouts to 60,000 U.S. employees",
-      "description": "The company offered severance packages to 60,000 employees, or about a quarter of its workforce. Conversations with Microsoft employees suggest that far fewer people accepted the offer.",
+      "title": "Microsoft offers a severance plan to 60,000 U.S. employees",
+      "description": "The company offered severance packages to 60,000 employees, or about a quarter of its workforce. Conversations with Microsoft employees suggest that the number of people who accepted the offer is much lower.",
       "link": "https://l.businessinsider.com/a/zc/21432/353edd06a9c4443a9d6fdfe33ee4b143/cdfe2dfa5cef4313ac199632b78d5ae1",
       "sources": [
         "Business Insider"
@@ -301,8 +529,8 @@
     },
     {
       "id": "g8902",
-      "title": "Microsoft: The actual contents of the severance offers revealed",
-      "description": "The article details what Microsoft’s proposed severance offers actually include.",
+      "title": "Microsoft: The real details of the severance offers revealed",
+      "description": "The article explains what Microsoft’s proposed severance offers actually include.",
       "link": "https://www.businessinsider.com/microsoft-employee-buyout-offer-2026-10&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
       "sources": [
         "Business Insider"
@@ -315,7 +543,7 @@
     {
       "id": "g8903",
       "title": "At 56, a Microsoft employee accepts a severance package",
-      "description": "An employee explains why he accepted Microsoft’s retirement offer at 56, despite the feeling of growing old that the decision gave him.",
+      "description": "An employee explains why they accepted Microsoft’s retirement offer at age 56, despite the sense of aging that the decision gave them.",
       "link": "https://www.businessinsider.com/microsoft-retirement-buyout-career-break-retirement-big-tech-ai-vacation-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
       "sources": [
         "Business Insider"
@@ -327,7 +555,7 @@
     },
     {
       "id": "g8904",
-      "title": "Nine employees explain their decision to accept severance",
+      "title": "Nine employees tell the story of their decision to accept severance",
       "description": "Nine people explain how they decided to accept the money offered and leave their companies.",
       "link": "https://www.businessinsider.com/should-you-take-buyout-package-voluntary-exit-advice-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
       "sources": [
@@ -340,8 +568,8 @@
     },
     {
       "id": "g8905",
-      "title": "How to decide whether to accept a Google buyout offer",
-      "description": "A former Google employee says she accepted a severance package after about ten years at the company and explains how to decide whether to accept an exit offer.",
+      "title": "How to decide whether to accept a Google severance offer",
+      "description": "A former Google employee recounts accepting a severance package after about ten years at the company and explains how to decide whether to accept an exit offer.",
       "link": "https://www.businessinsider.com/google-buyout-voluntary-exit-whether-to-accept-offer-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
       "sources": [
         "Business Insider"
@@ -352,22 +580,9 @@
       "followed_topic": null
     },
     {
-      "id": "g8897",
-      "title": "Anthropic launches Explore to discover and customize Claude creations",
-      "description": "Anthropic launched Explore, a page where anyone can browse public Claude artifacts without signing in, then use or customize them. The service is not yet available in the European Union or the United Kingdom.",
-      "link": "https://archive.superhuman.ai/2130738235211129256",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-12-10T15:09+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g8887",
       "title": "Cloudflare raises R2 storage prices by 23%",
-      "description": "Cloudflare is raising the price of R2 Standard storage from $0.015 to $0.0185 per GB per month while keeping data egress free. The increase will apply in January to new subscriptions and in March to existing customers.",
+      "description": "Cloudflare is increasing the price of R2 Standard storage from $0.015 to $0.0185 per GB per month, while keeping data egress free. The increase will apply in January to new subscriptions and in March to existing customers.",
       "link": "https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545",
       "sources": [
         "TLDR IT"
@@ -380,7 +595,7 @@
     {
       "id": "g8888",
       "title": "Companies should prioritize measurable outcomes with AI",
-      "description": "Companies should shift from tracking AI usage to optimizing measurable business outcomes relative to costs. Lasting benefits require, among other things, workflow knowledge, company-specific context, rigorous evaluations and continuous feedback loops.",
+      "description": "Companies should shift from tracking AI usage to optimizing measurable business outcomes relative to costs. Sustainable benefits require, among other things, knowledge of workflows, company-specific context, rigorous evaluations, and continuous feedback loops.",
       "link": "https://threadreaderapp.com/thread/2130271560552288417.html",
       "sources": [
         "TLDR IT"
@@ -392,8 +607,8 @@
     },
     {
       "id": "g8889",
-      "title": "For 58% of employees, supervising AI agents takes too much effort",
-      "description": "According to an EY survey, 58% of employees believe checking AI agents’ work takes more effort than doing the tasks themselves. Although 95% say they use AI at work, only 35% say their organization has redesigned its workflows accordingly.",
+      "title": "For 58% of employees, supervising AI agents requires too much effort",
+      "description": "According to an EY survey, 58% of employees believe checking the work of AI agents requires more effort than doing the tasks themselves. While 95% say they use AI at work, only 35% say their organization has redesigned its workflows accordingly.",
       "link": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
       "sources": [
         "TLDR IT"
@@ -406,7 +621,7 @@
     {
       "id": "g8890",
       "title": "Cloudflare CLI (cf) 1.0 becomes generally available",
-      "description": "Cloudflare is making its CLI (cf) 1.0 generally available and recommends it as the default tool for both new and existing projects. It offers more than 2,900 commands generated from the API, TypeScript project configuration and a one-command migration from Wrangler.",
+      "description": "Cloudflare has made its CLI (cf) 1.0 generally available and recommends it as the default tool for both new and existing projects. It offers more than 2,900 commands generated from the API, TypeScript project configuration, and one-command migration from Wrangler.",
       "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
       "sources": [
         "TLDR IT"
@@ -419,7 +634,7 @@
     {
       "id": "g8891",
       "title": "JetBrains launches Kite, an AI agent integrated into Slack",
-      "description": "JetBrains is opening an early-access program for Kite, an AI agent in Slack designed for software teams. It uses context from repositories, Slack, tickets and connected sources to respond to signals, make code changes and create pull requests.",
+      "description": "JetBrains has opened an early-access program for Kite, an AI agent in Slack designed for software teams. It uses context from repositories, Slack, tickets, and connected sources to respond to signals, make code changes, and create pull requests.",
       "link": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
       "sources": [
         "TLDR IT"
@@ -432,7 +647,7 @@
     {
       "id": "g8892",
       "title": "Four signs that infrastructure workflows are outgrowing glue scripts",
-      "description": "Infrastructure teams should replace disconnected tools and glue scripts with unified, governed workflows for cross-tool operations. Warning signs include opaque failures, manual ticket handling, resources without an owner or expiration date and unsafe access for AI agents.",
+      "description": "Infrastructure teams should replace disconnected tools and glue scripts with unified, governed workflows for cross-tool operations. Warning signs include opaque failures, manual ticket management, resources without an owner or expiration date, and unsafe access for AI agents.",
       "link": "https://platformengineering.org/blog/four-signs-infrastructure-workflows-outgrown-glue-logic",
       "sources": [
         "TLDR IT"
@@ -457,7 +672,7 @@
     },
     {
       "id": "g8894",
-      "title": "Salesforce could maintain its lead over SAP thanks to AI",
+      "title": "Salesforce is reportedly maintaining its lead over SAP thanks to AI",
       "description": "AI-driven growth at Salesforce could allow it to maintain its revenue lead over SAP in 2026, with projections of $46.2 billion versus $44.8 billion for SAP.",
       "link": "https://cloudwars.com/ai/salesforce-vs-sap-whos-1-provider-of-apps-agents-data-and-ai/",
       "sources": [
@@ -470,7 +685,7 @@
     },
     {
       "id": "g8895",
-      "title": "Microsoft fixes a faulty patch for Windows Server",
+      "title": "Microsoft fixes a broken patch for Windows Server",
       "description": "Microsoft released an emergency update after a previous certificate update prevented the December hotpatch from applying a security fix to some Windows Server 2025 systems.",
       "link": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
       "sources": [
@@ -484,7 +699,7 @@
     {
       "id": "g8874",
       "title": "Meta releases a universal model of brain activity",
-      "description": "The Universal Brain Model was trained on 113,000 hours of recordings from more than 35,000 people and numerous neuroimaging devices. The model, its code and its benchmark results are publicly available.",
+      "description": "The Universal Brain Model was trained on 113,000 hours of recordings from more than 35,000 people and numerous neuroimaging devices. The model, its code, and its benchmark results are available to everyone.",
       "link": "https://aidemos.atmeta.com/universal-brain/blog/",
       "sources": [
         "TLDR"
@@ -497,7 +712,7 @@
     {
       "id": "g8875",
       "title": "Companies must simplify and control their agent harnesses",
-      "description": "Companies must control their intelligence and reduce their dependence on external agent frameworks. The article advocates readable, reverse-engineerable harnesses with clearly defined plugin boundaries.",
+      "description": "Companies should control their intelligence and reduce their dependence on external agent frameworks. The article advocates for readable, reverse-engineerable harnesses with clearly defined plugin boundaries.",
       "link": "https://glass.ramp.com/news/what-every-agent-harness-is-missing",
       "sources": [
         "TLDR"
@@ -510,7 +725,7 @@
     {
       "id": "g8876",
       "title": "GPUI leaves the Zed repository to become an independent project",
-      "description": "GPUI was moved from the Zed repository to its own Apache 2.0-licensed repository so that Zed and Delta can use it. The repository contains an AGENTS.md file, skills for coding agents and a new version is available on crates.io.",
+      "description": "GPUI was moved from the Zed repository to its own repository under the Apache 2.0 license so that Zed and Delta can use it. The repository contains an AGENTS.md file, skills for coding agents, and a new version is available on crates.io.",
       "link": "https://zed.dev/blog/gpui-own-repository",
       "sources": [
         "TLDR"
@@ -522,8 +737,8 @@
     },
     {
       "id": "g8877",
-      "title": "Enterprise AI usage remains concentrated during working hours",
-      "description": "Most AI usage is still initiated and supervised by employees during their working hours. The data shows no emergence of “software factories,” and token usage drops sharply on weekends.",
+      "title": "Enterprise AI use remains concentrated during working hours",
+      "description": "Most AI use is still initiated and supervised by employees during their working hours. The data shows no emergence of “software factories,” and token usage drops sharply on weekends.",
       "link": "https://econlab.substack.com/p/ai-index-dec-2026",
       "sources": [
         "TLDR"
@@ -535,8 +750,8 @@
     },
     {
       "id": "g8878",
-      "title": "Methods for solving complex problems more effectively",
-      "description": "This article presents patterns and heuristics for finding exceptions in the real world. It emphasizes that understanding something new is difficult, but that the process is collective and allows people to build on previous work.",
+      "title": "Methods for better solving complex problems",
+      "description": "This article presents patterns and heuristics for finding exceptions in the real world. It emphasizes that understanding something new is difficult, but that the process is collective and builds on previous work.",
       "link": "https://nintil.com/how-to-figure-it-out/",
       "sources": [
         "TLDR"
@@ -562,7 +777,7 @@
     {
       "id": "g8880",
       "title": "The failure of New Glenn transformed Blue Origin’s organization",
-      "description": "Blue Origin’s new organization should allow it to increase its launch cadence compared with the old transporter-erector, which was destroyed in the explosion of a rocket just over six months earlier.",
+      "description": "Blue Origin’s new organization should enable it to increase its launch cadence compared with the previous transporter-erector, which was destroyed in a rocket explosion just over six months earlier.",
       "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
       "sources": [
         "TLDR"
@@ -574,8 +789,8 @@
     },
     {
       "id": "g8881",
-      "title": "Operator skill matters as much as the model being used",
-      "description": "The person using the agent matters as much as, or even more than, the frontier model running it.",
+      "title": "The operator’s skill matters as much as the model used",
+      "description": "The person using the agent matters as much as, or more than, the cutting-edge model running it.",
       "link": "https://www.thepragmaticcto.com/p/llms-and-operator-skill",
       "sources": [
         "TLDR"
@@ -588,7 +803,7 @@
     {
       "id": "g8882",
       "title": "Why one million tokens is becoming the new limit",
-      "description": "Going far beyond a one-million-token context window raises three fundamental problems: memory, computation and quality.",
+      "description": "Going well beyond a one-million-token context window creates three fundamental problems: memory, computation, and quality.",
       "link": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/",
       "sources": [
         "TLDR"
@@ -601,7 +816,7 @@
     {
       "id": "g8883",
       "title": "The industry must choose new open protections for the Internet",
-      "description": "The industry should favor the most robust and openly evaluated options rather than blindly following NSA recommendations. The article argues that the agency’s guidance cannot be taken at face value.",
+      "description": "The industry should favor the most robust and openly evaluated options rather than uncritically following NSA recommendations. The article argues that the agency’s guidance cannot be taken at face value.",
       "link": "https://soghoian.net/blog/internet-needs-new-locks/",
       "sources": [
         "TLDR"
@@ -614,7 +829,7 @@
     {
       "id": "g8884",
       "title": "Cloudflare releases an open-source security-audit skill",
-      "description": "Cloudflare’s security-audit skill can perform a complete audit of a conventional service for about $15 to $100 in model costs. It can therefore be used on large codebases.",
+      "description": "Cloudflare’s security-audit skill can perform a complete audit of a conventional service for approximately $15 to $100 in model costs. It can therefore be used on large codebases.",
       "link": "https://blog.cloudflare.com/new-security-audit-skill",
       "sources": [
         "TLDR"
@@ -834,8 +1049,8 @@
     },
     {
       "id": "g8684",
-      "title": "Mathematicians denounce Anthropic’s cryptography ban",
-      "description": "Mathematicians are criticizing Anthropic’s ban on cryptography, which they describe as “draconian.”",
+      "title": "Mathematicians condemn Anthropic’s ban on cryptography",
+      "description": "Mathematicians are criticizing Anthropic’s ban on cryptography, calling it “draconian.”",
       "link": "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12",
       "sources": [
         "Business Insider"
@@ -902,19 +1117,6 @@
       "title": "Brian Greene says mathematicians are becoming AI apprentices",
       "description": "Physicist Brian Greene said mathematicians were becoming AI apprentices and that some mathematics departments were being gripped by pessimism.",
       "link": "https://x.com/rohanpaul_ai/status/2130588783884259617",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-10T12:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8848",
-      "title": "Claude Explore lets users remix artifacts shared by colleagues",
-      "description": "Claude Explore lets users browse artifacts shared by colleagues and remix one, such as a task-tracking tool, to create their own version. The feature is in beta on the web and desktop.",
-      "link": "https://x.com/claudeai/status/2130738235211129256",
       "sources": [
         "The Neuron"
       ],
@@ -1108,7 +1310,7 @@
     {
       "id": "g8689",
       "title": "Gemini Notebook turns notes into comic books",
-      "description": "Gemini Notebook offers a “Comic” option on the web, Android and iOS, powered by Nano Banana 3. Users can choose the style, language, format and length, then edit the result.",
+      "description": "Gemini Notebook offers a “Comic” option on the web, Android, and iOS, powered by Nano Banana 3. Users can choose the style, language, format, and length, then edit the result.",
       "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
       "sources": [
         "Vision IA"
@@ -1296,45 +1498,6 @@
         "Republic of Innovation"
       ],
       "received_at": "2026-12-10T10:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8787",
-      "title": "Amazon announces Trainium4 and Trainium3SR",
-      "description": "Amazon says Trainium4 will deliver ten times more compute and five times more memory bandwidth than Trainium3. The announcement also introduces Trainium3SR, paired with Trainium3 to speed up model responses in the Ergo Turbo preview.",
-      "link": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-09T22:12+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8788",
-      "title": "Hugging Face shows how to run its models on Trainium",
-      "description": "Hugging Face explains how to run its models on Trainium with TorchNeuron, which makes the chip available as a PyTorch device. The guide covers text generation and fine-tuning.",
-      "link": "https://huggingface.co/blog/hf-torchneuron",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-09T22:12+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8789",
-      "title": "AWS details Neuron Kernel interface for tuning computations",
-      "description": "The Neuron Kernel interface allows developers to adjust the small routines that perform computations on the chip. It demonstrates the additional control mentioned by Ron Diamant.",
-      "link": "https://aws.amazon.com/ai/machine-learning/neuron/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-09T22:12+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
