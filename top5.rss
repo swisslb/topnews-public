@@ -3,50 +3,50 @@
 <channel>
   <title>NewsCenter — Top 5 news of the day — 2026-12-11</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 99 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 131 news received.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 11 Dec 2026 12:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 18:25:00 GMT</lastBuildDate>
   <item>
-    <title>1. Google launches “minis,” small Gemini agents for businesses</title>
-    <link>https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers</link>
-    <guid isPermaLink="false">2026-12-11:g8846</guid>
-    <description>Why it matters: Google’s rollout of configurable Gemini agents signals that autonomous workflow automation is moving into mainstream enterprise deployment, with approval controls addressing a key adoption barrier. Google is rolling out its Gemini agent to businesses and adding “minis,” small agents configurable in natural language to automate repetitive tasks. They are available in personal and team versions and require human approval before sensitive actions.</description>
-    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
-    <category>Techpresso</category>
-    <category>Superhuman</category>
+    <title>1. Nvidia Wants to Control Ownership and Use of Its AI Infrastructure</title>
+    <link>https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk2ODcwNiwiZXhwIjoxNzk3NTczNTA2LCJhcnRpY2xlSWQiOiJUUFVEQklUM0JaTVkwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.lzqDOOtyiRk_Nvbr-ePlAPnELBwmz9h7p4fsNFl2IRY</link>
+    <guid isPermaLink="false">2026-12-11:g8937</guid>
+    <description>Why it matters: Nvidia’s plan to retain ownership of AI infrastructure abroad and inspect its location signals tighter control over the global supply and use of advanced computing capacity. Nvidia will retain ownership of the computers supplied to foreign cloud operators and conduct regular physical inspections to verify their location. These new rules will not apply to hyperscalers.</description>
+    <pubDate>Fri, 11 Dec 2026 12:08:00 GMT</pubDate>
+    <category>TLDR</category>
+    <category>Vision IA</category>
+  </item>
+  <item>
+    <title>2. Google expands the Gemini agent to businesses worldwide</title>
+    <link>https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/</link>
+    <guid isPermaLink="false">2026-12-11:g9026</guid>
+    <description>Why it matters: Google’s worldwide expansion of Gemini agents inside Workspace intensifies enterprise competition and gives businesses a direct path to connect AI with internal data and applications. Google is expanding global access to its Gemini agent for businesses, integrating it directly into Workspace and enabling it to work with internal data and connected business applications. The company is also introducing reusable “minis” for recurring team tasks.</description>
+    <pubDate>Fri, 11 Dec 2026 13:56:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
-    <title>2. Nscale suspends data center planned for Anthropic</title>
-    <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
-    <guid isPermaLink="false">2026-12-11:g8911</guid>
-    <description>Why it matters: The suspension of Anthropic’s planned data center points to slower AI-infrastructure financing and could challenge the pace of capacity expansion across the sector. Nscale has suspended work on a data center in West Virginia intended to serve Anthropic. The company cited slower funding, as Nvidia reconsiders its support for this type of deal.</description>
-    <pubDate>Fri, 11 Dec 2026 10:34:00 GMT</pubDate>
-    <category>The Neuron</category>
-    <category>Techpresso</category>
-  </item>
-  <item>
-    <title>3. Google reveals the impact of its AI summaries on website traffic</title>
-    <link>https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12</link>
-    <guid isPermaLink="false">2026-12-11:g8983</guid>
-    <description>Why it matters: Google’s own data confirms that AI summaries are reducing traffic to informational websites, threatening the economics of publishers and search-dependent businesses. Google’s data shows that clicks to websites still occur, but are often below their pre-AI-summary levels. Informational content, such as recipes, appears to lose more clicks than pages requiring a secondary action.</description>
-    <pubDate>Fri, 11 Dec 2026 11:22:00 GMT</pubDate>
-    <category>Business Insider</category>
-  </item>
-  <item>
-    <title>4. Nvidia wants to retain its AI chips and monitor their users</title>
-    <link>https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/</link>
-    <guid isPermaLink="false">2026-12-11:g8937</guid>
-    <description>Why it matters: Nvidia’s reported plan to retain ownership of AI systems and monitor their users would reshape cloud-provider economics while strengthening export-control enforcement. Nvidia would reportedly stop shipping standalone chips and instead provide complete systems that it would continue to own. Cloud providers would have to disclose their users, accept inspections, and install tracking software outside the United States.</description>
+    <title>3. The European Union wants to prevent AI from deciding a firing on its own</title>
+    <link>https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html</link>
+    <guid isPermaLink="false">2026-12-11:g8959</guid>
+    <description>Why it matters: The EU’s proposed Quality Jobs Act would make human oversight mandatory for AI-driven firings and allow employees to challenge AI performance evaluations, creating a significant labor-governance precedent. A proposed Quality Jobs Act would require a human to make any decision to fire or impose an equivalent sanction. Employees could also challenge performance evaluations conducted by AI.</description>
     <pubDate>Fri, 11 Dec 2026 10:03:00 GMT</pubDate>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>5. The European Union wants to prevent AI from making dismissal decisions on its own</title>
-    <link>https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html</link>
-    <guid isPermaLink="false">2026-12-11:g8959</guid>
-    <description>Why it matters: The EU’s proposed requirement for human involvement in dismissals and disciplinary decisions could establish a major precedent for regulating AI in employment. A proposed Quality Jobs Act would require a human to make every dismissal or equivalent disciplinary decision. Employees could also challenge performance evaluations conducted by AI.</description>
-    <pubDate>Fri, 11 Dec 2026 10:03:00 GMT</pubDate>
+    <title>4. Broadcom Believes Custom Chips Will Surpass GPUs</title>
+    <link>https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779</link>
+    <guid isPermaLink="false">2026-12-11:g9023</guid>
+    <description>Why it matters: Broadcom’s expectation that custom AI accelerators will overtake GPUs, alongside 245% growth in AI semiconductor revenue, points to a potentially major shift in the infrastructure market. According to Broadcom’s CEO, custom accelerators can reduce wasted computation and energy enough to justify their development costs. The company’s AI semiconductor revenue rose 245% year over year, but its custom-chip business remains concentrated among a few major customers.</description>
+    <pubDate>Fri, 11 Dec 2026 13:56:00 GMT</pubDate>
+    <category>TLDR IT</category>
+  </item>
+  <item>
+    <title>5. Anthropic Opens Claude Duet to All Paid Subscribers</title>
+    <link>https://claude.com/changelog</link>
+    <guid isPermaLink="false">2026-12-11:g8940</guid>
+    <description>Why it matters: Anthropic’s release of Claude Duet to all paid subscribers in 150 countries turns a tool-connected, partially autonomous agent into a mainstream consumer and business product. Claude Duet is now available on iOS and Android in 150 countries for all paid plans. Powered by Opus 5.5, it can connect to more than 15,000 tools and proactively perform certain tasks, with approval required for critical actions.</description>
+    <pubDate>Fri, 11 Dec 2026 14:11:00 GMT</pubDate>
+    <category>Superhuman</category>
+    <category>The Neuron</category>
     <category>Vision IA</category>
   </item>
 </channel>
