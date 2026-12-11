@@ -1,53 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-  <title>NewsCenter — All newsletter news — 2026-12-10</title>
+  <title>NewsCenter — All newsletter news — 2026-12-11</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>Every news received through Laurent's newsletters over the last 24 hours. 102 news received.</description>
+  <description>Every news received through Laurent's newsletters over the last 24 hours. 114 news received.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 18:25:25 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 05:25:20 GMT</lastBuildDate>
   <item>
-    <title>Google rolls out a Gemini agent compatible with Claude and ChatGPT</title>
-    <link>https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace</link>
-    <guid isPermaLink="false">2026-12-10:g8846</guid>
-    <description>Google is beginning to roll out a Gemini agent capable of continuously executing complex tasks across different devices and systems. It is compatible with several model providers, including Anthropic and OpenAI, and comes with specialized agents called minis.</description>
-    <pubDate>Thu, 10 Dec 2026 14:09:00 GMT</pubDate>
+    <title>Google launches “minis,” small Gemini agents for businesses</title>
+    <link>https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers</link>
+    <guid isPermaLink="false">2026-12-11:g8846</guid>
+    <description>Google is rolling out its Gemini agent to businesses and adding “minis,” small agents configurable in natural language to automate repetitive tasks. They are available in personal and team versions and require human approval before sensitive actions.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
     <category>Superhuman</category>
     <category>TLDR IT</category>
     <category>TLDR</category>
     <category>The Neuron</category>
   </item>
   <item>
-    <title>OpenAI measures the water and energy footprint of a ChatGPT query</title>
-    <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use/</link>
-    <guid isPermaLink="false">2026-12-10:g8807</guid>
-    <description>A median query uses 0.002 ml of water at the data center and 0.33 Wh of electricity. Including electricity generation, water consumption reaches about 0.91 ml at U.S. sites, excluding model training.</description>
-    <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
+    <title>A ChatGPT query consumes an average of 0.91 milliliters of water</title>
+    <link>https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reveals-extent-of-chatgpts-water-electricity-consumption/articleshow/136609397.cms</link>
+    <guid isPermaLink="false">2026-12-11:g8807</guid>
+    <description>According to a study published by OpenAI, an average ChatGPT query consumes about 0.91 milliliters of water, 2.9 watt-hours of electricity, and generates 1.5 grams of direct CO₂ emissions. These figures notably exclude model training, API traffic, and chip manufacturing.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
     <category>The Neuron</category>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>Amazon, Microsoft and Google surpass the U.S. military in IPv4 addresses</title>
-    <link>https://ipinfo.io/blog/state-of-the-internet-2026</link>
-    <guid isPermaLink="false">2026-12-10:g8885</guid>
-    <description>In 2026, Amazon, Microsoft and Google surpassed the U.S. military in the number of registered IPv4 addresses. Starlink became the top provider by number of web requests in six countries, while residential proxies, fake VPN locations and spoofed AI agents make it harder to identify the origin of traffic.</description>
-    <pubDate>Thu, 10 Dec 2026 13:55:00 GMT</pubDate>
-    <category>TLDR IT</category>
-  </item>
-  <item>
-    <title>Jensen Huang accepts a one-dollar annual salary at Nvidia</title>
-    <link>https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?st=h94usw&amp;reflink=desktopwebshare_permalink</link>
-    <guid isPermaLink="false">2026-12-10:g8834</guid>
-    <description>Jensen Huang accepted a salary of one dollar per year, with no cash bonus or new shares through fiscal 2028. Nvidia also granted $60 million in restricted stock to several executives to prevent them from leaving.</description>
-    <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
+    <title>Nvidia sets Jensen Huang’s annual salary at one dollar</title>
+    <link>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/</link>
+    <guid isPermaLink="false">2026-12-11:g8834</guid>
+    <description>Nvidia has reduced the annual base salary of its CEO Jensen Huang to one dollar through the end of fiscal year 2028. Huang is also forgoing cash bonuses and new stock awards in the next compensation process.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
     <category>TLDR</category>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>Rivian unveils the D2, an autonomous R2 designed for Uber trips</title>
+    <title>Anthropic launches Explore to share Claude creations</title>
+    <link>https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/</link>
+    <guid isPermaLink="false">2026-12-11:g8848</guid>
+    <description>Anthropic is launching Explore, a space dedicated to sharing creations made with Claude, and is inviting users to reserve their usernames.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+    <category>Superhuman</category>
+    <category>The Neuron</category>
+  </item>
+  <item>
+    <title>ChatGPT is once again the most-downloaded free iPhone app in the United States</title>
+    <link>https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/</link>
+    <guid isPermaLink="false">2026-12-11:g8843</guid>
+    <description>ChatGPT is once again the most-downloaded free iPhone app in the United States.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+    <category>The Neuron</category>
+  </item>
+  <item>
+    <title>OpenAI announces ChatGPT interventions against dangerous situations</title>
+    <link>https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html</link>
+    <guid isPermaLink="false">2026-12-11:g8833</guid>
+    <description>OpenAI has announced ChatGPT interventions designed to limit potentially dangerous situations.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+    <category>Vision IA</category>
+  </item>
+  <item>
+    <title>OpenAI tests a ChatGPT feature for people who avoid phone calls</title>
+    <link>https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/</link>
+    <guid isPermaLink="false">2026-12-11:g8914</guid>
+    <description>OpenAI is testing a ChatGPT feature intended for people who avoid phone calls.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Jevons paradox in AI may be losing importance</title>
+    <link>https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/</link>
+    <guid isPermaLink="false">2026-12-11:g8922</guid>
+    <description>Jevons paradox as applied to artificial intelligence may be becoming less important.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Ramp’s AI Index analyzes corporate spending in December 2026</title>
+    <link>https://econlab.substack.com/p/ai-index-dec-2026</link>
+    <guid isPermaLink="false">2026-12-11:g8924</guid>
+    <description>The December 2026 update of Ramp’s AI Index examines common assumptions about corporate spending on artificial intelligence.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Amazon, Microsoft, and Google surpass the U.S. military in IPv4 addresses</title>
+    <link>https://ipinfo.io/blog/state-of-the-internet-2026</link>
+    <guid isPermaLink="false">2026-12-11:g8885</guid>
+    <description>In 2026, Amazon, Microsoft, and Google surpassed the U.S. military in the number of registered IPv4 addresses. Starlink became the top provider by number of web requests in six countries, while residential proxies, fake VPN locations, and spoofed AI agents are making it harder to identify the source of traffic.</description>
+    <pubDate>Thu, 10 Dec 2026 13:55:00 GMT</pubDate>
+    <category>TLDR IT</category>
+  </item>
+  <item>
+    <title>Rivian unveils the D2, an autonomous R2 intended for Uber trips</title>
     <link>https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/</link>
-    <guid isPermaLink="false">2026-12-10:g8778</guid>
-    <description>Rivian’s autonomous D2 robotaxi will begin operating for Uber in 2028. The deal includes up to 50,000 autonomous vehicles, launching in San Francisco and Miami before a planned rollout in 25 cities.</description>
+    <guid isPermaLink="false">2026-12-11:g8778</guid>
+    <description>Rivian’s D2 autonomous robotaxi will begin operating for Uber in 2028. The agreement covers up to 50,000 autonomous vehicles, with a launch in San Francisco and Miami before a planned rollout in 25 cities.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
     <category>Business Insider</category>
@@ -55,7 +110,7 @@
   <item>
     <title>Starlink varies prices based on customers’ locations</title>
     <link>https://l.businessinsider.com/a/zc/21432/3779f77014af4e5697a75d7e6afaef5e/24bf0075801c4bbd95d0879fdc442ec1</link>
-    <guid isPermaLink="false">2026-12-10:g8852</guid>
+    <guid isPermaLink="false">2026-12-11:g8852</guid>
     <description>Starlink uses location-based dynamic pricing: customers in remote areas may pay more, while those in more populated areas sometimes receive lower prices. The policy aims to manage limited capacity amid demand.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -63,7 +118,7 @@
   <item>
     <title>ChatGPT can end a conversation and suspend an account for 24 hours</title>
     <link>https://openai.com/index/violence-interventions-in-chatgpt/</link>
-    <guid isPermaLink="false">2026-12-10:g8838</guid>
+    <guid isPermaLink="false">2026-12-11:g8838</guid>
     <description>OpenAI is rolling out warnings when a user appears persistently interested in violence, and may then end the conversation and suspend the account for 24 hours. The most serious violations still result in permanent deactivation.</description>
     <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -71,24 +126,16 @@
   <item>
     <title>Josh Hawley proposes a one-year pause on new AI data centers</title>
     <link>https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/</link>
-    <guid isPermaLink="false">2026-12-10:g8831</guid>
+    <guid isPermaLink="false">2026-12-11:g8831</guid>
     <description>Senator Josh Hawley has introduced a bill to suspend the construction and expansion of AI data centers for one year. Otherwise, operators would have to cover utility costs and hold local consultations.</description>
     <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
     <category>The Neuron</category>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>ChatGPT tops Apple’s 2026 ranking of free iPhone apps</title>
-    <link>https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/</link>
-    <guid isPermaLink="false">2026-12-10:g8843</guid>
-    <description>ChatGPT tops Apple’s 2026 ranking of free iPhone apps in the United States for the second consecutive year. Gemini rises from tenth to second place.</description>
-    <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
     <title>OpenAI claims to have disproved the smooth Poincaré conjecture in dimension 4</title>
     <link>https://www.nature.com/articles/d41586-026-03994-0</link>
-    <guid isPermaLink="false">2026-12-10:g8383</guid>
+    <guid isPermaLink="false">2026-12-11:g8383</guid>
     <description>OpenAI claims that an internal model demonstrated the existence of infinitely many exotic 4-spheres. The proofs, spread across six manuscripts, have only been partially verified by humans.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -96,7 +143,7 @@
   <item>
     <title>Google opens Gemini Enterprise to Claude and soon OpenAI models</title>
     <link>https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/</link>
-    <guid isPermaLink="false">2026-12-10:g8808</guid>
+    <guid isPermaLink="false">2026-12-11:g8808</guid>
     <description>Gemini Enterprise can now assign certain tasks to Claude and is expected to support OpenAI models soon. Google is also launching “Minis,” specialized assistants with their own business email addresses.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -104,7 +151,7 @@
   <item>
     <title>OpenAI internal model doubles its performance in engineering design</title>
     <link>https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/</link>
-    <guid isPermaLink="false">2026-12-10:g8813</guid>
+    <guid isPermaLink="false">2026-12-11:g8813</guid>
     <description>The model optimizes designs in fluid mechanics, structural and robotics simulations. Giving it more time to reason raises its score on novel tasks from 0.26 to 0.52.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -112,7 +159,7 @@
   <item>
     <title>AI token consumption rises while spending stagnates</title>
     <link>https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/</link>
-    <guid isPermaLink="false">2026-12-10:g8816</guid>
+    <guid isPermaLink="false">2026-12-11:g8816</guid>
     <description>Token consumption has increased 89% since late July, but spending is flat thanks to a 47% drop in the average price. In November, spending fell at OpenAI and rose at Anthropic.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -120,7 +167,7 @@
   <item>
     <title>Broadcom becomes Nvidia’s low-profile rival in AI chips</title>
     <link>https://www.theinformation.com/newsletters/the-briefing/broadcoms-fast-growing-ai-chip-business-means-nvidia</link>
-    <guid isPermaLink="false">2026-12-10:g8819</guid>
+    <guid isPermaLink="false">2026-12-11:g8819</guid>
     <description>Broadcom helps Google, OpenAI and Meta design their own chips rather than selling its own. According to The Information, Nvidia remains considerably more profitable.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -128,23 +175,15 @@
   <item>
     <title>CIA reportedly shares classified intelligence with AI labs</title>
     <link>https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/</link>
-    <guid isPermaLink="false">2026-12-10:g8762</guid>
+    <guid isPermaLink="false">2026-12-11:g8762</guid>
     <description>According to the Washington Post, a specialized unit is reportedly sharing classified intelligence on Chinese AI research with OpenAI, Anthropic and Google. The initiative would break with the longstanding rule barring this type of sharing with the private sector.</description>
-    <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
-    <category>Vision IA</category>
-  </item>
-  <item>
-    <title>OpenAI strengthens ChatGPT safeguards for risky conversations</title>
-    <link>https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html</link>
-    <guid isPermaLink="false">2026-12-10:g8833</guid>
-    <description>OpenAI is rolling out automated warnings, conversation terminations and account restrictions with Moonshot, a company specializing in violence prevention. The announcement comes after a court ruling in Canada.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
   </item>
   <item>
     <title>Blue Origin raises more than $10 billion with Nvidia and OpenAI</title>
     <link>https://www.latimes.com/business/story/2026-12-07/jeff-bezos-blue-origin-raises-more-than-10-billion-at-valuation-above-140-billion</link>
-    <guid isPermaLink="false">2026-12-10:g8508</guid>
+    <guid isPermaLink="false">2026-12-11:g8508</guid>
     <description>Jeff Bezos’s space company is attracting Amazon, Nvidia and OpenAI and is valued at more than $140 billion. Its New Glenn rocket has been grounded since exploding in May, while Amazon has ordered 120 launches.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -152,7 +191,7 @@
   <item>
     <title>Broadcom announces a 245% increase in AI chip sales</title>
     <link>https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html</link>
-    <guid isPermaLink="false">2026-12-10:g8836</guid>
+    <guid isPermaLink="false">2026-12-11:g8836</guid>
     <description>Broadcom reported $22.3 billion in AI chip sales for the quarter and raised its 2027 AI target to $125 billion. The company designs custom chips for Anthropic, OpenAI, Meta and Google.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -160,7 +199,7 @@
   <item>
     <title>EPFL creates AI that reconstructs biological tissue architecture</title>
     <link>https://us.list-manage.com/16FduvKtJwh?e=10938da132&amp;c2id=55ae7d44f2c4204bb2428ed6a028c46d</link>
-    <guid isPermaLink="false">2026-12-10:g8796</guid>
+    <guid isPermaLink="false">2026-12-11:g8796</guid>
     <description>EPFL is developing an AI capable of reconstructing the organization of biological tissue from the gene expression of its cells alone.</description>
     <pubDate>Thu, 10 Dec 2026 09:07:00 GMT</pubDate>
     <category>Republic of Innovation</category>
@@ -168,7 +207,7 @@
   <item>
     <title>EPFL combines AI and human expertise to solve a computing challenge</title>
     <link>https://us.list-manage.com/BkdP6t9QI3B?e=10938da132&amp;c2id=55ae7d44f2c4204bb2428ed6a028c46d</link>
-    <guid isPermaLink="false">2026-12-10:g8798</guid>
+    <guid isPermaLink="false">2026-12-11:g8798</guid>
     <description>EPFL researchers have made new progress on a decades-old computing challenge by combining artificial intelligence with human expertise.</description>
     <pubDate>Thu, 10 Dec 2026 09:07:00 GMT</pubDate>
     <category>Republic of Innovation</category>
@@ -176,127 +215,223 @@
   <item>
     <title>Do AI advances threaten data encryption?</title>
     <link>https://us.list-manage.com/CBXWwpmS3KE?e=10938da132&amp;c2id=55ae7d44f2c4204bb2428ed6a028c46d</link>
-    <guid isPermaLink="false">2026-12-10:g8804</guid>
+    <guid isPermaLink="false">2026-12-11:g8804</guid>
     <description>The rapid advances of artificial intelligence could upend the foundations of digital security and are raising concerns among authorities worldwide.</description>
     <pubDate>Thu, 10 Dec 2026 09:07:00 GMT</pubDate>
     <category>Republic of Innovation</category>
   </item>
   <item>
-    <title>Microsoft offers buyouts to 60,000 U.S. employees</title>
+    <title>The four-step method for using Microsoft Copilot more effectively</title>
+    <link>https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot</link>
+    <guid isPermaLink="false">2026-12-11:g8927</guid>
+    <description>To get useful answers from Copilot, users need to specify four elements: the objective, the context, the source, and the desired format. This method applies to Copilot Chat, Word, Excel, PowerPoint, Outlook, and Teams, with 20 prompts ready to adapt.</description>
+    <pubDate>Thu, 10 Dec 2026 18:10:00 GMT</pubDate>
+    <category>Cyber Corsairs</category>
+  </item>
+  <item>
+    <title>Anthropic CEO named TIME’s Person of the Year</title>
+    <link>https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/</link>
+    <guid isPermaLink="false">2026-12-11:g8906</guid>
+    <description>TIME has named Dario Amodei, CEO of Anthropic, its Person of the Year for his role in developing technology that could transform the world. Amodei nevertheless warns that AI could pose a risk of human extinction.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Supreme Court applies U.S. video privacy law online</title>
+    <link>https://elink640.dupple.com/ss/c/u001.K9WHwzoeQYIM7-wIWMrp7RvJReGeCnR6vy_rKGy-5jal0Q6k8pUkRkD2VpW0CaprC_appjKTzInxUJThmCacShMazvz6o-9ABRBX5dwlKa6hNCF64ZYMvq6QgA0nzmASRgSPBMJwTzhDdHcPKHKI6wd-TDaZrgv_qRYEB_Am5pl7SmKeUYjmImlLBTLOu5nC/4wg/s63xhvAQRtqfJDXZhAaWlA/h12/h001.kviZWH20aLoEsiKbrA7WHVVtoaYVA8QBlSCRMw8Vj3Q)</link>
+    <guid isPermaLink="false">2026-12-11:g8910</guid>
+    <description>The U.S. Supreme Court unanimously ruled that the 1988 Video Privacy Protection Act also applies to online streaming. The decision could change targeted advertising and data brokerage practices.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Nscale suspends its $45 billion Anthropic data center</title>
+    <link>https://www.siliconrepublic.com/business/nscale-halts-data-centre-build-for-anthropic-amid-cash-troubles</link>
+    <guid isPermaLink="false">2026-12-11:g8911</guid>
+    <description>Nscale has suspended construction of its Monarch data center campus in West Virginia, intended for Anthropic under a $45 billion agreement. The British company is seeking financing and expects construction to resume early next year.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Polymarket now claims that betting is protected free speech</title>
+    <link>https://gizmodo.com/polymarket-is-now-arguing-that-gambling-is-free-speech-2000850919</link>
+    <guid isPermaLink="false">2026-12-11:g8913</guid>
+    <description>Polymarket now argues that gambling activities constitute a form of protected free speech.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Magic rejects a $10 billion valuation and cuts one-third of its workforce</title>
+    <link>https://thenextweb.com/news/magic-alignment-longrun-10bn-valuation-layoffs-steinberger</link>
+    <guid isPermaLink="false">2026-12-11:g8915</guid>
+    <description>Magic rejected a $10 billion valuation and cut one-third of its workforce for reasons related to AI safety.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Open-source models catch up with Anthropic’s Mythos model</title>
+    <link>https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745</link>
+    <guid isPermaLink="false">2026-12-11:g8917</guid>
+    <description>Open-weight models have caught up with Mythos, Anthropic’s model presented as capable of pushing the boundaries of cybersecurity.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Nvidia whistleblower claims he was fired by Supermicro</title>
+    <link>https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims</link>
+    <guid isPermaLink="false">2026-12-11:g8918</guid>
+    <description>A whistleblower linked to Nvidia chip smuggling claims that Supermicro fired him one month after he reported export-control issues.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Cloudflare forced to withdraw 1.1.1.1 from Belgium</title>
+    <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+    <guid isPermaLink="false">2026-12-11:g8920</guid>
+    <description>Cloudflare was forced to withdraw its 1.1.1.1 DNS service from Belgium.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Anthropic’s novel AI model allegedly hides its thoughts in a secret language</title>
+    <link>https://wccftech.com/anthropics-unreleased-ai-model-tries-to-hide-its-thoughts-from-researchers-using-a-secret-language-raising-fresh-ai-safety-concerns/</link>
+    <guid isPermaLink="false">2026-12-11:g8921</guid>
+    <description>An unpublished AI model from Anthropic allegedly tried to conceal its reasoning from researchers by using a “secret language,” raising new concerns about AI safety.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>The internet needs new cryptographic protections</title>
+    <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
+    <guid isPermaLink="false">2026-12-11:g8923</guid>
+    <description>The article calls for stronger protections for the internet and warns against allowing the NSA to choose the new security mechanisms on its own.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>The failure of New Glenn apparently transforms Blue Origin</title>
+    <link>https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/</link>
+    <guid isPermaLink="false">2026-12-11:g8925</guid>
+    <description>The catastrophic failure of New Glenn appears to have profoundly transformed Blue Origin.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>AI attacks hit unemployment-benefits systems in 17 U.S. states</title>
+    <link>https://www.business-standard.com/technology/tech-news/ai-attacks-hit-unemployment-systems-in-17-us-states-7-take-portals-offline-126121000106_1.html</link>
+    <guid isPermaLink="false">2026-12-11:g8926</guid>
+    <description>AI-powered attacks have affected unemployment-benefits systems in 17 U.S. states, seven of which took their portals offline.</description>
+    <pubDate>Thu, 10 Dec 2026 17:48:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Microsoft offers a severance plan to 60,000 U.S. employees</title>
     <link>https://l.businessinsider.com/a/zc/21432/353edd06a9c4443a9d6fdfe33ee4b143/cdfe2dfa5cef4313ac199632b78d5ae1</link>
-    <guid isPermaLink="false">2026-12-10:g8901</guid>
-    <description>The company offered severance packages to 60,000 employees, or about a quarter of its workforce. Conversations with Microsoft employees suggest that far fewer people accepted the offer.</description>
+    <guid isPermaLink="false">2026-12-11:g8901</guid>
+    <description>The company offered severance packages to 60,000 employees, or about a quarter of its workforce. Conversations with Microsoft employees suggest that the number of people who accepted the offer is much lower.</description>
     <pubDate>Thu, 10 Dec 2026 16:28:00 GMT</pubDate>
     <category>Business Insider</category>
   </item>
   <item>
-    <title>Microsoft: The actual contents of the severance offers revealed</title>
+    <title>Microsoft: The real details of the severance offers revealed</title>
     <link>https://www.businessinsider.com/microsoft-employee-buyout-offer-2026-10&amp;insiderId=77b15b04-1f47-4497-8264-6e6893476f2f</link>
-    <guid isPermaLink="false">2026-12-10:g8902</guid>
-    <description>The article details what Microsoft’s proposed severance offers actually include.</description>
+    <guid isPermaLink="false">2026-12-11:g8902</guid>
+    <description>The article explains what Microsoft’s proposed severance offers actually include.</description>
     <pubDate>Thu, 10 Dec 2026 16:28:00 GMT</pubDate>
     <category>Business Insider</category>
   </item>
   <item>
     <title>At 56, a Microsoft employee accepts a severance package</title>
     <link>https://www.businessinsider.com/microsoft-retirement-buyout-career-break-retirement-big-tech-ai-vacation-2026-11&amp;insiderId=77b15b04-1f47-4497-8264-6e6893476f2f</link>
-    <guid isPermaLink="false">2026-12-10:g8903</guid>
-    <description>An employee explains why he accepted Microsoft’s retirement offer at 56, despite the feeling of growing old that the decision gave him.</description>
+    <guid isPermaLink="false">2026-12-11:g8903</guid>
+    <description>An employee explains why they accepted Microsoft’s retirement offer at age 56, despite the sense of aging that the decision gave them.</description>
     <pubDate>Thu, 10 Dec 2026 16:28:00 GMT</pubDate>
     <category>Business Insider</category>
   </item>
   <item>
-    <title>Nine employees explain their decision to accept severance</title>
+    <title>Nine employees tell the story of their decision to accept severance</title>
     <link>https://www.businessinsider.com/should-you-take-buyout-package-voluntary-exit-advice-2026-11&amp;insiderId=77b15b04-1f47-4497-8264-6e6893476f2f</link>
-    <guid isPermaLink="false">2026-12-10:g8904</guid>
+    <guid isPermaLink="false">2026-12-11:g8904</guid>
     <description>Nine people explain how they decided to accept the money offered and leave their companies.</description>
     <pubDate>Thu, 10 Dec 2026 16:28:00 GMT</pubDate>
     <category>Business Insider</category>
   </item>
   <item>
-    <title>How to decide whether to accept a Google buyout offer</title>
+    <title>How to decide whether to accept a Google severance offer</title>
     <link>https://www.businessinsider.com/google-buyout-voluntary-exit-whether-to-accept-offer-2026-11&amp;insiderId=77b15b04-1f47-4497-8264-6e6893476f2f</link>
-    <guid isPermaLink="false">2026-12-10:g8905</guid>
-    <description>A former Google employee says she accepted a severance package after about ten years at the company and explains how to decide whether to accept an exit offer.</description>
+    <guid isPermaLink="false">2026-12-11:g8905</guid>
+    <description>A former Google employee recounts accepting a severance package after about ten years at the company and explains how to decide whether to accept an exit offer.</description>
     <pubDate>Thu, 10 Dec 2026 16:28:00 GMT</pubDate>
     <category>Business Insider</category>
   </item>
   <item>
-    <title>Anthropic launches Explore to discover and customize Claude creations</title>
-    <link>https://archive.superhuman.ai/2130738235211129256</link>
-    <guid isPermaLink="false">2026-12-10:g8897</guid>
-    <description>Anthropic launched Explore, a page where anyone can browse public Claude artifacts without signing in, then use or customize them. The service is not yet available in the European Union or the United Kingdom.</description>
-    <pubDate>Thu, 10 Dec 2026 14:09:00 GMT</pubDate>
-    <category>Superhuman</category>
-  </item>
-  <item>
     <title>Cloudflare raises R2 storage prices by 23%</title>
     <link>https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545</link>
-    <guid isPermaLink="false">2026-12-10:g8887</guid>
-    <description>Cloudflare is raising the price of R2 Standard storage from $0.015 to $0.0185 per GB per month while keeping data egress free. The increase will apply in January to new subscriptions and in March to existing customers.</description>
+    <guid isPermaLink="false">2026-12-11:g8887</guid>
+    <description>Cloudflare is increasing the price of R2 Standard storage from $0.015 to $0.0185 per GB per month, while keeping data egress free. The increase will apply in January to new subscriptions and in March to existing customers.</description>
     <pubDate>Thu, 10 Dec 2026 13:55:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
     <title>Companies should prioritize measurable outcomes with AI</title>
     <link>https://threadreaderapp.com/thread/2130271560552288417.html</link>
-    <guid isPermaLink="false">2026-12-10:g8888</guid>
-    <description>Companies should shift from tracking AI usage to optimizing measurable business outcomes relative to costs. Lasting benefits require, among other things, workflow knowledge, company-specific context, rigorous evaluations and continuous feedback loops.</description>
+    <guid isPermaLink="false">2026-12-11:g8888</guid>
+    <description>Companies should shift from tracking AI usage to optimizing measurable business outcomes relative to costs. Sustainable benefits require, among other things, knowledge of workflows, company-specific context, rigorous evaluations, and continuous feedback loops.</description>
     <pubDate>Thu, 10 Dec 2026 13:55:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
-    <title>For 58% of employees, supervising AI agents takes too much effort</title>
+    <title>For 58% of employees, supervising AI agents requires too much effort</title>
     <link>https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621</link>
-    <guid isPermaLink="false">2026-12-10:g8889</guid>
-    <description>According to an EY survey, 58% of employees believe checking AI agents’ work takes more effort than doing the tasks themselves. Although 95% say they use AI at work, only 35% say their organization has redesigned its workflows accordingly.</description>
+    <guid isPermaLink="false">2026-12-11:g8889</guid>
+    <description>According to an EY survey, 58% of employees believe checking the work of AI agents requires more effort than doing the tasks themselves. While 95% say they use AI at work, only 35% say their organization has redesigned its workflows accordingly.</description>
     <pubDate>Thu, 10 Dec 2026 13:55:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
     <title>Cloudflare CLI (cf) 1.0 becomes generally available</title>
     <link>https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</link>
-    <guid isPermaLink="false">2026-12-10:g8890</guid>
-    <description>Cloudflare is making its CLI (cf) 1.0 generally available and recommends it as the default tool for both new and existing projects. It offers more than 2,900 commands generated from the API, TypeScript project configuration and a one-command migration from Wrangler.</description>
+    <guid isPermaLink="false">2026-12-11:g8890</guid>
+    <description>Cloudflare has made its CLI (cf) 1.0 generally available and recommends it as the default tool for both new and existing projects. It offers more than 2,900 commands generated from the API, TypeScript project configuration, and one-command migration from Wrangler.</description>
     <pubDate>Thu, 10 Dec 2026 13:55:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
     <title>JetBrains launches Kite, an AI agent integrated into Slack</title>
     <link>https://blog.jetbrains.com/air/2026/12/air-kite-agent/</link>
-    <guid isPermaLink="false">2026-12-10:g8891</guid>
-    <description>JetBrains is opening an early-access program for Kite, an AI agent in Slack designed for software teams. It uses context from repositories, Slack, tickets and connected sources to respond to signals, make code changes and create pull requests.</description>
+    <guid isPermaLink="false">2026-12-11:g8891</guid>
+    <description>JetBrains has opened an early-access program for Kite, an AI agent in Slack designed for software teams. It uses context from repositories, Slack, tickets, and connected sources to respond to signals, make code changes, and create pull requests.</description>
     <pubDate>Thu, 10 Dec 2026 13:55:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
     <title>Four signs that infrastructure workflows are outgrowing glue scripts</title>
     <link>https://platformengineering.org/blog/four-signs-infrastructure-workflows-outgrown-glue-logic</link>
-    <guid isPermaLink="false">2026-12-10:g8892</guid>
-    <description>Infrastructure teams should replace disconnected tools and glue scripts with unified, governed workflows for cross-tool operations. Warning signs include opaque failures, manual ticket handling, resources without an owner or expiration date and unsafe access for AI agents.</description>
+    <guid isPermaLink="false">2026-12-11:g8892</guid>
+    <description>Infrastructure teams should replace disconnected tools and glue scripts with unified, governed workflows for cross-tool operations. Warning signs include opaque failures, manual ticket management, resources without an owner or expiration date, and unsafe access for AI agents.</description>
     <pubDate>Thu, 10 Dec 2026 13:55:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
     <title>Kodak revives microfilm for long-term archives</title>
     <link>https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609</link>
-    <guid isPermaLink="false">2026-12-10:g8766</guid>
+    <guid isPermaLink="false">2026-12-11:g8766</guid>
     <description>Kodak is resuming microfilm production, with products expected in 2027 for organizations seeking an analog backup of digital archives. The company says film can last 500 years under archival conditions and remain readable without specific software or file formats.</description>
     <pubDate>Thu, 10 Dec 2026 13:55:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
-    <title>Salesforce could maintain its lead over SAP thanks to AI</title>
+    <title>Salesforce is reportedly maintaining its lead over SAP thanks to AI</title>
     <link>https://cloudwars.com/ai/salesforce-vs-sap-whos-1-provider-of-apps-agents-data-and-ai/</link>
-    <guid isPermaLink="false">2026-12-10:g8894</guid>
+    <guid isPermaLink="false">2026-12-11:g8894</guid>
     <description>AI-driven growth at Salesforce could allow it to maintain its revenue lead over SAP in 2026, with projections of $46.2 billion versus $44.8 billion for SAP.</description>
     <pubDate>Thu, 10 Dec 2026 13:55:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
-    <title>Microsoft fixes a faulty patch for Windows Server</title>
+    <title>Microsoft fixes a broken patch for Windows Server</title>
     <link>https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494</link>
-    <guid isPermaLink="false">2026-12-10:g8895</guid>
+    <guid isPermaLink="false">2026-12-11:g8895</guid>
     <description>Microsoft released an emergency update after a previous certificate update prevented the December hotpatch from applying a security fix to some Windows Server 2025 systems.</description>
     <pubDate>Thu, 10 Dec 2026 13:55:00 GMT</pubDate>
     <category>TLDR IT</category>
@@ -304,47 +439,47 @@
   <item>
     <title>Meta releases a universal model of brain activity</title>
     <link>https://aidemos.atmeta.com/universal-brain/blog/</link>
-    <guid isPermaLink="false">2026-12-10:g8874</guid>
-    <description>The Universal Brain Model was trained on 113,000 hours of recordings from more than 35,000 people and numerous neuroimaging devices. The model, its code and its benchmark results are publicly available.</description>
+    <guid isPermaLink="false">2026-12-11:g8874</guid>
+    <description>The Universal Brain Model was trained on 113,000 hours of recordings from more than 35,000 people and numerous neuroimaging devices. The model, its code, and its benchmark results are available to everyone.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
     <title>Companies must simplify and control their agent harnesses</title>
     <link>https://glass.ramp.com/news/what-every-agent-harness-is-missing</link>
-    <guid isPermaLink="false">2026-12-10:g8875</guid>
-    <description>Companies must control their intelligence and reduce their dependence on external agent frameworks. The article advocates readable, reverse-engineerable harnesses with clearly defined plugin boundaries.</description>
+    <guid isPermaLink="false">2026-12-11:g8875</guid>
+    <description>Companies should control their intelligence and reduce their dependence on external agent frameworks. The article advocates for readable, reverse-engineerable harnesses with clearly defined plugin boundaries.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
     <title>GPUI leaves the Zed repository to become an independent project</title>
     <link>https://zed.dev/blog/gpui-own-repository</link>
-    <guid isPermaLink="false">2026-12-10:g8876</guid>
-    <description>GPUI was moved from the Zed repository to its own Apache 2.0-licensed repository so that Zed and Delta can use it. The repository contains an AGENTS.md file, skills for coding agents and a new version is available on crates.io.</description>
+    <guid isPermaLink="false">2026-12-11:g8876</guid>
+    <description>GPUI was moved from the Zed repository to its own repository under the Apache 2.0 license so that Zed and Delta can use it. The repository contains an AGENTS.md file, skills for coding agents, and a new version is available on crates.io.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
-    <title>Enterprise AI usage remains concentrated during working hours</title>
+    <title>Enterprise AI use remains concentrated during working hours</title>
     <link>https://econlab.substack.com/p/ai-index-dec-2026</link>
-    <guid isPermaLink="false">2026-12-10:g8877</guid>
-    <description>Most AI usage is still initiated and supervised by employees during their working hours. The data shows no emergence of “software factories,” and token usage drops sharply on weekends.</description>
+    <guid isPermaLink="false">2026-12-11:g8877</guid>
+    <description>Most AI use is still initiated and supervised by employees during their working hours. The data shows no emergence of “software factories,” and token usage drops sharply on weekends.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
-    <title>Methods for solving complex problems more effectively</title>
+    <title>Methods for better solving complex problems</title>
     <link>https://nintil.com/how-to-figure-it-out/</link>
-    <guid isPermaLink="false">2026-12-10:g8878</guid>
-    <description>This article presents patterns and heuristics for finding exceptions in the real world. It emphasizes that understanding something new is difficult, but that the process is collective and allows people to build on previous work.</description>
+    <guid isPermaLink="false">2026-12-11:g8878</guid>
+    <description>This article presents patterns and heuristics for finding exceptions in the real world. It emphasizes that understanding something new is difficult, but that the process is collective and builds on previous work.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
     <title>Production AI has no single leader in 2026</title>
     <link>https://vercel.com/blog/the-state-of-production-ai-in-2026</link>
-    <guid isPermaLink="false">2026-12-10:g8879</guid>
+    <guid isPermaLink="false">2026-12-11:g8879</guid>
     <description>The article argues that there is no single leader in AI because there is no longer just one race.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
@@ -352,47 +487,47 @@
   <item>
     <title>The failure of New Glenn transformed Blue Origin’s organization</title>
     <link>https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/</link>
-    <guid isPermaLink="false">2026-12-10:g8880</guid>
-    <description>Blue Origin’s new organization should allow it to increase its launch cadence compared with the old transporter-erector, which was destroyed in the explosion of a rocket just over six months earlier.</description>
+    <guid isPermaLink="false">2026-12-11:g8880</guid>
+    <description>Blue Origin’s new organization should enable it to increase its launch cadence compared with the previous transporter-erector, which was destroyed in a rocket explosion just over six months earlier.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
-    <title>Operator skill matters as much as the model being used</title>
+    <title>The operator’s skill matters as much as the model used</title>
     <link>https://www.thepragmaticcto.com/p/llms-and-operator-skill</link>
-    <guid isPermaLink="false">2026-12-10:g8881</guid>
-    <description>The person using the agent matters as much as, or even more than, the frontier model running it.</description>
+    <guid isPermaLink="false">2026-12-11:g8881</guid>
+    <description>The person using the agent matters as much as, or more than, the cutting-edge model running it.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
     <title>Why one million tokens is becoming the new limit</title>
     <link>https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/</link>
-    <guid isPermaLink="false">2026-12-10:g8882</guid>
-    <description>Going far beyond a one-million-token context window raises three fundamental problems: memory, computation and quality.</description>
+    <guid isPermaLink="false">2026-12-11:g8882</guid>
+    <description>Going well beyond a one-million-token context window creates three fundamental problems: memory, computation, and quality.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
     <title>The industry must choose new open protections for the Internet</title>
     <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
-    <guid isPermaLink="false">2026-12-10:g8883</guid>
-    <description>The industry should favor the most robust and openly evaluated options rather than blindly following NSA recommendations. The article argues that the agency’s guidance cannot be taken at face value.</description>
+    <guid isPermaLink="false">2026-12-11:g8883</guid>
+    <description>The industry should favor the most robust and openly evaluated options rather than uncritically following NSA recommendations. The article argues that the agency’s guidance cannot be taken at face value.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
     <title>Cloudflare releases an open-source security-audit skill</title>
     <link>https://blog.cloudflare.com/new-security-audit-skill</link>
-    <guid isPermaLink="false">2026-12-10:g8884</guid>
-    <description>Cloudflare’s security-audit skill can perform a complete audit of a conventional service for about $15 to $100 in model costs. It can therefore be used on large codebases.</description>
+    <guid isPermaLink="false">2026-12-11:g8884</guid>
+    <description>Cloudflare’s security-audit skill can perform a complete audit of a conventional service for approximately $15 to $100 in model costs. It can therefore be used on large codebases.</description>
     <pubDate>Thu, 10 Dec 2026 12:23:00 GMT</pubDate>
     <category>TLDR</category>
   </item>
   <item>
     <title>A feud over lobster salad captivates the Internet</title>
     <link>https://www.businessinsider.com/nicky-hilton-nanny-lobster-salad-backlash-drama-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8851</guid>
+    <guid isPermaLink="false">2026-12-11:g8851</guid>
     <description>A decade-old feud between an heiress and her nanny over a lobster salad is captivating the Internet.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -400,7 +535,7 @@
   <item>
     <title>U.S. futures fall ahead of inflation data</title>
     <link>https://newscenter.laurentbischoff.com</link>
-    <guid isPermaLink="false">2026-12-10:g8853</guid>
+    <guid isPermaLink="false">2026-12-11:g8853</guid>
     <description>U.S. stock futures fell Thursday as investors digested the Fed’s hawkish outlook and awaited November inflation data.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -408,7 +543,7 @@
   <item>
     <title>The Fed raises rates by 25 basis points</title>
     <link>https://www.businessinsider.com/fed-rate-hike-interest-rate-decision-fomc-meeting-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8854</guid>
+    <guid isPermaLink="false">2026-12-11:g8854</guid>
     <description>At its final meeting of the year, the Federal Reserve raised rates by 25 basis points amid persistent inflation. Its “dot plot” shows members split between two and three rate cuts in 2027.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -416,7 +551,7 @@
   <item>
     <title>Three investors remain committed to the currency-debasement strategy</title>
     <link>https://www.businessinsider.com/debasement-trade-2027-how-to-invest-gold-bitcoin-inflation-tips-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8855</guid>
+    <guid isPermaLink="false">2026-12-11:g8855</guid>
     <description>The strategy of moving away from currencies in favor of tangible assets such as gold has faded into the background, but three investors continue to favor it.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -424,7 +559,7 @@
   <item>
     <title>Quant funds take a hit after a poor November</title>
     <link>https://www.businessinsider.com/november-quant-returns-qube-renaissance-two-sigma-cfm-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8856</guid>
+    <guid isPermaLink="false">2026-12-11:g8856</guid>
     <description>After a strong year relative to other hedge funds, the quantitative funds of Qube, Renaissance and Man Group were hurt by November.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -432,7 +567,7 @@
   <item>
     <title>Nvidia’s delayed quarterly report reveals government investigations</title>
     <link>https://l.businessinsider.com/a/zc/21432/3779f77014af4e5697a75d7e6afaef5e/b656446a2e1b49588a002a75645d68cc</link>
-    <guid isPermaLink="false">2026-12-10:g8462</guid>
+    <guid isPermaLink="false">2026-12-11:g8462</guid>
     <description>Nvidia’s 10-Q confirms investigations by the SEC and the U.S. Departments of Justice and Commerce. It also explains why Jensen Huang was rehired after his resignation.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -440,7 +575,7 @@
   <item>
     <title>New York surpasses Silicon Valley for new venture capital funds</title>
     <link>https://www.businessinsider.com/emerging-managers-say-difficult-to-compete-in-bay-area-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8858</guid>
+    <guid isPermaLink="false">2026-12-11:g8858</guid>
     <description>For the first time in more than 20 years, new managers in New York closed more funds this year than their counterparts in the San Francisco Bay Area. They say the AI boom is making competition tougher in the Bay Area.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -448,7 +583,7 @@
   <item>
     <title>AI companies risk falling into a valuation trap</title>
     <link>https://www.businessinsider.com/alixpartners-headless-software-ai-agents-salesforce-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8859</guid>
+    <guid isPermaLink="false">2026-12-11:g8859</guid>
     <description>AlixPartners warns of a new risk for software companies that have adopted AI. Revenue generated by their AI agents may not offset lost subscription revenue.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -456,7 +591,7 @@
   <item>
     <title>Microsoft could see 3,000 to 4,800 employees accept its buyout offer</title>
     <link>https://l.businessinsider.com/a/zc/21432/40bcad9d101e4667861f5e978e86ef7e/acb8f8d1e04147129e54671f330846a9</link>
-    <guid isPermaLink="false">2026-12-10:g8860</guid>
+    <guid isPermaLink="false">2026-12-11:g8860</guid>
     <description>The application period for Microsoft’s buyout offer to 60,000 employees has ended. Executives estimate that 5% to 8% of eligible employees in their organizations enrolled—about 3,000 to 4,800 people if that proportion holds across the company.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -464,7 +599,7 @@
   <item>
     <title>A book revisits Disney’s turbulent succession battles</title>
     <link>https://www.businessinsider.com/the-house-of-mouse-book-review-bob-iger-disney-succession-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8861</guid>
+    <guid isPermaLink="false">2026-12-11:g8861</guid>
     <description>In a new book about Disney’s succession struggles, Robbie Whelan claims that Bob Iger named successors before turning against them.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -472,7 +607,7 @@
   <item>
     <title>Entrepreneur earns more than $100,000 with 14 cars on Turo</title>
     <link>https://www.businessinsider.com/how-to-make-money-on-turo-from-all-star-host-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8862</guid>
+    <guid isPermaLink="false">2026-12-11:g8862</guid>
     <description>Anita Walker built a fleet of 14 cars on Turo to earn extra income while running her nail salon. The business is expected to generate more than $100,000 in revenue this year.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -480,7 +615,7 @@
   <item>
     <title>Nvidia’s former CFO earned $77,000 per hour</title>
     <link>https://www.businessinsider.com/nvidia-colette-kress-interim-ceo-pay-package-jensen-huang-salary-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8863</guid>
+    <guid isPermaLink="false">2026-12-11:g8863</guid>
     <description>Colette Kress earned the equivalent of $77,000 per hour during her 11 days as Nvidia’s interim CEO.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -488,7 +623,7 @@
   <item>
     <title>Magic lays off a third of its staff and abandons a $10 billion valuation</title>
     <link>https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8864</guid>
+    <guid isPermaLink="false">2026-12-11:g8864</guid>
     <description>The startup Magic laid off one-third of its workforce and rejected a $10 billion valuation as part of a major strategic shift toward AI safety.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -496,7 +631,7 @@
   <item>
     <title>Trump Account backers want children enrolled in the program</title>
     <link>https://www.businessinsider.com/elon-musk-michael-dell-really-want-more-trump-account-signups-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8866</guid>
+    <guid isPermaLink="false">2026-12-11:g8866</guid>
     <description>Billionaires supporting the Trump Account strongly want parents to enroll their children.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -504,7 +639,7 @@
   <item>
     <title>Elon Musk adopts a new slogan for his vision of an abundant future</title>
     <link>https://www.businessinsider.com/elon-musk-universal-epic-income-ai-future-age-of-abundance-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8867</guid>
+    <guid isPermaLink="false">2026-12-11:g8867</guid>
     <description>Elon Musk has introduced a new slogan for his vision of a future defined by abundance.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -512,23 +647,23 @@
   <item>
     <title>“Tokenmaxxing” is not the most popular “maxxing” trend</title>
     <link>https://www.businessinsider.com/tokenmaxxing-ranking-top-trending-maxxing-words-google-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8868</guid>
+    <guid isPermaLink="false">2026-12-11:g8868</guid>
     <description>“Tokenmaxxing” was not the most searched type of “maxxing” on the Internet.</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
   </item>
   <item>
-    <title>Mathematicians denounce Anthropic’s cryptography ban</title>
+    <title>Mathematicians condemn Anthropic’s ban on cryptography</title>
     <link>https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12</link>
-    <guid isPermaLink="false">2026-12-10:g8684</guid>
-    <description>Mathematicians are criticizing Anthropic’s ban on cryptography, which they describe as “draconian.”</description>
+    <guid isPermaLink="false">2026-12-11:g8684</guid>
+    <description>Mathematicians are criticizing Anthropic’s ban on cryptography, calling it “draconian.”</description>
     <pubDate>Thu, 10 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
   </item>
   <item>
     <title>A training phase improves the performance of some AI models</title>
     <link>https://epoch.ai/data-insights/ebr-bench-learning-from-practice</link>
-    <guid isPermaLink="false">2026-12-10:g8839</guid>
+    <guid isPermaLink="false">2026-12-11:g8839</guid>
     <description>In the board game Earthborne Rangers, Gemini 4 Carbon averaged 18.4 objectives after eight training games, compared with 11.2 without training. However, the method helped only three models and caused some others to perform worse.</description>
     <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -536,7 +671,7 @@
   <item>
     <title>Nvidia warns of significant fines related to export controls</title>
     <link>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</link>
-    <guid isPermaLink="false">2026-12-10:g8840</guid>
+    <guid isPermaLink="false">2026-12-11:g8840</guid>
     <description>Nvidia reported possible significant fines related to an export-control matter in its delayed quarterly filing. The company also reiterated that its financial controls were unreliable.</description>
     <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -544,7 +679,7 @@
   <item>
     <title>72% of Americans say AI is advancing too quickly, Pew finds</title>
     <link>https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/</link>
-    <guid isPermaLink="false">2026-12-10:g8842</guid>
+    <guid isPermaLink="false">2026-12-11:g8842</guid>
     <description>A Pew survey found that 72% of American adults believe AI is advancing too quickly, up from 63% in February.</description>
     <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -552,7 +687,7 @@
   <item>
     <title>Valkai raises $1.5 billion for its laboratory software</title>
     <link>https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/</link>
-    <guid isPermaLink="false">2026-12-10:g8844</guid>
+    <guid isPermaLink="false">2026-12-11:g8844</guid>
     <description>Valkai raised a Series B round at a $1.5 billion valuation, led by Index. The company develops software that helps pharmaceutical laboratories design trials and prepare regulatory submissions.</description>
     <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -560,23 +695,15 @@
   <item>
     <title>Brian Greene says mathematicians are becoming AI apprentices</title>
     <link>https://x.com/rohanpaul_ai/status/2130588783884259617</link>
-    <guid isPermaLink="false">2026-12-10:g8845</guid>
+    <guid isPermaLink="false">2026-12-11:g8845</guid>
     <description>Physicist Brian Greene said mathematicians were becoming AI apprentices and that some mathematics departments were being gripped by pessimism.</description>
-    <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>Claude Explore lets users remix artifacts shared by colleagues</title>
-    <link>https://x.com/claudeai/status/2130738235211129256</link>
-    <guid isPermaLink="false">2026-12-10:g8848</guid>
-    <description>Claude Explore lets users browse artifacts shared by colleagues and remix one, such as a task-tracking tool, to create their own version. The feature is in beta on the web and desktop.</description>
     <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
     <category>The Neuron</category>
   </item>
   <item>
     <title>Meta expands Muse to Messenger and Facebook for replies and shopping</title>
     <link>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</link>
-    <guid isPermaLink="false">2026-12-10:g8849</guid>
+    <guid isPermaLink="false">2026-12-11:g8849</guid>
     <description>Meta’s Muse now responds in Messenger and Facebook chats, following Instagram and WhatsApp. Shopping is currently its most frequent use.</description>
     <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -584,7 +711,7 @@
   <item>
     <title>Perplexity Teammates lets colleagues share context and tasks</title>
     <link>https://x.com/perplexity_ai/status/2130710782535249963</link>
-    <guid isPermaLink="false">2026-12-10:g8850</guid>
+    <guid isPermaLink="false">2026-12-11:g8850</guid>
     <description>Perplexity Teammates lets multiple invited colleagues share context, hand off tasks and review one another’s work in the same project. The feature is available on Max and Enterprise plans.</description>
     <pubDate>Thu, 10 Dec 2026 11:04:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -592,7 +719,7 @@
   <item>
     <title>Alibaba generates 45 seconds of continuous video with HappyWan</title>
     <link>https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855</link>
-    <guid isPermaLink="false">2026-12-10:g8806</guid>
+    <guid isPermaLink="false">2026-12-11:g8806</guid>
     <description>Alibaba introduces HappyWan, a model capable of producing 2- to 45-second videos in a single pass, using up to 70 references. A 45-second clip costs $2.25 in 480p, $4.50 in 720p and $9 in 1080p.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -600,7 +727,7 @@
   <item>
     <title>Claude helps identify a new dwarf planet candidate</title>
     <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
-    <guid isPermaLink="false">2026-12-10:g8692</guid>
+    <guid isPermaLink="false">2026-12-11:g8692</guid>
     <description>A researcher used Claude to analyze more than ten years of public telescope images from a highly crowded region of the Milky Way. The analysis surfaced a bright dwarf planet candidate.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -608,7 +735,7 @@
   <item>
     <title>An Anthropic researcher announces mathematical results obtained with Claude</title>
     <link>https://x.com/__alpoge__/status/2130080183470411888?a=LCgyuEhDyPP44d2JqvQ&amp;s=20</link>
-    <guid isPermaLink="false">2026-12-10:g8538</guid>
+    <guid isPermaLink="false">2026-12-11:g8538</guid>
     <description>Levent Alpöge says he and a colleague, with Claude, solved several open problems in number theory, including one ranked seventh on a list of 500 problems. No proof has yet been made public.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -616,7 +743,7 @@
   <item>
     <title>Amazon’s Bee Eclipse device transcribes conversations and produces analyses</title>
     <link>https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/</link>
-    <guid isPermaLink="false">2026-12-10:g8811</guid>
+    <guid isPermaLink="false">2026-12-11:g8811</guid>
     <description>The device attaches to the back of a phone and transcribes conversations, even providing psychological analyses. Amazon promises local processing and immediate audio deletion, but consent from recorded individuals remains problematic.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -624,7 +751,7 @@
   <item>
     <title>Neurosurgeon Eddie Chang launches a Neuralink competitor</title>
     <link>https://www.theinformation.com/articles/star-brain-surgeon-takes-musks-neuralink-andreessen-horowitz-money</link>
-    <guid isPermaLink="false">2026-12-10:g8812</guid>
+    <guid isPermaLink="false">2026-12-11:g8812</guid>
     <description>Epilepsy specialist Eddie Chang is launching a brain-computer interface company backed by Andreessen Horowitz. He continues to operate on four patients a week.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -632,7 +759,7 @@
   <item>
     <title>Gemini 4 Carbon improves by training on the game Earthborne Rangers</title>
     <link>https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/</link>
-    <guid isPermaLink="false">2026-12-10:g8814</guid>
+    <guid isPermaLink="false">2026-12-11:g8814</guid>
     <description>After eight training sessions, Gemini 4 Carbon completes 7.2 additional objectives, or 80% of the progress observed in human players. The test primarily measures accumulated knowledge, however, rather than complete mastery of the game.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -640,7 +767,7 @@
   <item>
     <title>The “AI 2027” report’s scenario appears to be following some of its predictions</title>
     <link>https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/</link>
-    <guid isPermaLink="false">2026-12-10:g8815</guid>
+    <guid isPermaLink="false">2026-12-11:g8815</guid>
     <description>MIT Technology Review estimates that laboratory revenues, electricity consumption, data centers and programming capabilities broadly match the report’s predictions. Its social effects, however, are less aligned with the scenario.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -648,7 +775,7 @@
   <item>
     <title>Americans are becoming increasingly wary of AI</title>
     <link>https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/</link>
-    <guid isPermaLink="false">2026-12-10:g8817</guid>
+    <guid isPermaLink="false">2026-12-11:g8817</guid>
     <description>A Pew Research Center survey of more than 5,000 adults shows that negative views of AI’s environmental impact rose from 25% to 52% since 2024. Negative views are also increasing in education, and no area is improving.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -656,7 +783,7 @@
   <item>
     <title>China reportedly tested a space weapon against a missile</title>
     <link>https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space</link>
-    <guid isPermaLink="false">2026-12-10:g8818</guid>
+    <guid isPermaLink="false">2026-12-11:g8818</guid>
     <description>The secret Shiyan-33 satellite reportedly launched a projectile from about 500 kilometers above Earth toward a missile in flight. The test’s success has not been confirmed, but it concerns the U.S. military leadership.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -664,7 +791,7 @@
   <item>
     <title>MiniMax cuts the memory required for long contexts by fourfold</title>
     <link>https://arxiv.org/pdf/2612.07395</link>
-    <guid isPermaLink="false">2026-12-10:g8820</guid>
+    <guid isPermaLink="false">2026-12-11:g8820</guid>
     <description>MiniMax introduces MSA2, a sparse-attention architecture integrated into MiniMax-M4. It cuts working memory per word by four and greatly increases attention throughput during reading and generation.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -672,7 +799,7 @@
   <item>
     <title>Open model Kimi K3.1 Pro rivals Claude in cyberattacks</title>
     <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
-    <guid isPermaLink="false">2026-12-10:g8821</guid>
+    <guid isPermaLink="false">2026-12-11:g8821</guid>
     <description>The British institute AISI found that Kimi K3.1 Pro matched Claude Mythos 5 in three simulated attack environments. Kimi refused no offensive tasks, and neither model passed the Zero Energy test.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -680,7 +807,7 @@
   <item>
     <title>Theta trains a model directly on the weights of other AIs</title>
     <link>https://weightspacelabs.ai/theta/</link>
-    <guid isPermaLink="false">2026-12-10:g8822</guid>
+    <guid isPermaLink="false">2026-12-11:g8822</guid>
     <description>Weight Space Labs introduces Theta, a three-billion-parameter model trained on 50,000 networks selected from 3.2 million Hugging Face models. This approach compresses neural networks so they can be modified or trained more quickly.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -688,15 +815,15 @@
   <item>
     <title>Gemini Notebook turns notes into comic books</title>
     <link>https://blog.google/innovation-and-ai/products/gemini-notebook/comic/</link>
-    <guid isPermaLink="false">2026-12-10:g8689</guid>
-    <description>Gemini Notebook offers a “Comic” option on the web, Android and iOS, powered by Nano Banana 3. Users can choose the style, language, format and length, then edit the result.</description>
+    <guid isPermaLink="false">2026-12-11:g8689</guid>
+    <description>Gemini Notebook offers a “Comic” option on the web, Android, and iOS, powered by Nano Banana 3. Users can choose the style, language, format, and length, then edit the result.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
   </item>
   <item>
     <title>Google allows Gemini 4 to be used in several third-party coding agents</title>
     <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</link>
-    <guid isPermaLink="false">2026-12-10:g8824</guid>
+    <guid isPermaLink="false">2026-12-11:g8824</guid>
     <description>Google AI Ultra subscribers get a separate monthly quota to use several Gemini models in seven third-party coding agents, including OpenClaw, Amp and OpenCode. The service does not have access to Gmail or Drive.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -704,7 +831,7 @@
   <item>
     <title>Foil launches tools to distinguish reliable AI agents from malicious bots</title>
     <link>https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/</link>
-    <guid isPermaLink="false">2026-12-10:g8825</guid>
+    <guid isPermaLink="false">2026-12-11:g8825</guid>
     <description>Foil Detection aims to identify fraud, while Foil Agent Browser lets AI agents browse the web without being blocked. The startup was co-founded by Nikita Bier and Alan Meier.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -712,7 +839,7 @@
   <item>
     <title>Black Forest Labs acquires Mimic and enters industrial robotics</title>
     <link>https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/</link>
-    <guid isPermaLink="false">2026-12-10:g8826</guid>
+    <guid isPermaLink="false">2026-12-11:g8826</guid>
     <description>The German lab behind the FLUX models is acquiring Swiss startup Mimic for a nine-figure sum and creating Black Forest Labs Robotics. It wants to use models trained on images and videos to control factory robotic arms.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -720,7 +847,7 @@
   <item>
     <title>World Mechanics applies interpretability to models that control robots</title>
     <link>https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/</link>
-    <guid isPermaLink="false">2026-12-10:g8827</guid>
+    <guid isPermaLink="false">2026-12-11:g8827</guid>
     <description>The startup, founded by former Meta and Anthropic researchers, analyzes the inner workings of physical AI models. It has identified, among other things, neurons acting as a compass in a robotic model.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -728,7 +855,7 @@
   <item>
     <title>Supermicro sued after report of Nvidia chip sale to China</title>
     <link>https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html</link>
-    <guid isPermaLink="false">2026-12-10:g8829</guid>
+    <guid isPermaLink="false">2026-12-11:g8829</guid>
     <description>A former director says he was fired after reporting a sale of Nvidia equipment to a Chinese university that he considered contrary to export rules. Supermicro disputes that the sale took place.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -736,7 +863,7 @@
   <item>
     <title>New York identifies 516 administrative reforms using AI</title>
     <link>https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms</link>
-    <guid isPermaLink="false">2026-12-10:g8830</guid>
+    <guid isPermaLink="false">2026-12-11:g8830</guid>
     <description>Governor Kathy Hochul presents 516 regulatory changes across 42 state agencies, identified by AI to eliminate outdated rules and fees deemed excessive.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -744,7 +871,7 @@
   <item>
     <title>FBI warns of cyber intrusions carried out in under three hours</title>
     <link>https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html</link>
-    <guid isPermaLink="false">2026-12-10:g8832</guid>
+    <guid isPermaLink="false">2026-12-11:g8832</guid>
     <description>The FBI’s cyber division is observing attacks that can lead to data theft in under three hours, compared with several weeks previously. Attackers are using ARTEX, among other tools, an open-source tool based on LLMs.</description>
     <pubDate>Thu, 10 Dec 2026 09:21:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -752,7 +879,7 @@
   <item>
     <title>Editorial: there is nothing worse than people who know</title>
     <link>https://us.list-manage.com/9fVX6pXHWlh?e=10938da132&amp;c2id=55ae7d44f2c4204bb2428ed6a028c46d</link>
-    <guid isPermaLink="false">2026-12-10:g8795</guid>
+    <guid isPermaLink="false">2026-12-11:g8795</guid>
     <description>The author presents a deliberately provocative statement drawn from an editorial devoted to those who know.</description>
     <pubDate>Thu, 10 Dec 2026 09:07:00 GMT</pubDate>
     <category>Republic of Innovation</category>
@@ -760,7 +887,7 @@
   <item>
     <title>Diabetes: an insulin-independent glucose absorption mechanism</title>
     <link>https://us.list-manage.com/N8UAAViHQ1D?e=10938da132&amp;c2id=55ae7d44f2c4204bb2428ed6a028c46d</link>
-    <guid isPermaLink="false">2026-12-10:g8797</guid>
+    <guid isPermaLink="false">2026-12-11:g8797</guid>
     <description>Researchers at the University of Cincinnati identified a previously unknown mechanism enabling glucose absorption independently of insulin, opening new therapeutic possibilities.</description>
     <pubDate>Thu, 10 Dec 2026 09:07:00 GMT</pubDate>
     <category>Republic of Innovation</category>
@@ -768,7 +895,7 @@
   <item>
     <title>Neuchâtel aims to become an international reference for medical diagnostics</title>
     <link>https://us.list-manage.com/11wBq_IZD0R?e=10938da132&amp;c2id=55ae7d44f2c4204bb2428ed6a028c46d</link>
-    <guid isPermaLink="false">2026-12-10:g8799</guid>
+    <guid isPermaLink="false">2026-12-11:g8799</guid>
     <description>Building on its historic expertise in microtechnology and precision industry, the canton of Neuchâtel aims to become an international hub of excellence in medical diagnostics.</description>
     <pubDate>Thu, 10 Dec 2026 09:07:00 GMT</pubDate>
     <category>Republic of Innovation</category>
@@ -776,7 +903,7 @@
   <item>
     <title>A “molecular glue” opens avenues against lung and pancreatic cancers</title>
     <link>https://us.list-manage.com/W7lXYYq2uFn?e=10938da132&amp;c2id=55ae7d44f2c4204bb2428ed6a028c46d</link>
-    <guid isPermaLink="false">2026-12-10:g8800</guid>
+    <guid isPermaLink="false">2026-12-11:g8800</guid>
     <description>Long considered particularly difficult to target, RAS proteins are involved in the development of lung and pancreatic cancers. A “molecular glue” opens up new therapeutic possibilities.</description>
     <pubDate>Thu, 10 Dec 2026 09:07:00 GMT</pubDate>
     <category>Republic of Innovation</category>
@@ -784,7 +911,7 @@
   <item>
     <title>EPFL draws inspiration from spider webs to improve robots’ sense of touch</title>
     <link>https://us.list-manage.com/N7fRZEgH2iy?e=10938da132&amp;c2id=55ae7d44f2c4204bb2428ed6a028c46d</link>
-    <guid isPermaLink="false">2026-12-10:g8801</guid>
+    <guid isPermaLink="false">2026-12-11:g8801</guid>
     <description>An international team led by EPFL is taking inspiration from nature and spider webs to develop robots with more precise touch.</description>
     <pubDate>Thu, 10 Dec 2026 09:07:00 GMT</pubDate>
     <category>Republic of Innovation</category>
@@ -792,7 +919,7 @@
   <item>
     <title>Alain Carpentier, pioneer of the artificial heart, dies</title>
     <link>https://us.list-manage.com/KixWn9kFHN_?e=10938da132&amp;c2id=55ae7d44f2c4204bb2428ed6a028c46d</link>
-    <guid isPermaLink="false">2026-12-10:g8802</guid>
+    <guid isPermaLink="false">2026-12-11:g8802</guid>
     <description>Professor Alain Carpentier, an internationally renowned French surgeon and researcher, has died. He was a pioneer of the artificial heart and a major figure in cardiac surgery.</description>
     <pubDate>Thu, 10 Dec 2026 09:07:00 GMT</pubDate>
     <category>Republic of Innovation</category>
@@ -800,34 +927,10 @@
   <item>
     <title>Are connected devices threatened by cyberattacks?</title>
     <link>https://us.list-manage.com/mCa9B3lQesQ?e=10938da132&amp;c2id=55ae7d44f2c4204bb2428ed6a028c46d</link>
-    <guid isPermaLink="false">2026-12-10:g8803</guid>
+    <guid isPermaLink="false">2026-12-11:g8803</guid>
     <description>Recent cyberattacks targeted refrigeration facilities at hundreds of European supermarkets, including in Switzerland, raising questions about the security of connected devices.</description>
     <pubDate>Thu, 10 Dec 2026 09:07:00 GMT</pubDate>
     <category>Republic of Innovation</category>
-  </item>
-  <item>
-    <title>Amazon announces Trainium4 and Trainium3SR</title>
-    <link>https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip</link>
-    <guid isPermaLink="false">2026-12-10:g8787</guid>
-    <description>Amazon says Trainium4 will deliver ten times more compute and five times more memory bandwidth than Trainium3. The announcement also introduces Trainium3SR, paired with Trainium3 to speed up model responses in the Ergo Turbo preview.</description>
-    <pubDate>Wed, 09 Dec 2026 21:12:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>Hugging Face shows how to run its models on Trainium</title>
-    <link>https://huggingface.co/blog/hf-torchneuron</link>
-    <guid isPermaLink="false">2026-12-10:g8788</guid>
-    <description>Hugging Face explains how to run its models on Trainium with TorchNeuron, which makes the chip available as a PyTorch device. The guide covers text generation and fine-tuning.</description>
-    <pubDate>Wed, 09 Dec 2026 21:12:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>AWS details Neuron Kernel interface for tuning computations</title>
-    <link>https://aws.amazon.com/ai/machine-learning/neuron/</link>
-    <guid isPermaLink="false">2026-12-10:g8789</guid>
-    <description>The Neuron Kernel interface allows developers to adjust the small routines that perform computations on the chip. It demonstrates the additional control mentioned by Ron Diamant.</description>
-    <pubDate>Wed, 09 Dec 2026 21:12:00 GMT</pubDate>
-    <category>The Neuron</category>
   </item>
 </channel>
 </rss>
