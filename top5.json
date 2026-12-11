@@ -1,39 +1,9 @@
 {
   "date": "2026-12-11",
-  "news_count": 114,
+  "news_count": 99,
   "top5": [
     {
       "rank": 1,
-      "id": "g8854",
-      "title": "The Fed raises rates by 25 basis points",
-      "description": "At its final meeting of the year, the Federal Reserve raised rates by 25 basis points amid persistent inflation. Its “dot plot” shows members split between two and three rate cuts in 2027.",
-      "link": "https://www.businessinsider.com/fed-rate-hike-interest-rate-decision-fomc-meeting-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-10T12:11+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "The Federal Reserve’s 25-basis-point rate hike and divided outlook for 2027 rate cuts will influence borrowing costs, valuations and investment decisions across the economy."
-    },
-    {
-      "rank": 2,
-      "id": "g8840",
-      "title": "Nvidia warns of significant fines related to export controls",
-      "description": "Nvidia reported possible significant fines related to an export-control matter in its delayed quarterly filing. The company also reiterated that its financial controls were unreliable.",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-10T12:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Nvidia’s warning of potentially significant export-control fines highlights rising regulatory and geopolitical risks for the AI-chip industry."
-    },
-    {
-      "rank": 3,
       "id": "g8846",
       "title": "Google launches “minis,” small Gemini agents for businesses",
       "description": "Google is rolling out its Gemini agent to businesses and adding “minis,” small agents configurable in natural language to automate repetitive tasks. They are available in personal and team versions and require human approval before sensitive actions.",
@@ -41,51 +11,79 @@
       "sources": [
         "Techpresso",
         "Superhuman",
-        "TLDR IT",
-        "TLDR",
-        "The Neuron"
+        "TLDR IT"
       ],
       "received_at": "2026-12-10T18:48+01:00",
-      "covered_by": 5,
+      "covered_by": 3,
       "favorite": false,
       "followed_topic": null,
-      "why": "Google’s rollout of configurable Gemini business agents signals that autonomous workflow automation is moving into mainstream enterprise adoption, with human approval controls for sensitive actions."
+      "why": "Google’s rollout of configurable Gemini agents signals that autonomous workflow automation is moving into mainstream enterprise deployment, with approval controls addressing a key adoption barrier."
     },
     {
-      "rank": 4,
-      "id": "g8831",
-      "title": "Josh Hawley proposes a one-year pause on new AI data centers",
-      "description": "Senator Josh Hawley has introduced a bill to suspend the construction and expansion of AI data centers for one year. Otherwise, operators would have to cover utility costs and hold local consultations.",
-      "link": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+      "rank": 2,
+      "id": "g8911",
+      "title": "Nscale suspends data center planned for Anthropic",
+      "description": "Nscale has suspended work on a data center in West Virginia intended to serve Anthropic. The company cited slower funding, as Nvidia reconsiders its support for this type of deal.",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
       "sources": [
         "The Neuron",
-        "Vision IA"
+        "Techpresso"
       ],
-      "received_at": "2026-12-10T12:04+01:00",
+      "received_at": "2026-12-11T11:34+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "A proposed one-year U.S. pause on new AI data centers could materially constrain the infrastructure expansion driving the AI boom and shift costs onto operators."
+      "why": "The suspension of Anthropic’s planned data center points to slower AI-infrastructure financing and could challenge the pace of capacity expansion across the sector."
     },
     {
-      "rank": 5,
-      "id": "g8926",
-      "title": "AI attacks hit unemployment benefit systems in 17 U.S. states",
-      "description": "AI-powered attacks have affected unemployment benefit systems in 17 U.S. states, seven of which took their portals offline.",
-      "link": "https://www.business-standard.com/technology/tech-news/ai-attacks-hit-unemployment-systems-in-17-us-states-7-take-portals-offline-126121000106_1.html",
+      "rank": 3,
+      "id": "g8983",
+      "title": "Google reveals the impact of its AI summaries on website traffic",
+      "description": "Google’s data shows that clicks to websites still occur, but are often below their pre-AI-summary levels. Informational content, such as recipes, appears to lose more clicks than pages requiring a secondary action.",
+      "link": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
       "sources": [
-        "Techpresso"
+        "Business Insider"
       ],
-      "received_at": "2026-12-10T18:48+01:00",
+      "received_at": "2026-12-11T12:22+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "AI-powered attacks disrupting unemployment-benefit systems in 17 states demonstrate that generative AI is already accelerating high-impact cyber threats against public services."
+      "why": "Google’s own data confirms that AI summaries are reducing traffic to informational websites, threatening the economics of publishers and search-dependent businesses."
+    },
+    {
+      "rank": 4,
+      "id": "g8937",
+      "title": "Nvidia wants to retain its AI chips and monitor their users",
+      "description": "Nvidia would reportedly stop shipping standalone chips and instead provide complete systems that it would continue to own. Cloud providers would have to disclose their users, accept inspections, and install tracking software outside the United States.",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-11T11:03+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Nvidia’s reported plan to retain ownership of AI systems and monitor their users would reshape cloud-provider economics while strengthening export-control enforcement."
+    },
+    {
+      "rank": 5,
+      "id": "g8959",
+      "title": "The European Union wants to prevent AI from making dismissal decisions on its own",
+      "description": "A proposed Quality Jobs Act would require a human to make every dismissal or equivalent disciplinary decision. Employees could also challenge performance evaluations conducted by AI.",
+      "link": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-11T11:03+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "The EU’s proposed requirement for human involvement in dismissals and disciplinary decisions could establish a major precedent for regulating AI in employment."
     }
   ],
   "period": {
-    "from": "2026-12-10T06:25+01:00",
-    "to": "2026-12-11T06:25+01:00"
+    "from": "2026-12-10T13:25+01:00",
+    "to": "2026-12-11T13:25+01:00"
   },
-  "generated_at": "2026-12-11T06:25+01:00"
+  "generated_at": "2026-12-11T13:25+01:00"
 }
