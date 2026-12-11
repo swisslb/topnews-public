@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "news_count": 102,
+  "date": "2026-12-11",
+  "news_count": 114,
   "top5": [
     {
       "rank": 1,
@@ -15,40 +15,41 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The Federal Reserve’s rate hike and divided outlook for 2027 cuts will affect borrowing costs, valuations and investment decisions across the economy."
+      "why": "The Federal Reserve’s 25-basis-point rate hike and divided outlook for 2027 rate cuts will influence borrowing costs, valuations and investment decisions across the economy."
     },
     {
       "rank": 2,
-      "id": "g8836",
-      "title": "Broadcom announces a 245% increase in AI chip sales",
-      "description": "Broadcom reported $22.3 billion in AI chip sales for the quarter and raised its 2027 AI target to $125 billion. The company designs custom chips for Anthropic, OpenAI, Meta and Google.",
-      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "id": "g8840",
+      "title": "Nvidia warns of significant fines related to export controls",
+      "description": "Nvidia reported possible significant fines related to an export-control matter in its delayed quarterly filing. The company also reiterated that its financial controls were unreliable.",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "sources": [
-        "Vision IA"
+        "The Neuron"
       ],
-      "received_at": "2026-12-10T10:21+01:00",
+      "received_at": "2026-12-10T12:04+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Broadcom’s 245% surge in AI-chip sales and $125 billion 2027 target show that custom silicon is becoming a major competitive force alongside Nvidia."
+      "followed_topic": null,
+      "why": "Nvidia’s warning of potentially significant export-control fines highlights rising regulatory and geopolitical risks for the AI-chip industry."
     },
     {
       "rank": 3,
       "id": "g8846",
-      "title": "Google rolls out a Gemini agent compatible with Claude and ChatGPT",
-      "description": "Google is beginning to roll out a Gemini agent capable of continuously performing complex tasks across different devices and systems. It supports multiple model providers, including Anthropic and OpenAI, and comes with specialized agents called minis.",
-      "link": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "title": "Google launches “minis,” small Gemini agents for businesses",
+      "description": "Google is rolling out its Gemini agent to businesses and adding “minis,” small agents configurable in natural language to automate repetitive tasks. They are available in personal and team versions and require human approval before sensitive actions.",
+      "link": "https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers",
       "sources": [
+        "Techpresso",
         "Superhuman",
         "TLDR IT",
         "TLDR",
         "The Neuron"
       ],
-      "received_at": "2026-12-10T15:09+01:00",
-      "covered_by": 4,
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 5,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Google’s multi-model Gemini agent, which can delegate tasks to Claude and ChatGPT, signals a shift toward interoperable autonomous agents in enterprise software."
+      "followed_topic": null,
+      "why": "Google’s rollout of configurable Gemini business agents signals that autonomous workflow automation is moving into mainstream enterprise adoption, with human approval controls for sensitive actions."
     },
     {
       "rank": 4,
@@ -64,28 +65,27 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "A proposed one-year U.S. pause on new AI data centers could constrain the infrastructure buildout and force operators to absorb more local utility and consultation costs."
+      "why": "A proposed one-year U.S. pause on new AI data centers could materially constrain the infrastructure expansion driving the AI boom and shift costs onto operators."
     },
     {
       "rank": 5,
-      "id": "g8778",
-      "title": "Rivian unveils the D2, an autonomous R2 intended for Uber trips",
-      "description": "Rivian’s D2 autonomous robotaxi will begin operating for Uber in 2028. The agreement covers up to 50,000 autonomous vehicles, with a launch in San Francisco and Miami before a planned rollout in 25 cities.",
-      "link": "https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/",
+      "id": "g8926",
+      "title": "AI attacks hit unemployment benefit systems in 17 U.S. states",
+      "description": "AI-powered attacks have affected unemployment benefit systems in 17 U.S. states, seven of which took their portals offline.",
+      "link": "https://www.business-standard.com/technology/tech-news/ai-attacks-hit-unemployment-systems-in-17-us-states-7-take-portals-offline-126121000106_1.html",
       "sources": [
-        "TLDR",
-        "Business Insider"
+        "Techpresso"
       ],
-      "received_at": "2026-12-10T13:23+01:00",
-      "covered_by": 2,
+      "received_at": "2026-12-10T18:48+01:00",
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Rivian’s agreement to supply up to 50,000 autonomous vehicles for Uber by 2028 gives the robotaxi market a concrete deployment path and major commercial customer."
+      "why": "AI-powered attacks disrupting unemployment-benefit systems in 17 states demonstrate that generative AI is already accelerating high-impact cyber threats against public services."
     }
   ],
   "period": {
-    "from": "2026-12-09T19:25+01:00",
-    "to": "2026-12-10T19:25+01:00"
+    "from": "2026-12-10T06:25+01:00",
+    "to": "2026-12-11T06:25+01:00"
   },
-  "generated_at": "2026-12-10T19:25+01:00"
+  "generated_at": "2026-12-11T06:25+01:00"
 }
