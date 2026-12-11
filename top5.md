@@ -1,10 +1,10 @@
-# Top 5 news of the day — 2026-12-10
+# Top 5 news of the day — 2026-12-11
 
-Period: 2026-12-09T19:25+01:00 → 2026-12-10T19:25+01:00 · 102 news received
+Period: 2026-12-10T06:25+01:00 → 2026-12-11T06:25+01:00 · 114 news received
 
 ## 1. The Fed raises rates by 25 basis points
 
-**Why it matters:** The Federal Reserve’s rate hike and divided outlook for 2027 cuts will affect borrowing costs, valuations and investment decisions across the economy.
+**Why it matters:** The Federal Reserve’s 25-basis-point rate hike and divided outlook for 2027 rate cuts will influence borrowing costs, valuations and investment decisions across the economy.
 
 At its final meeting of the year, the Federal Reserve raised rates by 25 basis points amid persistent inflation. Its “dot plot” shows members split between two and three rate cuts in 2027.
 
@@ -12,29 +12,29 @@ At its final meeting of the year, the Federal Reserve raised rates by 25 basis p
 - Sources: Business Insider
 - Received: 2026-12-10T12:11+01:00
 
-## 2. Broadcom announces a 245% increase in AI chip sales
+## 2. Nvidia warns of significant fines related to export controls
 
-**Why it matters:** Broadcom’s 245% surge in AI-chip sales and $125 billion 2027 target show that custom silicon is becoming a major competitive force alongside Nvidia.
+**Why it matters:** Nvidia’s warning of potentially significant export-control fines highlights rising regulatory and geopolitical risks for the AI-chip industry.
 
-Broadcom reported $22.3 billion in AI chip sales for the quarter and raised its 2027 AI target to $125 billion. The company designs custom chips for Anthropic, OpenAI, Meta and Google.
+Nvidia reported possible significant fines related to an export-control matter in its delayed quarterly filing. The company also reiterated that its financial controls were unreliable.
 
-- Link: https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
-- Sources: Vision IA
-- Received: 2026-12-10T10:21+01:00
+- Link: https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/
+- Sources: The Neuron
+- Received: 2026-12-10T12:04+01:00
 
-## 3. Google rolls out a Gemini agent compatible with Claude and ChatGPT
+## 3. Google launches “minis,” small Gemini agents for businesses
 
-**Why it matters:** Google’s multi-model Gemini agent, which can delegate tasks to Claude and ChatGPT, signals a shift toward interoperable autonomous agents in enterprise software.
+**Why it matters:** Google’s rollout of configurable Gemini business agents signals that autonomous workflow automation is moving into mainstream enterprise adoption, with human approval controls for sensitive actions.
 
-Google is beginning to roll out a Gemini agent capable of continuously performing complex tasks across different devices and systems. It supports multiple model providers, including Anthropic and OpenAI, and comes with specialized agents called minis.
+Google is rolling out its Gemini agent to businesses and adding “minis,” small agents configurable in natural language to automate repetitive tasks. They are available in personal and team versions and require human approval before sensitive actions.
 
-- Link: https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace
-- Sources: Superhuman, TLDR IT, TLDR, The Neuron
-- Received: 2026-12-10T15:09+01:00
+- Link: https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers
+- Sources: Techpresso, Superhuman, TLDR IT, TLDR, The Neuron
+- Received: 2026-12-10T18:48+01:00
 
 ## 4. Josh Hawley proposes a one-year pause on new AI data centers
 
-**Why it matters:** A proposed one-year U.S. pause on new AI data centers could constrain the infrastructure buildout and force operators to absorb more local utility and consultation costs.
+**Why it matters:** A proposed one-year U.S. pause on new AI data centers could materially constrain the infrastructure expansion driving the AI boom and shift costs onto operators.
 
 Senator Josh Hawley has introduced a bill to suspend the construction and expansion of AI data centers for one year. Otherwise, operators would have to cover utility costs and hold local consultations.
 
@@ -42,12 +42,12 @@ Senator Josh Hawley has introduced a bill to suspend the construction and expans
 - Sources: The Neuron, Vision IA
 - Received: 2026-12-10T12:04+01:00
 
-## 5. Rivian unveils the D2, an autonomous R2 intended for Uber trips
+## 5. AI attacks hit unemployment benefit systems in 17 U.S. states
 
-**Why it matters:** Rivian’s agreement to supply up to 50,000 autonomous vehicles for Uber by 2028 gives the robotaxi market a concrete deployment path and major commercial customer.
+**Why it matters:** AI-powered attacks disrupting unemployment-benefit systems in 17 states demonstrate that generative AI is already accelerating high-impact cyber threats against public services.
 
-Rivian’s D2 autonomous robotaxi will begin operating for Uber in 2028. The agreement covers up to 50,000 autonomous vehicles, with a launch in San Francisco and Miami before a planned rollout in 25 cities.
+AI-powered attacks have affected unemployment benefit systems in 17 U.S. states, seven of which took their portals offline.
 
-- Link: https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/
-- Sources: TLDR, Business Insider
-- Received: 2026-12-10T13:23+01:00
+- Link: https://www.business-standard.com/technology/tech-news/ai-attacks-hit-unemployment-systems-in-17-us-states-7-take-portals-offline-126121000106_1.html
+- Sources: Techpresso
+- Received: 2026-12-10T18:48+01:00
