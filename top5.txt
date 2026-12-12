@@ -1,10 +1,20 @@
-# Top 5 news of the day — 2026-12-11
+# Top 5 news of the day — 2026-12-12
 
-Period: 2026-12-10T19:25+01:00 → 2026-12-11T19:25+01:00 · 131 news received
+Period: 2026-12-11T06:25+01:00 → 2026-12-12T06:25+01:00 · 165 news received
 
-## 1. Nvidia Wants to Control Ownership and Use of Its AI Infrastructure
+## 1. Anthropic officially launches Claude Duet in more than 150 countries
 
-**Why it matters:** Nvidia’s plan to retain ownership of AI infrastructure abroad and inspect its location signals tighter control over the global supply and use of advanced computing capacity.
+**Why it matters:** Anthropic’s no-waitlist Claude Duet launch across more than 150 countries materially expands its global reach and intensifies competition in the AI assistant market.
+
+Anthropic has officially launched Claude Duet in more than 150 countries, with no waitlist.
+
+- Link: https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/
+- Sources: Techpresso, Superhuman, The Neuron, Vision IA
+- Received: 2026-12-11T18:49+01:00
+
+## 2. Nvidia Wants to Control Ownership and Use of Its AI Infrastructure
+
+**Why it matters:** Nvidia’s plan to retain ownership and physically inspect AI infrastructure supplied to foreign cloud operators signals a major shift toward hardware-level enforcement of chip-export controls.
 
 Nvidia will retain ownership of the computers supplied to foreign cloud operators and conduct regular physical inspections to verify their location. These new rules will not apply to hyperscalers.
 
@@ -12,42 +22,32 @@ Nvidia will retain ownership of the computers supplied to foreign cloud operator
 - Sources: TLDR, Vision IA
 - Received: 2026-12-11T13:08+01:00
 
-## 2. Google expands the Gemini agent to businesses worldwide
+## 3. Google expands the Gemini agent to businesses worldwide
 
-**Why it matters:** Google’s worldwide expansion of Gemini agents inside Workspace intensifies enterprise competition and gives businesses a direct path to connect AI with internal data and applications.
+**Why it matters:** Google’s worldwide expansion of Gemini agents inside Workspace brings AI automation directly into enterprise workflows and raises the competitive stakes for Microsoft and other software vendors.
 
-Google is expanding global access to its Gemini agent for businesses, integrating it directly into Workspace and enabling it to work with internal data and connected business applications. The company is also introducing reusable “minis” for recurring team tasks.
+Google is expanding global access to its Gemini agent for businesses, integrating it directly into Workspace and enabling it to work with internal data and connected enterprise applications. The company is also introducing reusable “minis” for teams’ recurring tasks.
 
 - Link: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
 - Sources: TLDR IT
 - Received: 2026-12-11T14:56+01:00
 
-## 3. The European Union wants to prevent AI from deciding a firing on its own
+## 4. Google launches smart glasses to compete with Meta
 
-**Why it matters:** The EU’s proposed Quality Jobs Act would make human oversight mandatory for AI-driven firings and allow employees to challenge AI performance evaluations, creating a significant labor-governance precedent.
+**Why it matters:** Google’s launch of Gemini-powered Android XR glasses marks a significant push to establish an AI-native wearable platform while privacy safeguards become a central regulatory and consumer issue.
+
+Google has launched Android XR glasses equipped with Gemini for music, calls, translation and the camera. Several measures limit privacy risks, including bans on real-time facial recognition and livestreaming.
+
+- Link: https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/
+- Sources: Techpresso
+- Received: 2026-12-11T18:49+01:00
+
+## 5. The European Union wants to prevent AI from deciding a firing on its own
+
+**Why it matters:** The EU’s proposed Quality Jobs Act would require human oversight of AI-driven firings and allow employees to challenge AI performance evaluations, potentially setting important global rules for workplace AI.
 
 A proposed Quality Jobs Act would require a human to make any decision to fire or impose an equivalent sanction. Employees could also challenge performance evaluations conducted by AI.
 
 - Link: https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html
 - Sources: Vision IA
 - Received: 2026-12-11T11:03+01:00
-
-## 4. Broadcom Believes Custom Chips Will Surpass GPUs
-
-**Why it matters:** Broadcom’s expectation that custom AI accelerators will overtake GPUs, alongside 245% growth in AI semiconductor revenue, points to a potentially major shift in the infrastructure market.
-
-According to Broadcom’s CEO, custom accelerators can reduce wasted computation and energy enough to justify their development costs. The company’s AI semiconductor revenue rose 245% year over year, but its custom-chip business remains concentrated among a few major customers.
-
-- Link: https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779
-- Sources: TLDR IT
-- Received: 2026-12-11T14:56+01:00
-
-## 5. Anthropic Opens Claude Duet to All Paid Subscribers
-
-**Why it matters:** Anthropic’s release of Claude Duet to all paid subscribers in 150 countries turns a tool-connected, partially autonomous agent into a mainstream consumer and business product.
-
-Claude Duet is now available on iOS and Android in 150 countries for all paid plans. Powered by Opus 5.5, it can connect to more than 15,000 tools and proactively perform certain tasks, with approval required for critical actions.
-
-- Link: https://claude.com/changelog
-- Sources: Superhuman, The Neuron, Vision IA
-- Received: 2026-12-11T15:11+01:00
