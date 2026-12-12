@@ -1,87 +1,86 @@
 {
   "date": "2026-12-12",
-  "news_count": 89,
+  "news_count": 51,
   "top5": [
     {
       "rank": 1,
-      "id": "g9078",
-      "title": "Nvidia will rent out its AI chips to curb smuggling into China",
-      "description": "Nvidia will retain ownership of its latest AI systems and lease them to regional cloud providers to limit their clandestine entry into China. The company plans to control the hardware, track its location and identify its users.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-plans-203435228.html",
+      "id": "g9135",
+      "title": "OpenAI launches GPT-6.3 Astra",
+      "description": "OpenAI has launched GPT-6.3 Astra, capable of directly processing audio and video, 25% faster and at a lower cost per task. A new persistent mode allows Astra to work independently for hours or more than a day.",
+      "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
       "sources": [
         "Techpresso"
       ],
-      "received_at": "2026-12-11T18:49+01:00",
+      "received_at": "2026-12-12T18:05+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": null,
-      "why": "Nvidia’s plan to lease rather than sell advanced AI systems could reshape chip access, export-control enforcement, and the economics of AI infrastructure in China-linked markets."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "OpenAI’s GPT-6.3 Astra combines multimodal processing, lower costs, and persistent autonomous operation, potentially accelerating enterprise adoption of AI agents."
     },
     {
       "rank": 2,
-      "id": "g9102",
-      "title": "Apple challenges the 2 billion dollar European fine in court",
-      "description": "Apple’s lawyers have challenged in European court the 2 billion dollar fine imposed in connection with Spotify’s antitrust complaint.",
-      "link": "https://appleinsider.com/articles/26/12/09/apple-finally-gets-its-day-in-eu-court-to-appeal-2-billion-apple-music-fine",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-12T00:19+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Apple’s challenge to the $2 billion European antitrust fine could influence the company’s App Store business model and the enforcement direction of EU digital regulation."
-    },
-    {
-      "rank": 3,
-      "id": "g9076",
-      "title": "Google launches smart glasses to compete with Meta",
-      "description": "Google has launched Android XR glasses equipped with Gemini for music, calls, translation and the camera. Several measures limit privacy risks, including bans on real-time facial recognition and livestreaming.",
-      "link": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+      "id": "g9138",
+      "title": "Huawei delivered more than one million Ascend AI chips in 2026",
+      "description": "Huawei delivered more than one million Ascend AI computing chips in 2026, exceeding forecasts. Its rotating chairman Eric Xu expects sales to increase tenfold over the next five years, despite China’s lag in advanced semiconductor manufacturing.",
+      "link": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
       "sources": [
         "Techpresso"
       ],
-      "received_at": "2026-12-11T18:49+01:00",
+      "received_at": "2026-12-12T18:05+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Google’s launch of Gemini-powered Android XR glasses intensifies competition with Meta in a potentially important new computing platform while making privacy safeguards a central product issue."
+      "why": "Huawei’s delivery of more than one million Ascend AI chips signals a rapidly scaling Chinese alternative to Nvidia amid semiconductor and technology restrictions."
+    },
+    {
+      "rank": 3,
+      "id": "g9139",
+      "title": "U.S. proposes limiting exports of quantum technologies",
+      "description": "The U.S. Commerce Department is proposing export licenses for certain quantum computing technologies, including cryogenic design software and large-scale cooling systems. The proposal cites national security risks.",
+      "link": "https://techxplore.com/news/2026-12-impose-export-quantum-technology.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-12T18:05+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Proposed U.S. export controls on quantum-computing technologies could reshape global research, supply chains, and national-security competition."
     },
     {
       "rank": 4,
-      "id": "g8808",
-      "title": "Google expands the Gemini agent to businesses worldwide",
-      "description": "Google is expanding global access to its Gemini agent for businesses, integrating it directly into Workspace and enabling it to work with internal data and connected enterprise applications. The company is also introducing reusable “minis” for teams’ recurring tasks.",
-      "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "id": "g9140",
+      "title": "Maryland declares state of emergency after AI-linked cyberattacks",
+      "description": "The governor of Maryland declared a state of emergency following a wave of suspected AI-driven cyberattacks, including attacks on unemployment insurance systems. The attacks affected at least 17 states in six days and led to several portals being disabled.",
+      "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
       "sources": [
-        "TLDR IT"
+        "Techpresso"
       ],
-      "received_at": "2026-12-11T14:56+01:00",
+      "received_at": "2026-12-12T18:05+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Google’s global expansion of Gemini agents into Workspace and enterprise data moves generative AI from experimentation toward direct automation of business workflows."
+      "why": "AI-linked cyberattacks affecting at least 17 states and forcing Maryland to declare an emergency show a potentially escalating threat to critical public services."
     },
     {
       "rank": 5,
-      "id": "g8940",
-      "title": "Anthropic officially launches Claude Duet in more than 150 countries",
-      "description": "Anthropic has officially launched Claude Duet in more than 150 countries, with no waitlist.",
-      "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "id": "g9136",
+      "title": "Netflix will pay $4 billion for the next two World Cups",
+      "description": "Netflix has secured U.S. streaming rights to the 2030 and 2034 FIFA Men’s World Cups for approximately $4 billion. All matches will be available with every Netflix plan.",
+      "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
       "sources": [
-        "Techpresso",
-        "Superhuman"
+        "Techpresso"
       ],
-      "received_at": "2026-12-11T18:49+01:00",
-      "covered_by": 2,
+      "received_at": "2026-12-12T18:05+01:00",
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Anthropic’s Claude Duet launch in more than 150 countries, without a waitlist, materially broadens access to a major AI competitor and raises competitive pressure on OpenAI and Google."
+      "why": "Netflix’s roughly $4 billion acquisition of U.S. rights to two FIFA World Cups marks a major shift in the economics and distribution of premium live sports."
     }
   ],
   "period": {
-    "from": "2026-12-11T13:25+01:00",
-    "to": "2026-12-12T13:25+01:00"
+    "from": "2026-12-11T19:25+01:00",
+    "to": "2026-12-12T19:25+01:00"
   },
-  "generated_at": "2026-12-12T13:25+01:00"
+  "generated_at": "2026-12-12T19:25+01:00"
 }
