@@ -1,283 +1,203 @@
 # All newsletter news — 2026-12-13
 
-Period: 2026-12-12T13:25+01:00 → 2026-12-13T13:25+01:00 · 35 news received
+Period: 2026-12-12T19:25+01:00 → 2026-12-13T19:25+01:00 · 25 news received
 
-## 1. OpenAI launches GPT-6.3 Astra
+## 1. The United States, a Kingdom of Special Privileges
 
-OpenAI has launched GPT-6.3 Astra, capable of directly processing audio and video, 25% faster and at a lower cost per task. A new persistent mode allows Astra to work independently for hours or more than a day.
+From business leaders and presidents to consumers and ordinary commuters, everyone in the United States is breaking the rules these days.
 
-- Link: https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
+- Link: https://l.businessinsider.com/a/zc/21432/fafa6e90a5e74b7a872bcdb663293299/2dd3ed564d2b43e7801e09d62e589c88
+- Sources: Business Insider
+- Received: 2026-12-13T18:00+01:00
 
-## 2. AES creators and 88 cryptographers call for limits on Anthropic and OpenAI
+## 2. A Deep-Sea Anglerfish Filmed Feeding for the First Time
 
-The creators of AES and 88 cryptographers are urging Anthropic and OpenAI to impose limits on their models, according to the article flagged by the newsletter.
+Scientists have recorded a deep-sea anglerfish, nicknamed the “black devil,” feeding for the first time after coming into contact with a lanternfish. The artificially induced event reveals how this predator feeds under extreme conditions.
 
-- Link: https://runtimewire.com/article/aes-creators-lead-88-cryptographers-pressing-anthropic-and-openai-on-model
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 3. iPhone Duo withstands one million folds in durability test
-
-The iPhone Duo survived a durability test involving one million folds, according to the article flagged by the newsletter.
-
-- Link: https://www.theapplepost.com/2026/12/11/74810/iphone-duo-survives-one-million-folds-in-durability-test/
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 4. SpaceX builds a 19-meter wall around its data center
-
-SpaceX is building a 64-foot wall around its data center, though its effectiveness in stopping complaints has not been established, according to the article flagged by the newsletter.
-
-- Link: https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 5. OpenAI’s first gadget postpones its unveiling without explanation
-
-OpenAI’s first gadget will ultimately not be unveiled this year, with the company providing no explanation, according to the article flagged by the newsletter.
-
-- Link: https://www.digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered/
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 6. Chinese humanoid robots face off in a fight watched by SpaceX employees
-
-Thousands of SpaceX employees watched two Chinese-made humanoid robots exchange punches and kicks in a cage at Starbase, Texas. The EngineAI T800 robots were remotely piloted, while their software handled balance, movement, and recovery.
-
-- Link: https://interestingengineering.com/ai-robotics/chinese-humanoid-robots-fight-at-starbase
+- Link: https://interestingengineering.com/science/anglerfish-caught-feeding-camera-first-time
 - Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
+- Received: 2026-12-13T17:06+01:00
 
-## 7. Anthropic may be preparing robots in-house
+## 3. NASA’s Roman Space Telescope Reveals Its First Images
 
-Anthropic could be developing robots in-house, according to a job posting that has since been removed. This information suggests the company may be expanding beyond artificial intelligence software into physical robotics.
+NASA’s Nancy Grace Roman Space Telescope has delivered its first images, showing the dense center of the Milky Way, stellar nurseries, and distant galaxies with exceptional precision.
 
-- Link: https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12
+- Link: https://archive.superhuman.ai/2130037478379663637
 - Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
+- Received: 2026-12-13T17:06+01:00
 
-## 8. AI agents will move from executing tasks to taking responsibility
+## 4. China Unveils Haiyan, a High-Speed Wave-Skimming Vehicle
+
+China has unveiled Haiyan, a ground-effect vehicle that travels about one meter above the ocean at 112 miles per hour. It could be used for rescue operations, medical evacuations, offshore logistics, and patrols, despite the challenges posed by rough seas.
+
+- Link: https://interestingengineering.com/transportation/china-unveils-futuristic-mini-ekranoplan
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 5. Cellino Bio Unveils a System for Producing Personalized Stem Cells
+
+Start-up Cellino Bio has presented Nebula, a system designed to automatically produce stem cells from a patient’s blood sample. It uses AI to select the healthiest cells and lasers to eliminate the others.
+
+- Link: https://archive.superhuman.ai/2130695117954535564
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 6. Sudo Launches a Music Player Designed for Offline Listening
+
+Sudo is a music player dedicated to offline listening, with a library accessible on a pocket-sized device and physical controls instead of a phone.
+
+- Link: https://sudo.music/
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 7. Freckle, a Phone for Children Without a Browser or Social Media
+
+Freckle is a phone for children aged 7 to 13, with no browser, app store, or social media. It still allows them to call and message their families.
+
+- Link: https://freckle.tech/
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 8. Peak Design Is Preparing a 5,000 mAh Wireless Battery with Kickstand
+
+The Peak Design Kickstand Travel Battery is a 5,000 mAh magnetic wireless battery with a built-in kickstand to hold a phone while it charges. The product is expected to be available soon.
+
+- Link: https://www.peakdesign.com/eu/products/kickstand-travel-battery
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 9. Muse Charm Lets Users Talk to Meta’s AI Agent Without Opening Their Phone
+
+Muse Charm is a Tamagotchi-inspired device that lets users interact with Muse, Meta’s AI agent, without directly using their phone.
+
+- Link: https://www.meta.com/muse-charm/
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 10. Telepath Converts Lip Movements into Silent Text on a Computer
+
+The Telepath wearable attaches to glasses and turns lip movements into text, allowing users to communicate with a computer without speaking aloud.
+
+- Link: https://archive.superhuman.ai/2131071944472608815
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 11. Opening of First Space Hotel Announced for 2027 Called into Question
+
+In 2021, it was announced that the first space hotel would open in 2027. As that deadline approaches, a social media user has revived the promise.
+
+- Link: https://archive.superhuman.ai/2130905031989936139
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 12. The “Bees in Danger” Rumor Applies Only to Certain Populations
+
+A viral post claims that honeybees are now endangered. The classification applies only to wild western honeybees in the European Union, not the global population.
+
+- Link: https://archive.superhuman.ai/2130472573372891195
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 13. An Old Florida Cemetery Rediscovered Using Advanced Radar
+
+A Florida cemetery had been missing from maps for a century. Journalists using advanced radar discovered evidence of more than 120 graves in an unexpected location in 2019.
+
+- Link: https://www.reddit.com/r/Damnthatsinteresting/comments/1yfb7nt/a_cemetery_in_florida_vanished_100_years_ago_in/
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 14. A Laboratory Bell Has Been Ringing for Nearly Two Centuries
+
+A long-running scientific experiment relies on a bell that has been operating for nearly 200 years thanks to a still-mysterious energy source. Images of the bell have gone viral on Reddit.
+
+- Link: https://www.reddit.com/r/Damnthatsinteresting/comments/1ydy5ai/the_oxford_electric_bell_has_rung_nearly_nonstop/
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 15. Some Gray Hair Strands Can Regain Their Pigmentation
+
+Scientists have observed that some gray strands can regain their color when stress decreases, and that certain medications have triggered repigmentation in a few patients. However, no treatment for gray hair has been proven.
+
+- Link: https://www.sciencefocus.com/wellbeing/why-hair-greying-science-reverse-2
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 16. A Bacterial Antibiotic Could Make Antifungal Treatments More Effective
+
+Gladiolin, a natural antibiotic produced by bacteria, prompts Candida albicans to consume its glucose and revert to a less harmful yeast form. It also improves the action of amphotericin B, but the research is still at the preclinical stage.
+
+- Link: https://www.sciencedaily.com/releases/2026/12/261201200732.htm
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 17. Personalized Brain Implant Dramatically Reduces Treatment-Resistant Depression
+
+A personalized brain implant was tested in six patients with severe treatment-resistant depression. It analyzes brain activity and adapts electrical stimulation; all saw their depression scores fall by more than half in eight weeks, with five entering remission.
+
+- Link: https://interestingengineering.com/science/chinese-brain-implant-achieves-100-response
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
+
+## 18. Midjourney V9 Becomes the Default Model with a Thinking Mode
+
+Midjourney made V9 its default image model on December 9, replacing V8.2. Its Thinking mode analyzes images to identify elements that do not match the prompt and attempts to correct them.
+
+- Link: https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version
+- Sources: AI Gen Art
+- Received: 2026-12-13T17:02+01:00
+
+## 19. Ideogram Releases an Open-Source Image Editor That Runs on a Single GPU
+
+Ideogram has released 4.6 Dev, an open-weights model capable of editing images from natural-language instructions while preserving the rest of the image. Its smaller versions fit on a 24 GB GPU, and its license allows free commercial use for companies earning less than one million dollars per year.
+
+- Link: https://ideogram.ai/models/4.6-dev
+- Sources: AI Gen Art
+- Received: 2026-12-13T17:02+01:00
+
+## 20. Gemini Skills in Chrome Can Now Run Automatically
+
+Google has added three improvements to Gemini skills in Chrome on desktop. They can use reference files, be imported or downloaded in the open SKILL.md format, and run automatically when they match the page being viewed.
+
+- Link: https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
+- Sources: AI Gen Art
+- Received: 2026-12-13T17:02+01:00
+
+## 21. Black Forest Labs Acquired by Mimic Robotics
+
+Black Forest Labs, creator of the FLUX image models, has been acquired by Mimic Robotics. More than 60 members of its team are joining the company specializing in industrial robots.
+
+- Link: https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics
+- Sources: AI Gen Art
+- Received: 2026-12-13T17:02+01:00
+
+## 22. Meta Launches a Paid Subscription for Its Edits Video-Editing App
+
+Meta has added an Edits Plus plan costing 4.99 dollars per month for its video-editing app. It includes 200 GB of storage and higher limits for certain AI features, such as video restyling.
+
+- Link: https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/
+- Sources: AI Gen Art
+- Received: 2026-12-13T17:02+01:00
+
+## 23. Anthropic Makes Claude Duet Available on Its Paid Plans
+
+Anthropic has ended Claude Duet’s preview phase. The proactive agent, which checks the user’s email and calendar, is now offered to Pro, Max, Ultra, and Team subscribers.
+
+- Link: https://claude.com/changelog/claude-duet-out-of-research-preview
+- Sources: AI Gen Art
+- Received: 2026-12-13T17:02+01:00
+
+## 24. Ideogram Shares Its Tips for Successful Image Editing
+
+Ideogram recommends specifying what should change and what should remain unchanged when editing an image. For imported images, it advises referring to them as “image 1” and “image 2.”
+
+- Link: https://github.com/ideogram-oss/ideogram4.6/blob/main/docs/prompting.md
+- Sources: AI Gen Art
+- Received: 2026-12-13T17:02+01:00
+
+## 25. AI agents will move from executing tasks to taking responsibility
 
 Pascal Bornet predicts that AI agents will be able to identify automation opportunities on their own, propose solutions and take responsibility for them after authorization. He believes these capabilities will gradually be integrated into enterprise software in 2027.
 
 - Link: https://metr.org/blog/2026-11-20-q4-2026-capability-update/
 - Sources: Pascal Bornet
 - Received: 2026-12-12T20:45+01:00
-
-## 9. Coordination between humans and agents will become a leadership skill
-
-Managers will increasingly be expected to design and improve work systems rather than coordinate individual tasks. The author predicts that outcome-based delegation and measurement of human supervision time will become widespread.
-
-- Link: https://www.deloitte.com/us/en/about/press-room/deloitte-survey-examines-ai-readiness-agentic-ai-success.html
-- Sources: Pascal Bornet
-- Received: 2026-12-12T20:45+01:00
-
-## 10. Agent silos will become a new risk for businesses
-
-Companies are deploying agents across different departments, each with their own memories, permissions and objectives, which can lead to conflicting actions. In 2027, agents are expected to be able to discover and dynamically recruit other agents to handle specific situations.
-
-- Link: https://sell.g2.com/g2-2026-ai-agents-insight-report
-- Sources: Pascal Bornet
-- Received: 2026-12-12T20:45+01:00
-
-## 11. Optimal autonomy will replace the pursuit of maximum autonomy
-
-Agent governance is expected to shift from design-time controls to evaluation at runtime. The level of autonomy will need to be continuously adjusted according to the context, risk and demonstrated capabilities.
-
-- Link: https://typesafe.ai/blog/introducing-system-one-models-and-jev
-- Sources: Pascal Bornet
-- Received: 2026-12-12T20:45+01:00
-
-## 12. AI obesity will become a major risk for businesses
-
-Excessive dependence on AI is becoming an organizational problem, particularly when companies stop hiring entry-level talent. The author recommends no-AI exercises, decision-making simulations and coaching to preserve human skills.
-
-- Link: https://www.gartner.com/en/newsroom/press-releases/2026-7-27-gartner-survey-finds-ai-automation-is-reducing-some-entry-level-hiring-at-nearly-one-quarter-of-organizations
-- Sources: Pascal Bornet
-- Received: 2026-12-12T20:45+01:00
-
-## 13. Business reinvention will go beyond simple productivity gains
-
-Organizations that move from autonomous AI agents to redesigned processes achieve greater business value. In 2027, executives should devote part of their AI budgets to experimenting with new business models and improving customer outcomes.
-
-- Link: https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity
-- Sources: Pascal Bornet
-- Received: 2026-12-12T20:45+01:00
-
-## 14. Netflix will pay $4 billion for the next two World Cups
-
-Netflix has secured U.S. streaming rights to the 2030 and 2034 FIFA Men’s World Cups for approximately $4 billion. All matches will be available with every Netflix plan.
-
-- Link: https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 15. Anthropic co-founder promises shares to 20 million children
-
-Tom Brown and Michelle Valentine will give some of their personal Anthropic shares to nearly 20 million beneficiaries of the Trump Accounts savings program. The announcement comes as Anthropic sues the Trump administration over its exclusion by the Pentagon.
-
-- Link: https://thehill.com/policy/technology/6275409-anthropic-cofounder-gifts-trump-accounts/
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 16. Huawei delivered more than one million Ascend AI chips in 2026
-
-Huawei delivered more than one million Ascend AI computing chips in 2026, exceeding forecasts. Its rotating chairman Eric Xu expects sales to increase tenfold over the next five years, despite China’s lag in advanced semiconductor manufacturing.
-
-- Link: https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 17. U.S. proposes limiting exports of quantum technologies
-
-The U.S. Commerce Department is proposing export licenses for certain quantum computing technologies, including cryogenic design software and large-scale cooling systems. The proposal cites national security risks.
-
-- Link: https://techxplore.com/news/2026-12-impose-export-quantum-technology.html
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 18. Maryland declares state of emergency after AI-linked cyberattacks
-
-The governor of Maryland declared a state of emergency following a wave of suspected AI-driven cyberattacks, including attacks on unemployment insurance systems. The attacks affected at least 17 states in six days and led to several portals being disabled.
-
-- Link: https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 19. Most planned data centers in Texas do not yet have customers
-
-Most data centers planned in Texas do not have customers, according to the article flagged by the newsletter.
-
-- Link: https://www.pcmag.com/news/most-planned-texas-data-centers-dont-have-any-customers
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 20. Discord moves away from Electron to a Rust-based client
-
-Discord is moving away from Electron in favor of a new client built with the Rust language, according to the article flagged by the newsletter.
-
-- Link: https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 21. Principal outage has blocked millions of savers for two weeks
-
-Millions of people have been unable to access their retirement accounts as a Principal outage enters its second week, according to the article flagged by the newsletter.
-
-- Link: https://gizmodo.com/millions-locked-out-of-retirement-plans-as-principal-outage-stretches-into-second-week-2000851700
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 22. Rocket Money will pay $27.5 million to settle FTC allegations
-
-Rocket Money, which promised to save customers money on their subscriptions, will pay $27.5 million to settle FTC allegations, according to the article flagged by the newsletter.
-
-- Link: https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 23. Ryanair confirms data exposure affecting 500,000 passengers
-
-Ryanair confirmed that 500,000 passengers were exposed in a breach at payment provider Apexx, according to the article flagged by the newsletter.
-
-- Link: https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
-
-## 24. Career coaches capitalize on millennials’ desire to quit their jobs
-
-Many millennials want to quit their jobs. A thriving industry of “career coaches” is capitalizing on the situation.
-
-- Link: https://l.businessinsider.com/a/zc/21432/1aadbbaa6e7a4ac396c5d9b3873948ae/a3dcc5503bac4e93b62439d0b6081086
-- Sources: Business Insider
-- Received: 2026-12-12T18:00+01:00
-
-## 25. Neuralink enables paralyzed participant to eat with a robotic arm
-
-After receiving initial FDA approval to study autonomous use of a brain-controlled robotic arm, Neuralink is conducting in-home trials. The arm’s top speed has increased tenfold, enabling a paralyzed participant to feed himself at Thanksgiving for the first time in nine years.
-
-- Link: https://neuralink.com/updates/robotic-arm-embodiment/
-- Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
-
-## 26. Foundation’s robotics startup collapses after dispute over $4.6 million loan
-
-Foundation is facing a leadership and cash crisis after CEO Sankaet Pathak fired co-founder Mike LeBlanc. LeBlanc accused Pathak of failing to repay a $4.6 million loan allegedly used to buy a house; the company missed payroll and lost employees’ health coverage.
-
-- Link: https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html
-- Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
-
-## 27. Apple reportedly targets 2027 to launch its HomeView home robot
-
-According to Mark Gurman, Apple is targeting 2027 to launch HomeView, a nine-inch display mounted on a silent robotic arm. The device could rotate 360 degrees, follow users, improve FaceTime framing, and serve as an AI companion giving Siri a physical presence.
-
-- Link: https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen
-- Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
-
-## 28. Amazon tests four-legged robots to deliver packages in Austin
-
-Amazon is testing quadruped delivery robots in Austin that can exit a van, cross yards, climb stairs, and return under human supervision. Developed by Swiss startup RIVR, they could deliver one package while the driver prepares another.
-
-- Link: https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation
-- Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
-
-## 29. Galbot humanoid robots dance in sync in Beijing
-
-Six humanoid robots danced in sync at a technology conference in Beijing, while a seventh served as a DJ. Galbot’s ET1 robots could learn human movements and reproduce dances, flips, balancing acts, and tennis gestures.
-
-- Link: https://interestingengineering.com/ai-robotics/galbot-humanoids-dance-with-robot-dj
-- Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
-
-## 30. Wing and DoorDash to expand drone deliveries to seven U.S. cities
-
-Wing and DoorDash plan to expand drone deliveries to seven additional U.S. cities in 2027. The companies promise faster meal deliveries as autonomous services expand.
-
-- Link: https://archive.superhuman.ai/2129902416082641245
-- Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
-
-## 31. Asylon Robotics wins multimillion-dollar contract with the US Air Force
-
-Asylon Robotics has won a multimillion-dollar contract from the US Air Force. It calls for deploying Agility’s Digit humanoid robot alongside drones and robotic dogs.
-
-- Link: https://interestingengineering.com/ai-robotics/us-air-force-digit-humanoid-robot-aircraft-inspections
-- Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
-
-## 32. Waymo reportedly discussing $500 million share sale
-
-Waymo is reportedly discussing a sale of employee-held shares that would value the company at $140 billion. The transaction would signal growing investor confidence in the robotaxi market.
-
-- Link: https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer
-- Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
-
-## 33. Seneca unveils autonomous firefighting drone
-
-Seneca has unveiled its AX-1 autonomous firefighting drone, designed to operate in teams of five drones. Deployments are planned in California and Colorado in 2027.
-
-- Link: https://interestingengineering.com/innovation/seneca-ax1-autonomous-aircraft-wildfire-response
-- Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
-
-## 34. Autonomy launches NX1, an autonomous hub for monitoring personal data
-
-Autonomy has launched NX1, an autonomous hub that monitors emails, finances, health data, calendars, and home cameras. The device analyzes upcoming events, spending habits, and calories from meal photos, with deliveries expected this month.
-
-- Link: https://www.autonomynext.com/
-- Sources: Superhuman
-- Received: 2026-12-12T17:06+01:00
-
-## 35. One sentence is enough to reduce AI hallucinations
-
-AI models often invent missing details while presenting them confidently. To limit these errors, separate the general rule from the facts provided, audit the information used, and ask the model to flag its inferences.
-
-- Link: https://link.mail.beehiiv.com/v2/c/17c3b978b058998fe782957990fedfa0b7eae447224b6c8cde87a20d6a75ecf829d2b78133d43057b727b11d44fd9509d52eb61bb0eb80fc0ec46f4eafe2313439a772e524184907368a34663fc31d344b6a1ecc3f2f1475f842ef35a9fc306f51920eaa3702e9eee994b1448def956d8183428376ffccc157f0d65ffc32fbaa3040bac085aa03614676ed18661b4f21abfc8490e5aea3283afe46805a5dd381dd06f1f072be0066cf76fc3f0884da5c68de8d4559b915171de71c19bb495c6c/7d217aacf6dd9847
-- Sources: Cyber Corsairs
-- Received: 2026-12-12T16:34+01:00
