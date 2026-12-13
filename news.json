@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "period": {
-    "from": "2026-12-11T19:25+01:00",
-    "to": "2026-12-12T19:25+01:00"
+    "from": "2026-12-12T06:25+01:00",
+    "to": "2026-12-13T06:25+01:00"
   },
-  "news_count": 51,
+  "news_count": 45,
   "news": [
     {
       "id": "g9135",
-      "title": "OpenAI launches GPT-6.3 Astra model",
-      "description": "OpenAI launched GPT-6.3 Astra, capable of directly processing audio and video, 25% faster and at a lower cost per task. A new persistent mode allows Astra to work independently for hours or more than a day.",
+      "title": "OpenAI launches GPT-6.3 Astra",
+      "description": "OpenAI has launched GPT-6.3 Astra, capable of directly processing audio and video, 25% faster and at a lower cost per task. A new persistent mode allows Astra to work independently for hours or more than a day.",
       "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
       "sources": [
         "Techpresso"
@@ -47,7 +47,7 @@
     },
     {
       "id": "g9147",
-      "title": "SpaceX is building a 19-meter wall around its data center",
+      "title": "SpaceX builds a 19-meter wall around its data center",
       "description": "SpaceX is building a 64-foot wall around its data center, though its effectiveness in stopping complaints has not been established, according to the article flagged by the newsletter.",
       "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "sources": [
@@ -60,8 +60,8 @@
     },
     {
       "id": "g9149",
-      "title": "OpenAI’s first gadget delays its unveiling without explanation",
-      "description": "OpenAI’s first gadget will ultimately not be unveiled this year, with no explanation provided by the company, according to the article flagged by the newsletter.",
+      "title": "OpenAI’s first gadget postpones its unveiling without explanation",
+      "description": "OpenAI’s first gadget will ultimately not be unveiled this year, with the company providing no explanation, according to the article flagged by the newsletter.",
       "link": "https://www.digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered/",
       "sources": [
         "Techpresso"
@@ -72,23 +72,9 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g8716",
-      "title": "Apple reportedly targeting 2027 to launch its HomeView home robot",
-      "description": "According to Mark Gurman, Apple is targeting 2027 to launch HomeView, a nine-inch display mounted on a silent robotic arm. The device could rotate 360 degrees, follow users, improve FaceTime framing and serve as an AI companion giving Siri a physical presence.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen",
-      "sources": [
-        "Superhuman",
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-12T17:06+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g9125",
-      "title": "Chinese humanoid robots face off as SpaceX employees watch",
-      "description": "Thousands of SpaceX employees watched two Chinese-made humanoid robots exchange punches and kicks in a cage at Starbase, Texas. The EngineAI T800 robots were remotely operated, while their software handled balance, movement and recovery.",
+      "title": "Chinese humanoid robots face off in a fight watched by SpaceX employees",
+      "description": "Thousands of SpaceX employees watched two Chinese-made humanoid robots exchange punches and kicks in a cage at Starbase, Texas. The EngineAI T800 robots were remotely piloted, while their software handled balance, movement, and recovery.",
       "link": "https://interestingengineering.com/ai-robotics/chinese-humanoid-robots-fight-at-starbase",
       "sources": [
         "Superhuman"
@@ -99,9 +85,9 @@
       "followed_topic": "SpaceX et Starlink"
     },
     {
-      "id": "g9128",
-      "title": "Anthropic may be preparing robots internally",
-      "description": "Anthropic may be developing robots internally, according to a since-deleted job posting. The information suggests a possible expansion beyond AI software into physical robotics.",
+      "id": "g8704",
+      "title": "Anthropic is reportedly preparing robots internally",
+      "description": "Anthropic could be developing robots internally, according to a job posting that has since been removed. This suggests the company may be expanding beyond AI software into physical robotics.",
       "link": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
       "sources": [
         "Superhuman"
@@ -113,8 +99,8 @@
     },
     {
       "id": "g9110",
-      "title": "OpenAI is preparing for an IPO, according to a new timeline",
-      "description": "Business Insider reports that OpenAI is preparing for an IPO and reveals a new timeline for the operation.",
+      "title": "OpenAI preparing an IPO, according to new timeline",
+      "description": "Business Insider reports that OpenAI is preparing an IPO and reveals a new timeline for the offering.",
       "link": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
       "sources": [
         "Business Insider"
@@ -127,7 +113,7 @@
     {
       "id": "g9116",
       "title": "Microsoft AI CEO defends scaling strategy",
-      "description": "Mustafa Suleyman, CEO of Microsoft AI, says that “scaling is working” to explain why Microsoft’s models lag behind those of OpenAI and Anthropic.",
+      "description": "Mustafa Suleyman, CEO of Microsoft AI, says “scaling is working” to explain why Microsoft’s models lag behind those from OpenAI and Anthropic.",
       "link": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12",
       "sources": [
         "Business Insider"
@@ -138,126 +124,87 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g9095",
-      "title": "Apple reportedly has no plans for the iPhone Air 3",
-      "description": "According to a source with a mixed track record, Apple currently has no plans for a third-generation iPhone Air for 2028.",
-      "link": "https://us.list-manage.com/KEquX69c7NX?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "id": "g9016",
+      "title": "AI agents will move from executing tasks to taking responsibility",
+      "description": "Pascal Bornet predicts that AI agents will be able to identify automation opportunities on their own, propose solutions and take responsibility for them once authorized. He believes these capabilities will gradually be integrated into enterprise software in 2027.",
+      "link": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
       "sources": [
-        "AppleInsider"
+        "Pascal Bornet"
       ],
-      "received_at": "2026-12-12T00:19+01:00",
+      "received_at": "2026-12-12T20:45+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
     },
     {
-      "id": "g9096",
-      "title": "Apple is reportedly preparing four iPhone Pro models for 2027",
-      "description": "A supply-chain rumor points to four iPhone Pro models in 2027: two with flat displays and two with curved displays.",
-      "link": "https://appleinsider.com/articles/26/12/10/four-2027-iphone-pro-models-could-explain-bezel-free-design-confusion",
+      "id": "g9017",
+      "title": "Coordination between humans and agents will become a leadership skill",
+      "description": "Managers will increasingly be expected to design and improve work systems rather than coordinate individual tasks. The author predicts that outcome-based delegation and measuring the time spent on human supervision will become widespread.",
+      "link": "https://www.deloitte.com/us/en/about/press-room/deloitte-survey-examines-ai-readiness-agentic-ai-success.html",
       "sources": [
-        "AppleInsider"
+        "Pascal Bornet"
       ],
-      "received_at": "2026-12-12T00:19+01:00",
+      "received_at": "2026-12-12T20:45+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
     },
     {
-      "id": "g9098",
-      "title": "The iPhone 21 could feature a “Privacy Island”",
-      "description": "According to a Weibo source, the iPhone 21 could adopt a privacy-focused Dynamic Island whose content would be visible only from a certain angle.",
-      "link": "https://appleinsider.com/articles/26/12/11/rumored-iphone-21-privacy-island-could-hide-live-activities-and-more",
+      "id": "g9018",
+      "title": "Agent silos will become a new risk for businesses",
+      "description": "Companies are deploying agents across different departments, each with their own memories, permissions and objectives, which can lead to conflicting actions. In 2027, agents are expected to be able to discover and dynamically recruit other agents to handle specific situations.",
+      "link": "https://sell.g2.com/g2-2026-ai-agents-insight-report",
       "sources": [
-        "AppleInsider"
+        "Pascal Bornet"
       ],
-      "received_at": "2026-12-12T00:19+01:00",
+      "received_at": "2026-12-12T20:45+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
     },
     {
-      "id": "g9100",
-      "title": "Apple Watch Audio Intelligence features raise legal concerns",
-      "description": "New Hampshire is seeking to determine how Live Rewind and Siri Recap, two always-listening features, comply with the state’s laws on recording conversations.",
-      "link": "https://us.list-manage.com/SuicUUIT_TB?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "id": "g9019",
+      "title": "Optimal autonomy will replace the pursuit of maximum autonomy",
+      "description": "Agent governance is expected to shift from design-time controls to evaluation at runtime. The level of autonomy will need to be continuously adjusted based on context, risk and demonstrated capabilities.",
+      "link": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
       "sources": [
-        "AppleInsider"
+        "Pascal Bornet"
       ],
-      "received_at": "2026-12-12T00:19+01:00",
+      "received_at": "2026-12-12T20:45+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
     },
     {
-      "id": "g9101",
-      "title": "New Hampshire examines consent related to Apple Watch AI",
-      "description": "New Hampshire authorities are examining consent issues raised by an Apple Watch AI feature that remains listening.",
-      "link": "https://appleinsider.com/articles/26/12/07/nh-scrutinizing-consent-issues-surrounding-always-listening-apple-watch-ai-feature",
+      "id": "g9020",
+      "title": "AI obesity will become a major risk for businesses",
+      "description": "Excessive reliance on AI is becoming an organizational problem, particularly when companies stop hiring entry-level employees. The author recommends no-AI exercises, decision-making simulations and coaching to preserve human skills.",
+      "link": "https://www.gartner.com/en/newsroom/press-releases/2026-7-27-gartner-survey-finds-ai-automation-is-reducing-some-entry-level-hiring-at-nearly-one-quarter-of-organizations",
       "sources": [
-        "AppleInsider"
+        "Pascal Bornet"
       ],
-      "received_at": "2026-12-12T00:19+01:00",
+      "received_at": "2026-12-12T20:45+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
     },
     {
-      "id": "g9103",
-      "title": "John Ternus meets French astronaut who took an iPhone into space",
-      "description": "During his European tour, John Ternus met the French astronaut who had taken an iPhone into space.",
-      "link": "https://us.list-manage.com/FBXbtgHKJqA?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "id": "g9021",
+      "title": "Corporate reinvention will go beyond simple productivity gains",
+      "description": "Organizations that move from autonomous AI agents to redesigned processes achieve greater business value. In 2027, executives should devote part of their AI budgets to experimenting with new business models and improving customer outcomes.",
+      "link": "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity",
       "sources": [
-        "AppleInsider"
+        "Pascal Bornet"
       ],
-      "received_at": "2026-12-12T00:19+01:00",
+      "received_at": "2026-12-12T20:45+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
-    },
-    {
-      "id": "g9104",
-      "title": "Apple’s French centers contribute to iPhone optical innovations",
-      "description": "Apple’s French teams work on iPhone camera sensors, lenses and lasers, as well as device security.",
-      "link": "https://appleinsider.com/articles/26/12/09/french-apple-rd-facilities-are-at-the-heart-of-iphones-optical-magic",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-12T00:19+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
-    },
-    {
-      "id": "g9106",
-      "title": "A week of working with the only iPhone Duo",
-      "description": "William Gallagher used only the iPhone Duo for work for a week. Some tasks went smoothly, but many required temporary or permanent workarounds.",
-      "link": "https://us.list-manage.com/XCR_m2uzEyP?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-12T00:19+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
-    },
-    {
-      "id": "g9107",
-      "title": "Compressing folders on iPad to save space",
-      "description": "This guide explains how to compress folders to optimize iPad storage, make file sharing easier and better organize data.",
-      "link": "https://appleinsider.com/inside/ipad/tips/how-to-compress-folders-on-ipad-to-save-on-storage-space",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-12T00:19+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
     },
     {
       "id": "g9136",
       "title": "Netflix will pay $4 billion for the next two World Cups",
-      "description": "Netflix secured U.S. streaming rights to the 2030 and 2034 FIFA men’s World Cups for about $4 billion. All matches will be available with every Netflix plan.",
+      "description": "Netflix has secured U.S. streaming rights to the 2030 and 2034 FIFA Men’s World Cups for approximately $4 billion. All matches will be available with every Netflix plan.",
       "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
       "sources": [
         "Techpresso"
@@ -269,7 +216,7 @@
     },
     {
       "id": "g9137",
-      "title": "Anthropic co-founder pledges shares to 20 million children",
+      "title": "Anthropic co-founder promises shares to 20 million children",
       "description": "Tom Brown and Michelle Valentine will give some of their personal Anthropic shares to nearly 20 million beneficiaries of the Trump Accounts savings program. The announcement comes as Anthropic sues the Trump administration over its exclusion by the Pentagon.",
       "link": "https://thehill.com/policy/technology/6275409-anthropic-cofounder-gifts-trump-accounts/",
       "sources": [
@@ -295,8 +242,8 @@
     },
     {
       "id": "g9139",
-      "title": "U.S. proposes restricting quantum technology exports",
-      "description": "The U.S. Department of Commerce proposes requiring export licenses for certain quantum computing technologies, including cryogenic design software and large-scale cooling systems. The proposal cites national security risks.",
+      "title": "U.S. proposes limiting exports of quantum technologies",
+      "description": "The U.S. Commerce Department is proposing export licenses for certain quantum computing technologies, including cryogenic design software and large-scale cooling systems. The proposal cites national security risks.",
       "link": "https://techxplore.com/news/2026-12-impose-export-quantum-technology.html",
       "sources": [
         "Techpresso"
@@ -309,7 +256,7 @@
     {
       "id": "g9140",
       "title": "Maryland declares state of emergency after AI-linked cyberattacks",
-      "description": "The governor of Maryland declared a state of emergency after a wave of suspected AI-driven cyberattacks, including attacks on unemployment insurance systems. The attacks affected at least 17 states over six days and led to several portals being disabled.",
+      "description": "The governor of Maryland declared a state of emergency following a wave of suspected AI-driven cyberattacks, including attacks on unemployment insurance systems. The attacks affected at least 17 states in six days and led to several portals being disabled.",
       "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
       "sources": [
         "Techpresso"
@@ -334,7 +281,7 @@
     },
     {
       "id": "g9144",
-      "title": "Discord is abandoning Electron for a Rust-based client",
+      "title": "Discord moves away from Electron to a Rust-based client",
       "description": "Discord is moving away from Electron in favor of a new client built with the Rust language, according to the article flagged by the newsletter.",
       "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
       "sources": [
@@ -361,7 +308,7 @@
     {
       "id": "g9146",
       "title": "Rocket Money will pay $27.5 million to settle FTC allegations",
-      "description": "Rocket Money, which promised to help customers save on subscriptions, will pay $27.5 million to settle FTC allegations, according to the article flagged by the newsletter.",
+      "description": "Rocket Money, which promised to save customers money on their subscriptions, will pay $27.5 million to settle FTC allegations, according to the article flagged by the newsletter.",
       "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
       "sources": [
         "Techpresso"
@@ -399,8 +346,8 @@
     },
     {
       "id": "g9122",
-      "title": "Neuralink enables paralyzed participant to feed himself with a robotic arm",
-      "description": "After receiving the FDA’s first authorization to study autonomous use of a brain-controlled robotic arm, Neuralink is conducting in-home trials. The arm’s top speed has increased tenfold, allowing a paralyzed participant to feed himself at Thanksgiving for the first time in nine years.",
+      "title": "Neuralink enables paralyzed participant to eat with a robotic arm",
+      "description": "After receiving initial FDA approval to study autonomous use of a brain-controlled robotic arm, Neuralink is conducting in-home trials. The arm’s top speed has increased tenfold, enabling a paralyzed participant to feed himself at Thanksgiving for the first time in nine years.",
       "link": "https://neuralink.com/updates/robotic-arm-embodiment/",
       "sources": [
         "Superhuman"
@@ -412,7 +359,7 @@
     },
     {
       "id": "g9123",
-      "title": "Foundation’s robotics startup collapses after dispute over a $4.6 million loan",
+      "title": "Foundation’s robotics startup collapses after dispute over $4.6 million loan",
       "description": "Foundation is facing a leadership and cash crisis after CEO Sankaet Pathak fired co-founder Mike LeBlanc. LeBlanc accused Pathak of failing to repay a $4.6 million loan allegedly used to buy a house; the company missed payroll and lost employees’ health coverage.",
       "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
       "sources": [
@@ -424,9 +371,22 @@
       "followed_topic": null
     },
     {
+      "id": "g8716",
+      "title": "Apple reportedly targets 2027 to launch its HomeView home robot",
+      "description": "According to Mark Gurman, Apple is targeting 2027 to launch HomeView, a nine-inch display mounted on a silent robotic arm. The device could rotate 360 degrees, follow users, improve FaceTime framing, and serve as an AI companion giving Siri a physical presence.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-12T17:06+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
       "id": "g8633",
       "title": "Amazon tests four-legged robots to deliver packages in Austin",
-      "description": "Amazon is testing quadruped delivery robots in Austin that can exit a van, cross yards, climb stairs and return under human supervision. Developed by Swiss startup RIVR, they could deliver one package while the driver prepares another.",
+      "description": "Amazon is testing quadruped delivery robots in Austin that can exit a van, cross yards, climb stairs, and return under human supervision. Developed by Swiss startup RIVR, they could deliver one package while the driver prepares another.",
       "link": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
       "sources": [
         "Superhuman"
@@ -439,7 +399,7 @@
     {
       "id": "g9127",
       "title": "Galbot humanoid robots dance in sync in Beijing",
-      "description": "Six humanoid robots danced in sync at a technology conference in Beijing, while a seventh served as a DJ. Galbot’s ET1 robots may learn human movements and reproduce dances, flips, balancing acts and tennis gestures.",
+      "description": "Six humanoid robots danced in sync at a technology conference in Beijing, while a seventh served as a DJ. Galbot’s ET1 robots could learn human movements and reproduce dances, flips, balancing acts, and tennis gestures.",
       "link": "https://interestingengineering.com/ai-robotics/galbot-humanoids-dance-with-robot-dj",
       "sources": [
         "Superhuman"
@@ -451,8 +411,8 @@
     },
     {
       "id": "g9129",
-      "title": "Wing and DoorDash will expand drone deliveries to seven U.S. cities",
-      "description": "Wing and DoorDash plan to expand drone deliveries to seven additional U.S. cities in 2027. The companies promise faster food deliveries as autonomous services grow.",
+      "title": "Wing and DoorDash to expand drone deliveries to seven U.S. cities",
+      "description": "Wing and DoorDash plan to expand drone deliveries to seven additional U.S. cities in 2027. The companies promise faster meal deliveries as autonomous services expand.",
       "link": "https://archive.superhuman.ai/2129902416082641245",
       "sources": [
         "Superhuman"
@@ -465,7 +425,7 @@
     {
       "id": "g9130",
       "title": "Asylon Robotics wins multimillion-dollar contract with the US Air Force",
-      "description": "Asylon Robotics won a multimillion-dollar contract from the US Air Force. It calls for deploying Agility’s Digit humanoid robot alongside drones and robotic dogs.",
+      "description": "Asylon Robotics has won a multimillion-dollar contract from the US Air Force. It calls for deploying Agility’s Digit humanoid robot alongside drones and robotic dogs.",
       "link": "https://interestingengineering.com/ai-robotics/us-air-force-digit-humanoid-robot-aircraft-inspections",
       "sources": [
         "Superhuman"
@@ -477,8 +437,8 @@
     },
     {
       "id": "g9131",
-      "title": "Waymo reportedly discussing a $500 million share sale",
-      "description": "Waymo is reportedly discussing a sale of employee-held shares that would value the company at $140 billion. The transaction would demonstrate growing investor confidence in the robotaxi market.",
+      "title": "Waymo reportedly discussing $500 million share sale",
+      "description": "Waymo is reportedly discussing a sale of employee-held shares that would value the company at $140 billion. The transaction would signal growing investor confidence in the robotaxi market.",
       "link": "https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer",
       "sources": [
         "Superhuman"
@@ -491,7 +451,7 @@
     {
       "id": "g9132",
       "title": "Seneca unveils autonomous firefighting drone",
-      "description": "Seneca introduced its AX-1 autonomous firefighting drone, designed to operate in teams of five drones. Deployments are planned in California and Colorado in 2027.",
+      "description": "Seneca has unveiled its AX-1 autonomous firefighting drone, designed to operate in teams of five drones. Deployments are planned in California and Colorado in 2027.",
       "link": "https://interestingengineering.com/innovation/seneca-ax1-autonomous-aircraft-wildfire-response",
       "sources": [
         "Superhuman"
@@ -504,7 +464,7 @@
     {
       "id": "g9133",
       "title": "Autonomy launches NX1, an autonomous hub for monitoring personal data",
-      "description": "Autonomy launched NX1, an autonomous hub that monitors emails, finances, health data, calendars and home cameras. The device analyzes upcoming events, spending habits and calories from meal photos, with deliveries scheduled for this month.",
+      "description": "Autonomy has launched NX1, an autonomous hub that monitors emails, finances, health data, calendars, and home cameras. The device analyzes upcoming events, spending habits, and calories from meal photos, with deliveries expected this month.",
       "link": "https://www.autonomynext.com/",
       "sources": [
         "Superhuman"
@@ -517,7 +477,7 @@
     {
       "id": "g9121",
       "title": "One sentence is enough to reduce AI hallucinations",
-      "description": "AI models often invent missing details while presenting them confidently. To limit these errors, separate the general rule from the supplied facts, audit the information used and ask the model to flag its inferences.",
+      "description": "AI models often invent missing details while presenting them confidently. To limit these errors, separate the general rule from the facts provided, audit the information used, and ask the model to flag its inferences.",
       "link": "https://link.mail.beehiiv.com/v2/c/17c3b978b058998fe782957990fedfa0b7eae447224b6c8cde87a20d6a75ecf829d2b78133d43057b727b11d44fd9509d52eb61bb0eb80fc0ec46f4eafe2313439a772e524184907368a34663fc31d344b6a1ecc3f2f1475f842ef35a9fc306f51920eaa3702e9eee994b1448def956d8183428376ffccc157f0d65ffc32fbaa3040bac085aa03614676ed18661b4f21abfc8490e5aea3283afe46805a5dd381dd06f1f072be0066cf76fc3f0884da5c68de8d4559b915171de71c19bb495c6c/7d217aacf6dd9847",
       "sources": [
         "Cyber Corsairs"
@@ -529,8 +489,8 @@
     },
     {
       "id": "g9111",
-      "title": "Lobster salad debate renews rules for business lunches",
-      "description": "The story of a nanny who ordered a lobster salad offered by Nicky Hilton Rothschild sparked a debate over etiquette at business meals. Experts recommend choosing a dish in the middle of the price range and asking the host for advice.",
+      "title": "Lobster salad debate revives professional lunch etiquette rules",
+      "description": "A story about a nanny ordering a lobster salad paid for by Nicky Hilton Rothschild sparked a debate over etiquette at professional meals. Experts recommend choosing a dish around the average price and asking the host for advice.",
       "link": "https://www.businessinsider.com/nicky-hilton-lobster-salad-drama-sparks-workplace-dining-etiquette-debate-2026-12",
       "sources": [
         "Business Insider"
@@ -541,9 +501,9 @@
       "followed_topic": null
     },
     {
-      "id": "g9112",
-      "title": "Microsoft’s proposed buyouts could affect 5% to 8% of eligible employees",
-      "description": "Microsoft offered buyouts to 60,000 U.S. employees, with a deadline of December 9. Enrollments represented between 5% and 8% of eligible employees in the organizations concerned, according to company executives.",
+      "id": "g8901",
+      "title": "Microsoft’s proposed buyouts could affect 5 to 8% of eligible employees",
+      "description": "Microsoft had offered buyouts to 60,000 U.S. employees, with a deadline set for December 9. Enrollment represented between 5% and 8% of eligible employees in the organizations concerned, according to company executives.",
       "link": "https://www.businessinsider.com/microsoft-job-buyouts-early-signs-low-employee-acceptance-rates-2026-12",
       "sources": [
         "Business Insider"
@@ -581,7 +541,7 @@
     },
     {
       "id": "g9115",
-      "title": "In the United States, erosion of rules benefits the powerful",
+      "title": "In the U.S., erosion of rules benefits the powerful",
       "description": "People in power appear able to act without consequences, while the wealthy grow richer and institutions weaken. This normalization of rule-breaking fuels the idea that rules are for losers.",
       "link": "https://l.businessinsider.com/a/zc/21432/158d21de8ae148feb51eda95b2a9b458/30f426b9d2374d3da4d0bda50a8b39d6",
       "sources": [
@@ -608,7 +568,7 @@
     {
       "id": "g9119",
       "title": "Mamdani rally on taxing the rich raises questions about consumption",
-      "description": "A Mamdani rally focused on taxing the rich raised, among other issues, the question of how many steaks a person can reasonably eat.",
+      "description": "A Mamdani rally focused on taxing the rich raised, among other questions, how many steaks a person can reasonably consume.",
       "link": "https://www.businessinsider.com/zohran-mamdani-nyc-tax-the-rich-rally-2026-12",
       "sources": [
         "Business Insider"
@@ -620,52 +580,13 @@
     },
     {
       "id": "g9120",
-      "title": "A cyberattack blocks employees from accessing retirement accounts",
-      "description": "Employees of Principal Financial Group can no longer access their retirement accounts after a cybersecurity incident.",
+      "title": "Cyberattack blocks employees’ access to retirement accounts",
+      "description": "Employees of Principal Financial Group can no longer access their retirement accounts following a cybersecurity incident.",
       "link": "https://www.businessinsider.com/principal-financial-locked-out-cyber-suspicious-activity-2026-12",
       "sources": [
         "Business Insider"
       ],
       "received_at": "2026-12-12T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9099",
-      "title": "How to publish an app on the App Store",
-      "description": "This guide explains the steps needed to take an app from an idea to availability on the App Store.",
-      "link": "https://us.list-manage.com/an0KBSbnQcW?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-12T00:19+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9102",
-      "title": "Apple challenges the 2 billion dollar European fine in court",
-      "description": "Apple’s lawyers have challenged in European court the 2 billion dollar fine imposed in connection with Spotify’s antitrust complaint.",
-      "link": "https://appleinsider.com/articles/26/12/09/apple-finally-gets-its-day-in-eu-court-to-appeal-2-billion-apple-music-fine",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-12T00:19+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9105",
-      "title": "Apple opens its first European developer center in Berlin",
-      "description": "The Apple Developer Center in Berlin will host events, in-person sessions and workshops for developers, with help from Apple experts.",
-      "link": "https://appleinsider.com/articles/26/12/08/first-european-apple-developer-center-opens-its-doors-in-berlin",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-12T00:19+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
