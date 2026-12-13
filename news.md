@@ -1,6 +1,6 @@
 # All newsletter news — 2026-12-13
 
-Period: 2026-12-12T06:25+01:00 → 2026-12-13T06:25+01:00 · 45 news received
+Period: 2026-12-12T13:25+01:00 → 2026-12-13T13:25+01:00 · 35 news received
 
 ## 1. OpenAI launches GPT-6.3 Astra
 
@@ -50,47 +50,31 @@ Thousands of SpaceX employees watched two Chinese-made humanoid robots exchange 
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 7. Anthropic is reportedly preparing robots internally
+## 7. Anthropic may be preparing robots in-house
 
-Anthropic could be developing robots internally, according to a job posting that has since been removed. This suggests the company may be expanding beyond AI software into physical robotics.
+Anthropic could be developing robots in-house, according to a job posting that has since been removed. This information suggests the company may be expanding beyond artificial intelligence software into physical robotics.
 
 - Link: https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 8. OpenAI preparing an IPO, according to new timeline
+## 8. AI agents will move from executing tasks to taking responsibility
 
-Business Insider reports that OpenAI is preparing an IPO and reveals a new timeline for the offering.
-
-- Link: https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12
-- Sources: Business Insider
-- Received: 2026-12-12T12:31+01:00
-
-## 9. Microsoft AI CEO defends scaling strategy
-
-Mustafa Suleyman, CEO of Microsoft AI, says “scaling is working” to explain why Microsoft’s models lag behind those from OpenAI and Anthropic.
-
-- Link: https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12
-- Sources: Business Insider
-- Received: 2026-12-12T12:31+01:00
-
-## 10. AI agents will move from executing tasks to taking responsibility
-
-Pascal Bornet predicts that AI agents will be able to identify automation opportunities on their own, propose solutions and take responsibility for them once authorized. He believes these capabilities will gradually be integrated into enterprise software in 2027.
+Pascal Bornet predicts that AI agents will be able to identify automation opportunities on their own, propose solutions and take responsibility for them after authorization. He believes these capabilities will gradually be integrated into enterprise software in 2027.
 
 - Link: https://metr.org/blog/2026-11-20-q4-2026-capability-update/
 - Sources: Pascal Bornet
 - Received: 2026-12-12T20:45+01:00
 
-## 11. Coordination between humans and agents will become a leadership skill
+## 9. Coordination between humans and agents will become a leadership skill
 
-Managers will increasingly be expected to design and improve work systems rather than coordinate individual tasks. The author predicts that outcome-based delegation and measuring the time spent on human supervision will become widespread.
+Managers will increasingly be expected to design and improve work systems rather than coordinate individual tasks. The author predicts that outcome-based delegation and measurement of human supervision time will become widespread.
 
 - Link: https://www.deloitte.com/us/en/about/press-room/deloitte-survey-examines-ai-readiness-agentic-ai-success.html
 - Sources: Pascal Bornet
 - Received: 2026-12-12T20:45+01:00
 
-## 12. Agent silos will become a new risk for businesses
+## 10. Agent silos will become a new risk for businesses
 
 Companies are deploying agents across different departments, each with their own memories, permissions and objectives, which can lead to conflicting actions. In 2027, agents are expected to be able to discover and dynamically recruit other agents to handle specific situations.
 
@@ -98,23 +82,23 @@ Companies are deploying agents across different departments, each with their own
 - Sources: Pascal Bornet
 - Received: 2026-12-12T20:45+01:00
 
-## 13. Optimal autonomy will replace the pursuit of maximum autonomy
+## 11. Optimal autonomy will replace the pursuit of maximum autonomy
 
-Agent governance is expected to shift from design-time controls to evaluation at runtime. The level of autonomy will need to be continuously adjusted based on context, risk and demonstrated capabilities.
+Agent governance is expected to shift from design-time controls to evaluation at runtime. The level of autonomy will need to be continuously adjusted according to the context, risk and demonstrated capabilities.
 
 - Link: https://typesafe.ai/blog/introducing-system-one-models-and-jev
 - Sources: Pascal Bornet
 - Received: 2026-12-12T20:45+01:00
 
-## 14. AI obesity will become a major risk for businesses
+## 12. AI obesity will become a major risk for businesses
 
-Excessive reliance on AI is becoming an organizational problem, particularly when companies stop hiring entry-level employees. The author recommends no-AI exercises, decision-making simulations and coaching to preserve human skills.
+Excessive dependence on AI is becoming an organizational problem, particularly when companies stop hiring entry-level talent. The author recommends no-AI exercises, decision-making simulations and coaching to preserve human skills.
 
 - Link: https://www.gartner.com/en/newsroom/press-releases/2026-7-27-gartner-survey-finds-ai-automation-is-reducing-some-entry-level-hiring-at-nearly-one-quarter-of-organizations
 - Sources: Pascal Bornet
 - Received: 2026-12-12T20:45+01:00
 
-## 15. Corporate reinvention will go beyond simple productivity gains
+## 13. Business reinvention will go beyond simple productivity gains
 
 Organizations that move from autonomous AI agents to redesigned processes achieve greater business value. In 2027, executives should devote part of their AI budgets to experimenting with new business models and improving customer outcomes.
 
@@ -122,7 +106,7 @@ Organizations that move from autonomous AI agents to redesigned processes achiev
 - Sources: Pascal Bornet
 - Received: 2026-12-12T20:45+01:00
 
-## 16. Netflix will pay $4 billion for the next two World Cups
+## 14. Netflix will pay $4 billion for the next two World Cups
 
 Netflix has secured U.S. streaming rights to the 2030 and 2034 FIFA Men’s World Cups for approximately $4 billion. All matches will be available with every Netflix plan.
 
@@ -130,7 +114,7 @@ Netflix has secured U.S. streaming rights to the 2030 and 2034 FIFA Men’s Worl
 - Sources: Techpresso
 - Received: 2026-12-12T18:05+01:00
 
-## 17. Anthropic co-founder promises shares to 20 million children
+## 15. Anthropic co-founder promises shares to 20 million children
 
 Tom Brown and Michelle Valentine will give some of their personal Anthropic shares to nearly 20 million beneficiaries of the Trump Accounts savings program. The announcement comes as Anthropic sues the Trump administration over its exclusion by the Pentagon.
 
@@ -138,7 +122,7 @@ Tom Brown and Michelle Valentine will give some of their personal Anthropic shar
 - Sources: Techpresso
 - Received: 2026-12-12T18:05+01:00
 
-## 18. Huawei delivered more than one million Ascend AI chips in 2026
+## 16. Huawei delivered more than one million Ascend AI chips in 2026
 
 Huawei delivered more than one million Ascend AI computing chips in 2026, exceeding forecasts. Its rotating chairman Eric Xu expects sales to increase tenfold over the next five years, despite China’s lag in advanced semiconductor manufacturing.
 
@@ -146,7 +130,7 @@ Huawei delivered more than one million Ascend AI computing chips in 2026, exceed
 - Sources: Techpresso
 - Received: 2026-12-12T18:05+01:00
 
-## 19. U.S. proposes limiting exports of quantum technologies
+## 17. U.S. proposes limiting exports of quantum technologies
 
 The U.S. Commerce Department is proposing export licenses for certain quantum computing technologies, including cryogenic design software and large-scale cooling systems. The proposal cites national security risks.
 
@@ -154,7 +138,7 @@ The U.S. Commerce Department is proposing export licenses for certain quantum co
 - Sources: Techpresso
 - Received: 2026-12-12T18:05+01:00
 
-## 20. Maryland declares state of emergency after AI-linked cyberattacks
+## 18. Maryland declares state of emergency after AI-linked cyberattacks
 
 The governor of Maryland declared a state of emergency following a wave of suspected AI-driven cyberattacks, including attacks on unemployment insurance systems. The attacks affected at least 17 states in six days and led to several portals being disabled.
 
@@ -162,7 +146,7 @@ The governor of Maryland declared a state of emergency following a wave of suspe
 - Sources: Techpresso
 - Received: 2026-12-12T18:05+01:00
 
-## 21. Most planned data centers in Texas do not yet have customers
+## 19. Most planned data centers in Texas do not yet have customers
 
 Most data centers planned in Texas do not have customers, according to the article flagged by the newsletter.
 
@@ -170,7 +154,7 @@ Most data centers planned in Texas do not have customers, according to the artic
 - Sources: Techpresso
 - Received: 2026-12-12T18:05+01:00
 
-## 22. Discord moves away from Electron to a Rust-based client
+## 20. Discord moves away from Electron to a Rust-based client
 
 Discord is moving away from Electron in favor of a new client built with the Rust language, according to the article flagged by the newsletter.
 
@@ -178,7 +162,7 @@ Discord is moving away from Electron in favor of a new client built with the Rus
 - Sources: Techpresso
 - Received: 2026-12-12T18:05+01:00
 
-## 23. Principal outage has blocked millions of savers for two weeks
+## 21. Principal outage has blocked millions of savers for two weeks
 
 Millions of people have been unable to access their retirement accounts as a Principal outage enters its second week, according to the article flagged by the newsletter.
 
@@ -186,7 +170,7 @@ Millions of people have been unable to access their retirement accounts as a Pri
 - Sources: Techpresso
 - Received: 2026-12-12T18:05+01:00
 
-## 24. Rocket Money will pay $27.5 million to settle FTC allegations
+## 22. Rocket Money will pay $27.5 million to settle FTC allegations
 
 Rocket Money, which promised to save customers money on their subscriptions, will pay $27.5 million to settle FTC allegations, according to the article flagged by the newsletter.
 
@@ -194,7 +178,7 @@ Rocket Money, which promised to save customers money on their subscriptions, wil
 - Sources: Techpresso
 - Received: 2026-12-12T18:05+01:00
 
-## 25. Ryanair confirms data exposure affecting 500,000 passengers
+## 23. Ryanair confirms data exposure affecting 500,000 passengers
 
 Ryanair confirmed that 500,000 passengers were exposed in a breach at payment provider Apexx, according to the article flagged by the newsletter.
 
@@ -202,7 +186,7 @@ Ryanair confirmed that 500,000 passengers were exposed in a breach at payment pr
 - Sources: Techpresso
 - Received: 2026-12-12T18:05+01:00
 
-## 26. Career coaches capitalize on millennials’ desire to quit their jobs
+## 24. Career coaches capitalize on millennials’ desire to quit their jobs
 
 Many millennials want to quit their jobs. A thriving industry of “career coaches” is capitalizing on the situation.
 
@@ -210,7 +194,7 @@ Many millennials want to quit their jobs. A thriving industry of “career coach
 - Sources: Business Insider
 - Received: 2026-12-12T18:00+01:00
 
-## 27. Neuralink enables paralyzed participant to eat with a robotic arm
+## 25. Neuralink enables paralyzed participant to eat with a robotic arm
 
 After receiving initial FDA approval to study autonomous use of a brain-controlled robotic arm, Neuralink is conducting in-home trials. The arm’s top speed has increased tenfold, enabling a paralyzed participant to feed himself at Thanksgiving for the first time in nine years.
 
@@ -218,7 +202,7 @@ After receiving initial FDA approval to study autonomous use of a brain-controll
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 28. Foundation’s robotics startup collapses after dispute over $4.6 million loan
+## 26. Foundation’s robotics startup collapses after dispute over $4.6 million loan
 
 Foundation is facing a leadership and cash crisis after CEO Sankaet Pathak fired co-founder Mike LeBlanc. LeBlanc accused Pathak of failing to repay a $4.6 million loan allegedly used to buy a house; the company missed payroll and lost employees’ health coverage.
 
@@ -226,7 +210,7 @@ Foundation is facing a leadership and cash crisis after CEO Sankaet Pathak fired
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 29. Apple reportedly targets 2027 to launch its HomeView home robot
+## 27. Apple reportedly targets 2027 to launch its HomeView home robot
 
 According to Mark Gurman, Apple is targeting 2027 to launch HomeView, a nine-inch display mounted on a silent robotic arm. The device could rotate 360 degrees, follow users, improve FaceTime framing, and serve as an AI companion giving Siri a physical presence.
 
@@ -234,7 +218,7 @@ According to Mark Gurman, Apple is targeting 2027 to launch HomeView, a nine-inc
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 30. Amazon tests four-legged robots to deliver packages in Austin
+## 28. Amazon tests four-legged robots to deliver packages in Austin
 
 Amazon is testing quadruped delivery robots in Austin that can exit a van, cross yards, climb stairs, and return under human supervision. Developed by Swiss startup RIVR, they could deliver one package while the driver prepares another.
 
@@ -242,7 +226,7 @@ Amazon is testing quadruped delivery robots in Austin that can exit a van, cross
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 31. Galbot humanoid robots dance in sync in Beijing
+## 29. Galbot humanoid robots dance in sync in Beijing
 
 Six humanoid robots danced in sync at a technology conference in Beijing, while a seventh served as a DJ. Galbot’s ET1 robots could learn human movements and reproduce dances, flips, balancing acts, and tennis gestures.
 
@@ -250,7 +234,7 @@ Six humanoid robots danced in sync at a technology conference in Beijing, while 
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 32. Wing and DoorDash to expand drone deliveries to seven U.S. cities
+## 30. Wing and DoorDash to expand drone deliveries to seven U.S. cities
 
 Wing and DoorDash plan to expand drone deliveries to seven additional U.S. cities in 2027. The companies promise faster meal deliveries as autonomous services expand.
 
@@ -258,7 +242,7 @@ Wing and DoorDash plan to expand drone deliveries to seven additional U.S. citie
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 33. Asylon Robotics wins multimillion-dollar contract with the US Air Force
+## 31. Asylon Robotics wins multimillion-dollar contract with the US Air Force
 
 Asylon Robotics has won a multimillion-dollar contract from the US Air Force. It calls for deploying Agility’s Digit humanoid robot alongside drones and robotic dogs.
 
@@ -266,7 +250,7 @@ Asylon Robotics has won a multimillion-dollar contract from the US Air Force. It
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 34. Waymo reportedly discussing $500 million share sale
+## 32. Waymo reportedly discussing $500 million share sale
 
 Waymo is reportedly discussing a sale of employee-held shares that would value the company at $140 billion. The transaction would signal growing investor confidence in the robotaxi market.
 
@@ -274,7 +258,7 @@ Waymo is reportedly discussing a sale of employee-held shares that would value t
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 35. Seneca unveils autonomous firefighting drone
+## 33. Seneca unveils autonomous firefighting drone
 
 Seneca has unveiled its AX-1 autonomous firefighting drone, designed to operate in teams of five drones. Deployments are planned in California and Colorado in 2027.
 
@@ -282,7 +266,7 @@ Seneca has unveiled its AX-1 autonomous firefighting drone, designed to operate 
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 36. Autonomy launches NX1, an autonomous hub for monitoring personal data
+## 34. Autonomy launches NX1, an autonomous hub for monitoring personal data
 
 Autonomy has launched NX1, an autonomous hub that monitors emails, finances, health data, calendars, and home cameras. The device analyzes upcoming events, spending habits, and calories from meal photos, with deliveries expected this month.
 
@@ -290,74 +274,10 @@ Autonomy has launched NX1, an autonomous hub that monitors emails, finances, hea
 - Sources: Superhuman
 - Received: 2026-12-12T17:06+01:00
 
-## 37. One sentence is enough to reduce AI hallucinations
+## 35. One sentence is enough to reduce AI hallucinations
 
 AI models often invent missing details while presenting them confidently. To limit these errors, separate the general rule from the facts provided, audit the information used, and ask the model to flag its inferences.
 
 - Link: https://link.mail.beehiiv.com/v2/c/17c3b978b058998fe782957990fedfa0b7eae447224b6c8cde87a20d6a75ecf829d2b78133d43057b727b11d44fd9509d52eb61bb0eb80fc0ec46f4eafe2313439a772e524184907368a34663fc31d344b6a1ecc3f2f1475f842ef35a9fc306f51920eaa3702e9eee994b1448def956d8183428376ffccc157f0d65ffc32fbaa3040bac085aa03614676ed18661b4f21abfc8490e5aea3283afe46805a5dd381dd06f1f072be0066cf76fc3f0884da5c68de8d4559b915171de71c19bb495c6c/7d217aacf6dd9847
 - Sources: Cyber Corsairs
 - Received: 2026-12-12T16:34+01:00
-
-## 38. Lobster salad debate revives professional lunch etiquette rules
-
-A story about a nanny ordering a lobster salad paid for by Nicky Hilton Rothschild sparked a debate over etiquette at professional meals. Experts recommend choosing a dish around the average price and asking the host for advice.
-
-- Link: https://www.businessinsider.com/nicky-hilton-lobster-salad-drama-sparks-workplace-dining-etiquette-debate-2026-12
-- Sources: Business Insider
-- Received: 2026-12-12T12:31+01:00
-
-## 39. Microsoft’s proposed buyouts could affect 5 to 8% of eligible employees
-
-Microsoft had offered buyouts to 60,000 U.S. employees, with a deadline set for December 9. Enrollment represented between 5% and 8% of eligible employees in the organizations concerned, according to company executives.
-
-- Link: https://www.businessinsider.com/microsoft-job-buyouts-early-signs-low-employee-acceptance-rates-2026-12
-- Sources: Business Insider
-- Received: 2026-12-12T12:31+01:00
-
-## 40. Accenture’s U.S. CEO fired after undisclosed relationship
-
-John Walsh, who spent 40 years at Accenture and became one of its most powerful executives, was fired. He violated company policy by having an undisclosed personal relationship with a colleague.
-
-- Link: https://l.businessinsider.com/a/zc/21432/158d21de8ae148feb51eda95b2a9b458/fad65844bba24abca5884130a3c38d55
-- Sources: Business Insider
-- Received: 2026-12-12T12:31+01:00
-
-## 41. Chief information security officers face growing pressure
-
-Chief information security officers face more powerful adversaries and limited understanding of their role among non-specialists. AI is exposing new vulnerabilities and enabling hackers to act faster and on a larger scale.
-
-- Link: https://l.businessinsider.com/a/zc/21432/158d21de8ae148feb51eda95b2a9b458/45ed789d9106432b920e90a2003eb72b
-- Sources: Business Insider
-- Received: 2026-12-12T12:31+01:00
-
-## 42. In the U.S., erosion of rules benefits the powerful
-
-People in power appear able to act without consequences, while the wealthy grow richer and institutions weaken. This normalization of rule-breaking fuels the idea that rules are for losers.
-
-- Link: https://l.businessinsider.com/a/zc/21432/158d21de8ae148feb51eda95b2a9b458/30f426b9d2374d3da4d0bda50a8b39d6
-- Sources: Business Insider
-- Received: 2026-12-12T12:31+01:00
-
-## 43. A Norman Rockwell painting boosts winter activity in a small town
-
-A Norman Rockwell painting is helping provide a winter economic boost to a small New England town.
-
-- Link: https://www.businessinsider.com/norman-rockwell-painting-stockbridge-small-business-strategy-2026-12
-- Sources: Business Insider
-- Received: 2026-12-12T12:31+01:00
-
-## 44. Mamdani rally on taxing the rich raises questions about consumption
-
-A Mamdani rally focused on taxing the rich raised, among other questions, how many steaks a person can reasonably consume.
-
-- Link: https://www.businessinsider.com/zohran-mamdani-nyc-tax-the-rich-rally-2026-12
-- Sources: Business Insider
-- Received: 2026-12-12T12:31+01:00
-
-## 45. Cyberattack blocks employees’ access to retirement accounts
-
-Employees of Principal Financial Group can no longer access their retirement accounts following a cybersecurity incident.
-
-- Link: https://www.businessinsider.com/principal-financial-locked-out-cyber-suspicious-activity-2026-12
-- Sources: Business Insider
-- Received: 2026-12-12T12:31+01:00
