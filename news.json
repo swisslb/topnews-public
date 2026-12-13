@@ -1,10 +1,10 @@
 {
   "date": "2026-12-13",
   "period": {
-    "from": "2026-12-12T06:25+01:00",
-    "to": "2026-12-13T06:25+01:00"
+    "from": "2026-12-12T13:25+01:00",
+    "to": "2026-12-13T13:25+01:00"
   },
-  "news_count": 45,
+  "news_count": 35,
   "news": [
     {
       "id": "g9135",
@@ -86,8 +86,8 @@
     },
     {
       "id": "g8704",
-      "title": "Anthropic is reportedly preparing robots internally",
-      "description": "Anthropic could be developing robots internally, according to a job posting that has since been removed. This suggests the company may be expanding beyond AI software into physical robotics.",
+      "title": "Anthropic may be preparing robots in-house",
+      "description": "Anthropic could be developing robots in-house, according to a job posting that has since been removed. This information suggests the company may be expanding beyond artificial intelligence software into physical robotics.",
       "link": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
       "sources": [
         "Superhuman"
@@ -98,35 +98,9 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g9110",
-      "title": "OpenAI preparing an IPO, according to new timeline",
-      "description": "Business Insider reports that OpenAI is preparing an IPO and reveals a new timeline for the offering.",
-      "link": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-12T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9116",
-      "title": "Microsoft AI CEO defends scaling strategy",
-      "description": "Mustafa Suleyman, CEO of Microsoft AI, says “scaling is working” to explain why Microsoft’s models lag behind those from OpenAI and Anthropic.",
-      "link": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-12T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
       "id": "g9016",
       "title": "AI agents will move from executing tasks to taking responsibility",
-      "description": "Pascal Bornet predicts that AI agents will be able to identify automation opportunities on their own, propose solutions and take responsibility for them once authorized. He believes these capabilities will gradually be integrated into enterprise software in 2027.",
+      "description": "Pascal Bornet predicts that AI agents will be able to identify automation opportunities on their own, propose solutions and take responsibility for them after authorization. He believes these capabilities will gradually be integrated into enterprise software in 2027.",
       "link": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
       "sources": [
         "Pascal Bornet"
@@ -139,7 +113,7 @@
     {
       "id": "g9017",
       "title": "Coordination between humans and agents will become a leadership skill",
-      "description": "Managers will increasingly be expected to design and improve work systems rather than coordinate individual tasks. The author predicts that outcome-based delegation and measuring the time spent on human supervision will become widespread.",
+      "description": "Managers will increasingly be expected to design and improve work systems rather than coordinate individual tasks. The author predicts that outcome-based delegation and measurement of human supervision time will become widespread.",
       "link": "https://www.deloitte.com/us/en/about/press-room/deloitte-survey-examines-ai-readiness-agentic-ai-success.html",
       "sources": [
         "Pascal Bornet"
@@ -165,7 +139,7 @@
     {
       "id": "g9019",
       "title": "Optimal autonomy will replace the pursuit of maximum autonomy",
-      "description": "Agent governance is expected to shift from design-time controls to evaluation at runtime. The level of autonomy will need to be continuously adjusted based on context, risk and demonstrated capabilities.",
+      "description": "Agent governance is expected to shift from design-time controls to evaluation at runtime. The level of autonomy will need to be continuously adjusted according to the context, risk and demonstrated capabilities.",
       "link": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
       "sources": [
         "Pascal Bornet"
@@ -178,7 +152,7 @@
     {
       "id": "g9020",
       "title": "AI obesity will become a major risk for businesses",
-      "description": "Excessive reliance on AI is becoming an organizational problem, particularly when companies stop hiring entry-level employees. The author recommends no-AI exercises, decision-making simulations and coaching to preserve human skills.",
+      "description": "Excessive dependence on AI is becoming an organizational problem, particularly when companies stop hiring entry-level talent. The author recommends no-AI exercises, decision-making simulations and coaching to preserve human skills.",
       "link": "https://www.gartner.com/en/newsroom/press-releases/2026-7-27-gartner-survey-finds-ai-automation-is-reducing-some-entry-level-hiring-at-nearly-one-quarter-of-organizations",
       "sources": [
         "Pascal Bornet"
@@ -190,7 +164,7 @@
     },
     {
       "id": "g9021",
-      "title": "Corporate reinvention will go beyond simple productivity gains",
+      "title": "Business reinvention will go beyond simple productivity gains",
       "description": "Organizations that move from autonomous AI agents to redesigned processes achieve greater business value. In 2027, executives should devote part of their AI budgets to experimenting with new business models and improving customer outcomes.",
       "link": "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity",
       "sources": [
@@ -483,110 +457,6 @@
         "Cyber Corsairs"
       ],
       "received_at": "2026-12-12T16:34+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9111",
-      "title": "Lobster salad debate revives professional lunch etiquette rules",
-      "description": "A story about a nanny ordering a lobster salad paid for by Nicky Hilton Rothschild sparked a debate over etiquette at professional meals. Experts recommend choosing a dish around the average price and asking the host for advice.",
-      "link": "https://www.businessinsider.com/nicky-hilton-lobster-salad-drama-sparks-workplace-dining-etiquette-debate-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-12T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8901",
-      "title": "Microsoft’s proposed buyouts could affect 5 to 8% of eligible employees",
-      "description": "Microsoft had offered buyouts to 60,000 U.S. employees, with a deadline set for December 9. Enrollment represented between 5% and 8% of eligible employees in the organizations concerned, according to company executives.",
-      "link": "https://www.businessinsider.com/microsoft-job-buyouts-early-signs-low-employee-acceptance-rates-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-12T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9113",
-      "title": "Accenture’s U.S. CEO fired after undisclosed relationship",
-      "description": "John Walsh, who spent 40 years at Accenture and became one of its most powerful executives, was fired. He violated company policy by having an undisclosed personal relationship with a colleague.",
-      "link": "https://l.businessinsider.com/a/zc/21432/158d21de8ae148feb51eda95b2a9b458/fad65844bba24abca5884130a3c38d55",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-12T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9114",
-      "title": "Chief information security officers face growing pressure",
-      "description": "Chief information security officers face more powerful adversaries and limited understanding of their role among non-specialists. AI is exposing new vulnerabilities and enabling hackers to act faster and on a larger scale.",
-      "link": "https://l.businessinsider.com/a/zc/21432/158d21de8ae148feb51eda95b2a9b458/45ed789d9106432b920e90a2003eb72b",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-12T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9115",
-      "title": "In the U.S., erosion of rules benefits the powerful",
-      "description": "People in power appear able to act without consequences, while the wealthy grow richer and institutions weaken. This normalization of rule-breaking fuels the idea that rules are for losers.",
-      "link": "https://l.businessinsider.com/a/zc/21432/158d21de8ae148feb51eda95b2a9b458/30f426b9d2374d3da4d0bda50a8b39d6",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-12T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9118",
-      "title": "A Norman Rockwell painting boosts winter activity in a small town",
-      "description": "A Norman Rockwell painting is helping provide a winter economic boost to a small New England town.",
-      "link": "https://www.businessinsider.com/norman-rockwell-painting-stockbridge-small-business-strategy-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-12T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9119",
-      "title": "Mamdani rally on taxing the rich raises questions about consumption",
-      "description": "A Mamdani rally focused on taxing the rich raised, among other questions, how many steaks a person can reasonably consume.",
-      "link": "https://www.businessinsider.com/zohran-mamdani-nyc-tax-the-rich-rally-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-12T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9120",
-      "title": "Cyberattack blocks employees’ access to retirement accounts",
-      "description": "Employees of Principal Financial Group can no longer access their retirement accounts following a cybersecurity incident.",
-      "link": "https://www.businessinsider.com/principal-financial-locked-out-cyber-suspicious-activity-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-12T12:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
