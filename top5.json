@@ -1,86 +1,86 @@
 {
   "date": "2026-12-13",
-  "news_count": 35,
+  "news_count": 25,
   "top5": [
     {
       "rank": 1,
-      "id": "g9135",
-      "title": "OpenAI launches GPT-6.3 Astra",
-      "description": "OpenAI has launched GPT-6.3 Astra, capable of directly processing audio and video, 25% faster and at a lower cost per task. A new persistent mode allows Astra to work independently for hours or more than a day.",
-      "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "id": "g8826",
+      "title": "Black Forest Labs acquired by Mimic Robotics",
+      "description": "Black Forest Labs, creator of the FLUX image models, has been acquired by Mimic Robotics. More than 60 members of its team are joining the company specializing in industrial robots.",
+      "link": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
       "sources": [
-        "Techpresso"
+        "AI Gen Art"
       ],
-      "received_at": "2026-12-12T18:05+01:00",
+      "received_at": "2026-12-13T17:02+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI’s launch of a faster, cheaper multimodal model with persistent autonomous operation could materially accelerate competition and enterprise adoption of AI agents."
+      "followed_topic": null,
+      "why": "Mimic Robotics’ acquisition of Black Forest Labs brings a leading generative-image team and FLUX models into industrial robotics, signaling deeper convergence between generative AI and physical automation."
     },
     {
       "rank": 2,
-      "id": "g9138",
-      "title": "Huawei delivered more than one million Ascend AI chips in 2026",
-      "description": "Huawei delivered more than one million Ascend AI computing chips in 2026, exceeding forecasts. Its rotating chairman Eric Xu expects sales to increase tenfold over the next five years, despite China’s lag in advanced semiconductor manufacturing.",
-      "link": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+      "id": "g9035",
+      "title": "Gemini skills in Chrome can now run automatically",
+      "description": "Google has added three improvements to Gemini skills in Chrome on desktop. They can use reference files, be imported or downloaded in the open SKILL.md format, and run automatically when they match the page being viewed.",
+      "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
       "sources": [
-        "Techpresso"
+        "AI Gen Art"
       ],
-      "received_at": "2026-12-12T18:05+01:00",
+      "received_at": "2026-12-13T17:02+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Huawei’s delivery of more than one million Ascend chips signals growing Chinese AI-computing capacity despite restrictions on advanced semiconductor access."
+      "why": "Gemini’s ability to automatically run reusable skills inside Chrome moves AI agents closer to executing context-aware tasks directly across the web."
     },
     {
       "rank": 3,
-      "id": "g9139",
-      "title": "U.S. proposes limiting exports of quantum technologies",
-      "description": "The U.S. Commerce Department is proposing export licenses for certain quantum computing technologies, including cryogenic design software and large-scale cooling systems. The proposal cites national security risks.",
-      "link": "https://techxplore.com/news/2026-12-impose-export-quantum-technology.html",
+      "id": "g9178",
+      "title": "Personalized brain implant sharply reduces treatment-resistant depression",
+      "description": "A personalized brain implant was tested in six patients with severe, treatment-resistant depression. It analyzes brain activity and adjusts electrical stimulation; all saw their depression scores fall by more than half in eight weeks, with five entering remission.",
+      "link": "https://interestingengineering.com/science/chinese-brain-implant-achieves-100-response",
       "sources": [
-        "Techpresso"
+        "Superhuman"
       ],
-      "received_at": "2026-12-12T18:05+01:00",
+      "received_at": "2026-12-13T17:06+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Proposed U.S. export controls on quantum technologies could reshape global supply chains and intensify technology competition with China."
+      "why": "A personalized brain implant sharply reduced severe treatment-resistant depression in an early six-patient trial, highlighting a potentially transformative approach to neuropsychiatric care."
     },
     {
       "rank": 4,
-      "id": "g9140",
-      "title": "Maryland declares state of emergency after AI-linked cyberattacks",
-      "description": "The governor of Maryland declared a state of emergency following a wave of suspected AI-driven cyberattacks, including attacks on unemployment insurance systems. The attacks affected at least 17 states in six days and led to several portals being disabled.",
-      "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "id": "g9157",
+      "title": "Ideogram releases open-source image editor that runs on a single GPU",
+      "description": "Ideogram has released 4.6 Dev, an open-weight model capable of editing images from natural-language instructions while preserving the rest of the image. Its smaller versions fit on a 24 GB GPU, and its license allows free commercial use for companies generating less than one million dollars annually.",
+      "link": "https://ideogram.ai/models/4.6-dev",
       "sources": [
-        "Techpresso"
+        "AI Gen Art"
       ],
-      "received_at": "2026-12-12T18:05+01:00",
+      "received_at": "2026-12-13T17:02+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "AI-linked cyberattacks affecting at least 17 states and prompting Maryland to declare an emergency highlight an escalating operational and public-sector security threat."
+      "why": "Ideogram’s open-weight image editor, which can run on a single 24 GB GPU and permits limited commercial use, could accelerate affordable, locally deployable generative-media tools."
     },
     {
       "rank": 5,
-      "id": "g9136",
-      "title": "Netflix will pay $4 billion for the next two World Cups",
-      "description": "Netflix has secured U.S. streaming rights to the 2030 and 2034 FIFA Men’s World Cups for approximately $4 billion. All matches will be available with every Netflix plan.",
-      "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
+      "id": "g9164",
+      "title": "NASA’s Roman Space Telescope unveils its first images",
+      "description": "NASA’s Nancy Grace Roman Space Telescope has delivered its first images, showing the dense center of the Milky Way, stellar nurseries and distant galaxies with exceptional precision.",
+      "link": "https://archive.superhuman.ai/2130037478379663637",
       "sources": [
-        "Techpresso"
+        "Superhuman"
       ],
-      "received_at": "2026-12-12T18:05+01:00",
+      "received_at": "2026-12-13T17:06+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Netflix’s roughly $4 billion acquisition of U.S. World Cup rights marks a major shift in premium sports distribution and could reshape streaming economics."
+      "why": "The Roman Space Telescope’s first images mark the start of a major new astronomical survey capable of producing high-value discoveries about the Milky Way and distant galaxies."
     }
   ],
   "period": {
-    "from": "2026-12-12T13:25+01:00",
-    "to": "2026-12-13T13:25+01:00"
+    "from": "2026-12-12T19:25+01:00",
+    "to": "2026-12-13T19:25+01:00"
   },
-  "generated_at": "2026-12-13T13:25+01:00"
+  "generated_at": "2026-12-13T19:25+01:00"
 }
