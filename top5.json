@@ -1,24 +1,9 @@
 {
-  "date": "2026-12-12",
-  "news_count": 51,
+  "date": "2026-12-13",
+  "news_count": 45,
   "top5": [
     {
       "rank": 1,
-      "id": "g9135",
-      "title": "OpenAI launches GPT-6.3 Astra",
-      "description": "OpenAI has launched GPT-6.3 Astra, capable of directly processing audio and video, 25% faster and at a lower cost per task. A new persistent mode allows Astra to work independently for hours or more than a day.",
-      "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-12T18:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI’s GPT-6.3 Astra combines multimodal processing, lower costs, and persistent autonomous operation, potentially accelerating enterprise adoption of AI agents."
-    },
-    {
-      "rank": 2,
       "id": "g9138",
       "title": "Huawei delivered more than one million Ascend AI chips in 2026",
       "description": "Huawei delivered more than one million Ascend AI computing chips in 2026, exceeding forecasts. Its rotating chairman Eric Xu expects sales to increase tenfold over the next five years, despite China’s lag in advanced semiconductor manufacturing.",
@@ -30,25 +15,10 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Huawei’s delivery of more than one million Ascend AI chips signals a rapidly scaling Chinese alternative to Nvidia amid semiconductor and technology restrictions."
+      "why": "Huawei’s delivery of more than one million Ascend AI chips signals a significant expansion of China’s domestic AI-computing capacity despite semiconductor restrictions."
     },
     {
-      "rank": 3,
-      "id": "g9139",
-      "title": "U.S. proposes limiting exports of quantum technologies",
-      "description": "The U.S. Commerce Department is proposing export licenses for certain quantum computing technologies, including cryogenic design software and large-scale cooling systems. The proposal cites national security risks.",
-      "link": "https://techxplore.com/news/2026-12-impose-export-quantum-technology.html",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-12T18:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Proposed U.S. export controls on quantum-computing technologies could reshape global research, supply chains, and national-security competition."
-    },
-    {
-      "rank": 4,
+      "rank": 2,
       "id": "g9140",
       "title": "Maryland declares state of emergency after AI-linked cyberattacks",
       "description": "The governor of Maryland declared a state of emergency following a wave of suspected AI-driven cyberattacks, including attacks on unemployment insurance systems. The attacks affected at least 17 states in six days and led to several portals being disabled.",
@@ -60,7 +30,37 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "AI-linked cyberattacks affecting at least 17 states and forcing Maryland to declare an emergency show a potentially escalating threat to critical public services."
+      "why": "AI-linked cyberattacks affecting at least 17 states demonstrate a rapidly escalating operational and public-sector security risk."
+    },
+    {
+      "rank": 3,
+      "id": "g9135",
+      "title": "OpenAI launches GPT-6.3 Astra",
+      "description": "OpenAI has launched GPT-6.3 Astra, capable of directly processing audio and video, 25% faster and at a lower cost per task. A new persistent mode allows Astra to work independently for hours or more than a day.",
+      "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-12T18:05+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "OpenAI’s GPT-6.3 Astra combines multimodal processing, lower costs and extended autonomous operation, potentially accelerating enterprise adoption of AI agents."
+    },
+    {
+      "rank": 4,
+      "id": "g9139",
+      "title": "U.S. proposes limiting exports of quantum technologies",
+      "description": "The U.S. Commerce Department is proposing export licenses for certain quantum computing technologies, including cryogenic design software and large-scale cooling systems. The proposal cites national security risks.",
+      "link": "https://techxplore.com/news/2026-12-impose-export-quantum-technology.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-12T18:05+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Proposed U.S. export controls on quantum technologies show that national-security restrictions are broadening beyond advanced chips into the emerging quantum supply chain."
     },
     {
       "rank": 5,
@@ -75,12 +75,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Netflix’s roughly $4 billion acquisition of U.S. rights to two FIFA World Cups marks a major shift in the economics and distribution of premium live sports."
+      "why": "Netflix’s roughly $4 billion acquisition of U.S. World Cup streaming rights marks a major escalation in the competition for premium live sports and subscriber attention."
     }
   ],
   "period": {
-    "from": "2026-12-11T19:25+01:00",
-    "to": "2026-12-12T19:25+01:00"
+    "from": "2026-12-12T06:25+01:00",
+    "to": "2026-12-13T06:25+01:00"
   },
-  "generated_at": "2026-12-12T19:25+01:00"
+  "generated_at": "2026-12-13T06:25+01:00"
 }
