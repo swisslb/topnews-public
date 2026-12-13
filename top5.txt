@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-13
 
-Period: 2026-12-12T13:25+01:00 → 2026-12-13T13:25+01:00 · 35 news received
+Period: 2026-12-12T19:25+01:00 → 2026-12-13T19:25+01:00 · 25 news received
 
-## 1. OpenAI launches GPT-6.3 Astra
+## 1. Black Forest Labs acquired by Mimic Robotics
 
-**Why it matters:** OpenAI’s launch of a faster, cheaper multimodal model with persistent autonomous operation could materially accelerate competition and enterprise adoption of AI agents.
+**Why it matters:** Mimic Robotics’ acquisition of Black Forest Labs brings a leading generative-image team and FLUX models into industrial robotics, signaling deeper convergence between generative AI and physical automation.
 
-OpenAI has launched GPT-6.3 Astra, capable of directly processing audio and video, 25% faster and at a lower cost per task. A new persistent mode allows Astra to work independently for hours or more than a day.
+Black Forest Labs, creator of the FLUX image models, has been acquired by Mimic Robotics. More than 60 members of its team are joining the company specializing in industrial robots.
 
-- Link: https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
+- Link: https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics
+- Sources: AI Gen Art
+- Received: 2026-12-13T17:02+01:00
 
-## 2. Huawei delivered more than one million Ascend AI chips in 2026
+## 2. Gemini skills in Chrome can now run automatically
 
-**Why it matters:** Huawei’s delivery of more than one million Ascend chips signals growing Chinese AI-computing capacity despite restrictions on advanced semiconductor access.
+**Why it matters:** Gemini’s ability to automatically run reusable skills inside Chrome moves AI agents closer to executing context-aware tasks directly across the web.
 
-Huawei delivered more than one million Ascend AI computing chips in 2026, exceeding forecasts. Its rotating chairman Eric Xu expects sales to increase tenfold over the next five years, despite China’s lag in advanced semiconductor manufacturing.
+Google has added three improvements to Gemini skills in Chrome on desktop. They can use reference files, be imported or downloaded in the open SKILL.md format, and run automatically when they match the page being viewed.
 
-- Link: https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
+- Link: https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
+- Sources: AI Gen Art
+- Received: 2026-12-13T17:02+01:00
 
-## 3. U.S. proposes limiting exports of quantum technologies
+## 3. Personalized brain implant sharply reduces treatment-resistant depression
 
-**Why it matters:** Proposed U.S. export controls on quantum technologies could reshape global supply chains and intensify technology competition with China.
+**Why it matters:** A personalized brain implant sharply reduced severe treatment-resistant depression in an early six-patient trial, highlighting a potentially transformative approach to neuropsychiatric care.
 
-The U.S. Commerce Department is proposing export licenses for certain quantum computing technologies, including cryogenic design software and large-scale cooling systems. The proposal cites national security risks.
+A personalized brain implant was tested in six patients with severe, treatment-resistant depression. It analyzes brain activity and adjusts electrical stimulation; all saw their depression scores fall by more than half in eight weeks, with five entering remission.
 
-- Link: https://techxplore.com/news/2026-12-impose-export-quantum-technology.html
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
+- Link: https://interestingengineering.com/science/chinese-brain-implant-achieves-100-response
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
 
-## 4. Maryland declares state of emergency after AI-linked cyberattacks
+## 4. Ideogram releases open-source image editor that runs on a single GPU
 
-**Why it matters:** AI-linked cyberattacks affecting at least 17 states and prompting Maryland to declare an emergency highlight an escalating operational and public-sector security threat.
+**Why it matters:** Ideogram’s open-weight image editor, which can run on a single 24 GB GPU and permits limited commercial use, could accelerate affordable, locally deployable generative-media tools.
 
-The governor of Maryland declared a state of emergency following a wave of suspected AI-driven cyberattacks, including attacks on unemployment insurance systems. The attacks affected at least 17 states in six days and led to several portals being disabled.
+Ideogram has released 4.6 Dev, an open-weight model capable of editing images from natural-language instructions while preserving the rest of the image. Its smaller versions fit on a 24 GB GPU, and its license allows free commercial use for companies generating less than one million dollars annually.
 
-- Link: https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
+- Link: https://ideogram.ai/models/4.6-dev
+- Sources: AI Gen Art
+- Received: 2026-12-13T17:02+01:00
 
-## 5. Netflix will pay $4 billion for the next two World Cups
+## 5. NASA’s Roman Space Telescope unveils its first images
 
-**Why it matters:** Netflix’s roughly $4 billion acquisition of U.S. World Cup rights marks a major shift in premium sports distribution and could reshape streaming economics.
+**Why it matters:** The Roman Space Telescope’s first images mark the start of a major new astronomical survey capable of producing high-value discoveries about the Milky Way and distant galaxies.
 
-Netflix has secured U.S. streaming rights to the 2030 and 2034 FIFA Men’s World Cups for approximately $4 billion. All matches will be available with every Netflix plan.
+NASA’s Nancy Grace Roman Space Telescope has delivered its first images, showing the dense center of the Milky Way, stellar nurseries and distant galaxies with exceptional precision.
 
-- Link: https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal
-- Sources: Techpresso
-- Received: 2026-12-12T18:05+01:00
+- Link: https://archive.superhuman.ai/2130037478379663637
+- Sources: Superhuman
+- Received: 2026-12-13T17:06+01:00
