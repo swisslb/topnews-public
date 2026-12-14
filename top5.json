@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-13",
-  "news_count": 25,
+  "date": "2026-12-14",
+  "news_count": 41,
   "top5": [
     {
       "rank": 1,
-      "id": "g8826",
-      "title": "Black Forest Labs acquired by Mimic Robotics",
-      "description": "Black Forest Labs, creator of the FLUX image models, has been acquired by Mimic Robotics. More than 60 members of its team are joining the company specializing in industrial robots.",
-      "link": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "id": "g9180",
+      "title": "Open-weight models account for 62% of Vercel’s AI tokens",
+      "description": "According to Vercel’s annual report, open-weight models rose from 7% of tokens in December 2025 to 62% in November 2026, accounting for about 31% of spending. Chinese models from Z.ai, Moonshot AI and Kimi also grew sharply.",
+      "link": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
       "sources": [
-        "AI Gen Art"
+        "The Neuron"
       ],
-      "received_at": "2026-12-13T17:02+01:00",
+      "received_at": "2026-12-13T19:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Mimic Robotics’ acquisition of Black Forest Labs brings a leading generative-image team and FLUX models into industrial robotics, signaling deeper convergence between generative AI and physical automation."
+      "why": "Open-weight models’ rise to 62% of Vercel’s AI token usage signals a major shift in model economics, competitive dynamics and demand away from proprietary systems."
     },
     {
       "rank": 2,
-      "id": "g9035",
-      "title": "Gemini skills in Chrome can now run automatically",
-      "description": "Google has added three improvements to Gemini skills in Chrome on desktop. They can use reference files, be imported or downloaded in the open SKILL.md format, and run automatically when they match the page being viewed.",
-      "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "id": "g9184",
+      "title": "Exa raises $500 million for search designed for AI agents",
+      "description": "Exa has raised $500 million at a $7 billion valuation to expand its search engine for AI agents to real-time data, such as flight schedules.",
+      "link": "https://exa.ai/blog/announcing-series-d",
       "sources": [
-        "AI Gen Art"
+        "The Neuron"
       ],
-      "received_at": "2026-12-13T17:02+01:00",
+      "received_at": "2026-12-13T19:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Gemini’s ability to automatically run reusable skills inside Chrome moves AI agents closer to executing context-aware tasks directly across the web."
+      "why": "Exa’s $500 million funding round at a $7 billion valuation shows that search infrastructure for AI agents is emerging as a major investment and platform category."
     },
     {
       "rank": 3,
-      "id": "g9178",
-      "title": "Personalized brain implant sharply reduces treatment-resistant depression",
-      "description": "A personalized brain implant was tested in six patients with severe, treatment-resistant depression. It analyzes brain activity and adjusts electrical stimulation; all saw their depression scores fall by more than half in eight weeks, with five entering remission.",
-      "link": "https://interestingengineering.com/science/chinese-brain-implant-achieves-100-response",
+      "id": "g8975",
+      "title": "The UK investigates Meta over AI assistants in WhatsApp",
+      "description": "The UK competition regulator has opened an investigation into Meta over restrictions imposed on competing AI assistants in WhatsApp.",
+      "link": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
       "sources": [
-        "Superhuman"
+        "The Neuron"
       ],
-      "received_at": "2026-12-13T17:06+01:00",
+      "received_at": "2026-12-13T19:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "A personalized brain implant sharply reduced severe treatment-resistant depression in an early six-patient trial, highlighting a potentially transformative approach to neuropsychiatric care."
+      "why": "The UK’s investigation into Meta’s treatment of competing AI assistants in WhatsApp could produce an important competition precedent for AI distribution and platform access."
     },
     {
       "rank": 4,
-      "id": "g9157",
-      "title": "Ideogram releases open-source image editor that runs on a single GPU",
-      "description": "Ideogram has released 4.6 Dev, an open-weight model capable of editing images from natural-language instructions while preserving the rest of the image. Its smaller versions fit on a 24 GB GPU, and its license allows free commercial use for companies generating less than one million dollars annually.",
-      "link": "https://ideogram.ai/models/4.6-dev",
+      "id": "g9190",
+      "title": "OpenAI, Microsoft, Nvidia and Notion want to make AI tools portable",
+      "description": "The four companies have committed to making instructions, files and skills easier to transfer and reuse from one AI agent to another.",
+      "link": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTdNKbFWjgLNDOP-KWu7IB1M3epMItlivvnQoEYbdkBJ99w1SmqF4Q_YGE1F_Wj6Kq8mpqGASuIfGvX1mrG-z16a0ZVQ9D1jYpiOroXuUqyQlb3jXP8GfN4KDJILzjrLcgbNdz6mEb7txAZyIWPcwepeABBhXCzGo6uuaTwho4YSc0Ihkj2a1cGyxXFhA5C1NVKiHNh5GNXeWkEq_YO2KnxQ7_qIHl6u0nCMf85M7XIILkBFTi2D4Kz-l1SqeZ-gjthObAg1kWG5IqKO-FqpNQudU9VKIh-FNfxXH479e2XNu-WudxTV_RS9D0Ivnb155REjEdj_NHgMD4modb49RMYubyXJ3LDYBkCyLy4R4JooktyZ4NZxlhMgb8Lkxoayl2CIzXyuLu-fW4mxtEWJZvirVlex2Yt1oreZ3EUvTlQwxwTT159l97UkNHekefBTJzeejtr8FxJ_60HDC1uJO_rV6K5Xkd6xxIihLjBpqvY4JKJdcR1MKAIzyI4VaaxDTqbvpkWq4ZbG1O2g9MmJ75jtNKtoHv5crfhY9WP_k7Jr9fH7CzINjF3nTQ6bhmtCLoxvOwYWsDHjQOwq06yylRlJkyDkhetvMHKJSjNDfHOeTmnX5ZCX8xSkQ8a_rC0hG-MnbKgZT-ITrxn25sEpJWpY281BJfzWp1h0rDHEl0OjP4F3jhfyvp_jezdJK5rDVuo02MNvzxoW_HlJ11TsAyKWZ1QCDbh9Q_n7662AWgduu2UMWLBwmmOWgRxy75JnG23KLeroCD2WlFI14bL1pYil/4wj/lWhll4ODSEqS8LxicQ9ZOw/h51/h001.HbLspVJLNsF1dnEj0EzSV46X1p_K_qVZPFFYdmDVss8",
       "sources": [
-        "AI Gen Art"
+        "The Neuron"
       ],
-      "received_at": "2026-12-13T17:02+01:00",
+      "received_at": "2026-12-13T19:31+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": null,
-      "why": "Ideogram’s open-weight image editor, which can run on a single 24 GB GPU and permits limited commercial use, could accelerate affordable, locally deployable generative-media tools."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "OpenAI, Microsoft, Nvidia and Notion’s portability initiative could reduce vendor lock-in by making AI instructions, files and skills reusable across competing agents."
     },
     {
       "rank": 5,
-      "id": "g9164",
-      "title": "NASA’s Roman Space Telescope unveils its first images",
-      "description": "NASA’s Nancy Grace Roman Space Telescope has delivered its first images, showing the dense center of the Milky Way, stellar nurseries and distant galaxies with exceptional precision.",
-      "link": "https://archive.superhuman.ai/2130037478379663637",
+      "id": "g8808",
+      "title": "Google rolls out Gemini Work Agent for businesses",
+      "description": "Google has rolled out Gemini Work Agent for businesses worldwide. It can draft replies, transfer data to Sheets, and coordinate calendars.",
+      "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
       "sources": [
-        "Superhuman"
+        "The Neuron"
       ],
-      "received_at": "2026-12-13T17:06+01:00",
+      "received_at": "2026-12-13T19:31+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The Roman Space Telescope’s first images mark the start of a major new astronomical survey capable of producing high-value discoveries about the Milky Way and distant galaxies."
+      "why": "Google’s worldwide rollout of Gemini Work Agent brings autonomous email, spreadsheet and calendar workflows into mainstream enterprise software, intensifying competition in workplace AI."
     }
   ],
   "period": {
-    "from": "2026-12-12T19:25+01:00",
-    "to": "2026-12-13T19:25+01:00"
+    "from": "2026-12-13T06:25+01:00",
+    "to": "2026-12-14T06:25+01:00"
   },
-  "generated_at": "2026-12-13T19:25+01:00"
+  "generated_at": "2026-12-14T06:25+01:00"
 }
