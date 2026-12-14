@@ -1,53 +1,53 @@
-# Top 5 news of the day — 2026-12-13
+# Top 5 news of the day — 2026-12-14
 
-Period: 2026-12-12T19:25+01:00 → 2026-12-13T19:25+01:00 · 25 news received
+Period: 2026-12-13T06:25+01:00 → 2026-12-14T06:25+01:00 · 41 news received
 
-## 1. Black Forest Labs acquired by Mimic Robotics
+## 1. Open-weight models account for 62% of Vercel’s AI tokens
 
-**Why it matters:** Mimic Robotics’ acquisition of Black Forest Labs brings a leading generative-image team and FLUX models into industrial robotics, signaling deeper convergence between generative AI and physical automation.
+**Why it matters:** Open-weight models’ rise to 62% of Vercel’s AI token usage signals a major shift in model economics, competitive dynamics and demand away from proprietary systems.
 
-Black Forest Labs, creator of the FLUX image models, has been acquired by Mimic Robotics. More than 60 members of its team are joining the company specializing in industrial robots.
+According to Vercel’s annual report, open-weight models rose from 7% of tokens in December 2025 to 62% in November 2026, accounting for about 31% of spending. Chinese models from Z.ai, Moonshot AI and Kimi also grew sharply.
 
-- Link: https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics
-- Sources: AI Gen Art
-- Received: 2026-12-13T17:02+01:00
+- Link: https://vercel.com/blog/the-state-of-production-ai-in-2026
+- Sources: The Neuron
+- Received: 2026-12-13T19:31+01:00
 
-## 2. Gemini skills in Chrome can now run automatically
+## 2. Exa raises $500 million for search designed for AI agents
 
-**Why it matters:** Gemini’s ability to automatically run reusable skills inside Chrome moves AI agents closer to executing context-aware tasks directly across the web.
+**Why it matters:** Exa’s $500 million funding round at a $7 billion valuation shows that search infrastructure for AI agents is emerging as a major investment and platform category.
 
-Google has added three improvements to Gemini skills in Chrome on desktop. They can use reference files, be imported or downloaded in the open SKILL.md format, and run automatically when they match the page being viewed.
+Exa has raised $500 million at a $7 billion valuation to expand its search engine for AI agents to real-time data, such as flight schedules.
 
-- Link: https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
-- Sources: AI Gen Art
-- Received: 2026-12-13T17:02+01:00
+- Link: https://exa.ai/blog/announcing-series-d
+- Sources: The Neuron
+- Received: 2026-12-13T19:31+01:00
 
-## 3. Personalized brain implant sharply reduces treatment-resistant depression
+## 3. The UK investigates Meta over AI assistants in WhatsApp
 
-**Why it matters:** A personalized brain implant sharply reduced severe treatment-resistant depression in an early six-patient trial, highlighting a potentially transformative approach to neuropsychiatric care.
+**Why it matters:** The UK’s investigation into Meta’s treatment of competing AI assistants in WhatsApp could produce an important competition precedent for AI distribution and platform access.
 
-A personalized brain implant was tested in six patients with severe, treatment-resistant depression. It analyzes brain activity and adjusts electrical stimulation; all saw their depression scores fall by more than half in eight weeks, with five entering remission.
+The UK competition regulator has opened an investigation into Meta over restrictions imposed on competing AI assistants in WhatsApp.
 
-- Link: https://interestingengineering.com/science/chinese-brain-implant-achieves-100-response
-- Sources: Superhuman
-- Received: 2026-12-13T17:06+01:00
+- Link: https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk
+- Sources: The Neuron
+- Received: 2026-12-13T19:31+01:00
 
-## 4. Ideogram releases open-source image editor that runs on a single GPU
+## 4. OpenAI, Microsoft, Nvidia and Notion want to make AI tools portable
 
-**Why it matters:** Ideogram’s open-weight image editor, which can run on a single 24 GB GPU and permits limited commercial use, could accelerate affordable, locally deployable generative-media tools.
+**Why it matters:** OpenAI, Microsoft, Nvidia and Notion’s portability initiative could reduce vendor lock-in by making AI instructions, files and skills reusable across competing agents.
 
-Ideogram has released 4.6 Dev, an open-weight model capable of editing images from natural-language instructions while preserving the rest of the image. Its smaller versions fit on a 24 GB GPU, and its license allows free commercial use for companies generating less than one million dollars annually.
+The four companies have committed to making instructions, files and skills easier to transfer and reuse from one AI agent to another.
 
-- Link: https://ideogram.ai/models/4.6-dev
-- Sources: AI Gen Art
-- Received: 2026-12-13T17:02+01:00
+- Link: https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTdNKbFWjgLNDOP-KWu7IB1M3epMItlivvnQoEYbdkBJ99w1SmqF4Q_YGE1F_Wj6Kq8mpqGASuIfGvX1mrG-z16a0ZVQ9D1jYpiOroXuUqyQlb3jXP8GfN4KDJILzjrLcgbNdz6mEb7txAZyIWPcwepeABBhXCzGo6uuaTwho4YSc0Ihkj2a1cGyxXFhA5C1NVKiHNh5GNXeWkEq_YO2KnxQ7_qIHl6u0nCMf85M7XIILkBFTi2D4Kz-l1SqeZ-gjthObAg1kWG5IqKO-FqpNQudU9VKIh-FNfxXH479e2XNu-WudxTV_RS9D0Ivnb155REjEdj_NHgMD4modb49RMYubyXJ3LDYBkCyLy4R4JooktyZ4NZxlhMgb8Lkxoayl2CIzXyuLu-fW4mxtEWJZvirVlex2Yt1oreZ3EUvTlQwxwTT159l97UkNHekefBTJzeejtr8FxJ_60HDC1uJO_rV6K5Xkd6xxIihLjBpqvY4JKJdcR1MKAIzyI4VaaxDTqbvpkWq4ZbG1O2g9MmJ75jtNKtoHv5crfhY9WP_k7Jr9fH7CzINjF3nTQ6bhmtCLoxvOwYWsDHjQOwq06yylRlJkyDkhetvMHKJSjNDfHOeTmnX5ZCX8xSkQ8a_rC0hG-MnbKgZT-ITrxn25sEpJWpY281BJfzWp1h0rDHEl0OjP4F3jhfyvp_jezdJK5rDVuo02MNvzxoW_HlJ11TsAyKWZ1QCDbh9Q_n7662AWgduu2UMWLBwmmOWgRxy75JnG23KLeroCD2WlFI14bL1pYil/4wj/lWhll4ODSEqS8LxicQ9ZOw/h51/h001.HbLspVJLNsF1dnEj0EzSV46X1p_K_qVZPFFYdmDVss8
+- Sources: The Neuron
+- Received: 2026-12-13T19:31+01:00
 
-## 5. NASA’s Roman Space Telescope unveils its first images
+## 5. Google rolls out Gemini Work Agent for businesses
 
-**Why it matters:** The Roman Space Telescope’s first images mark the start of a major new astronomical survey capable of producing high-value discoveries about the Milky Way and distant galaxies.
+**Why it matters:** Google’s worldwide rollout of Gemini Work Agent brings autonomous email, spreadsheet and calendar workflows into mainstream enterprise software, intensifying competition in workplace AI.
 
-NASA’s Nancy Grace Roman Space Telescope has delivered its first images, showing the dense center of the Milky Way, stellar nurseries and distant galaxies with exceptional precision.
+Google has rolled out Gemini Work Agent for businesses worldwide. It can draft replies, transfer data to Sheets, and coordinate calendars.
 
-- Link: https://archive.superhuman.ai/2130037478379663637
-- Sources: Superhuman
-- Received: 2026-12-13T17:06+01:00
+- Link: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
+- Sources: The Neuron
+- Received: 2026-12-13T19:31+01:00
