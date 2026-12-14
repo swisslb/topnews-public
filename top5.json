@@ -1,24 +1,43 @@
 {
   "date": "2026-12-14",
-  "news_count": 91,
+  "news_count": 110,
   "top5": [
     {
       "rank": 1,
-      "id": "g9213",
-      "title": "Hulud AI worm traps Claude Code, Cursor and Gemini CLI",
-      "description": "A variant of the Shai-Hulud worm infected approximately 385 GitHub repositories in 44 minutes. It installs configuration files that launch a credential stealer as soon as an AI agent opens a compromised project.",
-      "link": "https://www.air.security/blog-posts/ai-hulud",
+      "id": "g9135",
+      "title": "OpenAI launches GPT‑6.3 Astra in ChatGPT, Codex and the API",
+      "description": "OpenAI is rolling out GPT‑6.3 Astra in ChatGPT, Codex and the API, with direct audio and video analysis. The company reports 25% faster execution in standard and fast API modes, as well as a new beta option allowing the model to work toward a goal for up to 24 hours per turn.",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "sources": [
+        "TLDR IT",
+        "TLDR",
+        "Superhuman",
+        "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-14T11:01+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-14T14:56+01:00",
+      "covered_by": 5,
       "favorite": false,
-      "followed_topic": null,
-      "why": "The Hulud AI worm compromised hundreds of GitHub repositories in minutes and stole credentials when coding agents opened them, exposing a major new software-supply-chain risk."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "OpenAI’s GPT-6.3 Astra rollout, including direct audio/video analysis and 24-hour goal-oriented execution, could materially raise expectations for AI capabilities, workloads and infrastructure demand."
     },
     {
       "rank": 2,
+      "id": "g9184",
+      "title": "Exa raises $500 million for search designed for AI agents",
+      "description": "Exa raised $500 million at a $7 billion valuation to expand its search engine for AI agents to real-time data, such as flight schedules.",
+      "link": "https://exa.ai/blog/announcing-series-d",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Exa’s $500 million financing at a $7 billion valuation signals major investor confidence in search infrastructure built specifically for AI agents and real-time data."
+    },
+    {
+      "rank": 3,
       "id": "g9180",
       "title": "Open-weight models account for 62% of Vercel’s AI tokens",
       "description": "According to Vercel’s annual report, open-weight models rose from 7% of tokens in December 2025 to 62% in November 2026, accounting for about 31% of spending. Chinese models from Z.ai, Moonshot AI and Kimi also made significant gains.",
@@ -30,22 +49,7 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Open-weight models’ share of Vercel’s AI-token usage surged from 7% to 62% in under a year, signaling a potentially significant shift in AI economics and competitive power."
-    },
-    {
-      "rank": 3,
-      "id": "g9231",
-      "title": "The U.S. economy is betting everything on artificial intelligence",
-      "description": "Massive AI investments are pushing the U.S. economy to rely on its growth, while other sectors struggle to keep up. This concentration creates a significant risk as the technology’s return on investment remains uncertain.",
-      "link": "https://l.businessinsider.com/a/zc/21432/6a3eb05b305f447588958cafa0958a12/2fbceba6bbd14538bf17aa423670bbf9",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-14T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "The U.S. economy’s growing dependence on AI investment creates a broad market vulnerability if productivity gains and returns fail to justify the spending."
+      "why": "Vercel’s shift from 7% to 62% open-weight-model usage in one year indicates rapidly changing model economics and intensifying competitive pressure on proprietary AI providers."
     },
     {
       "rank": 4,
@@ -60,27 +64,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The UK’s investigation into Meta’s restrictions on competing AI assistants in WhatsApp could shape how platform owners control access to emerging AI distribution channels."
+      "why": "The UK competition investigation into Meta’s treatment of rival AI assistants in WhatsApp could establish an important precedent for platform access and AI distribution regulation."
     },
     {
       "rank": 5,
-      "id": "g9236",
-      "title": "Meta’s Louisiana data center is reshaping America’s energy map",
-      "description": "Meta’s Hyperion facility could become one of the world’s largest AI server farms. The energy needs of these campuses are upending local communities, bringing both forced departures and economic opportunities.",
-      "link": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
+      "id": "g9141",
+      "title": "Most Texas data center projects still have no customer",
+      "description": "Of 429 proposed data centers in Texas awaiting a grid connection, 286 had not yet found a customer. The operator ERCOT reclassified 18 projects, while speculative requests make it harder to estimate actual electricity needs.",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
       "sources": [
-        "Business Insider"
+        "TLDR IT"
       ],
-      "received_at": "2026-12-14T12:15+01:00",
+      "received_at": "2026-12-14T14:56+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Meta’s massive Louisiana data center illustrates how AI infrastructure is reshaping energy demand, local economies and communities—constraints that could limit future expansion."
+      "why": "The large number of proposed Texas data centers without customers highlights the risk of speculative AI infrastructure investment and complicates forecasts for electricity demand and grid planning."
     }
   ],
   "period": {
-    "from": "2026-12-13T13:25+01:00",
-    "to": "2026-12-14T13:25+01:00"
+    "from": "2026-12-13T19:25+01:00",
+    "to": "2026-12-14T19:25+01:00"
   },
-  "generated_at": "2026-12-14T13:25+01:00"
+  "generated_at": "2026-12-14T19:25+01:00"
 }
