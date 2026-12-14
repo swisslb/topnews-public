@@ -1,11 +1,246 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "period": {
-    "from": "2026-12-12T19:25+01:00",
-    "to": "2026-12-13T19:25+01:00"
+    "from": "2026-12-13T06:25+01:00",
+    "to": "2026-12-14T06:25+01:00"
   },
-  "news_count": 25,
+  "news_count": 41,
   "news": [
+    {
+      "id": "g9035",
+      "title": "Chrome lets users create reusable Gemini skills",
+      "description": "Chrome’s latest update lets users give instructions to Gemini, save them as a skill, and reuse them on articles opened in the browser.",
+      "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "sources": [
+        "The Neuron",
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9188",
+      "title": "Gemini Images offers a gallery of visual styles",
+      "description": "Johnnie Manzari, the former head of iPhone camera design, redesigned Gemini’s Images tab to let users choose a visual style from a gallery before writing a prompt.",
+      "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g9190",
+      "title": "OpenAI, Microsoft, Nvidia and Notion want to make AI tools portable",
+      "description": "The four companies have committed to making instructions, files and skills easier to transfer and reuse from one AI agent to another.",
+      "link": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTdNKbFWjgLNDOP-KWu7IB1M3epMItlivvnQoEYbdkBJ99w1SmqF4Q_YGE1F_Wj6Kq8mpqGASuIfGvX1mrG-z16a0ZVQ9D1jYpiOroXuUqyQlb3jXP8GfN4KDJILzjrLcgbNdz6mEb7txAZyIWPcwepeABBhXCzGo6uuaTwho4YSc0Ihkj2a1cGyxXFhA5C1NVKiHNh5GNXeWkEq_YO2KnxQ7_qIHl6u0nCMf85M7XIILkBFTi2D4Kz-l1SqeZ-gjthObAg1kWG5IqKO-FqpNQudU9VKIh-FNfxXH479e2XNu-WudxTV_RS9D0Ivnb155REjEdj_NHgMD4modb49RMYubyXJ3LDYBkCyLy4R4JooktyZ4NZxlhMgb8Lkxoayl2CIzXyuLu-fW4mxtEWJZvirVlex2Yt1oreZ3EUvTlQwxwTT159l97UkNHekefBTJzeejtr8FxJ_60HDC1uJO_rV6K5Xkd6xxIihLjBpqvY4JKJdcR1MKAIzyI4VaaxDTqbvpkWq4ZbG1O2g9MmJ75jtNKtoHv5crfhY9WP_k7Jr9fH7CzINjF3nTQ6bhmtCLoxvOwYWsDHjQOwq06yylRlJkyDkhetvMHKJSjNDfHOeTmnX5ZCX8xSkQ8a_rC0hG-MnbKgZT-ITrxn25sEpJWpY281BJfzWp1h0rDHEl0OjP4F3jhfyvp_jezdJK5rDVuo02MNvzxoW_HlJ11TsAyKWZ1QCDbh9Q_n7662AWgduu2UMWLBwmmOWgRxy75JnG23KLeroCD2WlFI14bL1pYil/4wj/lWhll4ODSEqS8LxicQ9ZOw/h51/h001.HbLspVJLNsF1dnEj0EzSV46X1p_K_qVZPFFYdmDVss8",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g8833",
+      "title": "OpenAI adds safety controls to ChatGPT",
+      "description": "ChatGPT can now end a conversation when there are persistent signs of violent intent and suspend an account for 24 hours if the behavior continues.",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9196",
+      "title": "Awwwards generates a complete website from a single line",
+      "description": "The /awwwards skill creates a complete website from a single line. It combines creative direction, design and development, checks the site in a real browser, and is free and open source.",
+      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8194-a8d4-e87b6ec2ebd1",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9197",
+      "title": "Pptx creates fully editable PowerPoint presentations",
+      "description": "The pptx skill can turn notes into a presentation or add slides to a corporate template. It works in Claude, is free, and produces PowerPoint files that remain editable.",
+      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8121-93e7-c811149b3ebf",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9180",
+      "title": "Open-weight models account for 62% of Vercel’s AI tokens",
+      "description": "According to Vercel’s annual report, open-weight models rose from 7% of tokens in December 2025 to 62% in November 2026, accounting for about 31% of spending. Chinese models from Z.ai, Moonshot AI and Kimi also made significant gains.",
+      "link": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9181",
+      "title": "DoorDash, Zapier and Airbnb combine small and large AI models",
+      "description": "DoorDash trains a small model using examples labeled by a more powerful model. Zapier reserves fast models for simple tasks, while Airbnb uses an open-weight model to detect violations of its payment and pricing policies.",
+      "link": "https://careersatdoordash.com/blog/small-language-models-to-serve-more-relevant-doordash-search-ads/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9182",
+      "title": "Google Search Live displays visual answers during conversations",
+      "description": "Google Search Live now displays answers on screen while the user speaks, with visuals and links that can be viewed throughout the conversation.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9184",
+      "title": "Exa raises $500 million for search designed for AI agents",
+      "description": "Exa raised $500 million at a $7 billion valuation to expand its search engine for AI agents to real-time data, such as flight schedules.",
+      "link": "https://exa.ai/blog/announcing-series-d",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8821",
+      "title": "A downloadable Kimi model rivals Claude in cybersecurity tests",
+      "description": "The UK’s AI security institute found that Moonshot’s downloadable Kimi K3.1 Pro model achieved results comparable to Anthropic’s Claude Mythos 5 in simulated cybersecurity tests.",
+      "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9186",
+      "title": "An MIT model detects antidepressant use during sleep",
+      "description": "An AI model from MIT CSAIL detects signs of antidepressant use in breathing during sleep, which could help clinicians identify treatment interruptions.",
+      "link": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9187",
+      "title": "An Australian font makes text unreadable to scraping bots",
+      "description": "Australian researchers have designed a new font that remains readable on screen but turns words into gibberish when a bot attempts to extract the text.",
+      "link": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9189",
+      "title": "Meta, Google DeepMind and Dana-Farber apply AI to medical research",
+      "description": "The three organizations use AI to detect crises, predict the enzymes that control proteins, and group cancer patients according to the genetics of their tumors.",
+      "link": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTd-dNMh3ks4GEkf4UWZK7vNEYZCtH53OO4P2WpPSFNhw0fzR0hTOf7t4i5h6ZHvzprH28cclyBO8t27AXfVVIxmPu2lL73C8CCHCp1TZRXD4YBuq7dwD6XRtgcbkSN6vICVZWToFzYiHuxna_-FCwrtex53qZ-Yp2imHo9bmtDkJSq-C4YEycfaeB-UnEQFal1067HCe37raNAXfiO18eilVeiRFKzDDRrOhxx8AjqD9XSi0_954qe03l3CJV_wXcXhjH30oIqqtXU-jitBADF4BmAvEt561mYlZwqGjQzlIxZ6_kcBk0ICQQ1WB5aSfq28YE1JazrUD8BsIkRysU9cdoaHlnQMM4EhblT3NkZallmvJ6sIV-twBxXQp0ST7lttKM0X3aDzZJd7WVvPlL_OXXU40EP7PchHjO_5mOMUjevCBebYNosXIbGttji0yS-Bo518uGyDfE6YRQJjLu6z7e-q3Qpm-reL5qimf2rIQYl1gDfDl9puw6bHgM82LT9kLJVwzo88x_ryxzLzKTb89kNoKp010KCUQAnuaM8v_bWqvlHIUR3fPiRrr2OIDbYCxAFFyK8xQeKQxfnpTZ4kzIczSaBwP0DPEtnoE_moIruFB09tnzESHJDn7VIvvo5w4MfXoPQGfgfmJQq-9TRMLOAOGeSOkruIra4iGWSdzL9I5JUVhIub3RbhoqUKjgWnLa41esMbC3EtJZNncV5oS1DsVqaMykiG0DsK40e7AQ/4wj/lWhll4ODSEqS8LxicQ9ZOw/h50/h001.zPktdp44jUdeMBlfg4wQmUBaa3M-XZ1a36e-SsB6acM",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9191",
+      "title": "Microsoft asks Congress to pass AI safety laws",
+      "description": "Microsoft asked the U.S. Congress to pass AI safety laws. Anthropic, for its part, has prohibited Claude users from seeking new ways to break widely used encryption systems.",
+      "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8975",
+      "title": "The UK investigates Meta over AI assistants in WhatsApp",
+      "description": "The UK competition regulator has opened an investigation into Meta over restrictions imposed on competing AI assistants in WhatsApp.",
+      "link": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g8808",
+      "title": "Google rolls out Gemini Work Agent for businesses",
+      "description": "Google has rolled out Gemini Work Agent for businesses worldwide. It can draft replies, transfer data to Sheets, and coordinate calendars.",
+      "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9195",
+      "title": "Cohere Transcribe 2 timestamps every transcribed word",
+      "description": "Cohere Transcribe 2 adds a timestamp to every transcribed word. Its Nano version can run directly on the user’s device.",
+      "link": "https://cohere.com/blog/transcribe-2",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-13T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
     {
       "id": "g9179",
       "title": "The United States, a Kingdom of Special Privileges",
@@ -111,9 +346,9 @@
       "followed_topic": null
     },
     {
-      "id": "g9170",
-      "title": "Muse Charm Lets Users Talk to Meta’s AI Agent Without Opening Their Phone",
-      "description": "Muse Charm is a Tamagotchi-inspired device that lets users interact with Muse, Meta’s AI agent, without directly using their phone.",
+      "id": "g8043",
+      "title": "Muse Charm lets users talk to Meta’s AI agent without opening their phone",
+      "description": "Muse Charm is a Tamagotchi-inspired device that lets users converse with Muse, Meta’s AI agent, without directly using their phone.",
       "link": "https://www.meta.com/muse-charm/",
       "sources": [
         "Superhuman"
@@ -254,19 +489,6 @@
       "followed_topic": null
     },
     {
-      "id": "g9035",
-      "title": "Gemini Skills in Chrome Can Now Run Automatically",
-      "description": "Google has added three improvements to Gemini skills in Chrome on desktop. They can use reference files, be imported or downloaded in the open SKILL.md format, and run automatically when they match the page being viewed.",
-      "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-      "sources": [
-        "AI Gen Art"
-      ],
-      "received_at": "2026-12-13T17:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g8826",
       "title": "Black Forest Labs Acquired by Mimic Robotics",
       "description": "Black Forest Labs, creator of the FLUX image models, has been acquired by Mimic Robotics. More than 60 members of its team are joining the company specializing in industrial robots.",
@@ -314,19 +536,6 @@
         "AI Gen Art"
       ],
       "received_at": "2026-12-13T17:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9016",
-      "title": "AI agents will move from executing tasks to taking responsibility",
-      "description": "Pascal Bornet predicts that AI agents will be able to identify automation opportunities on their own, propose solutions and take responsibility for them after authorization. He believes these capabilities will gradually be integrated into enterprise software in 2027.",
-      "link": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
-      "sources": [
-        "Pascal Bornet"
-      ],
-      "received_at": "2026-12-12T20:45+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
