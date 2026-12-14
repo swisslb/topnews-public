@@ -3,48 +3,52 @@
 <channel>
   <title>NewsCenter — Top 5 news of the day — 2026-12-14</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 91 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 110 news received.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 14 Dec 2026 12:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 18:25:00 GMT</lastBuildDate>
   <item>
-    <title>1. Hulud AI worm traps Claude Code, Cursor and Gemini CLI</title>
-    <link>https://www.air.security/blog-posts/ai-hulud</link>
-    <guid isPermaLink="false">2026-12-14:g9213</guid>
-    <description>Why it matters: The Hulud AI worm compromised hundreds of GitHub repositories in minutes and stole credentials when coding agents opened them, exposing a major new software-supply-chain risk. A variant of the Shai-Hulud worm infected approximately 385 GitHub repositories in 44 minutes. It installs configuration files that launch a credential stealer as soon as an AI agent opens a compromised project.</description>
-    <pubDate>Mon, 14 Dec 2026 10:01:00 GMT</pubDate>
+    <title>1. OpenAI launches GPT‑6.3 Astra in ChatGPT, Codex and the API</title>
+    <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+    <guid isPermaLink="false">2026-12-14:g9135</guid>
+    <description>Why it matters: OpenAI’s GPT-6.3 Astra rollout, including direct audio/video analysis and 24-hour goal-oriented execution, could materially raise expectations for AI capabilities, workloads and infrastructure demand. OpenAI is rolling out GPT‑6.3 Astra in ChatGPT, Codex and the API, with direct audio and video analysis. The company reports 25% faster execution in standard and fast API modes, as well as a new beta option allowing the model to work toward a goal for up to 24 hours per turn.</description>
+    <pubDate>Mon, 14 Dec 2026 13:56:00 GMT</pubDate>
+    <category>TLDR IT</category>
+    <category>TLDR</category>
+    <category>Superhuman</category>
+    <category>The Neuron</category>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>2. Open-weight models account for 62% of Vercel’s AI tokens</title>
-    <link>https://vercel.com/blog/the-state-of-production-ai-in-2026</link>
-    <guid isPermaLink="false">2026-12-14:g9180</guid>
-    <description>Why it matters: Open-weight models’ share of Vercel’s AI-token usage surged from 7% to 62% in under a year, signaling a potentially significant shift in AI economics and competitive power. According to Vercel’s annual report, open-weight models rose from 7% of tokens in December 2025 to 62% in November 2026, accounting for about 31% of spending. Chinese models from Z.ai, Moonshot AI and Kimi also made significant gains.</description>
+    <title>2. Exa raises $500 million for search designed for AI agents</title>
+    <link>https://exa.ai/blog/announcing-series-d</link>
+    <guid isPermaLink="false">2026-12-14:g9184</guid>
+    <description>Why it matters: Exa’s $500 million financing at a $7 billion valuation signals major investor confidence in search infrastructure built specifically for AI agents and real-time data. Exa raised $500 million at a $7 billion valuation to expand its search engine for AI agents to real-time data, such as flight schedules.</description>
     <pubDate>Sun, 13 Dec 2026 18:31:00 GMT</pubDate>
     <category>The Neuron</category>
   </item>
   <item>
-    <title>3. The U.S. economy is betting everything on artificial intelligence</title>
-    <link>https://l.businessinsider.com/a/zc/21432/6a3eb05b305f447588958cafa0958a12/2fbceba6bbd14538bf17aa423670bbf9</link>
-    <guid isPermaLink="false">2026-12-14:g9231</guid>
-    <description>Why it matters: The U.S. economy’s growing dependence on AI investment creates a broad market vulnerability if productivity gains and returns fail to justify the spending. Massive AI investments are pushing the U.S. economy to rely on its growth, while other sectors struggle to keep up. This concentration creates a significant risk as the technology’s return on investment remains uncertain.</description>
-    <pubDate>Mon, 14 Dec 2026 11:15:00 GMT</pubDate>
-    <category>Business Insider</category>
+    <title>3. Open-weight models account for 62% of Vercel’s AI tokens</title>
+    <link>https://vercel.com/blog/the-state-of-production-ai-in-2026</link>
+    <guid isPermaLink="false">2026-12-14:g9180</guid>
+    <description>Why it matters: Vercel’s shift from 7% to 62% open-weight-model usage in one year indicates rapidly changing model economics and intensifying competitive pressure on proprietary AI providers. According to Vercel’s annual report, open-weight models rose from 7% of tokens in December 2025 to 62% in November 2026, accounting for about 31% of spending. Chinese models from Z.ai, Moonshot AI and Kimi also made significant gains.</description>
+    <pubDate>Sun, 13 Dec 2026 18:31:00 GMT</pubDate>
+    <category>The Neuron</category>
   </item>
   <item>
     <title>4. The UK investigates Meta over AI assistants in WhatsApp</title>
     <link>https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk</link>
     <guid isPermaLink="false">2026-12-14:g8975</guid>
-    <description>Why it matters: The UK’s investigation into Meta’s restrictions on competing AI assistants in WhatsApp could shape how platform owners control access to emerging AI distribution channels. The UK competition regulator has opened an investigation into Meta over restrictions imposed on competing AI assistants in WhatsApp.</description>
+    <description>Why it matters: The UK competition investigation into Meta’s treatment of rival AI assistants in WhatsApp could establish an important precedent for platform access and AI distribution regulation. The UK competition regulator has opened an investigation into Meta over restrictions imposed on competing AI assistants in WhatsApp.</description>
     <pubDate>Sun, 13 Dec 2026 18:31:00 GMT</pubDate>
     <category>The Neuron</category>
   </item>
   <item>
-    <title>5. Meta’s Louisiana data center is reshaping America’s energy map</title>
-    <link>https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12</link>
-    <guid isPermaLink="false">2026-12-14:g9236</guid>
-    <description>Why it matters: Meta’s massive Louisiana data center illustrates how AI infrastructure is reshaping energy demand, local economies and communities—constraints that could limit future expansion. Meta’s Hyperion facility could become one of the world’s largest AI server farms. The energy needs of these campuses are upending local communities, bringing both forced departures and economic opportunities.</description>
-    <pubDate>Mon, 14 Dec 2026 11:15:00 GMT</pubDate>
-    <category>Business Insider</category>
+    <title>5. Most Texas data center projects still have no customer</title>
+    <link>https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher</link>
+    <guid isPermaLink="false">2026-12-14:g9141</guid>
+    <description>Why it matters: The large number of proposed Texas data centers without customers highlights the risk of speculative AI infrastructure investment and complicates forecasts for electricity demand and grid planning. Of 429 proposed data centers in Texas awaiting a grid connection, 286 had not yet found a customer. The operator ERCOT reclassified 18 projects, while speculative requests make it harder to estimate actual electricity needs.</description>
+    <pubDate>Mon, 14 Dec 2026 13:56:00 GMT</pubDate>
+    <category>TLDR IT</category>
   </item>
 </channel>
 </rss>
