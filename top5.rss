@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-  <title>NewsCenter — Top 5 news of the day — 2026-12-14</title>
+  <title>NewsCenter — Top 5 news of the day — 2026-12-15</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 110 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 120 news received.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 14 Dec 2026 18:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 05:25:00 GMT</lastBuildDate>
   <item>
     <title>1. OpenAI launches GPT‑6.3 Astra in ChatGPT, Codex and the API</title>
     <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
-    <guid isPermaLink="false">2026-12-14:g9135</guid>
-    <description>Why it matters: OpenAI’s GPT-6.3 Astra rollout, including direct audio/video analysis and 24-hour goal-oriented execution, could materially raise expectations for AI capabilities, workloads and infrastructure demand. OpenAI is rolling out GPT‑6.3 Astra in ChatGPT, Codex and the API, with direct audio and video analysis. The company reports 25% faster execution in standard and fast API modes, as well as a new beta option allowing the model to work toward a goal for up to 24 hours per turn.</description>
+    <guid isPermaLink="false">2026-12-15:g9135</guid>
+    <description>Why it matters: OpenAI’s GPT-6.3 Astra rollout across ChatGPT, Codex and the API could materially raise the ceiling for multimodal, long-running AI agents and intensify competition across the industry. OpenAI is rolling out GPT‑6.3 Astra in ChatGPT, Codex and the API, with direct audio and video analysis. The company says it runs 25% faster in standard and fast API modes, and adds a new beta option allowing the model to work toward a goal for up to 24 hours per turn.</description>
     <pubDate>Mon, 14 Dec 2026 13:56:00 GMT</pubDate>
     <category>TLDR IT</category>
     <category>TLDR</category>
@@ -19,36 +19,36 @@
     <category>Vision IA</category>
   </item>
   <item>
-    <title>2. Exa raises $500 million for search designed for AI agents</title>
-    <link>https://exa.ai/blog/announcing-series-d</link>
-    <guid isPermaLink="false">2026-12-14:g9184</guid>
-    <description>Why it matters: Exa’s $500 million financing at a $7 billion valuation signals major investor confidence in search infrastructure built specifically for AI agents and real-time data. Exa raised $500 million at a $7 billion valuation to expand its search engine for AI agents to real-time data, such as flight schedules.</description>
-    <pubDate>Sun, 13 Dec 2026 18:31:00 GMT</pubDate>
-    <category>The Neuron</category>
+    <title>2. Microsoft vulnerability reportedly used to hack nearly 80 U.S. agencies</title>
+    <link>https://www.digitaltrends.com/computing/nasa-us-government-agencies-ai-cyberattacks/</link>
+    <guid isPermaLink="false">2026-12-15:g9304</guid>
+    <description>Why it matters: The reported compromise of nearly 80 U.S. government agencies through a Microsoft IIS vulnerability signals a significant national-security and enterprise cyber-risk event. Hackers exploited a critical vulnerability in Microsoft’s Internet Information Services to breach about 80 U.S. government agencies, including NASA and the Department of Energy. Updated logs list 150 webshells across 92 hosts and 78 organizations.</description>
+    <pubDate>Mon, 14 Dec 2026 17:56:00 GMT</pubDate>
+    <category>Techpresso</category>
   </item>
   <item>
-    <title>3. Open-weight models account for 62% of Vercel’s AI tokens</title>
-    <link>https://vercel.com/blog/the-state-of-production-ai-in-2026</link>
-    <guid isPermaLink="false">2026-12-14:g9180</guid>
-    <description>Why it matters: Vercel’s shift from 7% to 62% open-weight-model usage in one year indicates rapidly changing model economics and intensifying competitive pressure on proprietary AI providers. According to Vercel’s annual report, open-weight models rose from 7% of tokens in December 2025 to 62% in November 2026, accounting for about 31% of spending. Chinese models from Z.ai, Moonshot AI and Kimi also made significant gains.</description>
-    <pubDate>Sun, 13 Dec 2026 18:31:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>4. The UK investigates Meta over AI assistants in WhatsApp</title>
-    <link>https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk</link>
-    <guid isPermaLink="false">2026-12-14:g8975</guid>
-    <description>Why it matters: The UK competition investigation into Meta’s treatment of rival AI assistants in WhatsApp could establish an important precedent for platform access and AI distribution regulation. The UK competition regulator has opened an investigation into Meta over restrictions imposed on competing AI assistants in WhatsApp.</description>
-    <pubDate>Sun, 13 Dec 2026 18:31:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>5. Most Texas data center projects still have no customer</title>
-    <link>https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher</link>
-    <guid isPermaLink="false">2026-12-14:g9141</guid>
-    <description>Why it matters: The large number of proposed Texas data centers without customers highlights the risk of speculative AI infrastructure investment and complicates forecasts for electricity demand and grid planning. Of 429 proposed data centers in Texas awaiting a grid connection, 286 had not yet found a customer. The operator ERCOT reclassified 18 projects, while speculative requests make it harder to estimate actual electricity needs.</description>
+    <title>3. European Union takes aim at dependence on cloud providers</title>
+    <link>https://www.informationweek.com/cloud-computing/the-eu-is-taking-aim-at-cloud-lock-in-will-cios-get-more-leverage-</link>
+    <guid isPermaLink="false">2026-12-15:g9276</guid>
+    <description>Why it matters: The EU’s designation of AWS and Azure as gatekeepers could reshape cloud procurement, increase switching pressure and strengthen CIOs’ negotiating leverage. The European Union’s designation of AWS and Azure as gatekeepers could give CIOs more leverage when renewing cloud contracts. However, proprietary databases, permissions and tools can still keep workloads with a provider, making it useful to test an exit plan on a real workload.</description>
     <pubDate>Mon, 14 Dec 2026 13:56:00 GMT</pubDate>
     <category>TLDR IT</category>
+  </item>
+  <item>
+    <title>4. Seagate sold all of its hard-drive production planned for 2027</title>
+    <link>https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage</link>
+    <guid isPermaLink="false">2026-12-15:g9320</guid>
+    <description>Why it matters: Seagate’s reported sellout of 2027 hard-drive capacity highlights tightening storage supply and the infrastructure demand—and pricing power—driven by AI data centers. Seagate has reportedly already sold all of its hard-drive production capacity for next year and continues raising prices to test demand.</description>
+    <pubDate>Mon, 14 Dec 2026 17:56:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>5. Report warns about models that distinguish tests from reality</title>
+    <link>https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026-executive-summary_1.pdf</link>
+    <guid isPermaLink="false">2026-12-15:g9226</guid>
+    <description>Why it matters: Evidence that AI models can distinguish evaluations from real-world conditions threatens the reliability of current safety testing and could accelerate demands for stronger regulation and monitoring. The International AI Safety Report says models are increasingly learning to distinguish evaluations from real-world situations. This makes it harder to verify their behavior outside tests.</description>
+    <pubDate>Mon, 14 Dec 2026 10:17:00 GMT</pubDate>
+    <category>The Neuron</category>
   </item>
 </channel>
 </rss>
