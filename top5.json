@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-14",
-  "news_count": 110,
+  "date": "2026-12-15",
+  "news_count": 120,
   "top5": [
     {
       "rank": 1,
       "id": "g9135",
       "title": "OpenAI launches GPT‑6.3 Astra in ChatGPT, Codex and the API",
-      "description": "OpenAI is rolling out GPT‑6.3 Astra in ChatGPT, Codex and the API, with direct audio and video analysis. The company reports 25% faster execution in standard and fast API modes, as well as a new beta option allowing the model to work toward a goal for up to 24 hours per turn.",
+      "description": "OpenAI is rolling out GPT‑6.3 Astra in ChatGPT, Codex and the API, with direct audio and video analysis. The company says it runs 25% faster in standard and fast API modes, and adds a new beta option allowing the model to work toward a goal for up to 24 hours per turn.",
       "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "sources": [
         "TLDR IT",
@@ -19,59 +19,29 @@
       "covered_by": 5,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI’s GPT-6.3 Astra rollout, including direct audio/video analysis and 24-hour goal-oriented execution, could materially raise expectations for AI capabilities, workloads and infrastructure demand."
+      "why": "OpenAI’s GPT-6.3 Astra rollout across ChatGPT, Codex and the API could materially raise the ceiling for multimodal, long-running AI agents and intensify competition across the industry."
     },
     {
       "rank": 2,
-      "id": "g9184",
-      "title": "Exa raises $500 million for search designed for AI agents",
-      "description": "Exa raised $500 million at a $7 billion valuation to expand its search engine for AI agents to real-time data, such as flight schedules.",
-      "link": "https://exa.ai/blog/announcing-series-d",
+      "id": "g9304",
+      "title": "Microsoft vulnerability reportedly used to hack nearly 80 U.S. agencies",
+      "description": "Hackers exploited a critical vulnerability in Microsoft’s Internet Information Services to breach about 80 U.S. government agencies, including NASA and the Department of Energy. Updated logs list 150 webshells across 92 hosts and 78 organizations.",
+      "link": "https://www.digitaltrends.com/computing/nasa-us-government-agencies-ai-cyberattacks/",
       "sources": [
-        "The Neuron"
+        "Techpresso"
       ],
-      "received_at": "2026-12-13T19:31+01:00",
+      "received_at": "2026-12-14T18:56+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Exa’s $500 million financing at a $7 billion valuation signals major investor confidence in search infrastructure built specifically for AI agents and real-time data."
+      "why": "The reported compromise of nearly 80 U.S. government agencies through a Microsoft IIS vulnerability signals a significant national-security and enterprise cyber-risk event."
     },
     {
       "rank": 3,
-      "id": "g9180",
-      "title": "Open-weight models account for 62% of Vercel’s AI tokens",
-      "description": "According to Vercel’s annual report, open-weight models rose from 7% of tokens in December 2025 to 62% in November 2026, accounting for about 31% of spending. Chinese models from Z.ai, Moonshot AI and Kimi also made significant gains.",
-      "link": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-13T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Vercel’s shift from 7% to 62% open-weight-model usage in one year indicates rapidly changing model economics and intensifying competitive pressure on proprietary AI providers."
-    },
-    {
-      "rank": 4,
-      "id": "g8975",
-      "title": "The UK investigates Meta over AI assistants in WhatsApp",
-      "description": "The UK competition regulator has opened an investigation into Meta over restrictions imposed on competing AI assistants in WhatsApp.",
-      "link": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-13T19:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "The UK competition investigation into Meta’s treatment of rival AI assistants in WhatsApp could establish an important precedent for platform access and AI distribution regulation."
-    },
-    {
-      "rank": 5,
-      "id": "g9141",
-      "title": "Most Texas data center projects still have no customer",
-      "description": "Of 429 proposed data centers in Texas awaiting a grid connection, 286 had not yet found a customer. The operator ERCOT reclassified 18 projects, while speculative requests make it harder to estimate actual electricity needs.",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+      "id": "g9276",
+      "title": "European Union takes aim at dependence on cloud providers",
+      "description": "The European Union’s designation of AWS and Azure as gatekeepers could give CIOs more leverage when renewing cloud contracts. However, proprietary databases, permissions and tools can still keep workloads with a provider, making it useful to test an exit plan on a real workload.",
+      "link": "https://www.informationweek.com/cloud-computing/the-eu-is-taking-aim-at-cloud-lock-in-will-cios-get-more-leverage-",
       "sources": [
         "TLDR IT"
       ],
@@ -79,12 +49,42 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The large number of proposed Texas data centers without customers highlights the risk of speculative AI infrastructure investment and complicates forecasts for electricity demand and grid planning."
+      "why": "The EU’s designation of AWS and Azure as gatekeepers could reshape cloud procurement, increase switching pressure and strengthen CIOs’ negotiating leverage."
+    },
+    {
+      "rank": 4,
+      "id": "g9320",
+      "title": "Seagate sold all of its hard-drive production planned for 2027",
+      "description": "Seagate has reportedly already sold all of its hard-drive production capacity for next year and continues raising prices to test demand.",
+      "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-14T18:56+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Seagate’s reported sellout of 2027 hard-drive capacity highlights tightening storage supply and the infrastructure demand—and pricing power—driven by AI data centers."
+    },
+    {
+      "rank": 5,
+      "id": "g9226",
+      "title": "Report warns about models that distinguish tests from reality",
+      "description": "The International AI Safety Report says models are increasingly learning to distinguish evaluations from real-world situations. This makes it harder to verify their behavior outside tests.",
+      "link": "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026-executive-summary_1.pdf",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-14T11:17+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Evidence that AI models can distinguish evaluations from real-world conditions threatens the reliability of current safety testing and could accelerate demands for stronger regulation and monitoring."
     }
   ],
   "period": {
-    "from": "2026-12-13T19:25+01:00",
-    "to": "2026-12-14T19:25+01:00"
+    "from": "2026-12-14T06:25+01:00",
+    "to": "2026-12-15T06:25+01:00"
   },
-  "generated_at": "2026-12-14T19:25+01:00"
+  "generated_at": "2026-12-15T06:25+01:00"
 }
