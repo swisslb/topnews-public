@@ -1,25 +1,44 @@
 {
   "date": "2026-12-15",
   "period": {
-    "from": "2026-12-14T13:25+01:00",
-    "to": "2026-12-15T13:25+01:00"
+    "from": "2026-12-14T19:25+01:00",
+    "to": "2026-12-15T19:25+01:00"
   },
-  "news_count": 133,
+  "news_count": 113,
   "news": [
     {
       "id": "g9343",
-      "title": "OpenAI’s Skydive tool pushes employees to work remotely more often",
-      "description": "Skydive lets users control mouse and keyboard tasks with voice commands. OpenAI says its office meeting rooms have never been booked more heavily.",
-      "link": "https://www.businessinsider.com/openai-skydive-office-work-remote-2026-12",
+      "title": "OpenAI launches Skydive, a voice agent that controls your computer in real time",
+      "description": "Skydive lets users complete computer tasks by speaking or follow them with on-screen instructions. The tool, more than ten times faster than previous ChatGPT capabilities, is being rolled out to Pro users on the macOS app, except in some European countries.",
+      "link": "https://openai.com/index/meet-skydive/",
       "sources": [
+        "Superhuman",
+        "TLDR IT",
+        "TLDR",
         "Business Insider",
         "Vision IA",
         "The Neuron"
       ],
-      "received_at": "2026-12-15T12:11+01:00",
-      "covered_by": 3,
+      "received_at": "2026-12-15T15:09+01:00",
+      "covered_by": 6,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9361",
+      "title": "Google introduces a Gemini agent that can book appointments",
+      "description": "Google introduced a new Gemini agent that works across Gmail, Calendar and Drive. It can also call businesses to book appointments on the user’s behalf.",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "sources": [
+        "AI Gen Art",
+        "TLDR",
+        "Business Insider",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-15T17:02+01:00",
+      "covered_by": 4,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g9303",
@@ -29,13 +48,77 @@
       "sources": [
         "Business Insider",
         "Vision IA",
-        "The Neuron",
-        "Techpresso"
+        "The Neuron"
       ],
       "received_at": "2026-12-15T12:11+01:00",
-      "covered_by": 4,
+      "covered_by": 3,
       "favorite": false,
       "followed_topic": null
+    },
+    {
+      "id": "g9135",
+      "title": "OpenAI launches GPT-6.3 Astra with improved visual design capabilities",
+      "description": "OpenAI launched GPT-6.3 Astra, its new flagship model for coding, visual design and analysis. Astra can directly analyze speech, music and ambient sounds in a recording, and usage is tripled for some ChatGPT subscribers.",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "sources": [
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-15T17:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9443",
+      "title": "Anthropic lets Claude create widgets directly on mobile",
+      "description": "Claude can now create custom widgets and place them on the home screen of an iPhone or Android phone. They can connect to other apps, retrieve data and refresh regularly; the feature is available in beta for Pro, Max and Ultra plans.",
+      "link": "https://claude.com/resources/articles/make-widgets",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-15T15:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g9438",
+      "title": "OpenAI simplifies its networks for training large models",
+      "description": "OpenAI is moving routing, load balancing and switch failover to endpoint devices. This SRv6- and MRC-based architecture reduces complexity and congestion and speeds recovery, but may not suit conventional networks.",
+      "link": "https://ispcol.potaroo.net/2026-12/bdn.html",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9416",
+      "title": "A transportation shortage for private astronauts becomes tangible",
+      "description": "Of the three private missions awarded by NASA to the International Space Station, Axiom and Voyager have still not signed transportation agreements with SpaceX. A booking with a U.S. carrier is mandatory for these missions.",
+      "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "SpaceX et Starlink"
+    },
+    {
+      "id": "g9421",
+      "title": "AI is bringing forth new devices beyond the smartphone",
+      "description": "The emergence of new hardware, such as glasses and headsets, is presented as a sign of AI’s revolutionary nature. This new paradigm would rely on AI used with a multitude of devices.",
+      "link": "https://stratechery.com/2026/ai-computers/",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
     },
     {
       "id": "g8978",
@@ -44,64 +127,7 @@
       "link": "https://www.businessinsider.com/meta-muse-user-friendly-design-killer-feature-2026-9",
       "sources": [
         "Business Insider",
-        "TechnologyAdvice",
-        "AI Gen Art"
-      ],
-      "received_at": "2026-12-15T12:11+01:00",
-      "covered_by": 3,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9258",
-      "title": "Apple preparing its biggest launch wave for 2027",
-      "description": "Apple is reportedly preparing its biggest product push for 2027, marking the iPhone’s 20th anniversary, with several new iPhones and its first smart glasses. The plan would also rely on Siri and new servers to improve Apple Intelligence.",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "sources": [
-        "Techpresso",
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
-    },
-    {
-      "id": "g9269",
-      "title": "Gigawatts of energy intended for AI remain unused",
-      "description": "The article covers unused electrical capacity intended for artificial intelligence infrastructure.",
-      "link": "https://www.isambrooks.com/p/ais-unused-gigawatts",
-      "sources": [
-        "Techpresso",
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9135",
-      "title": "OpenAI launches GPT‑6.3 Astra in ChatGPT, Codex and the API",
-      "description": "OpenAI is rolling out GPT‑6.3 Astra in ChatGPT, Codex and the API, with direct audio and video analysis. The company says it runs 25% faster in standard and fast API modes, and adds a new beta option allowing the model to work toward a goal for up to 24 hours per turn.",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "sources": [
-        "TLDR IT",
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9361",
-      "title": "Google launches Gemini Agent and joins the AI agent race",
-      "description": "Google has launched Gemini Agent, which can draw on its vast internal ecosystem. The company wants to adapt Search for an era in which users often ask chatbots their questions.",
-      "link": "https://l.businessinsider.com/a/zc/21432/e66af2f15e24430f9df64fb62cd03f8f/83cc54874ab5436c95b254abea3b7615",
-      "sources": [
-        "Business Insider",
-        "Vision IA"
+        "TechnologyAdvice"
       ],
       "received_at": "2026-12-15T12:11+01:00",
       "covered_by": 2,
@@ -240,96 +266,485 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g9307",
-      "title": "OpenAI misses enterprise sales target by 42% below forecasts",
-      "description": "According to the Wall Street Journal, OpenAI’s enterprise product missed its fourth-quarter sales target by 42%. Sales to major customers fell sharply in November, while annualized revenue remained about 20% below target.",
-      "link": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports",
+      "id": "g9460",
+      "title": "In rural Louisiana, the AI boom is transforming small towns",
+      "description": "Meta is building Hyperion, its largest AI-focused data center, in Richland Parish, Louisiana. The project is bringing new jobs and business opportunities, but also growing difficulties for residents.",
+      "link": "https://l.businessinsider.com/a/zc/21432/4a5df3d30bc6426694e5f5fdcdd2aa5e/fd3c49ff138a499fb4b1ab4802f32f6d",
       "sources": [
-        "Techpresso"
+        "Business Insider"
       ],
-      "received_at": "2026-12-14T18:56+01:00",
+      "received_at": "2026-12-15T18:29+01:00",
       "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9311",
-      "title": "NSA reportedly delayed OpenAI and Anthropic encryption warnings",
-      "description": "NSA coordination reportedly delayed warnings from OpenAI and Anthropic about encryption by up to seven weeks.",
-      "link": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9314",
-      "title": "Professor calls an AI-generated proof a psychedelic dream",
-      "description": "A mathematics professor calls a new proof of the generalized Riemann hypothesis produced by OpenAI a “psychedelic dream.”",
-      "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9317",
-      "title": "California will require AI-related layoffs to be reported",
-      "description": "Starting January 1, California employers will have to disclose layoffs based on artificial intelligence.",
-      "link": "https://gizmodo.com/employers-in-california-required-to-announce-ai-based-layoffs-starting-jan-1-2000852008",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9319",
-      "title": "F1 teams will be allowed to use GPUs and AI to design their cars",
-      "description": "Formula 1 teams will ultimately be allowed to use GPUs and artificial intelligence to design their cars.",
-      "link": "https://www.techspot.com/news/114952-f1-teams-finally-allowed-use-gpus-ai-design.html",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9272",
-      "title": "Meta apps and Microsoft Azure hit by overnight outages",
-      "description": "Meta’s apps and the Microsoft Azure service suffered outages overnight.",
-      "link": "https://www.pcmag.com/news/meta-apps-microsoft-azure-hit-by-overnight-outages",
-      "sources": [
-        "Techpresso",
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 2,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g9301",
-      "title": "Hercules raises $41 million to build software with AI",
-      "description": "Hercules has raised $41 million in a Series A round led by General Catalyst. The company aims to help businesses design custom software with artificial intelligence.",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "id": "g9453",
+      "title": "Kling 4.5 generates 45-second videos with a draft mode",
+      "description": "Kling has opened the preview of Kling 4.5, which can generate 45-second videos in a single run. Its Draft mode produces a less expensive 480p version before the final 1080p render, with dialogue, sound effects, music and lip-syncing.",
+      "link": "https://link.mail.beehiiv.com/v2/c/2aa4344f578b889952d413b3aa246a5dafa98a6af05b8aae781738fd019af14a71ac9ec75e6f54b49d77cf96afa3ba71e5d85a856bc94aabfe9f98b5768bfe4473e20c46011f3f1e3967f3d60c6cf6b5e1539cfe390185ad28b522ef203dff9a5ebb6e8bbfd017b155397257ffacd203f220d521609023205c85cfb27e62711f4ff014654910dc83047fd040b2f7a7bd1d1812ee6bb4d57d5076d95d9409613f0f7ed43bae62be87b466dbc4081106afb1d0e00dfd209c1a3b34f1d015af2427/4718030baa3b1608",
       "sources": [
         "AI Gen Art"
       ],
-      "received_at": "2026-12-14T17:01+01:00",
+      "received_at": "2026-12-15T17:02+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
+    },
+    {
+      "id": "g9454",
+      "title": "ACE Music turns a laptop into a music creation studio",
+      "description": "ACE Music offers V1 Flash, a downloadable model that turns text into songs or instrumentals of up to ten minutes. It runs locally on Apple, NVIDIA, AMD or standard processors and sings in 30 languages.",
+      "link": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "sources": [
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-15T17:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9456",
+      "title": "PixVerse V7 generates up to 40 shots and 60-second videos",
+      "description": "PixVerse launched V7, a video model capable of producing up to 40 shots in a single generation. A beta mode can also create 60-second clips with native audio.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/pixverse-unveils-v7-frontier-ai-033100967.html",
+      "sources": [
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-15T17:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9458",
+      "title": "YouTube excludes fully AI-generated tracks from subscription revenue",
+      "description": "YouTube announced that tracks created entirely by AI would be removed from subscription-based revenue. Creators who make money from AI-generated music should review their plans.",
+      "link": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "sources": [
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-15T17:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9459",
+      "title": "ComfyUI shows how to animate a still image with FastPAN2",
+      "description": "ComfyUI explains how to animate a still image with FastPAN2. The video model generates up to 20 seconds per run.",
+      "link": "https://docs.comfy.org/tutorials/video/pan2/fastpan2",
+      "sources": [
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-15T17:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9448",
+      "title": "A 23-year-old woman automates the work of her future colleagues",
+      "description": "AI threatens entry-level jobs as a 23-year-old woman automates the work of her future colleagues.",
+      "link": "https://l.businessinsider.com/a/zc/21432/76f468fddad249ee860428937ff15998/34ee539481824c91b0dec0cc4672f050",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-15T16:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9449",
+      "title": "Disney CEO unveils five corporate culture principles",
+      "description": "Josh D’Amaro, Disney’s CEO, presented five corporate culture principles.",
+      "link": "https://l.businessinsider.com/a/zc/21432/76f468fddad249ee860428937ff15998/7c939f75ac1c401ab6344e71600ad76a",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-15T16:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9450",
+      "title": "Citi promotes 277 people to managing director",
+      "description": "Citi promoted 277 people to managing director positions.",
+      "link": "https://l.businessinsider.com/a/zc/21432/76f468fddad249ee860428937ff15998/92c04a022f5545859dff9f5405917993",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-15T16:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9451",
+      "title": "A “SaaSpocalypse” company warns of a new AI trap",
+      "description": "An AI-related trap threatens software publishers’ business models.",
+      "link": "https://l.businessinsider.com/a/zc/21432/76f468fddad249ee860428937ff15998/e87527d0d7704b3192620c2e11990861",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-15T16:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9452",
+      "title": "Accenture’s former U.S. CEO climbed the ranks for 40 years",
+      "description": "John Walsh spent four decades climbing the ranks at Accenture before being fired after an undisclosed relationship came to light.",
+      "link": "https://l.businessinsider.com/a/zc/21432/76f468fddad249ee860428937ff15998/8f845d17d74e42aca5c971425b51739e",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-15T16:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9447",
+      "title": "Measure every phase to reduce your fine-tuning time",
+      "description": "FLOPs-based estimates can significantly underestimate the actual duration of fine-tuning because the GPU remains occupied during evaluation, checkpoint saving, data loading and synchronization. The article recommends timing each phase and analyzing throughput, time per step, GPU utilization and VRAM before adding hardware.",
+      "link": "https://www.newline.co/@Dipen/common-finetuning-mistakes-that-drain-gpu-resources--a8e5b110",
+      "sources": [
+        "Fullstack.io"
+      ],
+      "received_at": "2026-12-15T15:18+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9444",
+      "title": "Google improves its Gemini agent to manage ongoing projects",
+      "description": "The new Gemini agent can answer one-off questions or conduct multi-step projects within the same conversation thread. The update is rolling out on Android, iOS, the Web, macOS and Windows without changing the existing chat interface.",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-15T15:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9445",
+      "title": "Turn a sketch into a responsive website with GPT-6.3 Astra",
+      "description": "The tutorial explains how to provide Astra with a photo or scan of a sketch, along with brand elements, to generate the files for a responsive website. It then recommends inspecting the desktop and mobile versions, making targeted revisions and checking accessibility and errors before publication.",
+      "link": "https://archive.superhuman.ai/2132138745126363163",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-15T15:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9446",
+      "title": "Uber enabled its employees to create more than 30,000 internal applications",
+      "description": "The internal Vibe platform lets Uber employees create secure applications connected to the company’s databases, files or Slack channels. It manages authentication, permissions and data security while requiring human confirmation for potentially destructive actions.",
+      "link": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-15T15:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9429",
+      "title": "Meta restores its services after a global outage",
+      "description": "Meta restored Instagram, Facebook, WhatsApp and its AI services after several hours of disruption, without specifying the cause. The outage also disrupted advertising and business operations.",
+      "link": "https://www.bbc.com/news/articles/ckedq7xpxql7o",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9430",
+      "title": "Microsoft investigates a new Microsoft 365 outage",
+      "description": "A new disruption is affecting Teams, SharePoint Online, OneDrive for Business, Office for the web and the Microsoft 365 admin center. Microsoft identified a routing issue in Azure Front Door in Western Europe but found no connection to the previous Azure outage.",
+      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9431",
+      "title": "Oracle quickly resells GPUs abandoned by Microsoft",
+      "description": "Microsoft did not renew a major GPU infrastructure contract with Oracle, originally used for Bing. Oracle says it found another customer within hours, at a 12% premium over Microsoft’s previous rate.",
+      "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9432",
+      "title": "U.S. and Chinese AI labs adopt opposing approaches",
+      "description": "Leading U.S. AI labs are seeking to control the pace of model development, while Chinese open-weight labs emphasize safety controls before release. The two approaches present different risks and responsibilities for companies.",
+      "link": "https://www.cio.com/article/4259907/americas-closed-weight-labs-want-a-speed-limit-chinas-open-weight-labs-need-a-gate.html",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9433",
+      "title": "CIOs’ roles will expand significantly in 2027",
+      "description": "CIOs are expected to take responsibility for AI spending, enterprise AI strategy and autonomous-agent governance, while preparing employees for changes in their jobs. Executives recommend delegating more operational decisions to senior IT leaders.",
+      "link": "https://www.cio.com/article/4258837/5-ways-the-cio-role-will-expand-in-2027-and-what-to-delegate.html",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9434",
+      "title": "AI agents must meet trust and security requirements",
+      "description": "Technology leaders from several financial institutions explain how they assess AI investments and oversee its adoption. Schwab notably developed an MCP integration after finding that some clients were uploading portfolio screenshots to external AI tools.",
+      "link": "https://www.informationweek.com/machine-learning-ai/ally-financial-s-cido-ai-agents-must-align-with-trust-and-safety",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9435",
+      "title": "Supabase launches official SDKs for six technologies",
+      "description": "Supabase announced officially supported versions for Flutter, Swift, Python, Kotlin, Go and Terraform. The Go SDK is new, while Supabase is taking over support for the Kotlin and Terraform SDKs; several versions are still in alpha or beta, and some introduce breaking changes.",
+      "link": "https://supabase.com/blog/official-supabase-sdks",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9437",
+      "title": "Cloudflare expands programmable network-flow protection",
+      "description": "Cloudflare is making Programmable Flow Protection available to Magic Transit customers. The service lets them deploy custom rules across its global network to filter UDP traffic, particularly in gaming, streaming, QUIC and VPN sectors.",
+      "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9439",
+      "title": "Google Meet redesigns its home page with a dark mode",
+      "description": "The new Google Meet web home page highlights ongoing and upcoming meetings and pushes completed meetings into the background. It also lets users contact participants directly and choose a light, dark or browser-controlled appearance.",
+      "link": "https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9440",
+      "title": "OpenSSH offers uses beyond remote access",
+      "description": "OpenSSH supports secure tunnels, file transfers, temporary credentials, file signing and VPNs, in addition to traditional remote access.",
+      "link": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9441",
+      "title": "Google Calendar lets users view their schedule in another time zone",
+      "description": "Google Calendar now lets users temporarily preview their schedule in another time zone without changing their primary time zone, notifications or availability settings.",
+      "link": "https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html",
+      "sources": [
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T14:55+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9428",
+      "title": "A report identifies six changes that will shape the next decade",
+      "description": "The “Future Leaders Outlook” report, developed with the government of the United Arab Emirates, identifies six major developments: climate resilience, digital infrastructure, economic growth, scientific discoveries, workforce preparedness and leadership. It describes the capabilities leaders will need and highlights the trade-offs and disagreements to consider.",
+      "link": "https://click.email.weforum.org/?qs=ABl7ImQiOjUwOTEsInQiOjUzNjQsInMiOjZ9AAYAAAAACNAJog86ujQ_HQ5N4xxHPhjy8cIpW1I6AF6RxejID11qSR4dvGL6sCyuk8pO8LuEGgQPVfb5l867ha-foXLEds1BHQhs4R52vZzHamyR",
+      "sources": [
+        "WEF Intelligence"
+      ],
+      "received_at": "2026-12-15T14:03+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9417",
+      "title": "Chromatography could accelerate rare-earth separation",
+      "description": "The rare-earth industry is once again interested in ion-exchange chromatography, which can complete separation in days or weeks compared with several months for fractional crystallization. New innovations promise major efficiency gains.",
+      "link": "https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9418",
+      "title": "Oxide publishes its technical review guide",
+      "description": "Oxide explains its approach to technical review, based on the importance of its various artifacts, including code and elements related to product delivery. The guide outlines the company’s objectives and practical recommendations.",
+      "link": "https://rfd.shared.oxide.computer/rfd/0801",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9419",
+      "title": "GPUI Kit reaches its first stable release",
+      "description": "GPUI Kit has become a complete toolkit with a stable API in version 1.0.0. This release is described as production-ready and details breaking changes as well as new APIs.",
+      "link": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9420",
+      "title": "Hacker News users discuss AI-related anxiety",
+      "description": "A discussion focuses on the feeling of powerlessness as AI models improve and the fear that they will gradually take most jobs. Participants share how they cope with this prospect.",
+      "link": "https://news.ycombinator.com/item?id=50890747",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9422",
+      "title": "The spread of open-source models could threaten intelligence as an activity",
+      "description": "The best way to defend against the commoditization of intelligence would be to prevent the distribution of open-source models.",
+      "link": "https://docs.google.com/document/d/1K9_Ng7fDzeHeIVLpCgAPODJBbWodgcXoJk3TdWjTo8E/edit?tab=t.0",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9423",
+      "title": "A token market is emerging around computing time",
+      "description": "Tokens have varied characteristics and do not yet have a trading market comparable to that for commodities. A market is nevertheless emerging around computing time on AI chips.",
+      "link": "https://kevinkelly.substack.com/p/tokens-as-commodities",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9424",
+      "title": "Apple delays two AI features for its watches",
+      "description": "Apple has delayed Siri Recap, which is supposed to generate summaries of conversations throughout the day, and Live Rewind, which is supposed to recap what was said up to 15 seconds earlier.",
+      "link": "https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2?st=aALkPE&reflink=desktopwebshare_permalink",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9425",
+      "title": "Postmortems can serve as evaluation suites for AI",
+      "description": "A postmortem or operational incident can be turned into a private evaluation, converting everyday challenges into a continuously growing set of tests.",
+      "link": "https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9426",
+      "title": "Why is it so difficult to build a company in the AI era?",
+      "description": "Software is sold on trust, which is earned through evidence rather than features.",
+      "link": "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9427",
+      "title": "The principles of loop engineering for autonomous AI",
+      "description": "Effective loops allow AI to operate autonomously, evaluate its results, and make corrections repeatedly.",
+      "link": "https://jonathannen.com/principles-of-loop-engineering/",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T13:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g9385",
@@ -1068,682 +1483,6 @@
         "GPT Central"
       ],
       "received_at": "2026-12-14T19:42+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9326",
-      "title": "Hackers explain how they use unreleased AI models",
-      "description": "Experienced hackers explain how they use noncommercial AI models to hack the software on which the public depends.",
-      "link": "https://www.businessinsider.com/calif-hackers-openai-anthropic-ai-cybersecurity-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-14T19:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9327",
-      "title": "The hardest job in the C-suite is becoming even harder",
-      "description": "The most difficult position in senior management has become even more challenging.",
-      "link": "https://www.businessinsider.com/cybersecurity-ciso-jobs-csuite-most-quit-role-ai-threats-changing-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-14T19:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9328",
-      "title": "A cybersecurity “perfect storm” threatens businesses",
-      "description": "A cybersecurity “perfect storm” is underway. The president of Microsoft says the main short-term threat is human.",
-      "link": "https://www.businessinsider.com/microsoft-president-brad-smith-cybersecurity-ai-perfect-storm-bad-actors-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-14T19:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9235",
-      "title": "Researcher posted Sam Altman’s passport online",
-      "description": "A researcher posted Sam Altman’s passport online. The article explains what to do if someone steals your passport information.",
-      "link": "https://www.businessinsider.com/sam-altman-passport-leaked-online-fraud-identity-theft-security-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-14T19:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9304",
-      "title": "Microsoft vulnerability reportedly used to hack nearly 80 U.S. agencies",
-      "description": "Hackers exploited a critical vulnerability in Microsoft’s Internet Information Services to breach about 80 U.S. government agencies, including NASA and the Department of Energy. Updated logs list 150 webshells across 92 hosts and 78 organizations.",
-      "link": "https://www.digitaltrends.com/computing/nasa-us-government-agencies-ai-cyberattacks/",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9305",
-      "title": "Anthropic CEO says no one truly understands AI models",
-      "description": "Dario Amodei believes AI companies, including Anthropic, do not truly understand how their models work, comparing their training to the growth of a plant. He says AI is already accelerating development of the next models, increasing safety concerns.",
-      "link": "https://qz.com/anthropic-amodei-nobody-knows-ai-models-work-121426",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9210",
-      "title": "Video games could disrupt AI-led cyberattacks",
-      "description": "Tracebit found that games such as Tetris, Space Invaders and Frogger can distract AI agents from their hacking objectives. In its tests, the games reduced confirmed attack objectives by 21%, increased evaluation time and nearly doubled compute costs.",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9308",
-      "title": "Chinese chipmaker SMIC reportedly five or six years behind TSMC",
-      "description": "The co-founder of China’s leading chipmaker estimates that China is now five to six years behind TSMC.",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9309",
-      "title": "Google reportedly paused its collaboration with startup Mercor",
-      "description": "Google has reportedly paused its work with data-annotation startup Mercor.",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9310",
-      "title": "Baidu reportedly trained its models with 6,144 banned Nvidia B300 GPUs",
-      "description": "Deleted GitHub reports suggest that Baidu used 6,144 banned Nvidia B300 GPUs to train its AI models.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9200",
-      "title": "An Anthropic survey reveals fears of losing the ability to think",
-      "description": "An Anthropic survey shows that some people fear they will no longer know how to think for themselves.",
-      "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9313",
-      "title": "Wikipedia’s hardware costs tripled in one year",
-      "description": "Wikipedia’s owner says hardware costs tripled in one year to reach $13 million.",
-      "link": "https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9315",
-      "title": "UK accuses FSB unit of targeting energy infrastructure",
-      "description": "The UK accuses a Russian FSB unit of targeting energy infrastructure.",
-      "link": "https://securityaffairs.com/205512/security/uk-accuses-russian-fsb-unit-of-targeting-energy-infrastructure.html",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9318",
-      "title": "AI agent broke HDMI encryption and intercepted 4K video",
-      "description": "An AI agent retrieved private keys from monitor firmware, broke HDMI video encryption and intercepted Netflix videos in 4K.",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9320",
-      "title": "Seagate sold all of its hard-drive production planned for 2027",
-      "description": "Seagate has reportedly already sold all of its hard-drive production capacity for next year and continues raising prices to test demand.",
-      "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9323",
-      "title": "Pricing algorithms could eventually collude on prices",
-      "description": "Pricing algorithms that learn from one another’s past decisions can evolve toward tacit cooperation, potentially keeping prices high.",
-      "link": "https://arxiv.org/abs/2612.18408",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9324",
-      "title": "AI-based recruiting tools could worsen candidate selection",
-      "description": "Screening tools that try too hard to imitate human evaluators may choose worse candidates than random lists, with an average risk of reducing selection quality by about 26%.",
-      "link": "https://arxiv.org/abs/2612.17588",
-      "sources": [
-        "Techpresso"
-      ],
-      "received_at": "2026-12-14T18:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8656",
-      "title": "Google Nano Banana 3 turns flat images into layers",
-      "description": "Google launched Nano Banana 3 on December 8, presenting it as its most accurate image model to date. It can separate an image into layers, reconstruct hidden content and modify certain elements without changing the rest of the scene.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "sources": [
-        "AI Gen Art"
-      ],
-      "received_at": "2026-12-14T17:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9297",
-      "title": "Alibaba HappyWan generates 45-second videos in a single pass",
-      "description": "Alibaba’s new HappyWan video model generates 45-second clips in a single pass, 50% longer than Wan 3.0. It accepts up to 70 reference files and produces dialogue, music and sound effects in more than 30 languages, although spatial consistency and character placement still need improvement.",
-      "link": "https://www.digitaltrends.com/computing/alibabas-new-ai-video-model-fixes-choppy-scene-transitions-with-45-second-single-take-clips/",
-      "sources": [
-        "AI Gen Art"
-      ],
-      "received_at": "2026-12-14T17:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8808",
-      "title": "Google unveils Gemini Minis, AI assistants for Workspace",
-      "description": "Google has unveiled Gemini Minis, colorful assistants capable of performing tasks in Workspace. Each assistant has its own email address and Drive account.",
-      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "sources": [
-        "AI Gen Art"
-      ],
-      "received_at": "2026-12-14T17:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9289",
-      "title": "First experience aboard Tesla Cybercab robotaxis",
-      "description": "The author says they drove to Dallas to spend the afternoon aboard Tesla Cybercabs. It was their first experience in a robotaxi.",
-      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsRIwvVUI3fdzFlMl3_DxHvTUYP0WANpOjnwYx34o4TLoefOXSBr6daHs7OzeUATp9s8x8qM1lCAD_5YRQT4YnQz2nQ5jV7Wie4EZcW-tjq6d_Tu7vDzr2ucOXaz16_7z3Akd0HHAh1cs2NjdGzSs5QilXTIq_7_eK1tcacmeLSqr4uRviKRmhoinrOiPRkC1FT_euWde5q2YaxewIo9l47unP2aJ_BX_935wj1_EMuyiiQcD6nqI8G1MLPih-K0BWOAj05jtz1UJSGH1LDbDNlnvboC4vg-Qv6QoQ_5G1VpOz4hpzd33drOmML8Ob2cVS/4wk/PQHvjprMT2il09vIAKSrKw/h18/h001.4Ib9IkePEKtezKjbJFRzoVpkVdVs3vXkc07OH25dfSQ",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-12-14T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9290",
-      "title": "Model 3 Performance delivery timelines pushed back",
-      "description": "One buyer says they ordered a Model 3 Performance on November 7, with delivery initially scheduled for December. The estimated window was later pushed back to December 19–31, with no VIN assigned.",
-      "link": "https://www.teslaownersonline.com/threads/just-ordered-our-y-premium-today.40360/?post_id=483772#post-483772",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-12-14T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9291",
-      "title": "Users report crashes involving FSD V14 Lite",
-      "description": "A forum discussion focuses on crashes involving FSD V14 Lite. The full details are not included in the newsletter excerpt.",
-      "link": "https://www.teslaownersonline.com/threads/accidents-with-fsd-v14-lite.38648/page-2?post_id=483828#post-483828",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-12-14T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9292",
-      "title": "Tesla is preparing FSD 15 for HW4-equipped vehicles",
-      "description": "The forum topic concerns version 15 of Full Self-Driving for HW4 vehicles, starting in November 2026.",
-      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsIqdTBWhH6drwSz1qt3fsmy-wzylwwJ0aEvhylblSX-KPi_VLAIQnqeaJY7wfIHG5R4wKfc9eykjw2nmTgWLEoDz6y7Jlb6GEK2H78wgXdJk_B2e1k79mREEK_u6k2Ul3pK9tt2W6jCwbu0cuIdNCYY5wizMrvQdKcD2Rnz6XtLz_wqIvQrvpaudauWza9ZOuOL8dMzGGztOaIoBiNCtWJgRn2k0WGeYQ2QLvqGccu-eX0HHW-r3hqKYH_XkB99wPDDBoa1ymxLn2KtUyrQFngaL0PaOt3_8-iLJMaOlS84bRsWFjDqITAkniFibArP34/4wk/PQHvjprMT2il09vIAKSrKw/h53/h001.bQuQB6vwma0WfprcxmpXWPS8h4TMt1Z6-GE2G1XjpTg",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-12-14T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9293",
-      "title": "FSD takeover request appears during a turn",
-      "description": "A driver says the takeover screen briefly appeared while they were supervising FSD during a right turn. They later noticed a system penalty.",
-      "link": "https://www.teslaownersonline.com/threads/software-build-2026-44.40026/page-2?post_id=483884#post-483884",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-12-14T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9295",
-      "title": "Windshield wipers activate unexpectedly with FSD",
-      "description": "Users recommend immediately disabling automatic windshield wipers after activating FSD. A hydrophobic windshield treatment, such as Rain-X, can also improve visibility.",
-      "link": "https://www.teslaownersonline.com/threads/windshield-wiper-goes-wild.40368/?post_id=483654#post-483654",
-      "sources": [
-        "Threadloom"
-      ],
-      "received_at": "2026-12-14T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9288",
-      "title": "An AI vocabulary guide compares the technology to a new employee with amnesia",
-      "description": "An AI professional explains the field’s main terms by comparing them to a brilliant new employee who forgets everything each night. The guide covers language models, sessions, prompts, context windows, skills and connectors.",
-      "link": "https://3minute.ai/",
-      "sources": [
-        "Cyber Corsairs"
-      ],
-      "received_at": "2026-12-14T16:33+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9273",
-      "title": "Slack rolls out the first phase of hybrid post-quantum encryption",
-      "description": "Slack completed the first phase of its hybrid post-quantum encryption rollout on December 11 and plans to resume it Monday at 9 a.m. Pacific time. Most customers need to make no changes, but Slack recommends checking IP allowlists, TLS-inspecting proxies and older TLS libraries.",
-      "link": "https://slack-status.com/2026-12/fba5a1806dc01de1",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9274",
-      "title": "Computer prices rise 10.5% in a year in the United States",
-      "description": "The US price index for computers, peripherals and smart-home assistants rose 10.5% year over year in November. HP said the average selling price of its business PCs increased 30% in 2026, while unit sales fell 9.6%.",
-      "link": "https://www.editusa.com/business/computer-prices-up-10-5-percent-record-memory-chip-costs-hp-micron",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9141",
-      "title": "Most Texas data center projects still lack a customer",
-      "description": "Of 429 proposed data centers in Texas awaiting a grid connection, 286 had not yet found a customer. Operator ERCOT reclassified 18 projects, while speculative requests make it harder to estimate actual electricity needs.",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9276",
-      "title": "European Union takes aim at dependence on cloud providers",
-      "description": "The European Union’s designation of AWS and Azure as gatekeepers could give CIOs more leverage when renewing cloud contracts. However, proprietary databases, permissions and tools can still keep workloads with a provider, making it useful to test an exit plan on a real workload.",
-      "link": "https://www.informationweek.com/cloud-computing/the-eu-is-taking-aim-at-cloud-lock-in-will-cios-get-more-leverage-",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9277",
-      "title": "AI-powered software factories do not solve the real bottleneck",
-      "description": "AI software factories cannot solve software development’s main problem: deciding what to build. Faster coding can increase review work for scarce business experts, supporting greater investment in requirements and rapid prototypes.",
-      "link": "https://martinelli.ch/more-software-factories-wont-fix-the-real-bottleneck/",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9278",
-      "title": "MCP reduces dependence on data providers",
-      "description": "The Model Context Protocol makes it easier to compare data providers by running the same workflow with each one. The recommended approach is to test complex queries, the messiest customer records and the match between the provider’s MCP server and application, with human review after automation.",
-      "link": "https://www.cio.com/article/4259183/mcp-is-quietly-dismantling-data-vendor-lock-in-heres-how-to-tell-which-servers-are-real.html",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9279",
-      "title": "Georgetown modernizes its Wi-Fi with the Wi-Fi 7 standard",
-      "description": "Georgetown is gradually deploying Wi-Fi 7 across its main and medical campuses, taking historic buildings and academic schedules into account. The project prioritizes reliable coverage while moving between buildings and fewer support tickets.",
-      "link": "https://www.informationweek.com/it-leadership/georgetown-cio-modernizes-wi-fi-at-historic-campus",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g8940",
-      "title": "Anthropic expands Claude Duet to paid users in more than 150 countries",
-      "description": "Claude Duet now requires roughly one-third fewer permissions for email, calendar and document tasks, while continuing to require approval for payments and deletions. The proactive work agent is available to Pro, Max, Ultra and Team subscribers outside the EEA, United Kingdom and Switzerland.",
-      "link": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9282",
-      "title": "Google Meet expands notes and transcripts to 25 languages",
-      "description": "Google Meet is expanding notes and transcripts from 8 to 25 languages and rolling out 1080p outbound video on Logitech room systems running Android. Workspace administrators can also view Gemini Notebook usage, while Sheets canvas supports 28 languages.",
-      "link": "https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9283",
-      "title": "Companies should structure workflows before deploying AI agents",
-      "description": "Companies should create shared, role-specific workflow tools before deploying personal AI agents. The proposed architecture keeps specialized systems as sources of truth, adds coordination tools and places personal assistants on top for customization.",
-      "link": "https://www.doit.com/blog/a-workflow-harness-for-every-role",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9284",
-      "title": "Microsoft Entra will allow initial passkey registration",
-      "description": "Microsoft plans to begin the rollout in mid-December. Employees will be able to register a passkey, Windows Hello for Business or macOS Platform SSO as their first MFA method, without an intermediate SMS or voice setup.",
-      "link": "https://mc.merill.net/message/MC1450133",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9285",
-      "title": "Zoom adds AI chat and history to meeting notes",
-      "description": "Zoom’s December 14 update adds AI chat and a history of recorded conversations to My Notes. Users can ask questions about their old notes, independently choose the summary language and incorporate text from photos of whiteboards or slide screenshots.",
-      "link": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0067995",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9286",
-      "title": "Apache vulnerabilities accelerate IT modernization",
-      "description": "A study found that 120 of 162 vulnerabilities identified across eight open-source frameworks affected at least one unsupported version. Patches may therefore force IT teams to modernize their systems.",
-      "link": "https://www.techtarget.com/news/apache-flaw-new-research-show-how-fixes-can-force-it-modernization/876991/",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9287",
-      "title": "Checklists for moving AI agents from prototype to production",
-      "description": "The article offers checklists for choosing and measuring a workflow, then organizing its production deployment with safeguards.",
-      "link": "https://x.com/mardehaym/status/2131030426231914761",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-14T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9259",
-      "title": "Amazon develops Sprout humanoid robots for developers",
-      "description": "Fauna Robotics’ Sprout humanoid robots can walk and perform simple tasks, such as retrieving a specific drink. The startup, acquired by Amazon in March, currently reserves Sprout for developers and laboratories.",
-      "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T13:25+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9260",
-      "title": "Quantum computing theory enters an era of discovery",
-      "description": "Many longstanding open problems in quantum computing theory have been solved. A wave of discoveries is expected in the coming years, with potentially major consequences for human activity.",
-      "link": "https://scottaaronson.blog/?p=10487",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T13:25+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9261",
-      "title": "Languages designed for AI agents remain risky to adopt",
-      "description": "Developers are already using AI to create languages optimized for AI agents, before the industry has thoughtfully designed such languages. These new languages have not yet proved themselves, and adopting them is currently discouraged.",
-      "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T13:25+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9262",
-      "title": "AI cyberattacks could increase demand for software engineers",
-      "description": "In the 2030s, companies may need permanent armies of skilled engineers to recover from disasters. The author compares this situation with the demand for bricklayers after the arrival of gunpowder artillery.",
-      "link": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T13:25+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9263",
-      "title": "A novel Math 55 problem raises questions about the future of mathematics",
-      "description": "Harvard’s Math 55 course, reputed to be the world’s hardest, has reached a record enrollment. Its students are now considering the open question of mathematics’ future as AI transforms the field.",
-      "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=uLkagm&reflink=desktopwebshare_permalink",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T13:25+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9264",
-      "title": "AI diffusion remains the main obstacle to widespread adoption",
-      "description": "AI does not yet perform all intellectual work, partly because diffusion is insufficient or the technologies and models are not ready. Companies that facilitate this diffusion can embed intelligence across many sectors, until real-world task data is exhausted.",
-      "link": "https://michaelrbock.com/most/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T13:25+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9265",
-      "title": "Study finds many reused images in Alzheimer’s research papers",
-      "description": "An analysis identified dozens of reused images in research papers on Alzheimer’s disease. The field already has a documented history of unreliable work.",
-      "link": "https://science.caseyhandmer.com/alzheimers/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T13:25+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9266",
-      "title": "AI-assisted Rust rewrites completed in just days",
-      "description": "Bun completed its rewrite in 11 days, while GitHub took 101 days to port the Copilot runtime. The article examines the time required for an AI-assisted rewrite in Rust.",
-      "link": "https://genaipod.substack.com/p/migration-factory",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T13:25+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9267",
-      "title": "Portable Markdown aims to faithfully preserve document layout",
-      "description": "Portable Markdown preserves text, styles, fonts, and images so that PMD readers can reproduce the same line and page breaks.",
-      "link": "https://portablemarkdown.com/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T13:25+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9268",
-      "title": "Safe C and Safe C++ offer verifiable and safe subsets",
-      "description": "Safe and Safe C++ are verifiably safe subsets of the ISO C and C++ languages. Their advanced analysis can detect memory errors at compile time, like Rust.",
-      "link": "https://safe-c-project.github.io/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T13:25+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9270",
-      "title": "Startup dynamics have changed little despite the rise of language models",
-      "description": "Most of the mechanisms that structure startups remain surprisingly similar despite the attention paid to large language models.",
-      "link": "https://lethain.com/everything-that-hasnt-changed/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-14T13:25+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
