@@ -1,17 +1,18 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "period": {
-    "from": "2026-12-14T19:25+01:00",
-    "to": "2026-12-15T19:25+01:00"
+    "from": "2026-12-15T06:25+01:00",
+    "to": "2026-12-16T06:25+01:00"
   },
-  "news_count": 113,
+  "news_count": 124,
   "news": [
     {
       "id": "g9343",
-      "title": "OpenAI launches Skydive, a voice agent that controls your computer in real time",
-      "description": "Skydive lets users complete computer tasks by speaking or follow them with on-screen instructions. The tool, more than ten times faster than previous ChatGPT capabilities, is being rolled out to Pro users on the macOS app, except in some European countries.",
-      "link": "https://openai.com/index/meet-skydive/",
+      "title": "OpenAI launches Skydive, a voice feature for controlling your computer",
+      "description": "OpenAI launched Skydive in the ChatGPT desktop app. The feature lets users perform computer tasks by voice and is available to Pro users, with high token consumption.",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "sources": [
+        "Techpresso",
         "Superhuman",
         "TLDR IT",
         "TLDR",
@@ -19,24 +20,70 @@
         "Vision IA",
         "The Neuron"
       ],
-      "received_at": "2026-12-15T15:09+01:00",
-      "covered_by": 6,
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 7,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
       "id": "g9361",
-      "title": "Google introduces a Gemini agent that can book appointments",
-      "description": "Google introduced a new Gemini agent that works across Gmail, Calendar and Drive. It can also call businesses to book appointments on the user’s behalf.",
-      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "title": "Google launches a free Gemini agent to manage tasks",
+      "description": "Google is rolling out a free Gemini agent in a new Agent tab. It can handle questions, projects, and background tasks with Gmail, Calendar, and Drive, with confirmation required before sending messages or making purchases.",
+      "link": "https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app/",
       "sources": [
+        "Techpresso",
         "AI Gen Art",
+        "Superhuman",
         "TLDR",
         "Business Insider",
         "Vision IA"
       ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 6,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9135",
+      "title": "OpenAI launches GPT-6.3 Astra with improved visual design capabilities",
+      "description": "OpenAI launched GPT-6.3 Astra, its new flagship model for coding, visual design and analysis. Astra can directly analyze speech, music and ambient sounds in a recording, and usage is tripled for some ChatGPT subscribers.",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "sources": [
+        "AI Gen Art",
+        "Superhuman",
+        "Vision IA"
+      ],
       "received_at": "2026-12-15T17:02+01:00",
-      "covered_by": 4,
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9424",
+      "title": "Apple delays always-listening features for the Apple Watch",
+      "description": "Apple has delayed the public launch of Siri Recap and Live Rewind, two always-listening AI features for its watches. Critics have highlighted privacy risks and legal questions related to listening.",
+      "link": "https://www.thurrott.com/a-i/344887/apple-delays-privacy-threatening-audio-intelligence-features-on-its-latest-apple-watches",
+      "sources": [
+        "Techpresso",
+        "TLDR"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g9345",
+      "title": "Perplexity’s valuation reaches $35 billion",
+      "description": "Perplexity’s valuation has risen to $35 billion with support from Nvidia, according to its CEO.",
+      "link": "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas",
+      "sources": [
+        "Techpresso",
+        "Vision IA",
+        "The Neuron"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 3,
       "favorite": false,
       "followed_topic": null
     },
@@ -56,30 +103,45 @@
       "followed_topic": null
     },
     {
-      "id": "g9135",
-      "title": "OpenAI launches GPT-6.3 Astra with improved visual design capabilities",
-      "description": "OpenAI launched GPT-6.3 Astra, its new flagship model for coding, visual design and analysis. Astra can directly analyze speech, music and ambient sounds in a recording, and usage is tripled for some ChatGPT subscribers.",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "sources": [
-        "AI Gen Art"
-      ],
-      "received_at": "2026-12-15T17:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
       "id": "g9443",
-      "title": "Anthropic lets Claude create widgets directly on mobile",
-      "description": "Claude can now create custom widgets and place them on the home screen of an iPhone or Android phone. They can connect to other apps, retrieve data and refresh regularly; the feature is available in beta for Pro, Max and Ultra plans.",
-      "link": "https://claude.com/resources/articles/make-widgets",
+      "title": "Claude can now create custom widgets on iOS and Android",
+      "description": "Claude can now create custom widgets on iOS and Android.",
+      "link": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
       "sources": [
+        "Techpresso",
         "Superhuman"
       ],
-      "received_at": "2026-12-15T15:09+01:00",
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9474",
+      "title": "Xbox rebuilds its PC app, now opening in under two seconds",
+      "description": "Xbox has completely rebuilt its PC app, which now opens in under two seconds.",
+      "link": "https://www.digitaltrends.com/gaming/xbox-rebuilt-its-pc-app-from-scratch-and-it-now-opens-in-under-two-seconds/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g9431",
+      "title": "Oracle says it immediately resold GPUs abandoned by Microsoft",
+      "description": "Oracle said it immediately sold the GPUs that Microsoft had abandoned.",
+      "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "sources": [
+        "Techpresso",
+        "TLDR IT"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g9438",
@@ -213,20 +275,6 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g9345",
-      "title": "Perplexity bets on enterprise agents and reaches $35 billion valuation",
-      "description": "Businesses now account for 48% of Perplexity’s revenue, while agent tasks represent 74% of processed tokens. The company has just completed funding that values it at $35 billion, with significant participation from Nvidia.",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "sources": [
-        "Vision IA",
-        "The Neuron"
-      ],
-      "received_at": "2026-12-15T11:01+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g9352",
       "title": "OpenAI is ending self-service fine-tuning on December 15",
       "description": "OpenAI will end self-service fine-tuning on December 15, 2026. Developers must download training histories, checkpoints and model configurations now; some fine-tuned models must be retired on January 14, 2027.",
@@ -253,17 +301,238 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g9331",
-      "title": "Seven AI agents for marketing",
-      "description": "The library presents a selection of the seven best artificial intelligence agents for marketing.",
-      "link": "https://app.thecentral.ai/item/3ed656dd-7b67-8043-8b1f-f53d029ed05e",
+      "id": "g9464",
+      "title": "Nvidia reportedly suspends some AI chip shipments to China",
+      "description": "Nvidia has indefinitely halted shipments of several AI chips to China, although they remain permitted under U.S. rules. The decision threatens orders from ByteDance, Alibaba, and Tencent in particular.",
+      "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
       "sources": [
-        "GPT Central"
+        "Techpresso"
       ],
-      "received_at": "2026-12-14T19:42+01:00",
+      "received_at": "2026-12-15T18:50+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
+    },
+    {
+      "id": "g9465",
+      "title": "Apple begins assembling Mac mini in Texas",
+      "description": "Apple has begun shipping Mac mini units assembled at its factory in Houston, Texas. The site handles only the final assembly of components manufactured overseas.",
+      "link": "https://www.theapplepost.com/2026/12/15/74910/apple-begins-shipping-mac-mini-assembled-in-the-united-states/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9466",
+      "title": "U.S. Congress votes to end the ban on supersonic flights",
+      "description": "Congress passed legislation lifting the 1973 ban on civilian supersonic flights over U.S. territory. The FAA will have two years to establish noise-based regulations.",
+      "link": "https://www.techspot.com/news/114971-congress-approves-bill-lift-53-year-ban-supersonic.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9467",
+      "title": "Freebuff raises $13 million to offer free AI",
+      "description": "Freebuff raised $13 million in Series A funding to offer a free, unlimited coding agent and a personal assistant called Buffy, funded by advertising and open-source models.",
+      "link": "https://freebuff.com/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9468",
+      "title": "Cloudflare signs an $8.6 billion contract with an AI company",
+      "description": "Cloudflare signed an $8.6 billion agreement to provide processors to an AI company whose name was not disclosed.",
+      "link": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9470",
+      "title": "DeepSeek’s cheapest AI model surpasses GPT-6.2 Sol and Claude Opus 5.5",
+      "description": "DeepSeek’s cheapest AI model outperformed GPT-6.2 Sol and Claude Opus 5.5 on a programming benchmark.",
+      "link": "https://thenewstack.io/deepseek-flash-parallel-calls/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9471",
+      "title": "France fines Meta $275 million",
+      "description": "France fined Meta $275 million for abusing its dominant position in the advertising market.",
+      "link": "https://www.siliconrepublic.com/business/france-fines-meta-275m-for-abusing-position-in-ad-market-verification",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9473",
+      "title": "Anthropic runs 43,000 AI agents simultaneously",
+      "description": "Anthropic now runs 43,000 AI agents at the same time, or eight agents per employee.",
+      "link": "https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9475",
+      "title": "Developer earns a degree with an AI agent that attended his classes",
+      "description": "A developer earned a real university degree while an AI agent handled his classes and exams.",
+      "link": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9476",
+      "title": "U.S. states sue the government over prediction market rules",
+      "description": "Several U.S. states have filed a lawsuit to block a new federal rule governing prediction markets.",
+      "link": "https://www.reuters.com/world/us-states-sue-block-new-federal-rule-governing-prediction-markets-2026-12-14/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9477",
+      "title": "Anthropic reportedly to pay interest on its data center landlord’s bond financing",
+      "description": "Anthropic is reportedly expected to pay the interest on the speculative-bond financing of its data center landlord.",
+      "link": "https://gizmodo.com/anthropic-to-reportedly-pay-the-interest-on-its-data-center-landlords-junk-bond-financing-2000852690",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9478",
+      "title": "Tesla’s assisted-driving system receives European approval",
+      "description": "Tesla’s assisted-driving system has received approval valid throughout the European Union.",
+      "link": "https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9480",
+      "title": "Fujifilm advises against installing AI-generated firmware on its devices",
+      "description": "Fujifilm warned customers not to install camera firmware coded with the help of AI on their devices.",
+      "link": "https://www.techspot.com/news/114958-fujifilm-warns-customers-against-installing-vibe-coded-firmware.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9481",
+      "title": "Apple releases iOS 27.3 with new Siri features and a redesigned Health app",
+      "description": "Apple released iOS 27.3, bringing major improvements to Siri’s AI as well as a redesigned Health app.",
+      "link": "https://www.howtogeek.com/apple-ios-273-released-upgrades/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9482",
+      "title": "Nvidia gives Amazon nearly a year to pay for its advanced AI chips",
+      "description": "Nvidia is giving Amazon nearly a year to pay for its orders of advanced AI chips.",
+      "link": "https://www.business-standard.com/technology/tech-news/nvidia-offers-amazon-nearly-a-year-to-pay-for-its-advanced-ai-chip-orders-126121500410_1.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9483",
+      "title": "WhatsApp’s operations assistant diagnoses infrastructure alerts",
+      "description": "WhatsApp’s operations assistant analyzes the thousands of infrastructure alerts triggered each month and provides an initial diagnosis in about five minutes. Engineers consult it for one-third of the alerts they open.",
+      "link": "https://arxiv.org/abs/2612.21445",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9484",
+      "title": "Approval guardrails reduce human oversight of AI agents",
+      "description": "Approval guardrails for AI agents can eliminate about one-third of the human checks required before actions are executed. However, they incorrectly approve about 13% of requests that humans would have rejected.",
+      "link": "https://arxiv.org/abs/2612.21585",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9485",
+      "title": "AI agents consume ten times more weekly tokens than humans",
+      "description": "AI agent usage now consumes about ten times more weekly tokens than human users, according to OpenRouter’s State of AI 2026 report. Autonomous agents surpassed humans in February.",
+      "link": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g9460",
@@ -422,32 +691,6 @@
       "followed_topic": null
     },
     {
-      "id": "g9444",
-      "title": "Google improves its Gemini agent to manage ongoing projects",
-      "description": "The new Gemini agent can answer one-off questions or conduct multi-step projects within the same conversation thread. The update is rolling out on Android, iOS, the Web, macOS and Windows without changing the existing chat interface.",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-12-15T15:09+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9445",
-      "title": "Turn a sketch into a responsive website with GPT-6.3 Astra",
-      "description": "The tutorial explains how to provide Astra with a photo or scan of a sketch, along with brand elements, to generate the files for a responsive website. It then recommends inspecting the desktop and mobile versions, making targeted revisions and checking accessibility and errors before publication.",
-      "link": "https://archive.superhuman.ai/2132138745126363163",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-12-15T15:09+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g9446",
       "title": "Uber enabled its employees to create more than 30,000 internal applications",
       "description": "The internal Vibe platform lets Uber employees create secure applications connected to the company’s databases, files or Slack channels. It manages authentication, permissions and data security while requiring human confirmation for potentially destructive actions.",
@@ -478,19 +721,6 @@
       "title": "Microsoft investigates a new Microsoft 365 outage",
       "description": "A new disruption is affecting Teams, SharePoint Online, OneDrive for Business, Office for the web and the Microsoft 365 admin center. Microsoft identified a routing issue in Azure Front Door in Western Europe but found no connection to the previous Azure outage.",
       "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-15T14:55+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9431",
-      "title": "Oracle quickly resells GPUs abandoned by Microsoft",
-      "description": "Microsoft did not renew a major GPU infrastructure contract with Oracle, originally used for Bing. Oracle says it found another customer within hours, at a 12% premium over Microsoft’s previous rate.",
-      "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
       "sources": [
         "TLDR IT"
       ],
@@ -686,19 +916,6 @@
       "title": "A token market is emerging around computing time",
       "description": "Tokens have varied characteristics and do not yet have a trading market comparable to that for commodities. A market is nevertheless emerging around computing time on AI chips.",
       "link": "https://kevinkelly.substack.com/p/tokens-as-commodities",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-15T13:09+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9424",
-      "title": "Apple delays two AI features for its watches",
-      "description": "Apple has delayed Siri Recap, which is supposed to generate summaries of conversations throughout the day, and Live Rewind, which is supposed to recap what was said up to 15 seconds earlier.",
-      "link": "https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2?st=aALkPE&reflink=desktopwebshare_permalink",
       "sources": [
         "TLDR"
       ],
@@ -1024,19 +1241,6 @@
       "title": "DeepSeek releases an open model capable of controlling a computer",
       "description": "DeepSeek-V4.1-Flash-1214 improves at programming and autonomous computer control under an MIT license. It can use a terminal, manipulate an interface and run multiple tools in parallel.",
       "link": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-15T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9363",
-      "title": "GPT-6.3 Astra creates animated videos by writing code",
-      "description": "GPT-6.3 Astra generated a 30-second animated video with voice, music and subtitles from a prompt. The model writes a custom animation engine, allowing users to retrieve and modify the code afterward.",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "sources": [
         "Vision IA"
       ],
@@ -1431,58 +1635,6 @@
         "Strategyzer"
       ],
       "received_at": "2026-12-15T08:50+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9339",
-      "title": "Open-weight models account for 62% of measured AI traffic",
-      "description": "A recent report cited by the newsletter says that open-weight models account for 62% of measured AI traffic.",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTehSmeVOBt4WCTj0qeqOeo8K3rwsD_gc65v3WuT8RN_Urgw-IeF7BO6UgIN0Fq1x-NFjH9NrtdE7QeZC3IKwMyCIKN6pswCcrZwsd0A1u6jnk51R6u41D5deBXjlAZIPVoczbieg_V9R-ctAgvAGxiPlbKh51S249aDS27Gl2WvqR8l11KEsc8gR2AQa3I4ICEv1mNdzmWp7jrnNAhIVHtiLy7RdkLD8e76hdKu8_0EgwB4hd31MzpIMzIhjU6nchPucY5U-VxFFBWwuh85PLwJ79xo-rq5fhAFXXyu2Zltp0u_ZQh2sp7XgMVeFwBoQiQF7Gs9tTjLk3SnjlET2NjBB1NeZZ7aYowVLxwWxRtMWfqNGKmHUt_nC5ph_u2N2dNpNA1iVIFHTAYnsYLxqPZhMV1zCrkZO0CpGOyDZJ1VbitASRYH5gRIkxUkDIQe3_8j4aEwVUI_guQsdNuEPD2nBK1sSCNSVS5OZOVl4HGpUpnvlEktJ-uAr3XT8SgPdrPbFWXKcmZRX1dNMjA3keiic7tn9shnXkfMWveBRORLVU2cAZdQRJ60IHfnPYm9x81JIXf6h5ahS5Of6UXQL55DK-FAl1AkmrTyIfHKz6jFwPRpTQH-WVF55PO-lRY6Rw_TkXR1q4GDqJe1cssEByLnyXCW33WB5anUWr5m2bg8o4hLZWnESe-3toNQTBDbNivDAO7myVcrOhQ_DZ-TC0NI-4_ImsAqfML51NdFDNu8NPKFgCU06RaPOMjgD4-QHUo/4wk/xDwOZeZTTomusXanre6GCw/h41/h001.WbyDYyLVjQ_y5TBYe3tHLX-wIZJmEpe7NrYTfAhRB90",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-14T22:19+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9330",
-      "title": "AI tool writes cold emails that get responses",
-      "description": "The free “cold-email” skill asks five questions about the recipient, objective, proof and contact’s recent activity. It then generates a short B2B outreach email and follow-ups.",
-      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8108-a0de-ede0e3949447",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-14T19:42+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9332",
-      "title": "60 Claude prompts for marketing",
-      "description": "The library offers a selection of 60 Claude prompts designed for marketing use cases.",
-      "link": "https://app.thecentral.ai/item/37c656dd-7b67-8033-80c7-e43cfc52edcb",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-14T19:42+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9073",
-      "title": "Seven writing prompts that encourage reading",
-      "description": "This resource brings together seven writing prompts designed to produce texts that hold readers’ attention.",
-      "link": "https://app.thecentral.ai/item/40a656dd-7b67-8123-864f-d001a7fe2be8",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-14T19:42+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
