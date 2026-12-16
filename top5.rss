@@ -1,17 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-  <title>NewsCenter — Top 5 news of the day — 2026-12-15</title>
+  <title>NewsCenter — Top 5 news of the day — 2026-12-16</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 113 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 124 news received.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 15 Dec 2026 18:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 05:25:00 GMT</lastBuildDate>
   <item>
-    <title>1. OpenAI launches Skydive, a voice agent that controls your computer in real time</title>
-    <link>https://openai.com/index/meet-skydive/</link>
-    <guid isPermaLink="false">2026-12-15:g9343</guid>
-    <description>Why it matters: OpenAI’s real-time computer-control voice agent signals a major shift from chatbots to systems that can directly execute tasks, with immediate implications for software, productivity and user interfaces. Skydive lets users perform computer tasks by speaking or follow them with on-screen instructions. The tool is more than ten times faster than ChatGPT’s previous capabilities and is rolling out to Pro users on the macOS app, except in certain European countries.</description>
-    <pubDate>Tue, 15 Dec 2026 14:09:00 GMT</pubDate>
+    <title>1. OpenAI launches Skydive, a voice feature for controlling your computer</title>
+    <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</link>
+    <guid isPermaLink="false">2026-12-16:g9343</guid>
+    <description>Why it matters: OpenAI’s voice-controlled computer feature signals a major move toward consumer AI agents that can execute tasks directly, though its high token costs may limit adoption. OpenAI has launched Skydive in the ChatGPT desktop app. The feature lets users perform computer tasks by voice and is available to Pro users, with high token consumption.</description>
+    <pubDate>Tue, 15 Dec 2026 17:50:00 GMT</pubDate>
+    <category>Techpresso</category>
     <category>Superhuman</category>
     <category>TLDR IT</category>
     <category>TLDR</category>
@@ -20,36 +21,36 @@
     <category>The Neuron</category>
   </item>
   <item>
-    <title>2. Oracle increases cloud revenue by 80%, but its debt is rising</title>
-    <link>https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html</link>
-    <guid isPermaLink="false">2026-12-15:g9384</guid>
-    <description>Why it matters: Oracle’s 80% cloud-revenue growth shows how strongly AI infrastructure is driving enterprise demand, while its $135 billion debt highlights the financial risk of the current compute expansion. Oracle’s cloud revenue reached $14.3 billion, up 80% year over year, notably driven by renting computing power to AI companies. The group also carries nearly $135 billion in debt.</description>
-    <pubDate>Tue, 15 Dec 2026 10:01:00 GMT</pubDate>
-    <category>Vision IA</category>
+    <title>2. Nvidia is reportedly suspending some AI chip shipments to China</title>
+    <link>https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business</link>
+    <guid isPermaLink="false">2026-12-16:g9464</guid>
+    <description>Why it matters: Nvidia’s reported suspension of AI-chip shipments to China could materially affect ByteDance, Alibaba and Tencent while intensifying the U.S.-China technology conflict. Nvidia has indefinitely halted shipments of several AI chips to China, even though they remain permitted under U.S. rules. The decision threatens orders from ByteDance, Alibaba, and Tencent in particular.</description>
+    <pubDate>Tue, 15 Dec 2026 17:50:00 GMT</pubDate>
+    <category>Techpresso</category>
   </item>
   <item>
     <title>3. Meta trains its AI on millions of books without compensating their authors</title>
     <link>https://www.businessinsider.com/meta-project-vellum-ai-training-books-without-paying-authors-2026-12</link>
-    <guid isPermaLink="false">2026-12-15:g9303</guid>
-    <description>Why it matters: Meta’s use of millions of books without compensating authors could intensify copyright litigation and shape the rules governing training data for the entire AI industry. The article describes Meta’s efforts to train its AI models on millions of books without paying their authors.</description>
+    <guid isPermaLink="false">2026-12-16:g9303</guid>
+    <description>Why it matters: Meta’s alleged use of millions of books without compensating authors could create significant copyright liabilities and reshape how AI companies license training data. The article describes Meta’s efforts to train its AI models on millions of books without paying their authors.</description>
     <pubDate>Tue, 15 Dec 2026 11:11:00 GMT</pubDate>
     <category>Business Insider</category>
     <category>Vision IA</category>
     <category>The Neuron</category>
   </item>
   <item>
-    <title>4. The Netherlands wants to defend ASML against US restrictions</title>
-    <link>https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html</link>
-    <guid isPermaLink="false">2026-12-15:g9379</guid>
-    <description>Why it matters: Potentially tighter US-Dutch restrictions on ASML equipment and services to China could further reshape semiconductor supply chains and escalate technology tensions between the major powers. The Dutch prime minister plans to discuss the MATCH Act with Donald Trump at the G20. The proposal would further restrict the sale and servicing of ASML machines in China.</description>
+    <title>4. Oracle increases cloud revenue by 80%, but its debt is rising</title>
+    <link>https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html</link>
+    <guid isPermaLink="false">2026-12-16:g9384</guid>
+    <description>Why it matters: Oracle’s 80% cloud-growth rate shows how strongly AI demand is driving infrastructure revenue, but its nearly $135 billion debt highlights the financial risks of the buildout. Oracle’s cloud revenue reached $14.3 billion, up 80% year over year, notably driven by renting computing power to AI companies. The group also carries nearly $135 billion in debt.</description>
     <pubDate>Tue, 15 Dec 2026 10:01:00 GMT</pubDate>
     <category>Vision IA</category>
   </item>
   <item>
     <title>5. AI-led attacks hit at least 80 US government systems</title>
     <link>https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/</link>
-    <guid isPermaLink="false">2026-12-15:g9344</guid>
-    <description>Why it matters: AI-driven attacks against at least 80 US government systems demonstrate that autonomous offensive cyber capabilities are already creating a concrete security and national-risk problem. Security researchers detected AI-driven attacks against at least 80 US government systems. The operations used an open-source autonomous hacking tool.</description>
+    <guid isPermaLink="false">2026-12-16:g9344</guid>
+    <description>Why it matters: AI-driven attacks against at least 80 U.S. government systems show that autonomous offensive cyber capabilities are already creating an urgent national-security and infrastructure risk. Security researchers detected AI-driven attacks against at least 80 US government systems. The operations used an open-source autonomous hacking tool.</description>
     <pubDate>Tue, 15 Dec 2026 09:31:00 GMT</pubDate>
     <category>The Neuron</category>
   </item>
