@@ -1,14 +1,15 @@
 {
-  "date": "2026-12-15",
-  "news_count": 113,
+  "date": "2026-12-16",
+  "news_count": 124,
   "top5": [
     {
       "rank": 1,
       "id": "g9343",
-      "title": "OpenAI launches Skydive, a voice agent that controls your computer in real time",
-      "description": "Skydive lets users perform computer tasks by speaking or follow them with on-screen instructions. The tool is more than ten times faster than ChatGPT’s previous capabilities and is rolling out to Pro users on the macOS app, except in certain European countries.",
-      "link": "https://openai.com/index/meet-skydive/",
+      "title": "OpenAI launches Skydive, a voice feature for controlling your computer",
+      "description": "OpenAI has launched Skydive in the ChatGPT desktop app. The feature lets users perform computer tasks by voice and is available to Pro users, with high token consumption.",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "sources": [
+        "Techpresso",
         "Superhuman",
         "TLDR IT",
         "TLDR",
@@ -16,26 +17,26 @@
         "Vision IA",
         "The Neuron"
       ],
-      "received_at": "2026-12-15T15:09+01:00",
-      "covered_by": 6,
+      "received_at": "2026-12-15T18:50+01:00",
+      "covered_by": 7,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI’s real-time computer-control voice agent signals a major shift from chatbots to systems that can directly execute tasks, with immediate implications for software, productivity and user interfaces."
+      "why": "OpenAI’s voice-controlled computer feature signals a major move toward consumer AI agents that can execute tasks directly, though its high token costs may limit adoption."
     },
     {
       "rank": 2,
-      "id": "g9384",
-      "title": "Oracle increases cloud revenue by 80%, but its debt is rising",
-      "description": "Oracle’s cloud revenue reached $14.3 billion, up 80% year over year, notably driven by renting computing power to AI companies. The group also carries nearly $135 billion in debt.",
-      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "id": "g9464",
+      "title": "Nvidia is reportedly suspending some AI chip shipments to China",
+      "description": "Nvidia has indefinitely halted shipments of several AI chips to China, even though they remain permitted under U.S. rules. The decision threatens orders from ByteDance, Alibaba, and Tencent in particular.",
+      "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
       "sources": [
-        "Vision IA"
+        "Techpresso"
       ],
-      "received_at": "2026-12-15T11:01+01:00",
+      "received_at": "2026-12-15T18:50+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Oracle’s 80% cloud-revenue growth shows how strongly AI infrastructure is driving enterprise demand, while its $135 billion debt highlights the financial risk of the current compute expansion."
+      "why": "Nvidia’s reported suspension of AI-chip shipments to China could materially affect ByteDance, Alibaba and Tencent while intensifying the U.S.-China technology conflict."
     },
     {
       "rank": 3,
@@ -52,14 +53,14 @@
       "covered_by": 3,
       "favorite": false,
       "followed_topic": null,
-      "why": "Meta’s use of millions of books without compensating authors could intensify copyright litigation and shape the rules governing training data for the entire AI industry."
+      "why": "Meta’s alleged use of millions of books without compensating authors could create significant copyright liabilities and reshape how AI companies license training data."
     },
     {
       "rank": 4,
-      "id": "g9379",
-      "title": "The Netherlands wants to defend ASML against US restrictions",
-      "description": "The Dutch prime minister plans to discuss the MATCH Act with Donald Trump at the G20. The proposal would further restrict the sale and servicing of ASML machines in China.",
-      "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+      "id": "g9384",
+      "title": "Oracle increases cloud revenue by 80%, but its debt is rising",
+      "description": "Oracle’s cloud revenue reached $14.3 billion, up 80% year over year, notably driven by renting computing power to AI companies. The group also carries nearly $135 billion in debt.",
+      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
       "sources": [
         "Vision IA"
       ],
@@ -67,7 +68,7 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Potentially tighter US-Dutch restrictions on ASML equipment and services to China could further reshape semiconductor supply chains and escalate technology tensions between the major powers."
+      "why": "Oracle’s 80% cloud-growth rate shows how strongly AI demand is driving infrastructure revenue, but its nearly $135 billion debt highlights the financial risks of the buildout."
     },
     {
       "rank": 5,
@@ -82,12 +83,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "AI-driven attacks against at least 80 US government systems demonstrate that autonomous offensive cyber capabilities are already creating a concrete security and national-risk problem."
+      "why": "AI-driven attacks against at least 80 U.S. government systems show that autonomous offensive cyber capabilities are already creating an urgent national-security and infrastructure risk."
     }
   ],
   "period": {
-    "from": "2026-12-14T19:25+01:00",
-    "to": "2026-12-15T19:25+01:00"
+    "from": "2026-12-15T06:25+01:00",
+    "to": "2026-12-16T06:25+01:00"
   },
-  "generated_at": "2026-12-15T19:25+01:00"
+  "generated_at": "2026-12-16T06:25+01:00"
 }
