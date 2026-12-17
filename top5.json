@@ -1,39 +1,38 @@
 {
   "date": "2026-12-17",
-  "news_count": 124,
+  "news_count": 98,
   "top5": [
     {
       "rank": 1,
-      "id": "g9464",
-      "title": "Nvidia suspends AI chip deliveries to China",
-      "description": "Reuters reports that Nvidia has suspended deliveries of four AI chip products to China. The company also canceled December deliveries of a chip ordered by ByteDance, Alibaba and Tencent for more than 3 million units.",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+      "id": "g9619",
+      "title": "Four U.S. states sue AI companies over safety",
+      "description": "Four U.S. states have filed a lawsuit against major AI companies. They are seeking independent safety oversight and a suspension of certain high-risk model development.",
+      "link": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
       "sources": [
         "The Neuron",
-        "Vision IA"
+        "Techpresso"
       ],
-      "received_at": "2026-12-16T11:35+01:00",
+      "received_at": "2026-12-17T11:34+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Nvidia’s suspension of multiple AI-chip deliveries to China could reshape the semiconductor supply chain, Nvidia’s revenue outlook, and the U.S.-China technology conflict."
+      "why": "Four U.S. states are seeking independent oversight and limits on high-risk AI development, signaling potentially significant legal constraints for the industry."
     },
     {
       "rank": 2,
-      "id": "g9510",
-      "title": "OpenAI proposes new federal and global AI agencies",
-      "description": "OpenAI has proposed that Congress and the Trump administration create a federal agency dedicated to AI. It would establish international standards, capability limits, safety controls, and requirements for companies that fail to meet those standards.",
-      "link": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+      "id": "g9600",
+      "title": "Google Titanium discovers more than 100 zero-day vulnerabilities in 48 hours",
+      "description": "Gemini Titanium, Google’s first frontier model dedicated to cybersecurity, scored 63.5% on the ExploitBench PLUS benchmark. Five researchers and research groups discovered and reported more than 100 zero-day vulnerabilities in 48 hours with its help.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "sources": [
-        "TLDR",
         "The Neuron",
-        "Vision IA"
+        "Techpresso"
       ],
-      "received_at": "2026-12-16T13:17+01:00",
-      "covered_by": 3,
+      "received_at": "2026-12-17T11:34+01:00",
+      "covered_by": 2,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI’s proposal for dedicated national and international AI agencies could significantly influence future rules on frontier-model safety, capability limits, and corporate accountability."
+      "followed_topic": null,
+      "why": "Google’s cybersecurity model reportedly found more than 100 zero-day vulnerabilities in 48 hours, highlighting both the defensive potential of frontier AI and the accelerating scale of cyber risk."
     },
     {
       "rank": 3,
@@ -43,50 +42,48 @@
       "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "sources": [
         "AI Gen Art",
-        "TLDR IT",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-16T17:04+01:00",
-      "covered_by": 3,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Google’s Gemini agent moving from conversation to phone calls, website logins, and payments marks a major step toward AI agents handling real-world commerce."
-    },
-    {
-      "rank": 4,
-      "id": "g9499",
-      "title": "DeepSeek releases open-weight V4.1 Flash under the MIT license",
-      "description": "DeepSeek has released V4.1 Flash, an open-weight model under the MIT license. The company says it performs within a few points of Claude Opus 5.5 in programming and computer-use tasks.",
-      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "sources": [
-        "AI Gen Art",
-        "Vision IA"
+        "TLDR IT"
       ],
       "received_at": "2026-12-16T17:04+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "DeepSeek’s MIT-licensed open-weight model, reportedly competitive with leading proprietary systems, could intensify price pressure and accelerate global AI adoption."
+      "why": "Google’s Gemini agent can now call businesses, log into websites, and pay at checkout, bringing autonomous AI into commercially consequential transactions."
     },
     {
-      "rank": 5,
-      "id": "g9558",
-      "title": "Oracle Says It Has Financed Its AI Infrastructure Expansion Through 2030",
-      "description": "Oracle says it has fully financed its AI infrastructure expansion through fiscal year 2030. Despite strong revenue growth and $638 billion in contracted future revenue, negative free cash flow is fueling concerns.",
-      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "rank": 4,
+      "id": "g9604",
+      "title": "Apple signs an $8.5 billion deal for U.S.-made memory",
+      "description": "Apple has committed to buying about $8.5 billion worth of memory manufactured in the United States for its 5G cellular modems. Micron will produce the components in Virginia starting in 2028 and invest more than $1 billion in the facility.",
+      "link": "https://runtimewire.com/article/micron-apple-8-5-billion-american-made-memory-modems",
       "sources": [
-        "TLDR IT"
+        "Techpresso"
       ],
-      "received_at": "2026-12-16T14:55+01:00",
+      "received_at": "2026-12-16T18:12+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Oracle’s claim that it has financed its AI infrastructure expansion through 2030 highlights both the scale of AI demand and the financial risks behind its heavy investment."
+      "why": "Apple’s $8.5 billion commitment to U.S.-made memory gives Micron major long-term demand while reinforcing the strategic push to localize semiconductor supply chains."
+    },
+    {
+      "rank": 5,
+      "id": "g9499",
+      "title": "DeepSeek releases open-weight V4.1 Flash under the MIT license",
+      "description": "DeepSeek has released V4.1 Flash, an open-weight model under the MIT license. The company says it performs within a few points of Claude Opus 5.5 in programming and computer-use tasks.",
+      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "sources": [
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-16T17:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "DeepSeek’s MIT-licensed open-weight model, claimed to approach leading proprietary systems in coding and computer use, could intensify competitive and pricing pressure across the AI market."
     }
   ],
   "period": {
-    "from": "2026-12-16T06:25+01:00",
-    "to": "2026-12-17T06:25+01:00"
+    "from": "2026-12-16T13:25+01:00",
+    "to": "2026-12-17T13:25+01:00"
   },
-  "generated_at": "2026-12-17T06:25+01:00"
+  "generated_at": "2026-12-17T13:25+01:00"
 }
