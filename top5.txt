@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-17
 
-Period: 2026-12-16T13:25+01:00 → 2026-12-17T13:25+01:00 · 98 news received
+Period: 2026-12-16T19:25+01:00 → 2026-12-17T19:25+01:00 · 123 news received
 
-## 1. Four U.S. states sue AI companies over safety
+## 1. Samsung triples U.S. chip investment to $133 billion
 
-**Why it matters:** Four U.S. states are seeking independent oversight and limits on high-risk AI development, signaling potentially significant legal constraints for the industry.
+**Why it matters:** Samsung’s planned $133 billion U.S. chip investment could materially reshape domestic semiconductor capacity, advanced-node manufacturing and the competitive landscape around AI hardware.
 
-Four U.S. states have filed a lawsuit against major AI companies. They are seeking independent safety oversight and a suspension of certain high-risk model development.
+Samsung plans to invest up to $133 billion in chip manufacturing in the United States, up from the more than $37 billion previously announced. About $75 billion will fund three new plants in Texas, intended in part for logic chips and high-bandwidth memory.
 
-- Link: https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent
-- Sources: The Neuron, Techpresso
-- Received: 2026-12-17T11:34+01:00
+- Link: https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs
+- Sources: Techpresso
+- Received: 2026-12-17T17:57+01:00
 
-## 2. Google Titanium discovers more than 100 zero-day vulnerabilities in 48 hours
+## 2. Google pays $1 billion to allow AI to be disabled in schools
 
-**Why it matters:** Google’s cybersecurity model reportedly found more than 100 zero-day vulnerabilities in 48 hours, highlighting both the defensive potential of frontier AI and the accelerating scale of cyber risk.
+**Why it matters:** Google’s $1 billion settlement over children’s AI access signals much tougher regulatory scrutiny of default AI features, data retention and safeguards in schools.
 
-Gemini Titanium, Google’s first frontier model dedicated to cybersecurity, scored 63.5% on the ExploitBench PLUS benchmark. Five researchers and research groups discovered and reported more than 100 zero-day vulnerabilities in 48 hours with its help.
+Google will pay $1 billion to settle FTC allegations concerning Gemini being enabled by default for children under 13. Schools and parents will be able to disable AI features, and Google will have to delete children’s data unless otherwise agreed.
+
+- Link: https://cyberinsider.com/google-1-billion-settlement-childrens-privacy-gemini/
+- Sources: Techpresso, Vision IA
+- Received: 2026-12-17T17:57+01:00
+
+## 3. European Union imposes record €1.91 billion fine on TikTok
+
+**Why it matters:** The EU’s record €1.91 billion TikTok fine and mandated changes to addictive design could set an important precedent for regulating recommender systems and platform engagement practices.
+
+The European Commission accuses TikTok of failing to sufficiently limit the risks associated with its addictive design. TikTok will notably have to revise infinite scrolling, autoplay and personalized feeds, but plans to challenge the decision in court.
+
+- Link: https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features
+- Sources: Techpresso, Vision IA
+- Received: 2026-12-17T17:57+01:00
+
+## 4. Gemini Titanium discovers a critical vulnerability in 15 minutes
+
+**Why it matters:** Gemini Titanium’s rapid discovery and validation of a critical vulnerability demonstrates that AI is becoming a powerful cybersecurity capability—and potentially an accelerant for offensive risk.
+
+Google DeepMind introduces Gemini Titanium, a cyberdefense model that detects vulnerabilities, verifies whether they can be exploited and proposes fixes. In an authorized test, it gained unauthenticated access in 15 minutes, while 370 hours of work by AI agents found nothing.
 
 - Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
-- Sources: The Neuron, Techpresso
-- Received: 2026-12-17T11:34+01:00
+- Sources: Vision IA, The Neuron
+- Received: 2026-12-17T17:01+01:00
 
-## 3. Google rolls out a Gemini agent that can call businesses and pay online
+## 5. Four U.S. states sue AI giants
 
-**Why it matters:** Google’s Gemini agent can now call businesses, log into websites, and pay at checkout, bringing autonomous AI into commercially consequential transactions.
+**Why it matters:** Multistate lawsuits against AI companies over alleged inadequate testing and safety staffing could create significant legal exposure and pressure for stronger governance across the industry.
 
-Google has rolled out a free Gemini agent capable of calling businesses, signing in to websites, and paying at checkout. The rollout begins in the United States, Canada, Australia and South Korea.
+Rhode Island, Kentucky, New Mexico and New Hampshire are suing several technology companies under existing public-nuisance and negligence laws. The complaint notably alleges insufficient testing and understaffed safety teams.
 
-- Link: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
-- Sources: AI Gen Art, TLDR IT
-- Received: 2026-12-16T17:04+01:00
-
-## 4. Apple signs an $8.5 billion deal for U.S.-made memory
-
-**Why it matters:** Apple’s $8.5 billion commitment to U.S.-made memory gives Micron major long-term demand while reinforcing the strategic push to localize semiconductor supply chains.
-
-Apple has committed to buying about $8.5 billion worth of memory manufactured in the United States for its 5G cellular modems. Micron will produce the components in Virginia starting in 2028 and invest more than $1 billion in the facility.
-
-- Link: https://runtimewire.com/article/micron-apple-8-5-billion-american-made-memory-modems
-- Sources: Techpresso
-- Received: 2026-12-16T18:12+01:00
-
-## 5. DeepSeek releases open-weight V4.1 Flash under the MIT license
-
-**Why it matters:** DeepSeek’s MIT-licensed open-weight model, claimed to approach leading proprietary systems in coding and computer use, could intensify competitive and pricing pressure across the AI market.
-
-DeepSeek has released V4.1 Flash, an open-weight model under the MIT license. The company says it performs within a few points of Claude Opus 5.5 in programming and computer-use tasks.
-
-- Link: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
-- Sources: AI Gen Art
-- Received: 2026-12-16T17:04+01:00
+- Link: https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/
+- Sources: Vision IA, The Neuron
+- Received: 2026-12-17T17:01+01:00
