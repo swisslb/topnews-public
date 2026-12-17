@@ -1,10 +1,10 @@
-# Top 5 news of the day — 2026-12-16
+# Top 5 news of the day — 2026-12-17
 
-Period: 2026-12-15T19:25+01:00 → 2026-12-16T19:25+01:00 · 115 news received
+Period: 2026-12-16T06:25+01:00 → 2026-12-17T06:25+01:00 · 124 news received
 
 ## 1. Nvidia suspends AI chip deliveries to China
 
-**Why it matters:** Nvidia’s suspension of multiple AI-chip deliveries to China intensifies U.S.-China technology restrictions and could materially affect Nvidia’s revenue, Chinese AI development, and semiconductor markets.
+**Why it matters:** Nvidia’s suspension of multiple AI-chip deliveries to China could reshape the semiconductor supply chain, Nvidia’s revenue outlook, and the U.S.-China technology conflict.
 
 Reuters reports that Nvidia has suspended deliveries of four AI chip products to China. The company also canceled December deliveries of a chip ordered by ByteDance, Alibaba and Tencent for more than 3 million units.
 
@@ -12,19 +12,9 @@ Reuters reports that Nvidia has suspended deliveries of four AI chip products to
 - Sources: The Neuron, Vision IA
 - Received: 2026-12-16T11:35+01:00
 
-## 2. Google rolls out a Gemini agent that can make calls and pay online
+## 2. OpenAI proposes new federal and global AI agencies
 
-**Why it matters:** Google’s Gemini agent can now call businesses, log into websites, and complete payments, signaling that AI agents are moving from assistance to autonomous commercial transactions.
-
-Google has rolled out a free Gemini agent that can call businesses, log into websites, and pay at checkout. The rollout begins in the United States, Canada, Australia, and South Korea.
-
-- Link: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
-- Sources: AI Gen Art, TLDR IT, Vision IA
-- Received: 2026-12-16T17:04+01:00
-
-## 3. OpenAI proposes new federal and global agencies dedicated to AI
-
-**Why it matters:** OpenAI’s proposal for dedicated national and international AI agencies could shape the future regulatory framework for model capabilities, safety obligations, and enforcement.
+**Why it matters:** OpenAI’s proposal for dedicated national and international AI agencies could significantly influence future rules on frontier-model safety, capability limits, and corporate accountability.
 
 OpenAI has proposed that Congress and the Trump administration create a federal agency dedicated to AI. It would establish international standards, capability limits, safety controls, and requirements for companies that fail to meet those standards.
 
@@ -32,9 +22,19 @@ OpenAI has proposed that Congress and the Trump administration create a federal 
 - Sources: TLDR, The Neuron, Vision IA
 - Received: 2026-12-16T13:17+01:00
 
-## 4. DeepSeek releases the open-weight V4.1 Flash model under the MIT license
+## 3. Google rolls out a Gemini agent that can call businesses and pay online
 
-**Why it matters:** DeepSeek’s MIT-licensed open-weight model, reportedly approaching leading proprietary systems at much lower cost, increases competitive and pricing pressure across the AI market.
+**Why it matters:** Google’s Gemini agent moving from conversation to phone calls, website logins, and payments marks a major step toward AI agents handling real-world commerce.
+
+Google has rolled out a free Gemini agent capable of calling businesses, signing in to websites, and paying at checkout. The rollout begins in the United States, Canada, Australia and South Korea.
+
+- Link: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+- Sources: AI Gen Art, TLDR IT, Vision IA
+- Received: 2026-12-16T17:04+01:00
+
+## 4. DeepSeek releases open-weight V4.1 Flash under the MIT license
+
+**Why it matters:** DeepSeek’s MIT-licensed open-weight model, reportedly competitive with leading proprietary systems, could intensify price pressure and accelerate global AI adoption.
 
 DeepSeek has released V4.1 Flash, an open-weight model under the MIT license. The company says it performs within a few points of Claude Opus 5.5 in programming and computer-use tasks.
 
@@ -42,12 +42,12 @@ DeepSeek has released V4.1 Flash, an open-weight model under the MIT license. Th
 - Sources: AI Gen Art, Vision IA
 - Received: 2026-12-16T17:04+01:00
 
-## 5. Anthropic runs 43,000 AI agents simultaneously
+## 5. Oracle Says It Has Financed Its AI Infrastructure Expansion Through 2030
 
-**Why it matters:** Anthropic’s deployment of 43,000 simultaneous agents—far more than its human workforce—demonstrates the scale at which AI agents may reshape operating models, productivity, and workforce planning.
+**Why it matters:** Oracle’s claim that it has financed its AI infrastructure expansion through 2030 highlights both the scale of AI demand and the financial risks behind its heavy investment.
 
-A report from the Anthropic Institute says the most widely used internal agent platform was running about 43,000 agents in October 2026, compared with 5,300 human employees. The agents’ working hours have increased roughly 500-fold since the end of 2025.
+Oracle says it has fully financed its AI infrastructure expansion through fiscal year 2030. Despite strong revenue growth and $638 billion in contracted future revenue, negative free cash flow is fueling concerns.
 
-- Link: https://www.anthropic.com/institute/scaling-agents
-- Sources: The Neuron, Vision IA
-- Received: 2026-12-16T11:35+01:00
+- Link: https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
+- Sources: TLDR IT
+- Received: 2026-12-16T14:55+01:00
