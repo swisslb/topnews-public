@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "period": {
-    "from": "2026-12-15T22:15+01:00",
-    "to": "2026-12-16T22:15+01:00"
+    "from": "2026-12-16T06:25+01:00",
+    "to": "2026-12-17T06:25+01:00"
   },
-  "news_count": 115,
+  "news_count": 124,
   "news": [
     {
       "id": "g9510",
@@ -106,6 +106,32 @@
       "covered_by": 3,
       "favorite": false,
       "followed_topic": null
+    },
+    {
+      "id": "g9629",
+      "title": "Create a landing page with ChatGPT",
+      "description": "This guide explains how to create a landing page with ChatGPT.",
+      "link": "https://app.thecentral.ai/item/334656dd-7b67-81c1-a3a6-cfe73b2bc779",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-16T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9631",
+      "title": "Seven free AI tools for product research",
+      "description": "This guide presents seven free artificial intelligence tools for product research.",
+      "link": "https://app.thecentral.ai/item/334656dd-7b67-81ad-b2b5-d90591ebe22e",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-16T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
       "id": "g9599",
@@ -332,6 +358,97 @@
       ],
       "received_at": "2026-12-16T11:35+01:00",
       "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9628",
+      "title": "A guide to planning a product or feature launch",
+      "description": "The “launch” skill plans a launch from start to finish, from initial user testing to opening to the public. It covers five phases as well as Product Hunt, waitlists, and release notes.",
+      "link": "https://app.thecentral.ai/item/434656dd-7b67-81dd-b1a1-cebf1cf6ced4",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-16T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9630",
+      "title": "Launch an app without hiring developers",
+      "description": "This guide covers launching an app and creating apps without hiring developers.",
+      "link": "https://app.thecentral.ai/item/334656dd-7b67-8107-828d-d249377d146f",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-16T19:31+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9623",
+      "title": "Amazon turns to neighborhood businesses to deliver in New York",
+      "description": "Amazon is expanding its Hub Delivery program, which pays local businesses such as restaurants and neighborhood shops to deliver its packages with their own staff. According to an internal document, the program is intended to reduce regulatory risks and strengthen delivery capacity in regions facing labor constraints or new regulations.",
+      "link": "https://l.businessinsider.com/a/zc/21432/7105e49dfbb34e0ca0e3b9679962fc8e/eba217d4908f4c559a34bd9f4b5b8cfe",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-16T18:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9624",
+      "title": "Amazon’s battle against a proposal backed by Mamdani intensifies",
+      "description": "The article details the intensifying campaign by Amazon against a proposal backed by New York City Mayor Zohran Mamdani.",
+      "link": "https://www.businessinsider.com/amazon-new-york-delivery-protection-action-5-dollars-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-16T18:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9625",
+      "title": "Amazon says 5,000 jobs would be at risk under Mamdani’s plan",
+      "description": "Amazon is warning New Yorkers that 5,000 people would “lose their jobs” if the delivery bill backed by Zohran Mamdani is passed.",
+      "link": "https://www.businessinsider.com/amazon-5-000-people-lose-jobs-mamdani-backed-bill-passes-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-16T18:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9626",
+      "title": "Readers react to Amazon’s threat to raise delivery costs",
+      "description": "The article presents readers’ reactions to Amazon’s threat to raise delivery costs in New York City.",
+      "link": "https://www.businessinsider.com/amazons-delivery-threat-new-york-sparked-debate-among-readers-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-16T18:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9627",
+      "title": "Amazon’s secret Onyx project reveals what is at stake in its conflict with Mamdani",
+      "description": "The article examines what Amazon’s secret Onyx project reveals about what is at stake in its confrontation with New York City Mayor Zohran Mamdani.",
+      "link": "https://www.businessinsider.com/amazon-project-onyx-nyc-delivery-plans-zohran-mamdani-clash-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-16T18:35+01:00",
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": null
     },
