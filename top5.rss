@@ -1,57 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-  <title>NewsCenter — Top 5 news of the day — 2026-12-16</title>
+  <title>NewsCenter — Top 5 news of the day — 2026-12-17</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 115 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 124 news received.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 16 Dec 2026 18:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 05:25:00 GMT</lastBuildDate>
   <item>
     <title>1. Nvidia suspends AI chip deliveries to China</title>
     <link>https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400</link>
-    <guid isPermaLink="false">2026-12-16:g9464</guid>
-    <description>Why it matters: Nvidia’s suspension of multiple AI-chip deliveries to China intensifies U.S.-China technology restrictions and could materially affect Nvidia’s revenue, Chinese AI development, and semiconductor markets. Reuters reports that Nvidia has suspended deliveries of four AI chip products to China. The company also canceled December deliveries of a chip ordered by ByteDance, Alibaba and Tencent for more than 3 million units.</description>
+    <guid isPermaLink="false">2026-12-17:g9464</guid>
+    <description>Why it matters: Nvidia’s suspension of multiple AI-chip deliveries to China could reshape the semiconductor supply chain, Nvidia’s revenue outlook, and the U.S.-China technology conflict. Reuters reports that Nvidia has suspended deliveries of four AI chip products to China. The company also canceled December deliveries of a chip ordered by ByteDance, Alibaba and Tencent for more than 3 million units.</description>
     <pubDate>Wed, 16 Dec 2026 10:35:00 GMT</pubDate>
     <category>The Neuron</category>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>2. Google rolls out a Gemini agent that can make calls and pay online</title>
-    <link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</link>
-    <guid isPermaLink="false">2026-12-16:g9361</guid>
-    <description>Why it matters: Google’s Gemini agent can now call businesses, log into websites, and complete payments, signaling that AI agents are moving from assistance to autonomous commercial transactions. Google has rolled out a free Gemini agent that can call businesses, log into websites, and pay at checkout. The rollout begins in the United States, Canada, Australia, and South Korea.</description>
-    <pubDate>Wed, 16 Dec 2026 16:04:00 GMT</pubDate>
-    <category>AI Gen Art</category>
-    <category>TLDR IT</category>
-    <category>Vision IA</category>
-  </item>
-  <item>
-    <title>3. OpenAI proposes new federal and global agencies dedicated to AI</title>
+    <title>2. OpenAI proposes new federal and global AI agencies</title>
     <link>https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies</link>
-    <guid isPermaLink="false">2026-12-16:g9510</guid>
-    <description>Why it matters: OpenAI’s proposal for dedicated national and international AI agencies could shape the future regulatory framework for model capabilities, safety obligations, and enforcement. OpenAI has proposed that Congress and the Trump administration create a federal agency dedicated to AI. It would establish international standards, capability limits, safety controls, and requirements for companies that fail to meet those standards.</description>
+    <guid isPermaLink="false">2026-12-17:g9510</guid>
+    <description>Why it matters: OpenAI’s proposal for dedicated national and international AI agencies could significantly influence future rules on frontier-model safety, capability limits, and corporate accountability. OpenAI has proposed that Congress and the Trump administration create a federal agency dedicated to AI. It would establish international standards, capability limits, safety controls, and requirements for companies that fail to meet those standards.</description>
     <pubDate>Wed, 16 Dec 2026 12:17:00 GMT</pubDate>
     <category>TLDR</category>
     <category>The Neuron</category>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>4. DeepSeek releases the open-weight V4.1 Flash model under the MIT license</title>
+    <title>3. Google rolls out a Gemini agent that can call businesses and pay online</title>
+    <link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</link>
+    <guid isPermaLink="false">2026-12-17:g9361</guid>
+    <description>Why it matters: Google’s Gemini agent moving from conversation to phone calls, website logins, and payments marks a major step toward AI agents handling real-world commerce. Google has rolled out a free Gemini agent capable of calling businesses, signing in to websites, and paying at checkout. The rollout begins in the United States, Canada, Australia and South Korea.</description>
+    <pubDate>Wed, 16 Dec 2026 16:04:00 GMT</pubDate>
+    <category>AI Gen Art</category>
+    <category>TLDR IT</category>
+    <category>Vision IA</category>
+  </item>
+  <item>
+    <title>4. DeepSeek releases open-weight V4.1 Flash under the MIT license</title>
     <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
-    <guid isPermaLink="false">2026-12-16:g9499</guid>
-    <description>Why it matters: DeepSeek’s MIT-licensed open-weight model, reportedly approaching leading proprietary systems at much lower cost, increases competitive and pricing pressure across the AI market. DeepSeek has released V4.1 Flash, an open-weight model under the MIT license. The company says it performs within a few points of Claude Opus 5.5 in programming and computer-use tasks.</description>
+    <guid isPermaLink="false">2026-12-17:g9499</guid>
+    <description>Why it matters: DeepSeek’s MIT-licensed open-weight model, reportedly competitive with leading proprietary systems, could intensify price pressure and accelerate global AI adoption. DeepSeek has released V4.1 Flash, an open-weight model under the MIT license. The company says it performs within a few points of Claude Opus 5.5 in programming and computer-use tasks.</description>
     <pubDate>Wed, 16 Dec 2026 16:04:00 GMT</pubDate>
     <category>AI Gen Art</category>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>5. Anthropic runs 43,000 AI agents simultaneously</title>
-    <link>https://www.anthropic.com/institute/scaling-agents</link>
-    <guid isPermaLink="false">2026-12-16:g9473</guid>
-    <description>Why it matters: Anthropic’s deployment of 43,000 simultaneous agents—far more than its human workforce—demonstrates the scale at which AI agents may reshape operating models, productivity, and workforce planning. A report from the Anthropic Institute says the most widely used internal agent platform was running about 43,000 agents in October 2026, compared with 5,300 human employees. The agents’ working hours have increased roughly 500-fold since the end of 2025.</description>
-    <pubDate>Wed, 16 Dec 2026 10:35:00 GMT</pubDate>
-    <category>The Neuron</category>
-    <category>Vision IA</category>
+    <title>5. Oracle Says It Has Financed Its AI Infrastructure Expansion Through 2030</title>
+    <link>https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/</link>
+    <guid isPermaLink="false">2026-12-17:g9558</guid>
+    <description>Why it matters: Oracle’s claim that it has financed its AI infrastructure expansion through 2030 highlights both the scale of AI demand and the financial risks behind its heavy investment. Oracle says it has fully financed its AI infrastructure expansion through fiscal year 2030. Despite strong revenue growth and $638 billion in contracted future revenue, negative free cash flow is fueling concerns.</description>
+    <pubDate>Wed, 16 Dec 2026 13:55:00 GMT</pubDate>
+    <category>TLDR IT</category>
   </item>
 </channel>
 </rss>
