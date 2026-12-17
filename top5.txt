@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-17
 
-Period: 2026-12-16T06:25+01:00 → 2026-12-17T06:25+01:00 · 124 news received
+Period: 2026-12-16T13:25+01:00 → 2026-12-17T13:25+01:00 · 98 news received
 
-## 1. Nvidia suspends AI chip deliveries to China
+## 1. Four U.S. states sue AI companies over safety
 
-**Why it matters:** Nvidia’s suspension of multiple AI-chip deliveries to China could reshape the semiconductor supply chain, Nvidia’s revenue outlook, and the U.S.-China technology conflict.
+**Why it matters:** Four U.S. states are seeking independent oversight and limits on high-risk AI development, signaling potentially significant legal constraints for the industry.
 
-Reuters reports that Nvidia has suspended deliveries of four AI chip products to China. The company also canceled December deliveries of a chip ordered by ByteDance, Alibaba and Tencent for more than 3 million units.
+Four U.S. states have filed a lawsuit against major AI companies. They are seeking independent safety oversight and a suspension of certain high-risk model development.
 
-- Link: https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400
-- Sources: The Neuron, Vision IA
-- Received: 2026-12-16T11:35+01:00
+- Link: https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent
+- Sources: The Neuron, Techpresso
+- Received: 2026-12-17T11:34+01:00
 
-## 2. OpenAI proposes new federal and global AI agencies
+## 2. Google Titanium discovers more than 100 zero-day vulnerabilities in 48 hours
 
-**Why it matters:** OpenAI’s proposal for dedicated national and international AI agencies could significantly influence future rules on frontier-model safety, capability limits, and corporate accountability.
+**Why it matters:** Google’s cybersecurity model reportedly found more than 100 zero-day vulnerabilities in 48 hours, highlighting both the defensive potential of frontier AI and the accelerating scale of cyber risk.
 
-OpenAI has proposed that Congress and the Trump administration create a federal agency dedicated to AI. It would establish international standards, capability limits, safety controls, and requirements for companies that fail to meet those standards.
+Gemini Titanium, Google’s first frontier model dedicated to cybersecurity, scored 63.5% on the ExploitBench PLUS benchmark. Five researchers and research groups discovered and reported more than 100 zero-day vulnerabilities in 48 hours with its help.
 
-- Link: https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies
-- Sources: TLDR, The Neuron, Vision IA
-- Received: 2026-12-16T13:17+01:00
+- Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+- Sources: The Neuron, Techpresso
+- Received: 2026-12-17T11:34+01:00
 
 ## 3. Google rolls out a Gemini agent that can call businesses and pay online
 
-**Why it matters:** Google’s Gemini agent moving from conversation to phone calls, website logins, and payments marks a major step toward AI agents handling real-world commerce.
+**Why it matters:** Google’s Gemini agent can now call businesses, log into websites, and pay at checkout, bringing autonomous AI into commercially consequential transactions.
 
 Google has rolled out a free Gemini agent capable of calling businesses, signing in to websites, and paying at checkout. The rollout begins in the United States, Canada, Australia and South Korea.
 
 - Link: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
-- Sources: AI Gen Art, TLDR IT, Vision IA
+- Sources: AI Gen Art, TLDR IT
 - Received: 2026-12-16T17:04+01:00
 
-## 4. DeepSeek releases open-weight V4.1 Flash under the MIT license
+## 4. Apple signs an $8.5 billion deal for U.S.-made memory
 
-**Why it matters:** DeepSeek’s MIT-licensed open-weight model, reportedly competitive with leading proprietary systems, could intensify price pressure and accelerate global AI adoption.
+**Why it matters:** Apple’s $8.5 billion commitment to U.S.-made memory gives Micron major long-term demand while reinforcing the strategic push to localize semiconductor supply chains.
+
+Apple has committed to buying about $8.5 billion worth of memory manufactured in the United States for its 5G cellular modems. Micron will produce the components in Virginia starting in 2028 and invest more than $1 billion in the facility.
+
+- Link: https://runtimewire.com/article/micron-apple-8-5-billion-american-made-memory-modems
+- Sources: Techpresso
+- Received: 2026-12-16T18:12+01:00
+
+## 5. DeepSeek releases open-weight V4.1 Flash under the MIT license
+
+**Why it matters:** DeepSeek’s MIT-licensed open-weight model, claimed to approach leading proprietary systems in coding and computer use, could intensify competitive and pricing pressure across the AI market.
 
 DeepSeek has released V4.1 Flash, an open-weight model under the MIT license. The company says it performs within a few points of Claude Opus 5.5 in programming and computer-use tasks.
 
 - Link: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
-- Sources: AI Gen Art, Vision IA
+- Sources: AI Gen Art
 - Received: 2026-12-16T17:04+01:00
-
-## 5. Oracle Says It Has Financed Its AI Infrastructure Expansion Through 2030
-
-**Why it matters:** Oracle’s claim that it has financed its AI infrastructure expansion through 2030 highlights both the scale of AI demand and the financial risks behind its heavy investment.
-
-Oracle says it has fully financed its AI infrastructure expansion through fiscal year 2030. Despite strong revenue growth and $638 billion in contracted future revenue, negative free cash flow is fueling concerns.
-
-- Link: https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
-- Sources: TLDR IT
-- Received: 2026-12-16T14:55+01:00
