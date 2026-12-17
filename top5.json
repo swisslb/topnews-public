@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "news_count": 115,
+  "date": "2026-12-17",
+  "news_count": 124,
   "top5": [
     {
       "rank": 1,
@@ -16,29 +16,12 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Nvidia’s suspension of multiple AI-chip deliveries to China intensifies U.S.-China technology restrictions and could materially affect Nvidia’s revenue, Chinese AI development, and semiconductor markets."
+      "why": "Nvidia’s suspension of multiple AI-chip deliveries to China could reshape the semiconductor supply chain, Nvidia’s revenue outlook, and the U.S.-China technology conflict."
     },
     {
       "rank": 2,
-      "id": "g9361",
-      "title": "Google rolls out a Gemini agent that can make calls and pay online",
-      "description": "Google has rolled out a free Gemini agent that can call businesses, log into websites, and pay at checkout. The rollout begins in the United States, Canada, Australia, and South Korea.",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "sources": [
-        "AI Gen Art",
-        "TLDR IT",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-16T17:04+01:00",
-      "covered_by": 3,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Google’s Gemini agent can now call businesses, log into websites, and complete payments, signaling that AI agents are moving from assistance to autonomous commercial transactions."
-    },
-    {
-      "rank": 3,
       "id": "g9510",
-      "title": "OpenAI proposes new federal and global agencies dedicated to AI",
+      "title": "OpenAI proposes new federal and global AI agencies",
       "description": "OpenAI has proposed that Congress and the Trump administration create a federal agency dedicated to AI. It would establish international standards, capability limits, safety controls, and requirements for companies that fail to meet those standards.",
       "link": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
       "sources": [
@@ -50,12 +33,29 @@
       "covered_by": 3,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI’s proposal for dedicated national and international AI agencies could shape the future regulatory framework for model capabilities, safety obligations, and enforcement."
+      "why": "OpenAI’s proposal for dedicated national and international AI agencies could significantly influence future rules on frontier-model safety, capability limits, and corporate accountability."
+    },
+    {
+      "rank": 3,
+      "id": "g9361",
+      "title": "Google rolls out a Gemini agent that can call businesses and pay online",
+      "description": "Google has rolled out a free Gemini agent capable of calling businesses, signing in to websites, and paying at checkout. The rollout begins in the United States, Canada, Australia and South Korea.",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "sources": [
+        "AI Gen Art",
+        "TLDR IT",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-16T17:04+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Google’s Gemini agent moving from conversation to phone calls, website logins, and payments marks a major step toward AI agents handling real-world commerce."
     },
     {
       "rank": 4,
       "id": "g9499",
-      "title": "DeepSeek releases the open-weight V4.1 Flash model under the MIT license",
+      "title": "DeepSeek releases open-weight V4.1 Flash under the MIT license",
       "description": "DeepSeek has released V4.1 Flash, an open-weight model under the MIT license. The company says it performs within a few points of Claude Opus 5.5 in programming and computer-use tasks.",
       "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "sources": [
@@ -66,28 +66,27 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "DeepSeek’s MIT-licensed open-weight model, reportedly approaching leading proprietary systems at much lower cost, increases competitive and pricing pressure across the AI market."
+      "why": "DeepSeek’s MIT-licensed open-weight model, reportedly competitive with leading proprietary systems, could intensify price pressure and accelerate global AI adoption."
     },
     {
       "rank": 5,
-      "id": "g9473",
-      "title": "Anthropic runs 43,000 AI agents simultaneously",
-      "description": "A report from the Anthropic Institute says the most widely used internal agent platform was running about 43,000 agents in October 2026, compared with 5,300 human employees. The agents’ working hours have increased roughly 500-fold since the end of 2025.",
-      "link": "https://www.anthropic.com/institute/scaling-agents",
+      "id": "g9558",
+      "title": "Oracle Says It Has Financed Its AI Infrastructure Expansion Through 2030",
+      "description": "Oracle says it has fully financed its AI infrastructure expansion through fiscal year 2030. Despite strong revenue growth and $638 billion in contracted future revenue, negative free cash flow is fueling concerns.",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "sources": [
-        "The Neuron",
-        "Vision IA"
+        "TLDR IT"
       ],
-      "received_at": "2026-12-16T11:35+01:00",
-      "covered_by": 2,
+      "received_at": "2026-12-16T14:55+01:00",
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Anthropic’s deployment of 43,000 simultaneous agents—far more than its human workforce—demonstrates the scale at which AI agents may reshape operating models, productivity, and workforce planning."
+      "why": "Oracle’s claim that it has financed its AI infrastructure expansion through 2030 highlights both the scale of AI demand and the financial risks behind its heavy investment."
     }
   ],
   "period": {
-    "from": "2026-12-15T19:25+01:00",
-    "to": "2026-12-16T19:25+01:00"
+    "from": "2026-12-16T06:25+01:00",
+    "to": "2026-12-17T06:25+01:00"
   },
-  "generated_at": "2026-12-16T19:25+01:00"
+  "generated_at": "2026-12-17T06:25+01:00"
 }
