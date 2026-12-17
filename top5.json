@@ -1,89 +1,90 @@
 {
   "date": "2026-12-17",
-  "news_count": 98,
+  "news_count": 123,
   "top5": [
     {
       "rank": 1,
-      "id": "g9619",
-      "title": "Four U.S. states sue AI companies over safety",
-      "description": "Four U.S. states have filed a lawsuit against major AI companies. They are seeking independent safety oversight and a suspension of certain high-risk model development.",
-      "link": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+      "id": "g9744",
+      "title": "Samsung triples U.S. chip investment to $133 billion",
+      "description": "Samsung plans to invest up to $133 billion in chip manufacturing in the United States, up from the more than $37 billion previously announced. About $75 billion will fund three new plants in Texas, intended in part for logic chips and high-bandwidth memory.",
+      "link": "https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs",
       "sources": [
-        "The Neuron",
         "Techpresso"
       ],
-      "received_at": "2026-12-17T11:34+01:00",
-      "covered_by": 2,
+      "received_at": "2026-12-17T17:57+01:00",
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Four U.S. states are seeking independent oversight and limits on high-risk AI development, signaling potentially significant legal constraints for the industry."
+      "why": "Samsung’s planned $133 billion U.S. chip investment could materially reshape domestic semiconductor capacity, advanced-node manufacturing and the competitive landscape around AI hardware."
     },
     {
       "rank": 2,
-      "id": "g9600",
-      "title": "Google Titanium discovers more than 100 zero-day vulnerabilities in 48 hours",
-      "description": "Gemini Titanium, Google’s first frontier model dedicated to cybersecurity, scored 63.5% on the ExploitBench PLUS benchmark. Five researchers and research groups discovered and reported more than 100 zero-day vulnerabilities in 48 hours with its help.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "id": "g9726",
+      "title": "Google pays $1 billion to allow AI to be disabled in schools",
+      "description": "Google will pay $1 billion to settle FTC allegations concerning Gemini being enabled by default for children under 13. Schools and parents will be able to disable AI features, and Google will have to delete children’s data unless otherwise agreed.",
+      "link": "https://cyberinsider.com/google-1-billion-settlement-childrens-privacy-gemini/",
       "sources": [
-        "The Neuron",
-        "Techpresso"
+        "Techpresso",
+        "Vision IA"
       ],
-      "received_at": "2026-12-17T11:34+01:00",
+      "received_at": "2026-12-17T17:57+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Google’s cybersecurity model reportedly found more than 100 zero-day vulnerabilities in 48 hours, highlighting both the defensive potential of frontier AI and the accelerating scale of cyber risk."
+      "why": "Google’s $1 billion settlement over children’s AI access signals much tougher regulatory scrutiny of default AI features, data retention and safeguards in schools."
     },
     {
       "rank": 3,
-      "id": "g9361",
-      "title": "Google rolls out a Gemini agent that can call businesses and pay online",
-      "description": "Google has rolled out a free Gemini agent capable of calling businesses, signing in to websites, and paying at checkout. The rollout begins in the United States, Canada, Australia and South Korea.",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "id": "g9725",
+      "title": "European Union imposes record €1.91 billion fine on TikTok",
+      "description": "The European Commission accuses TikTok of failing to sufficiently limit the risks associated with its addictive design. TikTok will notably have to revise infinite scrolling, autoplay and personalized feeds, but plans to challenge the decision in court.",
+      "link": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
       "sources": [
-        "AI Gen Art",
-        "TLDR IT"
+        "Techpresso",
+        "Vision IA"
       ],
-      "received_at": "2026-12-16T17:04+01:00",
+      "received_at": "2026-12-17T17:57+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Google’s Gemini agent can now call businesses, log into websites, and pay at checkout, bringing autonomous AI into commercially consequential transactions."
+      "why": "The EU’s record €1.91 billion TikTok fine and mandated changes to addictive design could set an important precedent for regulating recommender systems and platform engagement practices."
     },
     {
       "rank": 4,
-      "id": "g9604",
-      "title": "Apple signs an $8.5 billion deal for U.S.-made memory",
-      "description": "Apple has committed to buying about $8.5 billion worth of memory manufactured in the United States for its 5G cellular modems. Micron will produce the components in Virginia starting in 2028 and invest more than $1 billion in the facility.",
-      "link": "https://runtimewire.com/article/micron-apple-8-5-billion-american-made-memory-modems",
+      "id": "g9600",
+      "title": "Gemini Titanium discovers a critical vulnerability in 15 minutes",
+      "description": "Google DeepMind introduces Gemini Titanium, a cyberdefense model that detects vulnerabilities, verifies whether they can be exploited and proposes fixes. In an authorized test, it gained unauthenticated access in 15 minutes, while 370 hours of work by AI agents found nothing.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "sources": [
-        "Techpresso"
+        "Vision IA",
+        "The Neuron"
       ],
-      "received_at": "2026-12-16T18:12+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-17T17:01+01:00",
+      "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Apple’s $8.5 billion commitment to U.S.-made memory gives Micron major long-term demand while reinforcing the strategic push to localize semiconductor supply chains."
+      "why": "Gemini Titanium’s rapid discovery and validation of a critical vulnerability demonstrates that AI is becoming a powerful cybersecurity capability—and potentially an accelerant for offensive risk."
     },
     {
       "rank": 5,
-      "id": "g9499",
-      "title": "DeepSeek releases open-weight V4.1 Flash under the MIT license",
-      "description": "DeepSeek has released V4.1 Flash, an open-weight model under the MIT license. The company says it performs within a few points of Claude Opus 5.5 in programming and computer-use tasks.",
-      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "id": "g9619",
+      "title": "Four U.S. states sue AI giants",
+      "description": "Rhode Island, Kentucky, New Mexico and New Hampshire are suing several technology companies under existing public-nuisance and negligence laws. The complaint notably alleges insufficient testing and understaffed safety teams.",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "sources": [
-        "AI Gen Art"
+        "Vision IA",
+        "The Neuron"
       ],
-      "received_at": "2026-12-16T17:04+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-17T17:01+01:00",
+      "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "DeepSeek’s MIT-licensed open-weight model, claimed to approach leading proprietary systems in coding and computer use, could intensify competitive and pricing pressure across the AI market."
+      "why": "Multistate lawsuits against AI companies over alleged inadequate testing and safety staffing could create significant legal exposure and pressure for stronger governance across the industry."
     }
   ],
   "period": {
-    "from": "2026-12-16T13:25+01:00",
-    "to": "2026-12-17T13:25+01:00"
+    "from": "2026-12-16T19:25+01:00",
+    "to": "2026-12-17T19:25+01:00"
   },
-  "generated_at": "2026-12-17T13:25+01:00"
+  "generated_at": "2026-12-17T19:25+01:00"
 }
