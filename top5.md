@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-18
 
-Period: 2026-12-17T13:25+01:00 → 2026-12-18T13:25+01:00 · 161 news received
+Period: 2026-12-17T19:25+01:00 → 2026-12-18T19:25+01:00 · 119 news received
 
-## 1. Oracle completes OpenAI’s Stargate campus in Texas ahead of schedule
+## 1. Claude reportedly identified tens of thousands of scientific discoveries
 
-**Why it matters:** Oracle’s early delivery of a 455,000-GPU Stargate campus demonstrates the extraordinary scale of AI infrastructure investment and raises important questions about capital intensity, utilization and Oracle’s competitive position.
+**Why it matters:** Anthropic’s Claude Conjectures, backed by a planned $100 million fund, could accelerate scientific discovery and create a new model for AI-assisted research.
 
-Oracle delivered an AI campus with 455,000 GPUs in Abilene, Texas, ahead of schedule. Its launch raises questions about Oracle’s AI ambitions, its spending, and the risks involved in delivering the promised capabilities.
+Anthropic published the most promising ideas discovered by Claude in biology under the name “Claude Conjectures.” The lab plans to provide $100 million to fund researchers who want to study them.
 
-- Link: https://www.eweek.com/news/oracle-openai-abilene-stargate-campus/
-- Sources: TechnologyAdvice
-- Received: 2026-12-18T10:33+01:00
+- Link: https://www.anthropic.com/conjectures
+- Sources: Superhuman, TLDR, The Neuron, Vision IA
+- Received: 2026-12-18T15:09+01:00
 
-## 2. Washington wants the ability to remotely disable GPUs exported to China
+## 2. Claude now enables voice dictation in almost any application
 
-**Why it matters:** The proposed ability to remotely disable AI GPUs exported to China could reshape chip-export controls, undermine customer trust and intensify U.S.-China technology tensions.
+**Why it matters:** Oracle’s completion of a 455,000-GPU Stargate campus underscores the extraordinary scale of AI infrastructure investment and raises questions about capacity, spending and returns.
 
-Manufacturers of restricted AI chips could be required to integrate a mechanism that makes GPUs unusable if they arrive in China. The measure raises questions about mistaken blockages and foreign customers’ trust.
+Claude can now dictate text into almost any application instead of requiring users to type it. The update comes days after OpenAI launched Skydive, its voice-controlled computer tool.
 
-- Link: https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/
-- Sources: Vision IA
-- Received: 2026-12-18T11:04+01:00
+- Link: https://archive.superhuman.ai/2133624240683589660
+- Sources: Superhuman, The Neuron
+- Received: 2026-12-18T15:09+01:00
 
-## 3. European Union Imposes Record €1.91 Billion Fine on TikTok
+## 3. OpenAI delays the release of its first hardware device
 
-**Why it matters:** The EU’s record €1.91 billion TikTok fine signals that regulators are prepared to impose major financial and product-design consequences on platforms over addictive features.
+**Why it matters:** U.S. plans to require remote-disable mechanisms for AI chips exported to China would reshape semiconductor trade, hardware design and international trust in American suppliers.
 
-The European Commission accuses TikTok of failing to sufficiently limit the risks associated with its addictive design. TikTok will notably have to revise infinite scrolling, autoplay and personalized feeds, but plans to challenge the decision in court.
+OpenAI’s first product, developed with designer Jony Ive and described as a potential smart speaker, is still not ready after about a year and a half of work. OpenAI is nevertheless seeking to build interest ahead of an IPO expected in early 2027.
 
-- Link: https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features
-- Sources: Techpresso, Vision IA
-- Received: 2026-12-17T17:57+01:00
+- Link: https://archive.superhuman.ai/2132582066567123369
+- Sources: Superhuman, The Neuron
+- Received: 2026-12-18T15:09+01:00
 
-## 4. GPT-6 Cyber Adapts Its Attacks in Real Time
+## 4. A Tesla owner describes their experience with FSD 15
 
-**Why it matters:** GPT-6 Cyber’s ability to adapt attacks to a target’s real-time memory state suggests that AI is making sophisticated cyberattacks more reliable and harder to defend against.
+**Why it matters:** Microsoft 365 Copilot’s sharp slowdown in paid-seat growth is an important signal that enterprise AI adoption may be encountering budget, workflow or productivity hurdles.
 
-OpenAI describes a technique allowing GPT-6 Cyber to modify its attack code according to the memory state of the targeted system. Against a vulnerability in an NGINX server, the AI succeeded in every attempt, unlike a conventional script.
+The owner of a 2027 Tesla Model Y equipped with FSD 15 has been using it for about a week and driven more than 300 miles, mainly on highways around Phoenix.
 
-- Link: https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/
-- Sources: Vision IA
-- Received: 2026-12-17T17:01+01:00
+- Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsIqdTBWhH6drwSz1qt3fsmy-wzylwwJ0aEvhylblSX-KPi_VLAIQnqeaJY7wfIHG5u055d9H7igyiBkwsuLCn2ReYVLlPhzAJlpY5P0gVsLcHfMlDoY8sBCi8GbUsmPvq-7xGWcMpKWfikRkxIrL0ylqfKLlKK1zjY1forfygM9sbcM80VDhhFJ8wCwQsNAJjEAujdxr0KykPZlEXiW8H3dvr5SvEHnqxVkvQ4IINbo_dguLdcskpSWQDSumq6FNgQ76TSfnhEBJBMf2lF7nQp7EHNfLAmX8YW855OFHDiBjuhlUZq48X4fBpgDes4CSh/4wo/DsmHjvsxRqSUR7qjOse7hg/h37/h001.NsjQ717DMGrdMHpEA_ZW8iCaiGOTZNQ6pfPY6ISEHOA
+- Sources: Threadloom
+- Received: 2026-12-18T16:49+01:00
 
-## 5. Anthropic Proposes a Standard to Enable AI to Operate Robots
+## 5. GPT-6.3 Astra directly analyzes motion and sound
 
-**Why it matters:** Anthropic, Arm and partners’ open hardware standard could become foundational infrastructure for interoperable AI-controlled robots, reducing vendor lock-in and accelerating physical AI deployment.
+**Why it matters:** Micron’s reported surge in revenue driven by AI memory demand highlights the severe HBM supply bottleneck and the growing financial importance of AI-specific semiconductor infrastructure.
 
-Anthropic, Arm and the HHMI Janelia research campus created the Model Hardware Standard, a specification allowing AI agents to discover and control different physical equipment. The standard is in preview and is intended to become open source, with support from several manufacturers and AWS.
+GPT-6.3 Astra is reportedly OpenAI’s first public model to directly perceive motion and sound. Demonstrations show it recognizing handwriting, guessing a phone password, reconstructing shredded documents and lip-reading without audio.
 
-- Link: https://www.anthropic.com/news/model-hardware-standard-arm
-- Sources: Techpresso, TLDR
-- Received: 2026-12-17T17:57+01:00
+- Link: https://archive.superhuman.ai/2132156440534270400
+- Sources: Superhuman
+- Received: 2026-12-18T15:09+01:00
