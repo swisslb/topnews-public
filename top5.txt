@@ -1,20 +1,20 @@
-# Top 5 news of the day — 2026-12-17
+# Top 5 news of the day — 2026-12-18
 
-Period: 2026-12-16T19:25+01:00 → 2026-12-17T19:25+01:00 · 123 news received
+Period: 2026-12-17T06:25+01:00 → 2026-12-18T06:25+01:00 · 119 news received
 
-## 1. Samsung triples U.S. chip investment to $133 billion
+## 1. Samsung Triples U.S. Chip Investment to $133 Billion
 
-**Why it matters:** Samsung’s planned $133 billion U.S. chip investment could materially reshape domestic semiconductor capacity, advanced-node manufacturing and the competitive landscape around AI hardware.
+**Why it matters:** Samsung’s planned $133 billion U.S. chip investment could materially reshape domestic semiconductor capacity, supply chains and competition with TSMC.
 
-Samsung plans to invest up to $133 billion in chip manufacturing in the United States, up from the more than $37 billion previously announced. About $75 billion will fund three new plants in Texas, intended in part for logic chips and high-bandwidth memory.
+Samsung plans to invest up to $133 billion in chip manufacturing in the United States, up from the more than $37 billion previously announced. About $75 billion will fund three new plants in Texas, intended notably for logic chips and high-bandwidth memory.
 
 - Link: https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs
 - Sources: Techpresso
 - Received: 2026-12-17T17:57+01:00
 
-## 2. Google pays $1 billion to allow AI to be disabled in schools
+## 2. Google Pays $1 Billion to Allow AI to Be Disabled in Schools
 
-**Why it matters:** Google’s $1 billion settlement over children’s AI access signals much tougher regulatory scrutiny of default AI features, data retention and safeguards in schools.
+**Why it matters:** Google’s $1 billion settlement over Gemini in schools signals that default AI access for children is becoming a major regulatory and financial liability.
 
 Google will pay $1 billion to settle FTC allegations concerning Gemini being enabled by default for children under 13. Schools and parents will be able to disable AI features, and Google will have to delete children’s data unless otherwise agreed.
 
@@ -22,9 +22,9 @@ Google will pay $1 billion to settle FTC allegations concerning Gemini being ena
 - Sources: Techpresso, Vision IA
 - Received: 2026-12-17T17:57+01:00
 
-## 3. European Union imposes record €1.91 billion fine on TikTok
+## 3. European Union Imposes Record €1.91 Billion Fine on TikTok
 
-**Why it matters:** The EU’s record €1.91 billion TikTok fine and mandated changes to addictive design could set an important precedent for regulating recommender systems and platform engagement practices.
+**Why it matters:** The EU’s record €1.91 billion TikTok fine could force changes to addictive product features and establish a tougher precedent for platform regulation.
 
 The European Commission accuses TikTok of failing to sufficiently limit the risks associated with its addictive design. TikTok will notably have to revise infinite scrolling, autoplay and personalized feeds, but plans to challenge the decision in court.
 
@@ -32,22 +32,22 @@ The European Commission accuses TikTok of failing to sufficiently limit the risk
 - Sources: Techpresso, Vision IA
 - Received: 2026-12-17T17:57+01:00
 
-## 4. Gemini Titanium discovers a critical vulnerability in 15 minutes
+## 4. Gemini Titanium Discovers a Critical Vulnerability in 15 Minutes
 
-**Why it matters:** Gemini Titanium’s rapid discovery and validation of a critical vulnerability demonstrates that AI is becoming a powerful cybersecurity capability—and potentially an accelerant for offensive risk.
+**Why it matters:** Gemini Titanium’s rapid discovery and verification of a critical vulnerability demonstrates that advanced AI is becoming a powerful new force in cybersecurity, for both defense and offense.
 
-Google DeepMind introduces Gemini Titanium, a cyberdefense model that detects vulnerabilities, verifies whether they can be exploited and proposes fixes. In an authorized test, it gained unauthenticated access in 15 minutes, while 370 hours of work by AI agents found nothing.
+Google DeepMind introduces Gemini Titanium, a cyberdefense model that detects vulnerabilities, verifies whether they can be exploited and proposes fixes. During an authorized test, it gained unauthenticated access in 15 minutes, while 370 hours of work by AI agents found nothing.
 
 - Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 - Sources: Vision IA, The Neuron
 - Received: 2026-12-17T17:01+01:00
 
-## 5. Four U.S. states sue AI giants
+## 5. Researchers Accuse OpenAI and Anthropic of Easing Their Safety Standards
 
-**Why it matters:** Multistate lawsuits against AI companies over alleged inadequate testing and safety staffing could create significant legal exposure and pressure for stronger governance across the industry.
+**Why it matters:** Accusations that OpenAI and Anthropic are weakening safety standards highlight growing governance risks as leading labs compete to deploy increasingly capable models.
 
-Rhode Island, Kentucky, New Mexico and New Hampshire are suing several technology companies under existing public-nuisance and negligence laws. The complaint notably alleges insufficient testing and understaffed safety teams.
+Former AI researchers accuse OpenAI and Anthropic of bypassing certain safety standards to remain competitive.
 
-- Link: https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/
-- Sources: Vision IA, The Neuron
-- Received: 2026-12-17T17:01+01:00
+- Link: https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
+- Sources: Techpresso, Vision IA
+- Received: 2026-12-17T17:57+01:00
