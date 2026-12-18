@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-17",
-  "news_count": 123,
+  "date": "2026-12-18",
+  "news_count": 119,
   "top5": [
     {
       "rank": 1,
       "id": "g9744",
-      "title": "Samsung triples U.S. chip investment to $133 billion",
-      "description": "Samsung plans to invest up to $133 billion in chip manufacturing in the United States, up from the more than $37 billion previously announced. About $75 billion will fund three new plants in Texas, intended in part for logic chips and high-bandwidth memory.",
+      "title": "Samsung Triples U.S. Chip Investment to $133 Billion",
+      "description": "Samsung plans to invest up to $133 billion in chip manufacturing in the United States, up from the more than $37 billion previously announced. About $75 billion will fund three new plants in Texas, intended notably for logic chips and high-bandwidth memory.",
       "link": "https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs",
       "sources": [
         "Techpresso"
@@ -15,12 +15,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Samsung’s planned $133 billion U.S. chip investment could materially reshape domestic semiconductor capacity, advanced-node manufacturing and the competitive landscape around AI hardware."
+      "why": "Samsung’s planned $133 billion U.S. chip investment could materially reshape domestic semiconductor capacity, supply chains and competition with TSMC."
     },
     {
       "rank": 2,
       "id": "g9726",
-      "title": "Google pays $1 billion to allow AI to be disabled in schools",
+      "title": "Google Pays $1 Billion to Allow AI to Be Disabled in Schools",
       "description": "Google will pay $1 billion to settle FTC allegations concerning Gemini being enabled by default for children under 13. Schools and parents will be able to disable AI features, and Google will have to delete children’s data unless otherwise agreed.",
       "link": "https://cyberinsider.com/google-1-billion-settlement-childrens-privacy-gemini/",
       "sources": [
@@ -31,12 +31,12 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Google’s $1 billion settlement over children’s AI access signals much tougher regulatory scrutiny of default AI features, data retention and safeguards in schools."
+      "why": "Google’s $1 billion settlement over Gemini in schools signals that default AI access for children is becoming a major regulatory and financial liability."
     },
     {
       "rank": 3,
       "id": "g9725",
-      "title": "European Union imposes record €1.91 billion fine on TikTok",
+      "title": "European Union Imposes Record €1.91 Billion Fine on TikTok",
       "description": "The European Commission accuses TikTok of failing to sufficiently limit the risks associated with its addictive design. TikTok will notably have to revise infinite scrolling, autoplay and personalized feeds, but plans to challenge the decision in court.",
       "link": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
       "sources": [
@@ -47,13 +47,13 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "The EU’s record €1.91 billion TikTok fine and mandated changes to addictive design could set an important precedent for regulating recommender systems and platform engagement practices."
+      "why": "The EU’s record €1.91 billion TikTok fine could force changes to addictive product features and establish a tougher precedent for platform regulation."
     },
     {
       "rank": 4,
       "id": "g9600",
-      "title": "Gemini Titanium discovers a critical vulnerability in 15 minutes",
-      "description": "Google DeepMind introduces Gemini Titanium, a cyberdefense model that detects vulnerabilities, verifies whether they can be exploited and proposes fixes. In an authorized test, it gained unauthenticated access in 15 minutes, while 370 hours of work by AI agents found nothing.",
+      "title": "Gemini Titanium Discovers a Critical Vulnerability in 15 Minutes",
+      "description": "Google DeepMind introduces Gemini Titanium, a cyberdefense model that detects vulnerabilities, verifies whether they can be exploited and proposes fixes. During an authorized test, it gained unauthenticated access in 15 minutes, while 370 hours of work by AI agents found nothing.",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "sources": [
         "Vision IA",
@@ -63,28 +63,28 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Gemini Titanium’s rapid discovery and validation of a critical vulnerability demonstrates that AI is becoming a powerful cybersecurity capability—and potentially an accelerant for offensive risk."
+      "why": "Gemini Titanium’s rapid discovery and verification of a critical vulnerability demonstrates that advanced AI is becoming a powerful new force in cybersecurity, for both defense and offense."
     },
     {
       "rank": 5,
-      "id": "g9619",
-      "title": "Four U.S. states sue AI giants",
-      "description": "Rhode Island, Kentucky, New Mexico and New Hampshire are suing several technology companies under existing public-nuisance and negligence laws. The complaint notably alleges insufficient testing and understaffed safety teams.",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "id": "g9705",
+      "title": "Researchers Accuse OpenAI and Anthropic of Easing Their Safety Standards",
+      "description": "Former AI researchers accuse OpenAI and Anthropic of bypassing certain safety standards to remain competitive.",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "sources": [
-        "Vision IA",
-        "The Neuron"
+        "Techpresso",
+        "Vision IA"
       ],
-      "received_at": "2026-12-17T17:01+01:00",
+      "received_at": "2026-12-17T17:57+01:00",
       "covered_by": 2,
       "favorite": false,
-      "followed_topic": null,
-      "why": "Multistate lawsuits against AI companies over alleged inadequate testing and safety staffing could create significant legal exposure and pressure for stronger governance across the industry."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "Accusations that OpenAI and Anthropic are weakening safety standards highlight growing governance risks as leading labs compete to deploy increasingly capable models."
     }
   ],
   "period": {
-    "from": "2026-12-16T19:25+01:00",
-    "to": "2026-12-17T19:25+01:00"
+    "from": "2026-12-17T06:25+01:00",
+    "to": "2026-12-18T06:25+01:00"
   },
-  "generated_at": "2026-12-17T19:25+01:00"
+  "generated_at": "2026-12-18T06:25+01:00"
 }
