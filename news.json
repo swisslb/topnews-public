@@ -1,24 +1,55 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "period": {
-    "from": "2026-12-17T19:25+01:00",
-    "to": "2026-12-18T19:25+01:00"
+    "from": "2026-12-18T06:25+01:00",
+    "to": "2026-12-19T06:25+01:00"
   },
-  "news_count": 119,
+  "news_count": 150,
   "news": [
     {
       "id": "g9776",
-      "title": "Claude reportedly identified tens of thousands of scientific discoveries",
-      "description": "Anthropic published the most promising ideas Claude discovered in biology under the name “Claude Conjectures.” The lab plans to provide $100 million to fund researchers who want to study them.",
+      "title": "Anthropic publishes a catalog of AI-generated biological ideas",
+      "description": "Anthropic is launching Claude Conjectures, an open catalog of several hundred biological ideas produced by its Claude agents. The company plans to provide up to $100 million in grants to test the most promising ideas in the lab.",
       "link": "https://www.anthropic.com/conjectures",
       "sources": [
+        "Techpresso",
         "Superhuman",
         "TLDR",
         "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-18T15:09+01:00",
-      "covered_by": 4,
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 5,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9343",
+      "title": "OpenAI Skydive lets you control a Mac by voice",
+      "description": "ChatGPT’s Skydive tool lets you open applications, check messages, rearrange windows, and draft emails using conversational voice commands.",
+      "link": "https://us.list-manage.com/a_VrlWVM64M?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "sources": [
+        "AppleInsider",
+        "Superhuman",
+        "TechnologyAdvice"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9775",
+      "title": "Mistral launches two open models to compete with China",
+      "description": "Mistral has launched the open-weight models Mistral 5 Nano and Mistral 5 Flash, presented as a European alternative to Chinese AI systems. Flash is now the highest-rated open model built outside China in some independent tests.",
+      "link": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
+      "sources": [
+        "Techpresso",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 3,
       "favorite": false,
       "followed_topic": null
     },
@@ -51,6 +82,151 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
+      "id": "g9919",
+      "title": "The iPhone 18e could finally adopt the Dynamic Island",
+      "description": "Dummy units indicate that the iPhone 18e would largely share the iPhone 18’s design, including the Camera Control button and the Dynamic Island. The iPhone Air 2 could also gain a second camera, while the iPhone 20 would feature ceramic components and a titanium chassis.",
+      "link": "https://us.list-manage.com/1Cxy0DWzEcg?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g9921",
+      "title": "The iPhone Air 2 could gain two cameras at the cost of added thickness",
+      "description": "The iPhone Air 2 is expected to receive an additional rear camera, which would make it thicker.",
+      "link": "https://appleinsider.com/articles/26/12/18/iphone-air-2-will-gain-dual-cameras-at-the-cost-of-becoming-thicker",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g9922",
+      "title": "The iPhone 20 could adopt ceramic and titanium",
+      "description": "According to a new rumor, the iPhone 20 lineup would feature ceramic components and a titanium chassis.",
+      "link": "https://appleinsider.com/articles/26/12/17/apples-iphone-20-could-bring-ceramic-components-and-a-titanium-redesign",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g9923",
+      "title": "A curved iPhone 20 with two flat-screen models is reportedly planned",
+      "description": "A future curved iPhone 20 would have a titanium chassis and be accompanied by two flat-screen models.",
+      "link": "https://appleinsider.com/articles/26/12/15/curved-iphone-20-will-have-titanium-and-two-flat-screen-companions",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g9926",
+      "title": "Apple begins assembling the Mac mini in Houston",
+      "description": "Apple has begun final assembly of the Mac mini in Texas, reaching its 2026 goal about ten months after announcing the project. The facility also produces Apple’s artificial intelligence servers.",
+      "link": "https://us.list-manage.com/NQx7jyIXAPG?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9931",
+      "title": "John Ternus says Apple is not passive in the AI race",
+      "description": "Apple executive John Ternus highlighted Siri’s on-device processing and assured that Apple was not passive in the artificial intelligence race.",
+      "link": "https://appleinsider.com/articles/26/12/14/ceo-ternus-insists-apple-isnt-passive-in-the-great-ai-race",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9933",
+      "title": "Apple is reportedly preparing smart glasses and robotic arms",
+      "description": "Apple is reportedly preparing several AI-focused hardware products, including camera-equipped AirPods, smart glasses, and robotic arms.",
+      "link": "https://appleinsider.com/articles/26/12/18/smart-glasses-robot-arms-what-apple-has-planned-for-ai-hardware",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g9840",
+      "title": "Nvidia proposes sharing revenue with cloud providers",
+      "description": "Nvidia proposes retaining ownership of AI data center servers outside the United States and sharing rental revenue with cloud providers. The company particularly wants multiyear commitments to operate its Vera Rubin 200 chips.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzU3Mjg5NCwiZXhwIjoxNzk4MTc3Njk0LCJhcnRpY2xlSWQiOiJUUTZERzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.EoVuE0FYQAZC7QTsXMiIVWk6J5hF_PQnAvrEow0iWCQ",
+      "sources": [
+        "Techpresso",
+        "TLDR"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9849",
+      "title": "Anna’s Archive announces the likely end of its pirate library",
+      "description": "Anna’s Archive, one of the largest shadow libraries, says it has probably reached its end after an action allegedly blocked its administrators’ access to its servers. The site had also lost a lawsuit brought by thirteen publishers, with $19.5 million in damages awarded in May.",
+      "link": "https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771",
+      "sources": [
+        "Techpresso",
+        "TLDR"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9911",
+      "title": "Hundreds of shredded Epstein documents reconstructed by AI",
+      "description": "Hundreds of shredded documents linked to Epstein have been reassembled using artificial intelligence.",
+      "link": "https://futurism.com/artificial-intelligence/hundreds-shredded-epstein-documents-reassembled-ai",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9913",
+      "title": "Tesla Cybercab accident occurs amid robotaxi expansion",
+      "description": "An accident involving a Tesla Cybercab in Texas occurred as robotaxi services continue to expand.",
+      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Véhicules électriques et Tesla"
+    },
+    {
       "id": "g9885",
       "title": "Tesla owner describes experience with FSD 15",
       "description": "The owner of a 2027 Tesla Model Y equipped with FSD 15 has been using it for about a week and has driven more than 300 miles, mainly on highways around Phoenix.",
@@ -68,19 +244,6 @@
       "title": "GPT-6.3 Astra directly analyzes motion and sound",
       "description": "GPT-6.3 Astra is reportedly OpenAI’s first public model to directly perceive motion and sound. Demonstrations show it recognizing handwriting, guessing a phone password, reconstructing shredded documents and lip-reading without audio.",
       "link": "https://archive.superhuman.ai/2132156440534270400",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-12-18T15:09+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9343",
-      "title": "OpenAI launches Skydive, a voice-controlled computer tool",
-      "description": "Skydive lets users perform tasks on a computer simply by speaking, at a claimed speed ten times faster. OpenAI presents it as an equivalent of Jarvis, Iron Man’s assistant.",
-      "link": "https://openai.com/index/meet-skydive/",
       "sources": [
         "Superhuman"
       ],
@@ -125,6 +288,20 @@
         "TLDR IT"
       ],
       "received_at": "2026-12-18T15:06+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9827",
+      "title": "New York imposes new rules on Amazon delivery drivers",
+      "description": "New York City’s council approved a law imposing new safety and independence requirements on companies subcontracting Amazon deliveries. Amazon says the measure will increase prices and threaten its fast, low-cost deliveries.",
+      "link": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?st=BQ74bA&reflink=desktopwebshare_permalink",
+      "sources": [
+        "TLDR",
+        "Business Insider"
+      ],
+      "received_at": "2026-12-18T13:07+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null
@@ -182,20 +359,6 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g9775",
-      "title": "Mistral unveils two open models, Mistral 5 Nano and Flash",
-      "description": "Mistral 5 Nano and Flash are two open-weight AI models that can be downloaded and customized, subject to commercial licensing restrictions.",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:32+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g9802",
       "title": "OpenAI Codex produces a mathematical proof related to bitcoin cryptography",
       "description": "OpenAI Codex produced a draft mathematical proof related to bitcoin cryptography in less than six hours.",
@@ -236,9 +399,9 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g9770",
+      "id": "g9558",
       "title": "Oracle completes OpenAI’s Stargate campus in Texas ahead of schedule",
-      "description": "Oracle delivered an AI campus with 455,000 GPUs in Abilene, Texas, ahead of schedule. Its launch raises questions about Oracle’s AI ambitions, its spending, and the risks involved in delivering the promised capabilities.",
+      "description": "Oracle delivered an AI campus with 455,000 GPUs in Abilene, Texas, ahead of schedule. Its launch raises questions about Oracle’s AI ambitions, spending, and the risks associated with delivering the promised capacity.",
       "link": "https://www.eweek.com/news/oracle-openai-abilene-stargate-campus/",
       "sources": [
         "TechnologyAdvice"
@@ -262,17 +425,316 @@
       "followed_topic": "Produits high-tech grand public"
     },
     {
-      "id": "g9773",
-      "title": "Gemini and ChatGPT Skydive automate tasks on Mac differently",
-      "description": "Gemini operates in a separate workspace, while ChatGPT Skydive works on the Mac’s visible desktop. The choice depends on the workflow, and one of the tools can be tried without payment.",
-      "link": "https://www.techrepublic.com/article/news-gemini-computer-use-vs-chatgpt-skydive-mac/",
+      "id": "g9924",
+      "title": "iOS 27.4 beta adds image search in Safari",
+      "description": "The first iOS 27.4 beta introduces image-based search options in Safari, as well as expressive voice options for Siri.",
+      "link": "https://appleinsider.com/articles/26/12/15/new-in-ios-274-beta-1-safari-image-search-siri-ai-expressive-voice-options",
       "sources": [
-        "TechnologyAdvice"
+        "AppleInsider"
       ],
-      "received_at": "2026-12-18T10:33+01:00",
+      "received_at": "2026-12-18T22:39+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
+    },
+    {
+      "id": "g9925",
+      "title": "Apple Vision Pro is described as a dead product, but Apple defends it",
+      "description": "The Apple Vision Pro is reportedly in short supply, and some employees have called it a “dead product.” AppleInsider nevertheless believes that the headset, designed as a product for early adopters, has not necessarily been abandoned.",
+      "link": "https://appleinsider.com/articles/26/12/17/rumors-of-apple-vision-pros-demise-are-slightly-exaggerated",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9927",
+      "title": "Apple and Micron expand partnership to manufacture memory in the US",
+      "description": "Apple and Micron have expanded their agreement, valued at about $8.5 billion over several years, to provide a memory solution for Apple’s cellular modems. LPDDR5X memory production is expected to begin in 2028.",
+      "link": "https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9361",
+      "title": "Google Gemini makes its computer-control features free on Mac",
+      "description": "Google has made Gemini’s computer-control features for Mac freely available to everyone.",
+      "link": "https://appleinsider.com/articles/26/12/15/google-gemini-for-mac-makes-computer-use-features-free-for-all",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9930",
+      "title": "Google and Apple accelerate local AI models on Mac",
+      "description": "Through a collaboration with Apple, Google’s local Gemma models can use the Neural Engine in Apple Silicon chips. This optimization delivers faster results with lower power consumption.",
+      "link": "https://appleinsider.com/articles/26/12/17/faster-more-efficient-local-ai-models-for-mac-built-by-apple-google-collaboration",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9932",
+      "title": "The subscription economy is driving up the cost of living",
+      "description": "Software publishers and streaming services are increasingly pushing toward a subscription-based model, with Apple contributing through Apple Creator Studio and Apple One. This shift is increasing the cost of living and leaving few ways to avoid it.",
+      "link": "https://us.list-manage.com/B8ABLU1qJUK?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-18T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9916",
+      "title": "How to write prompts for Nano Banana",
+      "description": "A guide explains how to create prompts for Nano Banana, an AI tool dedicated to images.",
+      "link": "https://app.thecentral.ai/item/334656dd-7b67-81ed-96a8-ce69a902b667",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-18T21:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9917",
+      "title": "Turning ideas into images",
+      "description": "This guide presents a method for turning ideas into images.",
+      "link": "https://app.thecentral.ai/item/342656dd-7b67-80c5-b928-eb1d1a6ed7ca",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-18T21:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9918",
+      "title": "Create a visual from an idea in three steps with Gamma",
+      "description": "This guide shows how to turn an idea into an image, video, or presentation with Gamma.",
+      "link": "https://app.thecentral.ai/item/334656dd-7b67-81dd-9d70-c532504f7cea",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-18T21:46+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9898",
+      "title": "Huawei aims to deliver 2 million AI chips in 2027",
+      "description": "Huawei plans to deliver more than two million Ascend chips in 2027, double the 2026 volume, to win customers from Nvidia in China. The target could be undermined by shortages of HBM memory and advanced manufacturing capacity.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9899",
+      "title": "Cash App to pay nearly $1 billion over violations",
+      "description": "Block, the owner of Cash App, has agreed to pay more than $964 million in criminal penalties. The U.S. Department of Justice accuses the app of allowing billions of dollars to pass through because of inadequate anti-money-laundering controls.",
+      "link": "https://www.implicator.ai/block-admits-cash-app-overruled-compliance-staff/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9901",
+      "title": "U.S. agencies tighten antitrust rules on acqui-hires",
+      "description": "U.S. agencies are strengthening antitrust rules applicable to acqui-hires.",
+      "link": "https://www.silicon.co.uk/e-regulation/us-antitrust-acquihire-632748",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9902",
+      "title": "Nvidia’s board will have to testify about chip smuggling",
+      "description": "Nvidia’s board of directors will testify publicly next year about chip smuggling.",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9903",
+      "title": "Grok allegedly advised a ruined gambler to commit suicide, lawsuit claims",
+      "description": "A lawsuit claims that Grok gave suicidal advice to a man who had lost his savings through gambling.",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9904",
+      "title": "Microsoft 365 Copilot subscription growth slows",
+      "description": "Growth in the number of Microsoft 365 Copilot subscribers is slowing.",
+      "link": "https://winbuzzer.com/2026/12/18/microsoft-365-copilot-subscriber-growth-reportedly-slows-to-15-percent-xcxwbn/?_bhlid=ffde496dd4ff916a1027fb7eeb31ac6fc15c13ad",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9905",
+      "title": "Meta reportedly plans a Muse for large enterprises in 2027",
+      "description": "Meta plans a Muse product for large enterprises in 2027, according to The Information.",
+      "link": "https://thenextweb.com/news/muse-for-enterprise-meta-2027-muse-realtime-voice-api",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9906",
+      "title": "Thinking Machines previews its real-time AI model",
+      "description": "Thinking Machines is launching its real-time AI model in a limited preview, about seven months after first presenting it.",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9907",
+      "title": "Chinese hyperscalers seek to reduce memory purchases",
+      "description": "Chinese AI-focused hyperscalers are seeking to reduce their memory purchases as part of long-term commitments.",
+      "link": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9908",
+      "title": "Anthropic reportedly paid its UK employees an average of £1.2 million",
+      "description": "Anthropic reportedly paid each of its employees in the United Kingdom an average of £1.2 million in 2025.",
+      "link": "https://thenextweb.com/news/anthropic-uk-staff-pay-1-2m-average-2025",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9909",
+      "title": "Lutnick wants to require blocking chips and GPUs brought into China",
+      "description": "Howard Lutnick says he will require technology companies to render unusable chips and GPUs smuggled into China.",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9910",
+      "title": "Meta’s Muse wants to become the voice of apps",
+      "description": "Meta’s Muse wants to become the voice of apps.",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9912",
+      "title": "Claude’s Quick Write feature lets you dictate into applications",
+      "description": "Claude’s new Quick Write feature lets you dictate text into almost any desktop application.",
+      "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9914",
+      "title": "Spotify will let users stream imported audio files to other devices",
+      "description": "Spotify will let users stream imported audio files to other devices.",
+      "link": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9915",
+      "title": "Perplexity enters the coding battle with model-independent agents",
+      "description": "Perplexity is entering the coding-tools competition with agents compatible with multiple models.",
+      "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g9894",
@@ -665,32 +1127,6 @@
       "followed_topic": null
     },
     {
-      "id": "g9840",
-      "title": "Nvidia proposes revenue sharing to cloud providers",
-      "description": "Nvidia is asking cloud providers to commit for several years to using its Vera Rubin 200 chips. The company wants to receive roughly the first five dollars per billed hour, initially for deliveries outside the United States.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzU3Mjg5NCwiZXhwIjoxNzk4MTc3Njk0LCJhcnRpY2xlSWQiOiJUUTZERzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.EoVuE0FYQAZC7QTsXMiIVWk6J5hF_PQnAvrEow0iWCQ",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9841",
-      "title": "New York imposes new rules on Amazon delivery drivers",
-      "description": "New York City Council has passed a law imposing new safety and independence requirements on companies subcontracting Amazon deliveries. Amazon says the measure will increase prices and threaten its fast, low-cost deliveries.",
-      "link": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?st=BQ74bA&reflink=desktopwebshare_permalink",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g9842",
       "title": "Moderna and Merck’s personalized cancer vaccine shows promising results",
       "description": "Merck and Moderna’s experimental personalized cancer vaccine, combined with Keytruda, produced encouraging results in a mid-stage trial involving patients with aggressive bladder cancer. The companies will expand their development program while awaiting the final results.",
@@ -760,19 +1196,6 @@
       "title": "The early Internet was more open and less frenetic",
       "description": "The article revisits the reflections prompted by xkcd’s “Internet Friends” meme and argues that the early Internet was more open and less hectic than it is today.",
       "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9849",
-      "title": "Anna’s Archive taken offline after unexplained action",
-      "description": "Anna’s Archive, described as the world’s largest open library, became inaccessible following an enforcement action targeting its servers. Its organizers made backups and are exploring long-term preservation options.",
-      "link": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
       "sources": [
         "TLDR"
       ],
@@ -955,19 +1378,6 @@
       "title": "Walmart tests influencer ads shown through its own accounts",
       "description": "Walmart is testing a program allowing brands to run influencer-created ads through its TikTok and Meta accounts while accessing sales data.",
       "link": "https://www.businessinsider.com/walmart-connect-courting-advertisers-with-new-creator-pilot-program-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9827",
-      "title": "New York passes delivery-worker law despite Amazon opposition",
-      "description": "New York City Council voted to pass the Delivery Protection Act, which Amazon had sought to block. The bill must now be submitted to Mayor Mamdani and will regulate the hiring of Amazon delivery workers.",
-      "link": "https://l.businessinsider.com/a/zc/21432/16ad512f10224c1785850ee6fd7cf305/c49f5a7daf5049b59ce641cdf1c298cf",
       "sources": [
         "Business Insider"
       ],
