@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-19
 
-Period: 2026-12-18T06:25+01:00 → 2026-12-19T06:25+01:00 · 150 news received
+Period: 2026-12-18T13:25+01:00 → 2026-12-19T13:25+01:00 · 75 news received
 
-## 1. Oracle completes OpenAI’s Stargate campus in Texas ahead of schedule
+## 1. Nvidia proposes sharing revenue with cloud providers
 
-**Why it matters:** Oracle’s 455,000-GPU Stargate campus signals the scale of AI infrastructure spending and intensifies scrutiny of capacity, capital requirements, and Oracle’s strategic role.
+**Why it matters:** Nvidia’s proposal to retain ownership of AI servers and share rental revenue with cloud providers could reshape data-center financing, deployment and long-term customer commitments.
 
-Oracle has delivered an AI campus with 455,000 GPUs in Abilene, Texas, ahead of schedule. Its launch raises questions about Oracle’s AI ambitions, spending, and the risks associated with delivering the promised capacity.
+Nvidia proposes retaining ownership of AI data center servers outside the United States and sharing rental revenue with cloud providers. The company particularly wants multiyear commitments to operate its Vera Rubin 200 chips.
 
-- Link: https://www.eweek.com/news/oracle-openai-abilene-stargate-campus/
-- Sources: TechnologyAdvice
-- Received: 2026-12-18T10:33+01:00
+- Link: https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzU3Mjg5NCwiZXhwIjoxNzk4MTc3Njk0LCJhcnRpY2xlSWQiOiJUUTZERzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.EoVuE0FYQAZC7QTsXMiIVWk6J5hF_PQnAvrEow0iWCQ
+- Sources: Techpresso
+- Received: 2026-12-18T18:33+01:00
 
-## 2. Micron quadruples its revenue thanks to demand for AI memory
+## 2. Huawei aims to deliver 2 million AI chips in 2027
 
-**Why it matters:** Micron’s explosive results and an AI-memory shortage expected to persist through 2028 show that high-bandwidth memory is becoming a critical constraint and major value pool in the AI supply chain.
+**Why it matters:** Huawei’s plan to deliver more than two million AI chips in 2027 signals an aggressive effort to build China’s alternative to Nvidia despite major memory and manufacturing constraints.
 
-Micron, the only US manufacturer of HBM, reported quarterly revenue of $63.6 billion, up from $13.6 billion a year earlier. The global AI-related memory shortage is expected to last until 2028.
+Huawei plans to deliver more than two million Ascend chips in 2027, double the 2026 volume, to win customers from Nvidia in China. The target could be undermined by shortages of HBM memory and advanced manufacturing capacity.
 
-- Link: https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
-- Sources: Vision IA
-- Received: 2026-12-18T11:04+01:00
+- Link: https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms
+- Sources: Techpresso
+- Received: 2026-12-18T18:33+01:00
 
-## 3. US considers disabling certain AI components that reach China
+## 3. Cash App to pay nearly $1 billion over violations
 
-**Why it matters:** U.S. plans to track and potentially disable AI chips reaching China would significantly escalate export controls, reshape chip design, and create trust issues for global customers.
+**Why it matters:** Cash App’s nearly $1 billion penalty shows that weak anti-money-laundering controls are creating substantial legal and financial exposure for fintech companies.
 
-The US Department of Commerce has begun drafting rules requiring location-tracking software on AI chips. The chips could be disabled if they reached China.
+Block, the owner of Cash App, has agreed to pay more than $964 million in criminal penalties. The U.S. Department of Justice accuses the app of allowing billions of dollars to pass through because of inadequate anti-money-laundering controls.
 
-- Link: https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632
-- Sources: The Neuron
-- Received: 2026-12-18T11:32+01:00
+- Link: https://www.implicator.ai/block-admits-cash-app-overruled-compliance-staff/
+- Sources: Techpresso
+- Received: 2026-12-18T18:33+01:00
 
-## 4. Anthropic publishes a catalog of AI-generated biological ideas
+## 4. Quarterly growth in Microsoft 365 Copilot subscriptions slows
 
-**Why it matters:** Anthropic’s catalog of AI-generated biological ideas, backed by up to $100 million in laboratory grants, could accelerate AI-driven scientific discovery and expand the company’s influence beyond software.
+**Why it matters:** The sharp slowdown in Microsoft 365 Copilot seat growth is an important market signal that enterprise AI adoption may be hitting a more demanding phase beyond early experimentation.
+
+Microsoft 365 Copilot had approximately 38 million paid seats at the end of September. Microsoft added only about 5 million during the quarter, down from 13 million the previous quarter and its lowest growth since January.
+
+- Link: https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/
+- Sources: TLDR IT
+- Received: 2026-12-18T14:56+01:00
+
+## 5. Anthropic publishes a catalog of AI-generated biological ideas
+
+**Why it matters:** Anthropic’s catalog of AI-generated biological ideas and planned $100 million in grants mark a significant push to turn generative AI into funded scientific research, while raising biosecurity questions.
 
 Anthropic is launching Claude Conjectures, an open catalog of several hundred biological ideas produced by its Claude agents. The company plans to provide up to $100 million in grants to test the most promising ideas in the lab.
 
 - Link: https://www.anthropic.com/conjectures
-- Sources: Techpresso, Superhuman, TLDR, The Neuron, Vision IA
-- Received: 2026-12-18T18:33+01:00
-
-## 5. Mistral launches two open models to compete with China
-
-**Why it matters:** Mistral’s new open-weight models strengthen Europe’s position in the global AI race and increase competitive pressure on both Chinese and proprietary model providers.
-
-Mistral has launched the open-weight models Mistral 5 Nano and Mistral 5 Flash, presented as a European alternative to Chinese AI systems. Flash is now the highest-rated open model built outside China in some independent tests.
-
-- Link: https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu
-- Sources: Techpresso, The Neuron, Vision IA
+- Sources: Techpresso, Superhuman
 - Received: 2026-12-18T18:33+01:00
