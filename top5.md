@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-19
 
-Period: 2026-12-18T13:25+01:00 → 2026-12-19T13:25+01:00 · 75 news received
+Period: 2026-12-18T19:25+01:00 → 2026-12-19T19:25+01:00 · 59 news received
 
-## 1. Nvidia proposes sharing revenue with cloud providers
+## 1. United States blacklists Megaspeed subsidiary
 
-**Why it matters:** Nvidia’s proposal to retain ownership of AI servers and share rental revenue with cloud providers could reshape data-center financing, deployment and long-term customer commitments.
+**Why it matters:** The U.S. expansion of export controls over suspected Nvidia-chip diversion underscores escalating enforcement and geopolitical risk in the AI hardware supply chain.
 
-Nvidia proposes retaining ownership of AI data center servers outside the United States and sharing rental revenue with cloud providers. The company particularly wants multiyear commitments to operate its Vera Rubin 200 chips.
+The U.S. Commerce Department added 47 companies to the Entity List, including Megaspeed’s Indonesian subsidiary, over suspicions that Nvidia chips were diverted to China. The companies face stricter licensing rules.
 
-- Link: https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzU3Mjg5NCwiZXhwIjoxNzk4MTc3Njk0LCJhcnRpY2xlSWQiOiJUUTZERzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.EoVuE0FYQAZC7QTsXMiIVWk6J5hF_PQnAvrEow0iWCQ
+- Link: https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html
 - Sources: Techpresso
-- Received: 2026-12-18T18:33+01:00
+- Received: 2026-12-19T18:13+01:00
 
-## 2. Huawei aims to deliver 2 million AI chips in 2027
+## 2. Cryptocurrency thefts exceed 10 billion dollars in 2026
 
-**Why it matters:** Huawei’s plan to deliver more than two million AI chips in 2027 signals an aggressive effort to build China’s alternative to Nvidia despite major memory and manufacturing constraints.
+**Why it matters:** Cryptocurrency theft exceeding $10 billion in 2026, largely attributed to North Korea, signals a major and worsening cybersecurity and sanctions challenge.
 
-Huawei plans to deliver more than two million Ascend chips in 2027, double the 2026 volume, to win customers from Nvidia in China. The target could be undermined by shortages of HBM memory and advanced manufacturing capacity.
+Cryptocurrency thefts reached a record of more than 10 billion dollars in 2026, with North Korea responsible for most of them.
 
-- Link: https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms
+- Link: https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea
 - Sources: Techpresso
-- Received: 2026-12-18T18:33+01:00
+- Received: 2026-12-19T18:13+01:00
 
-## 3. Cash App to pay nearly $1 billion over violations
+## 3. Microsoft moves its post-quantum encryption deadline up to 2027
 
-**Why it matters:** Cash App’s nearly $1 billion penalty shows that weak anti-money-laundering controls are creating substantial legal and financial exposure for fintech companies.
+**Why it matters:** Microsoft’s decision to bring its post-quantum encryption deadline forward to 2027 raises the urgency of migration planning for enterprises and governments.
 
-Block, the owner of Cash App, has agreed to pay more than $964 million in criminal penalties. The U.S. Department of Justice accuses the app of allowing billions of dollars to pass through because of inadequate anti-money-laundering controls.
+Microsoft is moving up to 2027 the deadline for implementing its post-quantum encryption.
 
-- Link: https://www.implicator.ai/block-admits-cash-app-overruled-compliance-staff/
+- Link: https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking
 - Sources: Techpresso
-- Received: 2026-12-18T18:33+01:00
+- Received: 2026-12-19T18:13+01:00
 
-## 4. Quarterly growth in Microsoft 365 Copilot subscriptions slows
+## 4. Anthropic opens 270 of Claude’s biological conjectures to researchers
 
-**Why it matters:** The sharp slowdown in Microsoft 365 Copilot seat growth is an important market signal that enterprise AI adoption may be hitting a more demanding phase beyond early experimentation.
+**Why it matters:** Anthropic’s release of 270 AI-generated biological conjectures, backed by a potential $100 million research program, could accelerate AI-assisted drug and scientific discovery.
 
-Microsoft 365 Copilot had approximately 38 million paid seats at the end of September. Microsoft added only about 5 million during the quarter, down from 13 million the previous quarter and its lowest growth since January.
-
-- Link: https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/
-- Sources: TLDR IT
-- Received: 2026-12-18T14:56+01:00
-
-## 5. Anthropic publishes a catalog of AI-generated biological ideas
-
-**Why it matters:** Anthropic’s catalog of AI-generated biological ideas and planned $100 million in grants mark a significant push to turn generative AI into funded scientific research, while raising biosecurity questions.
-
-Anthropic is launching Claude Conjectures, an open catalog of several hundred biological ideas produced by its Claude agents. The company plans to provide up to $100 million in grants to test the most promising ideas in the lab.
+Anthropic has published a catalog of 270 biological conjectures generated by Claude agents and is offering up to 100 million dollars to researchers who test them. The conjectures came from 2.3 million leads, four of which already have preliminary laboratory evidence.
 
 - Link: https://www.anthropic.com/conjectures
-- Sources: Techpresso, Superhuman
-- Received: 2026-12-18T18:33+01:00
+- Sources: AI Gen Art
+- Received: 2026-12-19T17:03+01:00
+
+## 5. Kodiak launches autonomous freight deliveries for IKEA in Texas
+
+**Why it matters:** Kodiak’s daily driverless freight service for IKEA is a significant step from autonomous-vehicle trials toward commercial interstate operations.
+
+Kodiak has launched daily driverless freight deliveries for IKEA along a 219-mile highway route in Texas. It is the company’s first commercial autonomous operation on an interstate highway.
+
+- Link: https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea
+- Sources: Superhuman
+- Received: 2026-12-19T15:09+01:00
