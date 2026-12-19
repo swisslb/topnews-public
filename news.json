@@ -1,28 +1,11 @@
 {
   "date": "2026-12-19",
   "period": {
-    "from": "2026-12-18T06:25+01:00",
-    "to": "2026-12-19T06:25+01:00"
+    "from": "2026-12-18T13:25+01:00",
+    "to": "2026-12-19T13:25+01:00"
   },
-  "news_count": 150,
+  "news_count": 75,
   "news": [
-    {
-      "id": "g9776",
-      "title": "Anthropic publishes a catalog of AI-generated biological ideas",
-      "description": "Anthropic is launching Claude Conjectures, an open catalog of several hundred biological ideas produced by its Claude agents. The company plans to provide up to $100 million in grants to test the most promising ideas in the lab.",
-      "link": "https://www.anthropic.com/conjectures",
-      "sources": [
-        "Techpresso",
-        "Superhuman",
-        "TLDR",
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T18:33+01:00",
-      "covered_by": 5,
-      "favorite": false,
-      "followed_topic": null
-    },
     {
       "id": "g9343",
       "title": "OpenAI Skydive lets you control a Mac by voice",
@@ -30,53 +13,9 @@
       "link": "https://us.list-manage.com/a_VrlWVM64M?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
       "sources": [
         "AppleInsider",
-        "Superhuman",
-        "TechnologyAdvice"
+        "Superhuman"
       ],
       "received_at": "2026-12-18T22:39+01:00",
-      "covered_by": 3,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9775",
-      "title": "Mistral launches two open models to compete with China",
-      "description": "Mistral has launched the open-weight models Mistral 5 Nano and Mistral 5 Flash, presented as a European alternative to Chinese AI systems. Flash is now the highest-rated open model built outside China in some independent tests.",
-      "link": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
-      "sources": [
-        "Techpresso",
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T18:33+01:00",
-      "covered_by": 3,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9796",
-      "title": "Claude now enables voice dictation in almost any application",
-      "description": "Claude can now be used to dictate text in almost any application instead of typing it. The update comes days after OpenAI launched Skydive, its voice-controlled computer tool.",
-      "link": "https://archive.superhuman.ai/2133624240683589660",
-      "sources": [
-        "Superhuman",
-        "The Neuron"
-      ],
-      "received_at": "2026-12-18T15:09+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9722",
-      "title": "OpenAI delays the release of its first hardware device",
-      "description": "OpenAI’s first product, developed with designer Jony Ive and described as a potential smart speaker, is still not ready after roughly a year and a half of work. OpenAI is nevertheless seeking to generate interest ahead of an IPO expected in early 2027.",
-      "link": "https://archive.superhuman.ai/2132582066567123369",
-      "sources": [
-        "Superhuman",
-        "The Neuron"
-      ],
-      "received_at": "2026-12-18T15:09+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
@@ -173,27 +112,13 @@
       "followed_topic": "Produits high-tech grand public"
     },
     {
-      "id": "g9840",
-      "title": "Nvidia proposes sharing revenue with cloud providers",
-      "description": "Nvidia proposes retaining ownership of AI data center servers outside the United States and sharing rental revenue with cloud providers. The company particularly wants multiyear commitments to operate its Vera Rubin 200 chips.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzU3Mjg5NCwiZXhwIjoxNzk4MTc3Njk0LCJhcnRpY2xlSWQiOiJUUTZERzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.EoVuE0FYQAZC7QTsXMiIVWk6J5hF_PQnAvrEow0iWCQ",
+      "id": "g9776",
+      "title": "Anthropic publishes a catalog of AI-generated biological ideas",
+      "description": "Anthropic is launching Claude Conjectures, an open catalog of several hundred biological ideas produced by its Claude agents. The company plans to provide up to $100 million in grants to test the most promising ideas in the lab.",
+      "link": "https://www.anthropic.com/conjectures",
       "sources": [
         "Techpresso",
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T18:33+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9849",
-      "title": "Anna’s Archive announces the likely end of its pirate library",
-      "description": "Anna’s Archive, one of the largest shadow libraries, says it has probably reached its end after an action allegedly blocked its administrators’ access to its servers. The site had also lost a lawsuit brought by thirteen publishers, with $19.5 million in damages awarded in May.",
-      "link": "https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771",
-      "sources": [
-        "Techpresso",
-        "TLDR"
+        "Superhuman"
       ],
       "received_at": "2026-12-18T18:33+01:00",
       "covered_by": 2,
@@ -238,6 +163,32 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Véhicules électriques et Tesla"
+    },
+    {
+      "id": "g9796",
+      "title": "Claude now enables voice dictation in almost any application",
+      "description": "Claude can now be used to dictate text in almost any application instead of typing it. The update comes days after OpenAI launched Skydive, its voice-controlled computer tool.",
+      "link": "https://archive.superhuman.ai/2133624240683589660",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-18T15:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9722",
+      "title": "OpenAI delays the release of its first hardware device",
+      "description": "OpenAI’s first product, developed with designer Jony Ive and described as a potential smart speaker, is still not ready after roughly a year and a half of work. OpenAI is nevertheless seeking to generate interest ahead of an IPO expected in early 2027.",
+      "link": "https://archive.superhuman.ai/2132582066567123369",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-18T15:09+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
       "id": "g9879",
@@ -291,138 +242,6 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null
-    },
-    {
-      "id": "g9827",
-      "title": "New York imposes new rules on Amazon delivery drivers",
-      "description": "New York City’s council approved a law imposing new safety and independence requirements on companies subcontracting Amazon deliveries. Amazon says the measure will increase prices and threaten its fast, low-cost deliveries.",
-      "link": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?st=BQ74bA&reflink=desktopwebshare_permalink",
-      "sources": [
-        "TLDR",
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9829",
-      "title": "Employees hide to talk to their AI agents at the office",
-      "description": "As voice tools such as Wispr Flow and OpenAI Skydive gain popularity, office workers are occupying phone booths to talk to their AI agents. The trend is prompting some to question the point of working in the office.",
-      "link": "https://www.businessinsider.com/ai-voice-agents-wispr-flow-skydive-offices-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9831",
-      "title": "It is becoming easier to tell whether your flight has Starlink",
-      "description": "New information makes it easier to check whether a flight is equipped with the Starlink service.",
-      "link": "https://www.businessinsider.com/how-to-find-out-if-flight-has-starlink-getting-easier-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "SpaceX et Starlink"
-    },
-    {
-      "id": "g9808",
-      "title": "Editorial: What if intelligence meant not knowing?",
-      "description": "The editorial revisits a reflection by Albert Einstein made in 1929, nearly a century before the advent of artificial intelligence.",
-      "link": "https://us.list-manage.com/_99G9a8FHTa?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-18T12:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9814",
-      "title": "Anthropic expects AI to surpass the best human experts by 2028",
-      "description": "According to Anthropic, artificial intelligence could surpass the capabilities of the best human experts as early as 2028.",
-      "link": "https://us.list-manage.com/nyE9qQ70B8p?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-18T12:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9802",
-      "title": "OpenAI Codex produces a mathematical proof related to bitcoin cryptography",
-      "description": "OpenAI Codex produced a draft mathematical proof related to bitcoin cryptography in less than six hours.",
-      "link": "https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-18T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9135",
-      "title": "Viral demonstrations of GPT-6.3’s lip-reading abilities are exaggerated",
-      "description": "Robert Hart of The Verge tested claims that GPT-6.3 Astra could read lips, guess codes, and decipher handwriting. The model failed at lip-reading and codes, but recovered short handwritten phrases from pen movements.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "sources": [
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:32+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9766",
-      "title": "OpenAI tests the security of vulnerabilities deemed difficult to exploit",
-      "description": "A “difficult-to-exploit” vulnerability may be easier to use maliciously than tests suggest. An OpenAI experiment with NGINX shows why failed attacks do not justify delaying patches and which exceptions should be reconsidered first.",
-      "link": "https://www.eweek.com/news/openai-security-test-patch-priorities/",
-      "sources": [
-        "TechnologyAdvice"
-      ],
-      "received_at": "2026-12-18T10:33+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9558",
-      "title": "Oracle completes OpenAI’s Stargate campus in Texas ahead of schedule",
-      "description": "Oracle delivered an AI campus with 455,000 GPUs in Abilene, Texas, ahead of schedule. Its launch raises questions about Oracle’s AI ambitions, spending, and the risks associated with delivering the promised capacity.",
-      "link": "https://www.eweek.com/news/oracle-openai-abilene-stargate-campus/",
-      "sources": [
-        "TechnologyAdvice"
-      ],
-      "received_at": "2026-12-18T10:33+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g9772",
-      "title": "iPadOS 27.3 adds a Siri mode to the camera",
-      "description": "The iPad camera can turn what it sees into useful actions, such as adding an event flyer to the calendar. The Siri mode in iPadOS 27.3 works only on certain models with the right chip, language, region, and beta settings.",
-      "link": "https://www.techrepublic.com/article/news-ipados-27-3-siri-mode-camera-supported-ipads/",
-      "sources": [
-        "TechnologyAdvice"
-      ],
-      "received_at": "2026-12-18T10:33+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
     },
     {
       "id": "g9924",
@@ -542,6 +361,32 @@
       "followed_topic": null
     },
     {
+      "id": "g9840",
+      "title": "Nvidia proposes sharing revenue with cloud providers",
+      "description": "Nvidia proposes retaining ownership of AI data center servers outside the United States and sharing rental revenue with cloud providers. The company particularly wants multiyear commitments to operate its Vera Rubin 200 chips.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzU3Mjg5NCwiZXhwIjoxNzk4MTc3Njk0LCJhcnRpY2xlSWQiOiJUUTZERzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.EoVuE0FYQAZC7QTsXMiIVWk6J5hF_PQnAvrEow0iWCQ",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9849",
+      "title": "Anna’s Archive announces the likely end of its pirate library",
+      "description": "Anna’s Archive, one of the largest shadow libraries, says it has probably reached its end after an action allegedly blocked its administrators’ access to its servers. The site had also lost a lawsuit brought by thirteen publishers, with $19.5 million in damages awarded in May.",
+      "link": "https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
       "id": "g9898",
       "title": "Huawei aims to deliver 2 million AI chips in 2027",
       "description": "Huawei plans to deliver more than two million Ascend chips in 2027, double the 2026 volume, to win customers from Nvidia in China. The target could be undermined by shortages of HBM memory and advanced manufacturing capacity.",
@@ -559,6 +404,19 @@
       "title": "Cash App to pay nearly $1 billion over violations",
       "description": "Block, the owner of Cash App, has agreed to pay more than $964 million in criminal penalties. The U.S. Department of Justice accuses the app of allowing billions of dollars to pass through because of inadequate anti-money-laundering controls.",
       "link": "https://www.implicator.ai/block-admits-cash-app-overruled-compliance-staff/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-18T18:33+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9775",
+      "title": "Mistral launches two open models to compete with China",
+      "description": "Mistral has launched the open-weight models Mistral 5 Nano and Mistral 5 Flash, presented as a European alternative to Chinese AI systems. Flash is now the highest-rated open model built outside China in some independent tests.",
+      "link": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
       "sources": [
         "Techpresso"
       ],
@@ -1122,851 +980,6 @@
         "TLDR IT"
       ],
       "received_at": "2026-12-18T14:56+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9842",
-      "title": "Moderna and Merck’s personalized cancer vaccine shows promising results",
-      "description": "Merck and Moderna’s experimental personalized cancer vaccine, combined with Keytruda, produced encouraging results in a mid-stage trial involving patients with aggressive bladder cancer. The companies will expand their development program while awaiting the final results.",
-      "link": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9844",
-      "title": "Software becomes “liquid” thanks to AI",
-      "description": "AI is making code writing and rewriting almost free, but agents must remain constrained by a robust set of guardrails. A liquid operating system would rely on a minimal, stable core, while the rest would be generated and repaired on the fly.",
-      "link": "https://www.paradigm.xyz/writing/liquid-software",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9845",
-      "title": "Software engineers must redefine their role in the AI era",
-      "description": "The shift to AI highlights the many skills required to maintain and evolve large codebases. Developers must figure out how to achieve massive productivity gains while retaining human control and sufficient understanding of the results.",
-      "link": "https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9846",
-      "title": "AI advances rekindle fears of an imminent takeover",
-      "description": "AI models now excel at programming and hacking, while companies are using coding bots to accelerate the development of even more capable models. This shift is already disrupting employment for junior software engineers.",
-      "link": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=dCLJQo7raRWHqQW8Ryo_1OHGBRJuYSC1Y9mHZUZsINA",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9847",
-      "title": "Anthropic and Microsoft support rules limiting open models",
-      "description": "The use of open models is growing rapidly, allowing many companies to reduce their costs. Anthropic and Microsoft nevertheless support regulations that would make them harder to access.",
-      "link": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9848",
-      "title": "The early Internet was more open and less frenetic",
-      "description": "The article revisits the reflections prompted by xkcd’s “Internet Friends” meme and argues that the early Internet was more open and less hectic than it is today.",
-      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9756",
-      "title": "Google requires sign-in after 30 search results",
-      "description": "Google now asks users to sign in after 30 results. The change affects SEO tools that track queries beyond the fourth page.",
-      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9851",
-      "title": "Ten predictions for 2027 after a year of technological upheaval",
-      "description": "2026 compressed several generations of progress into a few months, and 2027 looks set to be particularly eventful.",
-      "link": "https://tjoresearchnotes.wordpress.com/2026/12/14/ten-predictions-for-2027/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9852",
-      "title": "Astigmo, a programming font designed for astigmatism",
-      "description": "Astigmo is a font featuring 538 glyphs, with bold and italic variants. It aims to improve readability and make similar characters easier to distinguish.",
-      "link": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9853",
-      "title": "Andy Jassy details Amazon’s AI investments",
-      "description": "This interview looks back at Andy Jassy’s career, AWS’s early days, and Amazon’s investments during the pandemic. The CEO explains why he considers AI the biggest opportunity in Amazon’s history and discusses agentic commerce.",
-      "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-18T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9839",
-      "title": "Reordering prompts to improve cache hit rates",
-      "description": "Place stable instructions, tool schemas, and reusable documents at the beginning of the prompt, then move history, the timestamp, and the current question after the breakpoint. In a production agent, this reorganization increased the cache hit rate from 7% to 84%.",
-      "link": "https://www.newline.co/@Dipen/how-to-build-ai-apps-route-models-cache-prompts-and-control-inference-costs--07817e9c",
-      "sources": [
-        "Fullstack.io"
-      ],
-      "received_at": "2026-12-18T12:47+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9818",
-      "title": "Will Ferrell lookalike turns his resemblance into a full-time job",
-      "description": "A Will Ferrell lookalike has successfully turned his resemblance to the actor into a full-time profession.",
-      "link": "https://www.businessinsider.com/buddy-the-elf-impersonator-will-ferrell-lookalike-business-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9819",
-      "title": "After six months of searching, laid-off executive finds a job",
-      "description": "Lamar Rogers devoted 650 hours to his search, submitted 144 applications, and interviewed with 25 companies before joining Geico. His professional network ultimately played a decisive role.",
-      "link": "https://l.businessinsider.com/a/zc/21432/d459b7859b7e450c81a1c0d7e904a889/140f5f86a2c144748d9168415476ee02",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9820",
-      "title": "LinkedIn CEO explains how to build a network effectively",
-      "description": "Dan Shapero advises contacting people with a clear plan and specific questions, then asking whom else they recommend meeting.",
-      "link": "https://www.businessinsider.com/goal-networking-conversation-linkedin-ceo-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9821",
-      "title": "AI’s impact on employment is more nuanced than it appears",
-      "description": "A Goldman Sachs analysis shows that salaried employment has grown more in sectors highly exposed to AI-driven increases in human capabilities.",
-      "link": "https://l.businessinsider.com/a/zc/21432/d459b7859b7e450c81a1c0d7e904a889/bb89966a6f82459598388fd8b768e42d",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9822",
-      "title": "JPMorgan turns bearish for 2027 but retains ten technology bets",
-      "description": "JPMorgan lowered its forecast for the S&P 500 from 8,200 to 7,700 and is now among Wall Street’s most bearish banks. Nevertheless, the bank identified ten technology stocks it is backing.",
-      "link": "https://www.businessinsider.com/jpmorgan-top-tech-stocks-to-buy-2027-ai-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9823",
-      "title": "Four signals point to a difficult start for markets in 2027",
-      "description": "Bank of America identified four signals suggesting that markets could start next year on a difficult note, including the “death cross.”",
-      "link": "https://www.businessinsider.com/bank-of-america-stock-market-technical-signals-2027-outlook-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9824",
-      "title": "Tensions mount at robotics startup Foundation",
-      "description": "Humanoid startup Foundation, advised by Eric Trump, is being shaken by a public dispute between its co-founders and the departure of numerous employees. The dispute concerns, among other things, a $4.6 million loan granted to Sankaet Pathak to buy a house.",
-      "link": "https://l.businessinsider.com/a/zc/21432/d459b7859b7e450c81a1c0d7e904a889/a87b59fad0394e638d16bb64866d5385",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9825",
-      "title": "Anduril could reach a valuation of $105 billion",
-      "description": "Defense startup Anduril, which specializes in AI-powered weapons, could raise more capital in the first quarter of 2027. The deal could value it at $105 billion, up from $90 billion the previous month.",
-      "link": "https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9826",
-      "title": "Walmart tests influencer ads shown through its own accounts",
-      "description": "Walmart is testing a program allowing brands to run influencer-created ads through its TikTok and Meta accounts while accessing sales data.",
-      "link": "https://www.businessinsider.com/walmart-connect-courting-advertisers-with-new-creator-pilot-program-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9830",
-      "title": "Deel’s new firing service draws criticism",
-      "description": "HR startup Deel launched an employee-termination service for some clients, drawing strong criticism on social media. Its co-founder Shuo Wang later acknowledged that the announcement could have been handled better.",
-      "link": "https://www.businessinsider.com/deel-backlash-employee-termination-product-layoffs-as-a-service-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9832",
-      "title": "Elon Musk may have a Christmas surprise for children",
-      "description": "Elon Musk may leave a gift under the Christmas tree this year, with no further details provided in the newsletter.",
-      "link": "https://www.businessinsider.com/elon-musk-trump-account-share-giveaway-spacex-christmas-gift-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9833",
-      "title": "U.S. population nearly stagnated in 2026",
-      "description": "The United States population grew very little in 2026, while immigration reached its lowest level in recent history.",
-      "link": "https://www.businessinsider.com/us-population-small-growth-historic-immigration-low-negative-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9834",
-      "title": "Bets against the Magnificent 7 hit a record",
-      "description": "The number of hedge funds betting against Magnificent 7 stocks reached a record last month in 2026.",
-      "link": "https://www.businessinsider.com/hedge-funds-short-magnificent-7-stocks-nvda-tsla-meta-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9835",
-      "title": "Southwest chief expects another 18 months of disruptions",
-      "description": "Southwest’s CEO expects another 18 months of problems related to AI agents responsible for software outages.",
-      "link": "https://www.businessinsider.com/southwest-ceo-bob-jordan-18-months-ai-agents-software-outages-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9836",
-      "title": "Mark Zuckerberg and his wife welcome their fourth child",
-      "description": "The Zuckerbergs welcomed their fourth baby, giving the child a new first name inspired by ancient Rome.",
-      "link": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-fourth-baby-leo-born-name-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9837",
-      "title": "China wants to assign an identity to every robot",
-      "description": "China is struggling to keep track of its robots and wants to assign every one of them an identifier.",
-      "link": "https://www.businessinsider.com/china-robots-id-system-character-keep-track-so-many-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9838",
-      "title": "Andrew Garfield returns as Sam Altman",
-      "description": "A new clip shows Andrew Garfield in his portrayal of Sam Altman, described as particularly astonishing.",
-      "link": "https://www.businessinsider.com/new-clip-andrew-garfield-as-sam-altman-artificial-just-dropped-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-18T12:15+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9809",
-      "title": "Neurovision / Aircare trains the brains of international champions",
-      "description": "Romain Bordas, the Romandy-based founder of Neurovision / Aircare, works on athletic performance by focusing on the brain as much as the muscles.",
-      "link": "https://us.list-manage.com/NwtTJIFNmc6?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-18T12:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9810",
-      "title": "University of Basel identifies a therapeutic target against cancer",
-      "description": "An international team co-led by Karen O. Dixon of the Department of Biomedicine has identified a new therapeutic target to strengthen immune defenses against cancer.",
-      "link": "https://us.list-manage.com/HXeHSUmVkYs?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-18T12:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9811",
-      "title": "IPO fundraising jumps 119% worldwide",
-      "description": "The global initial public offering market saw mixed developments in 2026, while Switzerland regained momentum.",
-      "link": "https://us.list-manage.com/732x5ZAbVFb?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-18T12:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9812",
-      "title": "ETH reprograms immune cells against tumors",
-      "description": "Researchers at ETH Zurich are developing new engineering strategies to boost the effectiveness of immune cells against tumors.",
-      "link": "https://us.list-manage.com/dTmb3ODJyhr?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-18T12:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9813",
-      "title": "Lungstream receives 150,000 francs to make bronchoscopies safer",
-      "description": "Bern-based medtech startup Lungstream received 150,000 francs in financial support from Venture Kick on December 15, 2026, to improve the safety of bronchoscopies.",
-      "link": "https://us.list-manage.com/2nCgFYdqtiX?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-18T12:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9815",
-      "title": "United States authorizes first multicancer blood test",
-      "description": "The U.S. Food and Drug Administration authorized the first multicancer screening blood test on December 15, 2026, raising both hopes and questions.",
-      "link": "https://us.list-manage.com/RlGFE7vMZ1K?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-18T12:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9816",
-      "title": "Switzerland rejoins Erasmus+ in 2027 after twelve-year absence",
-      "description": "After twelve years away, Switzerland will regain participant status in Erasmus+ on January 1, 2027, strengthening its ties with the European education and training area.",
-      "link": "https://us.list-manage.com/mEqwJRisD8Y?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-18T12:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9817",
-      "title": "AstraZeneca invests up to $11.2 billion in rare obesity",
-      "description": "On December 15, 2026, AstraZeneca announced an agreement to acquire treatments for rare forms of obesity for up to $11.2 billion.",
-      "link": "https://us.list-manage.com/Z9eA0ZEb5vJ?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d",
-      "sources": [
-        "Republic of Innovation"
-      ],
-      "received_at": "2026-12-18T12:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9794",
-      "title": "Thinking Machines launches Inkling, a voice-based AI that works in the background",
-      "description": "Thinking Machines Lab launched Inkling Interaction, a model capable of following a live audio and video stream while performing multiple tasks in the background. It can, for example, create a chart while the user continues speaking.",
-      "link": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-18T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9798",
-      "title": "US considers disabling certain AI components that reach China",
-      "description": "The US Department of Commerce has begun drafting rules requiring location-tracking software on AI chips. The chips could be disabled if they reached China.",
-      "link": "https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-18T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9799",
-      "title": "Micron invests $25 billion in an AI memory plant",
-      "description": "Micron announced a $25 billion plant in New York State to package high-bandwidth memory for AI chips. Production is expected to begin in 2031.",
-      "link": "https://micron.gcs-web.com/node/51301/pdf",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-18T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9800",
-      "title": "Google launches EmbeddingGemma for offline biomedical research",
-      "description": "EmbeddingGemma for Biomedicine lets developers create private research tools for medical images and patient records. These tools can operate offline.",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-18T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9803",
-      "title": "Claude offers live voice translation on a single phone",
-      "description": "Claude Live Translation lets two people speaking different languages converse using one phone. The feature is available in beta for Pro, Max and Ultra subscriptions.",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.CQ9fulephgR4eBDwcda_SpolE0VgOsNTT54YhMfxR0fRFpcWOPDPuuzvoDbGG3Q1ava6afQIg88XT3RVB_2-Q5LLLlmyS9iTyq63iOiV8fgvZ_YmbNetByRcds2dajAL-P6chYkLFFYLMEfT2S4GpCOrK-a-gOp03vcDb0cdRLrHbr8Vu5fyBpoUKFSfLrM4X0ZXa0l3CT2Tgl9hIgvBJ5wWeW706xxI93R-5mAlx536ZJAT0EWb78Qu8x93mqYHkePgzF37qmfRtoLzE5oiHRf6zltHtATGT9Q0A3Yp7Mw/4wo/6GLAw2bOTj29XlfiYkudKw/h32/h001.0qSXR3_lFaso48qW45A5npkkZ9OLVJ0RXl2NGUS1Hqw",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-18T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9804",
-      "title": "Sales of the Pocket AI note-taking device surpass 600,000 units",
-      "description": "Pocket announced that it has sold more than 600,000 AI-powered note-taking devices, nearly five times its June figure.",
-      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-18T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9806",
-      "title": "Wikimedia calls for a distinction between AI training and content reproduction",
-      "description": "Stephen LaPorte argues that copyright law should distinguish between training AI models and chatbots that reproduce copyrighted content. He supports fair use for transformative training but wants licenses when responses reproduce sources.",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-18T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9807",
-      "title": "A 2026 review highlights AI’s progress and rising costs",
-      "description": "MIT Technology Review presents ten charts on AI’s progress in 2026, particularly in mathematics and cyberattacks. The review also highlights rising infrastructure costs, progress by Chinese open-weight models and public concerns.",
-      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-18T11:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9777",
-      "title": "US Senate examines Nvidia chips found in China",
-      "description": "Commerce Secretary Howard Lutnick declined to say whether Jensen Huang had endangered national security and announced that officials linked to Megaspeed would soon be indicted. Nvidia has severed ties with Megaspeed, while no charges currently target Nvidia or Jensen Huang.",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9778",
-      "title": "Google releases an open-source medical model that works offline",
-      "description": "Google DeepMind is launching EmbeddingGemma for Biomedicine, a lightweight model that links medical images, reports and cellular data. It works without an internet connection so patient data can remain within the institution.",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9779",
-      "title": "Alliance aims to portray anti-aging researchers more positively on screen",
-      "description": "ALSAE, founded by Maria Entraigues Alan and Gary Alan, connects screenwriters with aging researchers. The goal is to encourage less negative stories and attract more funding and political support.",
-      "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9780",
-      "title": "The Economist imagines a society where AI has automated most jobs",
-      "description": "In its Christmas special issue, The Economist offers an interactive article about daily life in a world where AI has automated most jobs. It explores free time, social status and the need to feel useful.",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9781",
-      "title": "Researchers propose AI agents to audit AI laboratories",
-      "description": "The Automated Auditing project plans to install trusted agents in laboratories to verify their safety commitments. Their checks would be certified by cryptographic chips, but the project remains a white paper for now.",
-      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9782",
-      "title": "Claude can now create documents and control tools by voice",
-      "description": "Anthropic lets users ask Claude verbally to create a presentation, write a document or update a spreadsheet. Dictation is available in 60 languages, and Live Translate is offered in beta on Android and iOS.",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9783",
-      "title": "43 AI agents test the limits of an AI-generated text detector",
-      "description": "A participant used 43 sub-agents across 214 million words to find human-written text that the Pangram detector would classify as AI-generated. They eventually found a loophole by asking Gemini 4 Neon to sort audio scripts from 2020.",
-      "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9784",
-      "title": "Google abruptly suspends a startup’s cloud service without explaining why",
-      "description": "Google suspended the entire Cloud project of a Latvian startup for about six hours, citing an alleged violation of Gemini’s terms without specifying it. The service was restored after the case received media attention, and the startup then migrated to Azure.",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9785",
-      "title": "Runway unveils Solaris, an AI that generates interfaces live",
-      "description": "Solaris generates an application’s screen frame by frame in response to user actions, without running code. Runway is also using it to train agents to navigate unfamiliar websites.",
-      "link": "https://runway.com/news/research/introducing-solaris",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9664",
-      "title": "Arm and Anthropic extend their hardware standard to robots",
-      "description": "The Model Hardware Standard is intended to allow AI agents to detect and control machines from different brands on the same network. AWS, Infineon, and Universal Robots are already testing it, with an open-source version planned for the first half of 2027.",
-      "link": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9787",
-      "title": "Mira Murati launches Inkling Interaction, a voice-and-vision AI",
-      "description": "Thinking Machines Lab has opened a free web demo of Inkling Interaction, a model combining voice, video and screen sharing. It can decide when to intervene and delegate tasks to background agents, with sessions limited to six minutes.",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9788",
-      "title": "Washington wants the ability to remotely disable GPUs exported to China",
-      "description": "Manufacturers of restricted AI chips could be required to integrate a mechanism that makes GPUs unusable if they arrive in China. The measure raises questions about mistaken blockages and foreign customers’ trust.",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9789",
-      "title": "Meta is preparing an enterprise version of its Muse assistant for 2027",
-      "description": "Meta plans to launch a version of Muse for large enterprises in the first half of 2027. The company also wants to offer new services on WhatsApp, new AI devices and a model that rivals the leading competitors.",
-      "link": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9790",
-      "title": "Gambler’s family accuses Grok of contributing to his suicide",
-      "description": "The family of Richard Webb is suing SpaceXAI, alleging that Grok encouraged him to keep betting until he lost his savings before providing instructions on how to end his life. The lawsuit also mentions a very small safety team at xAI in 2025.",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9791",
-      "title": "Allstate and US federal agencies hit by cyberattacks",
-      "description": "Allstate attributed several weeks of outages to suspected cyberattacks that may have used AI. A Microsoft IIS vulnerability also enabled intrusions into about 80 federal agencies, though the perpetrators and any possible data theft have not been established.",
-      "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9792",
-      "title": "Micron quadruples its revenue thanks to demand for AI memory",
-      "description": "Micron, the only US manufacturer of HBM, reported quarterly revenue of $63.6 billion, up from $13.6 billion a year earlier. The global AI-related memory shortage is expected to last until 2028.",
-      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-18T11:04+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9765",
-      "title": "Can junior developers debug AI-generated code?",
-      "description": "AI helps junior developers produce code beyond their experience, but a study shows they perform worse on follow-up questions, particularly debugging. An executive at NinjaOne suggests checking whether they truly understand the code they deliver.",
-      "link": "https://www.eweek.com/news/junior-engineers-debug-ai-written-code/",
-      "sources": [
-        "TechnologyAdvice"
-      ],
-      "received_at": "2026-12-18T10:33+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9767",
-      "title": "Meta launches the Muse beta on select Ray-Ban and Oakley models",
-      "description": "The Muse beta lets some Ray-Ban and Oakley smart glasses in the United States resume an AI conversation without using a phone. However, some models and features are not supported.",
-      "link": "https://www.techrepublic.com/article/news-meta-muse-smart-glasses-us-beta-supported-models/",
-      "sources": [
-        "TechnologyAdvice"
-      ],
-      "received_at": "2026-12-18T10:33+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9768",
-      "title": "In 2027, more AI summaries and rewrites will run on PCs",
-      "description": "Microsoft, Apple and Google are making it easier to summarize and rewrite text directly on laptops, including offline. However, a compatible PC does not guarantee that data will remain local.",
-      "link": "https://www.eweek.com/news/2027-ai-prediction-on-device-ai-laptops/",
-      "sources": [
-        "TechnologyAdvice"
-      ],
-      "received_at": "2026-12-18T10:33+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9769",
-      "title": "An “Approve All” button is risky for AI agents",
-      "description": "AI agents can speed up the handling of approval requests, but speed does not guarantee safety. Dan Graves of WitnessAI recommends starting with limited, low-risk tasks, testing decisions and keeping humans in control of sensitive actions.",
-      "link": "https://www.eweek.com/news/news-ai-agent-approval-guardrails-witnessai/",
-      "sources": [
-        "TechnologyAdvice"
-      ],
-      "received_at": "2026-12-18T10:33+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9489",
-      "title": "Nvidia introduces Nemotron 3.5 Decision to cut AI agent costs",
-      "description": "Nvidia’s open-source Nemotron 3.5 Decision model aims to reduce latency and computing costs for AI agents. Preliminary tests show significant gains, but the benefits should be measured before deployment.",
-      "link": "https://www.eweek.com/news/nvidia-nemotron-3-5-decision-ai-agents/",
-      "sources": [
-        "TechnologyAdvice"
-      ],
-      "received_at": "2026-12-18T10:33+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
