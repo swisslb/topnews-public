@@ -1,6 +1,6 @@
 # All newsletter news — 2026-12-20
 
-Period: 2026-12-19T06:25+01:00 → 2026-12-20T06:25+01:00 · 42 news received
+Period: 2026-12-19T13:25+01:00 → 2026-12-20T13:25+01:00 · 37 news received
 
 ## 1. ChatGPT Voice can now analyze a live camera feed or screen
 
@@ -50,15 +50,7 @@ OpenAI models wrote software for chips they did not know and reached 97% of thei
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 7. Skydive offers a glimpse of a future screenless OpenAI device
-
-The launch of Skydive, which lets users control a Mac by voice, is presented as a preview of a future device OpenAI could develop after acquiring Jony Ive’s startup. This vision prioritizes voice interactions and a screenless future.
-
-- Link: https://l.businessinsider.com/a/zc/21432/5688b25ed2824ed8a9702aaccbf83fe7/c6f4ce24223941e08cd1448912474c11
-- Sources: Business Insider
-- Received: 2026-12-19T12:31+01:00
-
-## 8. Meta wants to use Muse conversations to personalize ads
+## 7. Meta wants to use Muse conversations to personalize ads
 
 Meta is launching Interests, a feature that sends summaries of conversations with its Muse agent to Facebook and Instagram to personalize ads and shopping recommendations. The feature is enabled by default for new Muse users but can be disabled in the settings.
 
@@ -66,7 +58,7 @@ Meta is launching Interests, a feature that sends summaries of conversations wit
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 9. Amazon hands some drone deliveries to Zipline
+## 8. Amazon hands some drone deliveries to Zipline
 
 Amazon has hired Zipline to deliver some orders in the United States starting next year. Zipline’s drones will serve Amazon Now and same-day orders, supplementing Amazon’s Prime Air program.
 
@@ -74,7 +66,7 @@ Amazon has hired Zipline to deliver some orders in the United States starting ne
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 10. The United States blacklists a Megaspeed subsidiary
+## 9. The United States blacklists a Megaspeed subsidiary
 
 The U.S. Department of Commerce added 47 companies to the Entity List, including Megaspeed’s Indonesian subsidiary, over suspicions that Nvidia chips were diverted to China. The companies face stricter licensing rules.
 
@@ -82,7 +74,7 @@ The U.S. Department of Commerce added 47 companies to the Entity List, including
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 11. Whistleblower says FAA AI increases the risk of collisions
+## 10. Whistleblower says FAA AI increases the risk of collisions
 
 Michael Rejent, an experienced air traffic control employee, says the FAA’s SMART AI routing system disorients controllers and increases the risk of collisions. The system predicts delays and suggests alternative routes, but controllers retain final control.
 
@@ -90,7 +82,7 @@ Michael Rejent, an experienced air traffic control employee, says the FAA’s SM
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 12. Microsoft moves its post-quantum encryption deadline up to 2027
+## 11. Microsoft moves its post-quantum encryption deadline up to 2027
 
 Microsoft has moved up to 2027 the deadline for implementing its post-quantum encryption.
 
@@ -98,7 +90,7 @@ Microsoft has moved up to 2027 the deadline for implementing its post-quantum en
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 13. Nvidia asks AI clouds to monitor their customers’ customers
+## 12. Nvidia asks AI clouds to monitor their customers’ customers
 
 Nvidia is asking AI-focused cloud providers to also review their own customers’ customers, according to CNBC.
 
@@ -106,7 +98,7 @@ Nvidia is asking AI-focused cloud providers to also review their own customers�
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 14. Apple now owes just $2 in a patent dispute
+## 13. Apple now owes just $2 in a patent dispute
 
 In a patent dispute, the amount Apple owes was reduced from $110.7 million to just $2.
 
@@ -114,7 +106,7 @@ In a patent dispute, the amount Apple owes was reduced from $110.7 million to ju
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 15. U.S. soldier convicted of fraud linked to Polymarket bets
+## 14. U.S. soldier convicted of fraud linked to Polymarket bets
 
 A U.S. soldier was found guilty of wire fraud in a Polymarket betting case involving a raid against Nicolás Maduro.
 
@@ -122,7 +114,7 @@ A U.S. soldier was found guilty of wire fraud in a Polymarket betting case invol
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 16. Cryptocurrency thefts exceed $10 billion in 2026
+## 15. Cryptocurrency thefts exceed $10 billion in 2026
 
 Cryptocurrency thefts reached a record of more than $10 billion in 2026, with North Korea responsible for the majority.
 
@@ -130,7 +122,7 @@ Cryptocurrency thefts reached a record of more than $10 billion in 2026, with No
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 17. TP-Link Systems becomes Arqorem to circumvent U.S. ban
+## 16. TP-Link Systems becomes Arqorem to circumvent U.S. ban
 
 TP-Link Systems is changing its name to Arqorem in an effort to circumvent the U.S. ban targeting its routers.
 
@@ -138,7 +130,7 @@ TP-Link Systems is changing its name to Arqorem in an effort to circumvent the U
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 18. Coinbase drops verification provider after data breach
+## 17. Coinbase drops verification provider after data breach
 
 Coinbase is dropping its identity verification provider after a data breach involving customers.
 
@@ -146,7 +138,7 @@ Coinbase is dropping its identity verification provider after a data breach invo
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 19. Fake job interview caused 1Password data breach
+## 18. Fake job interview caused 1Password data breach
 
 1Password says a fake job interview was behind a data breach that occurred in November.
 
@@ -154,7 +146,7 @@ Coinbase is dropping its identity verification provider after a data breach invo
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 20. At 57, he bounced back from a layoff through a mindset shift
+## 19. At 57, he bounced back from a layoff through a mindset shift
 
 Robert Steffek lost his job at 57 and felt insecure during his job search. He says a change in mindset set him on a more stable and happier path.
 
@@ -162,7 +154,7 @@ Robert Steffek lost his job at 57 and felt insecure during his job search. He sa
 - Sources: Business Insider
 - Received: 2026-12-19T18:00+01:00
 
-## 21. Eight AI models develop different strategies in DeFi markets
+## 20. Eight AI models develop different strategies in DeFi markets
 
 In the DeFi Bench experiment, eight models—GLM, Grok, Qwen, Gemini, GPT, Kimi, Claude and DeepSeek—receive the same instructions and $1,000 to trade on on-chain markets. After six days, their behavior and risk levels diverge sharply.
 
@@ -170,7 +162,7 @@ In the DeFi Bench experiment, eight models—GLM, Grok, Qwen, Gemini, GPT, Kimi,
 - Sources: Cyber Corsairs
 - Received: 2026-12-19T17:48+01:00
 
-## 22. A method for comparing decisions made by multiple AI models
+## 21. A method for comparing decisions made by multiple AI models
 
 The text recommends testing the same prompt with several models while keeping the context, tools, and settings identical. It advises comparing the choices made along the way, including position sizes, action frequency, and reactions after a loss.
 
@@ -178,7 +170,7 @@ The text recommends testing the same prompt with several models while keeping th
 - Sources: Cyber Corsairs
 - Received: 2026-12-19T17:48+01:00
 
-## 23. Anthropic opens 270 of Claude’s biological conjectures to researchers
+## 22. Anthropic opens 270 of Claude’s biological conjectures to researchers
 
 Anthropic has published a catalog of 270 biological conjectures generated by Claude agents and is offering up to $100 million to researchers who test them. The conjectures come from 2.3 million leads, four of which already have initial laboratory evidence.
 
@@ -186,7 +178,7 @@ Anthropic has published a catalog of 270 biological conjectures generated by Cla
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 24. Claude Explore lets users remix ready-made applications
+## 23. Claude Explore lets users remix ready-made applications
 
 Anthropic’s Explore page works like an app store for small apps created in Claude. Users can copy an app, describe the desired changes in natural language, and obtain a private version without coding.
 
@@ -194,7 +186,7 @@ Anthropic’s Explore page works like an app store for small apps created in Cla
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 25. Thinking Machines unveils Inkling, a model that follows live audio and video
+## 24. Thinking Machines unveils Inkling, a model that follows live audio and video
 
 Inkling Interaction can continue working in the background while a user speaks and can create a chart before the user has even finished speaking. The model combines live audio and video to respond to what is shown and said.
 
@@ -202,7 +194,7 @@ Inkling Interaction can continue working in the background while a user speaks a
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 26. Physical Intelligence extends its robot’s task horizon to nearly seven minutes
+## 25. Physical Intelligence extends its robot’s task horizon to nearly seven minutes
 
 Physical Intelligence unveiled π1, a robotics model that follows multi-step instructions. According to the company, its task horizon has grown from 39 seconds to nearly seven minutes.
 
@@ -210,7 +202,7 @@ Physical Intelligence unveiled π1, a robotics model that follows multi-step ins
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 27. Google presents Gemini Live Duplex 1 for real-time audio and video conversations
+## 26. Google presents Gemini Live Duplex 1 for real-time audio and video conversations
 
 Google presented Gemini Live Duplex 1, which handles live video and audio with real-time responses.
 
@@ -218,7 +210,7 @@ Google presented Gemini Live Duplex 1, which handles live video and audio with r
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 28. Anthropic publishes a Quick Write guide for Claude Desktop
+## 27. Anthropic publishes a Quick Write guide for Claude Desktop
 
 Anthropic has published a guide explaining how to use Quick Write in Claude Desktop to dictate by voice in most applications.
 
@@ -226,7 +218,7 @@ Anthropic has published a guide explaining how to use Quick Write in Claude Desk
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 29. ChatY2K launches a model trained only on data from before 1999
+## 28. ChatY2K launches a model trained only on data from before 1999
 
 ChatY2K launched as a model trained only on data through 1999. It lets users chat with an AI that has never heard of the modern Internet.
 
@@ -234,7 +226,7 @@ ChatY2K launched as a model trained only on data through 1999. It lets users cha
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 30. Physical Intelligence launches Pi 1 after raising $1.5 billion
+## 29. Physical Intelligence launches Pi 1 after raising $1.5 billion
 
 Physical Intelligence reportedly raised $1.5 billion at a $20.6 billion valuation and then launched Pi 1. The model is designed to let different robots perform long, multi-step tasks; its execution horizon reaches nearly seven minutes across 10,000 internal trials, compared with 39 seconds previously.
 
@@ -242,7 +234,7 @@ Physical Intelligence reportedly raised $1.5 billion at a $20.6 billion valuatio
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 31. Black Forest Labs acquires Mimic to develop industrial robots
+## 30. Black Forest Labs acquires Mimic to develop industrial robots
 
 Black Forest Labs acquired Swiss startup Mimic in a nine-figure deal. The companies want to combine visual models and robotic arms to automate Western manufacturing and reduce dependence on China.
 
@@ -250,7 +242,7 @@ Black Forest Labs acquired Swiss startup Mimic in a nine-figure deal. The compan
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 32. Amazon’s automation creates a better-paid new career path
+## 31. Amazon’s automation creates a better-paid new career path
 
 At Amazon, former warehouse pickers and dock workers are becoming technicians who troubleshoot robotic arms, conveyors, and networks. Some report 40% pay increases or doubling their salaries, but the training requires several months of classes and 2,000 hours of practice.
 
@@ -258,7 +250,7 @@ At Amazon, former warehouse pickers and dock workers are becoming technicians wh
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 33. Chinese humanoids test traffic management in the rain
+## 32. Chinese humanoids test traffic management in the rain
 
 Chinese police are testing DEEP Robotics’ DR02 humanoids at intersections and tourist sites in Hangzhou. They direct traffic, guide pedestrians, report violations, and answer questions, including in heavy rain and temperatures as low as -4 °F.
 
@@ -266,7 +258,7 @@ Chinese police are testing DEEP Robotics’ DR02 humanoids at intersections and 
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 34. Kodiak launches autonomous freight deliveries for IKEA in Texas
+## 33. Kodiak launches autonomous freight deliveries for IKEA in Texas
 
 Kodiak has launched daily driverless freight deliveries for IKEA along a 219-mile highway route in Texas. It is the company’s first commercial autonomous operation on an interstate highway.
 
@@ -274,7 +266,7 @@ Kodiak has launched daily driverless freight deliveries for IKEA along a 219-mil
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 35. Tesla seeks approval for autonomous robotaxis in San Francisco
+## 34. Tesla seeks approval for autonomous robotaxis in San Francisco
 
 Tesla has applied for the first of three remaining regulatory approvals needed to launch paid driverless robotaxi rides in San Francisco.
 
@@ -282,7 +274,7 @@ Tesla has applied for the first of three remaining regulatory approvals needed t
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 36. Japanese seniors adopt AI-powered companion robots
+## 35. Japanese seniors adopt AI-powered companion robots
 
 Older people in Japan are increasingly turning to AI-powered companion robots, sold for $3,700, for emotional support.
 
@@ -290,7 +282,7 @@ Older people in Japan are increasingly turning to AI-powered companion robots, s
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 37. Serve Robotics equips delivery robots with 5G connectivity
+## 36. Serve Robotics equips delivery robots with 5G connectivity
 
 Serve Robotics has partnered with T-Mobile to equip its delivery robots with 5G connectivity. The goal is to ensure more reliable communications as the carrier’s network expands.
 
@@ -298,42 +290,10 @@ Serve Robotics has partnered with T-Mobile to equip its delivery robots with 5G 
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 38. Hyprlabs unveils Roobot, a foldable two-wheeled delivery robot
+## 37. Hyprlabs unveils Roobot, a foldable two-wheeled delivery robot
 
 Startup Hyprlabs unveiled Roobot, a two-wheeled delivery robot that can travel at 25 mph, cross sidewalks, enter restaurants, and fold into a compact form. It can carry 22 pounds and operate for ten hours; a 40-robot pilot is planned in the United States in 2027.
 
 - Link: https://newatlas.com/robotics/transforming-robot-courier-hyprlabs-roobot/
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
-
-## 39. AI causes turmoil in the mathematics world
-
-Levent Alpöge’s solution to the Riemann hypothesis with the help of AI angered many mathematicians, who criticized him for not showing enough of his reasoning. As AI solves complex problems without always explaining why, Alpöge published an apology to researchers.
-
-- Link: https://l.businessinsider.com/a/zc/21432/5688b25ed2824ed8a9702aaccbf83fe7/6e99948258df487cb2ea69cb651abb0c
-- Sources: Business Insider
-- Received: 2026-12-19T12:31+01:00
-
-## 40. Humanoid robot startup Foundation is going through an internal crisis
-
-The humanoid robotics startup Foundation, valued at one billion dollars, is facing a public feud between its co-founders, financial difficulties, and the departure of many employees. Employees also describe the robot’s troubled launch and the ambition to build civilizations on Mars.
-
-- Link: https://l.businessinsider.com/a/zc/21432/5688b25ed2824ed8a9702aaccbf83fe7/4be55c3696c94d1c985de891e6c77472
-- Sources: Business Insider
-- Received: 2026-12-19T12:31+01:00
-
-## 41. A lawyer proposes buying a home without a real estate agent
-
-Doug Miller wants to replace real estate agents with lawyers to assist with home sales and purchases. His firm, AttorneyRE, charges about half as much as a typical real estate commission.
-
-- Link: https://l.businessinsider.com/a/zc/21432/5688b25ed2824ed8a9702aaccbf83fe7/bcc05f9b389d41c6a7b2ac72956d084f
-- Sources: Business Insider
-- Received: 2026-12-19T12:31+01:00
-
-## 42. Amazon turns to local businesses to circumvent New York rules
-
-After New York adopted regulations governing Amazon’s hiring of delivery drivers, the company is expanding its Hub Delivery program. It pays local businesses that use their own staff to deliver packages and could reduce regulatory risks.
-
-- Link: https://l.businessinsider.com/a/zc/21432/5688b25ed2824ed8a9702aaccbf83fe7/645d49464595433092d544b6a9e1ca57
-- Sources: Business Insider
-- Received: 2026-12-19T12:31+01:00
