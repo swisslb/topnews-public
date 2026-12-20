@@ -1,6 +1,6 @@
-# All newsletter news — 2026-12-19
+# All newsletter news — 2026-12-20
 
-Period: 2026-12-18T19:25+01:00 → 2026-12-19T19:25+01:00 · 59 news received
+Period: 2026-12-19T06:25+01:00 → 2026-12-20T06:25+01:00 · 42 news received
 
 ## 1. ChatGPT Voice can now analyze a live camera feed or screen
 
@@ -58,71 +58,7 @@ The launch of Skydive, which lets users control a Mac by voice, is presented as 
 - Sources: Business Insider
 - Received: 2026-12-19T12:31+01:00
 
-## 8. The iPhone 18e could finally adopt the Dynamic Island
-
-Dummy units indicate that the iPhone 18e would largely share the iPhone 18’s design, including the Camera Control button and the Dynamic Island. The iPhone Air 2 could also gain a second camera, while the iPhone 20 would feature ceramic components and a titanium chassis.
-
-- Link: https://us.list-manage.com/1Cxy0DWzEcg?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 9. The iPhone Air 2 could gain two cameras at the cost of added thickness
-
-The iPhone Air 2 is expected to receive an additional rear camera, which would make it thicker.
-
-- Link: https://appleinsider.com/articles/26/12/18/iphone-air-2-will-gain-dual-cameras-at-the-cost-of-becoming-thicker
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 10. The iPhone 20 could adopt ceramic and titanium
-
-According to a new rumor, the iPhone 20 lineup would feature ceramic components and a titanium chassis.
-
-- Link: https://appleinsider.com/articles/26/12/17/apples-iphone-20-could-bring-ceramic-components-and-a-titanium-redesign
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 11. A curved iPhone 20 with two flat-screen models is reportedly planned
-
-A future curved iPhone 20 would have a titanium chassis and be accompanied by two flat-screen models.
-
-- Link: https://appleinsider.com/articles/26/12/15/curved-iphone-20-will-have-titanium-and-two-flat-screen-companions
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 12. Apple begins assembling Mac mini in Houston
-
-Apple has begun final assembly of the Mac mini in Texas, reaching its 2026 goal about ten months after announcing the project. The site also produces Apple’s artificial intelligence servers.
-
-- Link: https://us.list-manage.com/NQx7jyIXAPG?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 13. OpenAI Skydive lets you control a Mac by voice
-
-ChatGPT’s Skydive tool lets you open applications, check messages, rearrange windows, and draft emails using conversational voice commands.
-
-- Link: https://us.list-manage.com/a_VrlWVM64M?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 14. John Ternus says Apple is not passive in the AI race
-
-Apple executive John Ternus highlighted Siri’s on-device processing and assured that Apple was not passive in the artificial intelligence race.
-
-- Link: https://appleinsider.com/articles/26/12/14/ceo-ternus-insists-apple-isnt-passive-in-the-great-ai-race
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 15. Apple is reportedly preparing smart glasses and robotic arms
-
-Apple is reportedly preparing several AI-focused hardware products, including camera-equipped AirPods, smart glasses, and robotic arms.
-
-- Link: https://appleinsider.com/articles/26/12/18/smart-glasses-robot-arms-what-apple-has-planned-for-ai-hardware
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 16. Meta wants to use Muse conversations to personalize ads
+## 8. Meta wants to use Muse conversations to personalize ads
 
 Meta is launching Interests, a feature that sends summaries of conversations with its Muse agent to Facebook and Instagram to personalize ads and shopping recommendations. The feature is enabled by default for new Muse users but can be disabled in the settings.
 
@@ -130,7 +66,7 @@ Meta is launching Interests, a feature that sends summaries of conversations wit
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 17. Amazon hands some drone deliveries to Zipline
+## 9. Amazon hands some drone deliveries to Zipline
 
 Amazon has hired Zipline to deliver some orders in the United States starting next year. Zipline’s drones will serve Amazon Now and same-day orders, supplementing Amazon’s Prime Air program.
 
@@ -138,7 +74,7 @@ Amazon has hired Zipline to deliver some orders in the United States starting ne
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 18. The United States blacklists a Megaspeed subsidiary
+## 10. The United States blacklists a Megaspeed subsidiary
 
 The U.S. Department of Commerce added 47 companies to the Entity List, including Megaspeed’s Indonesian subsidiary, over suspicions that Nvidia chips were diverted to China. The companies face stricter licensing rules.
 
@@ -146,7 +82,7 @@ The U.S. Department of Commerce added 47 companies to the Entity List, including
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 19. Whistleblower says FAA AI increases the risk of collisions
+## 11. Whistleblower says FAA AI increases the risk of collisions
 
 Michael Rejent, an experienced air traffic control employee, says the FAA’s SMART AI routing system disorients controllers and increases the risk of collisions. The system predicts delays and suggests alternative routes, but controllers retain final control.
 
@@ -154,7 +90,7 @@ Michael Rejent, an experienced air traffic control employee, says the FAA’s SM
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 20. Microsoft moves its post-quantum encryption deadline up to 2027
+## 12. Microsoft moves its post-quantum encryption deadline up to 2027
 
 Microsoft has moved up to 2027 the deadline for implementing its post-quantum encryption.
 
@@ -162,7 +98,7 @@ Microsoft has moved up to 2027 the deadline for implementing its post-quantum en
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 21. Nvidia asks AI clouds to monitor their customers’ customers
+## 13. Nvidia asks AI clouds to monitor their customers’ customers
 
 Nvidia is asking AI-focused cloud providers to also review their own customers’ customers, according to CNBC.
 
@@ -170,7 +106,7 @@ Nvidia is asking AI-focused cloud providers to also review their own customers�
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 22. Apple now owes just $2 in a patent dispute
+## 14. Apple now owes just $2 in a patent dispute
 
 In a patent dispute, the amount Apple owes was reduced from $110.7 million to just $2.
 
@@ -178,7 +114,7 @@ In a patent dispute, the amount Apple owes was reduced from $110.7 million to ju
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 23. U.S. soldier convicted of fraud linked to Polymarket bets
+## 15. U.S. soldier convicted of fraud linked to Polymarket bets
 
 A U.S. soldier was found guilty of wire fraud in a Polymarket betting case involving a raid against Nicolás Maduro.
 
@@ -186,7 +122,7 @@ A U.S. soldier was found guilty of wire fraud in a Polymarket betting case invol
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 24. Cryptocurrency thefts exceed $10 billion in 2026
+## 16. Cryptocurrency thefts exceed $10 billion in 2026
 
 Cryptocurrency thefts reached a record of more than $10 billion in 2026, with North Korea responsible for the majority.
 
@@ -194,7 +130,7 @@ Cryptocurrency thefts reached a record of more than $10 billion in 2026, with No
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 25. TP-Link Systems becomes Arqorem to circumvent U.S. ban
+## 17. TP-Link Systems becomes Arqorem to circumvent U.S. ban
 
 TP-Link Systems is changing its name to Arqorem in an effort to circumvent the U.S. ban targeting its routers.
 
@@ -202,7 +138,7 @@ TP-Link Systems is changing its name to Arqorem in an effort to circumvent the U
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 26. Coinbase drops verification provider after data breach
+## 18. Coinbase drops verification provider after data breach
 
 Coinbase is dropping its identity verification provider after a data breach involving customers.
 
@@ -210,7 +146,7 @@ Coinbase is dropping its identity verification provider after a data breach invo
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 27. Fake job interview caused 1Password data breach
+## 19. Fake job interview caused 1Password data breach
 
 1Password says a fake job interview was behind a data breach that occurred in November.
 
@@ -218,7 +154,7 @@ Coinbase is dropping its identity verification provider after a data breach invo
 - Sources: Techpresso
 - Received: 2026-12-19T18:13+01:00
 
-## 28. At 57, he bounced back from a layoff through a mindset shift
+## 20. At 57, he bounced back from a layoff through a mindset shift
 
 Robert Steffek lost his job at 57 and felt insecure during his job search. He says a change in mindset set him on a more stable and happier path.
 
@@ -226,7 +162,7 @@ Robert Steffek lost his job at 57 and felt insecure during his job search. He sa
 - Sources: Business Insider
 - Received: 2026-12-19T18:00+01:00
 
-## 29. Eight AI models develop different strategies in DeFi markets
+## 21. Eight AI models develop different strategies in DeFi markets
 
 In the DeFi Bench experiment, eight models—GLM, Grok, Qwen, Gemini, GPT, Kimi, Claude and DeepSeek—receive the same instructions and $1,000 to trade on on-chain markets. After six days, their behavior and risk levels diverge sharply.
 
@@ -234,7 +170,7 @@ In the DeFi Bench experiment, eight models—GLM, Grok, Qwen, Gemini, GPT, Kimi,
 - Sources: Cyber Corsairs
 - Received: 2026-12-19T17:48+01:00
 
-## 30. A method for comparing decisions made by multiple AI models
+## 22. A method for comparing decisions made by multiple AI models
 
 The text recommends testing the same prompt with several models while keeping the context, tools, and settings identical. It advises comparing the choices made along the way, including position sizes, action frequency, and reactions after a loss.
 
@@ -242,7 +178,7 @@ The text recommends testing the same prompt with several models while keeping th
 - Sources: Cyber Corsairs
 - Received: 2026-12-19T17:48+01:00
 
-## 31. Anthropic opens 270 of Claude’s biological conjectures to researchers
+## 23. Anthropic opens 270 of Claude’s biological conjectures to researchers
 
 Anthropic has published a catalog of 270 biological conjectures generated by Claude agents and is offering up to $100 million to researchers who test them. The conjectures come from 2.3 million leads, four of which already have initial laboratory evidence.
 
@@ -250,7 +186,7 @@ Anthropic has published a catalog of 270 biological conjectures generated by Cla
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 32. Claude Explore lets users remix ready-made applications
+## 24. Claude Explore lets users remix ready-made applications
 
 Anthropic’s Explore page works like an app store for small apps created in Claude. Users can copy an app, describe the desired changes in natural language, and obtain a private version without coding.
 
@@ -258,7 +194,7 @@ Anthropic’s Explore page works like an app store for small apps created in Cla
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 33. Thinking Machines unveils Inkling, a model that follows live audio and video
+## 25. Thinking Machines unveils Inkling, a model that follows live audio and video
 
 Inkling Interaction can continue working in the background while a user speaks and can create a chart before the user has even finished speaking. The model combines live audio and video to respond to what is shown and said.
 
@@ -266,7 +202,7 @@ Inkling Interaction can continue working in the background while a user speaks a
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 34. Physical Intelligence extends its robot’s task horizon to nearly seven minutes
+## 26. Physical Intelligence extends its robot’s task horizon to nearly seven minutes
 
 Physical Intelligence unveiled π1, a robotics model that follows multi-step instructions. According to the company, its task horizon has grown from 39 seconds to nearly seven minutes.
 
@@ -274,7 +210,7 @@ Physical Intelligence unveiled π1, a robotics model that follows multi-step ins
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 35. Google presents Gemini Live Duplex 1 for real-time audio and video conversations
+## 27. Google presents Gemini Live Duplex 1 for real-time audio and video conversations
 
 Google presented Gemini Live Duplex 1, which handles live video and audio with real-time responses.
 
@@ -282,7 +218,7 @@ Google presented Gemini Live Duplex 1, which handles live video and audio with r
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 36. Anthropic publishes a Quick Write guide for Claude Desktop
+## 28. Anthropic publishes a Quick Write guide for Claude Desktop
 
 Anthropic has published a guide explaining how to use Quick Write in Claude Desktop to dictate by voice in most applications.
 
@@ -290,7 +226,7 @@ Anthropic has published a guide explaining how to use Quick Write in Claude Desk
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 37. ChatY2K launches a model trained only on data from before 1999
+## 29. ChatY2K launches a model trained only on data from before 1999
 
 ChatY2K launched as a model trained only on data through 1999. It lets users chat with an AI that has never heard of the modern Internet.
 
@@ -298,7 +234,7 @@ ChatY2K launched as a model trained only on data through 1999. It lets users cha
 - Sources: AI Gen Art
 - Received: 2026-12-19T17:03+01:00
 
-## 38. Physical Intelligence launches Pi 1 after raising $1.5 billion
+## 30. Physical Intelligence launches Pi 1 after raising $1.5 billion
 
 Physical Intelligence reportedly raised $1.5 billion at a $20.6 billion valuation and then launched Pi 1. The model is designed to let different robots perform long, multi-step tasks; its execution horizon reaches nearly seven minutes across 10,000 internal trials, compared with 39 seconds previously.
 
@@ -306,7 +242,7 @@ Physical Intelligence reportedly raised $1.5 billion at a $20.6 billion valuatio
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 39. Black Forest Labs acquires Mimic to develop industrial robots
+## 31. Black Forest Labs acquires Mimic to develop industrial robots
 
 Black Forest Labs acquired Swiss startup Mimic in a nine-figure deal. The companies want to combine visual models and robotic arms to automate Western manufacturing and reduce dependence on China.
 
@@ -314,7 +250,7 @@ Black Forest Labs acquired Swiss startup Mimic in a nine-figure deal. The compan
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 40. Amazon’s automation creates a better-paid new career path
+## 32. Amazon’s automation creates a better-paid new career path
 
 At Amazon, former warehouse pickers and dock workers are becoming technicians who troubleshoot robotic arms, conveyors, and networks. Some report 40% pay increases or doubling their salaries, but the training requires several months of classes and 2,000 hours of practice.
 
@@ -322,7 +258,7 @@ At Amazon, former warehouse pickers and dock workers are becoming technicians wh
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 41. Chinese humanoids test traffic management in the rain
+## 33. Chinese humanoids test traffic management in the rain
 
 Chinese police are testing DEEP Robotics’ DR02 humanoids at intersections and tourist sites in Hangzhou. They direct traffic, guide pedestrians, report violations, and answer questions, including in heavy rain and temperatures as low as -4 °F.
 
@@ -330,7 +266,7 @@ Chinese police are testing DEEP Robotics’ DR02 humanoids at intersections and 
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 42. Kodiak launches autonomous freight deliveries for IKEA in Texas
+## 34. Kodiak launches autonomous freight deliveries for IKEA in Texas
 
 Kodiak has launched daily driverless freight deliveries for IKEA along a 219-mile highway route in Texas. It is the company’s first commercial autonomous operation on an interstate highway.
 
@@ -338,7 +274,7 @@ Kodiak has launched daily driverless freight deliveries for IKEA along a 219-mil
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 43. Tesla seeks approval for autonomous robotaxis in San Francisco
+## 35. Tesla seeks approval for autonomous robotaxis in San Francisco
 
 Tesla has applied for the first of three remaining regulatory approvals needed to launch paid driverless robotaxi rides in San Francisco.
 
@@ -346,7 +282,7 @@ Tesla has applied for the first of three remaining regulatory approvals needed t
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 44. Japanese seniors adopt AI-powered companion robots
+## 36. Japanese seniors adopt AI-powered companion robots
 
 Older people in Japan are increasingly turning to AI-powered companion robots, sold for $3,700, for emotional support.
 
@@ -354,7 +290,7 @@ Older people in Japan are increasingly turning to AI-powered companion robots, s
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 45. Serve Robotics equips delivery robots with 5G connectivity
+## 37. Serve Robotics equips delivery robots with 5G connectivity
 
 Serve Robotics has partnered with T-Mobile to equip its delivery robots with 5G connectivity. The goal is to ensure more reliable communications as the carrier’s network expands.
 
@@ -362,7 +298,7 @@ Serve Robotics has partnered with T-Mobile to equip its delivery robots with 5G 
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 46. Hyprlabs unveils Roobot, a foldable two-wheeled delivery robot
+## 38. Hyprlabs unveils Roobot, a foldable two-wheeled delivery robot
 
 Startup Hyprlabs unveiled Roobot, a two-wheeled delivery robot that can travel at 25 mph, cross sidewalks, enter restaurants, and fold into a compact form. It can carry 22 pounds and operate for ten hours; a 40-robot pilot is planned in the United States in 2027.
 
@@ -370,7 +306,7 @@ Startup Hyprlabs unveiled Roobot, a two-wheeled delivery robot that can travel a
 - Sources: Superhuman
 - Received: 2026-12-19T15:09+01:00
 
-## 47. AI causes turmoil in the mathematics world
+## 39. AI causes turmoil in the mathematics world
 
 Levent Alpöge’s solution to the Riemann hypothesis with the help of AI angered many mathematicians, who criticized him for not showing enough of his reasoning. As AI solves complex problems without always explaining why, Alpöge published an apology to researchers.
 
@@ -378,7 +314,7 @@ Levent Alpöge’s solution to the Riemann hypothesis with the help of AI angere
 - Sources: Business Insider
 - Received: 2026-12-19T12:31+01:00
 
-## 48. Humanoid robot startup Foundation is going through an internal crisis
+## 40. Humanoid robot startup Foundation is going through an internal crisis
 
 The humanoid robotics startup Foundation, valued at one billion dollars, is facing a public feud between its co-founders, financial difficulties, and the departure of many employees. Employees also describe the robot’s troubled launch and the ambition to build civilizations on Mars.
 
@@ -386,7 +322,7 @@ The humanoid robotics startup Foundation, valued at one billion dollars, is faci
 - Sources: Business Insider
 - Received: 2026-12-19T12:31+01:00
 
-## 49. A lawyer proposes buying a home without a real estate agent
+## 41. A lawyer proposes buying a home without a real estate agent
 
 Doug Miller wants to replace real estate agents with lawyers to assist with home sales and purchases. His firm, AttorneyRE, charges about half as much as a typical real estate commission.
 
@@ -394,82 +330,10 @@ Doug Miller wants to replace real estate agents with lawyers to assist with home
 - Sources: Business Insider
 - Received: 2026-12-19T12:31+01:00
 
-## 50. Amazon turns to local businesses to circumvent New York rules
+## 42. Amazon turns to local businesses to circumvent New York rules
 
 After New York adopted regulations governing Amazon’s hiring of delivery drivers, the company is expanding its Hub Delivery program. It pays local businesses that use their own staff to deliver packages and could reduce regulatory risks.
 
 - Link: https://l.businessinsider.com/a/zc/21432/5688b25ed2824ed8a9702aaccbf83fe7/645d49464595433092d544b6a9e1ca57
 - Sources: Business Insider
 - Received: 2026-12-19T12:31+01:00
-
-## 51. iOS 27.4 beta adds image search in Safari
-
-The first iOS 27.4 beta introduces image-based search options in Safari, as well as expressive voice options for Siri.
-
-- Link: https://appleinsider.com/articles/26/12/15/new-in-ios-274-beta-1-safari-image-search-siri-ai-expressive-voice-options
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 52. Apple Vision Pro is described as a dead product, but Apple defends it
-
-The Apple Vision Pro is reportedly in short supply, and some employees have called it a “dead product.” AppleInsider nevertheless believes that the headset, designed as a product for early adopters, has not necessarily been abandoned.
-
-- Link: https://appleinsider.com/articles/26/12/17/rumors-of-apple-vision-pros-demise-are-slightly-exaggerated
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 53. Apple and Micron expand partnership to manufacture memory in the US
-
-Apple and Micron have expanded their agreement, valued at about $8.5 billion over several years, to provide a memory solution for Apple’s cellular modems. LPDDR5X memory production is expected to begin in 2028.
-
-- Link: https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 54. Google Gemini makes its computer-control features free on Mac
-
-Google has made Gemini’s computer-control features for Mac freely available to everyone.
-
-- Link: https://appleinsider.com/articles/26/12/15/google-gemini-for-mac-makes-computer-use-features-free-for-all
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 55. Google and Apple accelerate local AI models on Mac
-
-Through a collaboration with Apple, Google’s local Gemma models can use the Neural Engine in Apple Silicon chips. This optimization delivers faster results with lower power consumption.
-
-- Link: https://appleinsider.com/articles/26/12/17/faster-more-efficient-local-ai-models-for-mac-built-by-apple-google-collaboration
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 56. The subscription economy is driving up the cost of living
-
-Software publishers and streaming services are increasingly pushing toward a subscription-based model, with Apple contributing through Apple Creator Studio and Apple One. This shift is increasing the cost of living and leaving few ways to avoid it.
-
-- Link: https://us.list-manage.com/B8ABLU1qJUK?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0
-- Sources: AppleInsider
-- Received: 2026-12-18T22:39+01:00
-
-## 57. How to write prompts for Nano Banana
-
-A guide explains how to create prompts for Nano Banana, an AI tool dedicated to images.
-
-- Link: https://app.thecentral.ai/item/334656dd-7b67-81ed-96a8-ce69a902b667
-- Sources: GPT Central
-- Received: 2026-12-18T21:46+01:00
-
-## 58. Turning ideas into images
-
-This guide presents a method for turning ideas into images.
-
-- Link: https://app.thecentral.ai/item/342656dd-7b67-80c5-b928-eb1d1a6ed7ca
-- Sources: GPT Central
-- Received: 2026-12-18T21:46+01:00
-
-## 59. Create a visual from an idea in three steps with Gamma
-
-This guide shows how to turn an idea into an image, video, or presentation with Gamma.
-
-- Link: https://app.thecentral.ai/item/334656dd-7b67-81dd-9d70-c532504f7cea
-- Sources: GPT Central
-- Received: 2026-12-18T21:46+01:00
