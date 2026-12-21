@@ -1,50 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-  <title>NewsCenter — Top 5 news of the day — 2026-12-20</title>
+  <title>NewsCenter — Top 5 news of the day — 2026-12-21</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 21 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 45 news received.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 20 Dec 2026 18:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 05:25:00 GMT</lastBuildDate>
   <item>
-    <title>1. Trapped emails can manipulate AI assistants</title>
-    <link>https://link.mail.beehiiv.com/v2/c/381a07184710d9139701de4128fb02441cab12f4611c4ba137130c9479d95f62b7b7d60b1c1b220b7188aea03546f8d24df5de8d4ebb864ca6a2409d254c612eb44608ecc4b30b15ed05b9baf527a5ae995f3d6148741bb8161c291c02b21683096e6e8fff14fc977e6beefd5cbe61a9c4fdb9efc6aeec0c033b8a69ef7d46a51383628bcb0c6e84f8721d3ab8705988ed2ca30f001d85285b63c25e8a1e890bb8e7f441845bda58e6d503b165bfc6e314184e55a9f0298e36f46afc28168c35/13375eee8ba329c5</link>
-    <guid isPermaLink="false">2026-12-20:g10004</guid>
-    <description>Why it matters: The EchoLeak vulnerability shows that malicious content embedded in emails can trigger AI assistants to exfiltrate sensitive data without user interaction, raising urgent enterprise-security and governance concerns. A hidden instruction in an email, such as white text on a white background, can be interpreted as a command by an AI assistant. The EchoLeak vulnerability notably allowed a specially crafted email to leak data from Microsoft 365 Copilot without any user click; limiting permitted actions and requiring human approval before any sending is recommended.</description>
-    <pubDate>Sun, 20 Dec 2026 17:06:00 GMT</pubDate>
-    <category>Cyber Corsairs</category>
+    <title>1. Apple and Micron sign an $8.5 billion agreement</title>
+    <link>https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/</link>
+    <guid isPermaLink="false">2026-12-21:g9927</guid>
+    <description>Why it matters: Apple’s $8.5 billion U.S. memory agreement with Micron signals a major reshaping of domestic semiconductor supply chains and strengthens strategic ties between two leading technology companies. Apple and Micron announced an $8.5 billion agreement covering memory made in the United States for Apple’s cellular modems. Production in Virginia is set to begin in 2028.</description>
+    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
+    <category>The Neuron</category>
   </item>
   <item>
-    <title>2. The FDA authorizes the first blood test capable of detecting multiple cancers</title>
+    <title>2. Gemini Titanium finds more than 100 software vulnerabilities in 48 hours</title>
+    <link>https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTfYeFmZFZSB4GjidL_4OTRvfbi64UyGj8Idos1mHF9WJ9xiH_8n8Cs4hiqXNlMkquynfUiMKNgjzjldDq29GhDZKPE0uXxeDUfkX5E4WE4fC9KkIsfiI8JkCddQA5ZDxCK3nvR9np_NCz_rLmNwl91H3W_jLTgbfFv9R8xTVFjcL_pevCky5gf2vTyFYo39UGalqq-r1kP0sZxQoN0sfziJOOuwFJDy0gZiAHYtrCAuazwvDGGIV5iM2mCJ5nE-ePuK8kU-F7K1lwv0iCsO_VeseG_XJEoq3LbCe1PNauq9pq6taziad4ivgiN7AGfjRiQj15HraD9g5SVsFZcDht7RZJeDbMIcYzYO19pvp-yrhzrWAV5YQLJB5wzoCY093mzy4GDa4elh_h9DEp1qPKyEFT5L3twZFaEHC0PWoerLqplTGpTJkCddfCW4dy5xm1qVE4mno1CD5t9v5ngZ0h6LB2nS7Q7fvUtQ2MaVkAskiCR4QgaorfCJRw9RNyVkSlRWV92rqbL1Ou3tnJ3CX7d9_FSIH70GIHQdRuRc0ZlSpJV9aXxuGUbPlc153i4NSQIjpxyb4xsd7uU6OeIXyUja_DB-tiq-GM8GAHbKKgK-ZgnVz56_ixY6qu1QHskHIpDMYzCXNyYW_AgnmezNrTiD6wvcTT1wpe68t1xjLgIvsAnZy_IRDBuJQAUVRYVCy7sogLKyn7nj4MyBsNboEszRafZl7VkSujz-2NeM3UR4zD0AdXGIMyYX1ORKBEUqdqs/4wq/R3kFuM7TShyO-CwXsbSdlA/h38/h001.Lu1BUqt-7KgiXmo-J3eL4tbpaQkZSZzRb9TVpZk75Q8</link>
+    <guid isPermaLink="false">2026-12-21:g9600</guid>
+    <description>Why it matters: Gemini Titanium’s discovery of more than 100 previously unknown software vulnerabilities in 48 hours highlights both the growing power of AI-assisted security research and the scale of emerging cyber risk. Gemini Titanium helped security researchers discover more than 100 previously unknown software vulnerabilities in 48 hours.</description>
+    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
+    <category>The Neuron</category>
+    <category>AI Gen Art</category>
+  </item>
+  <item>
+    <title>3. OpenAI rolls out Skydive, an agent capable of controlling a Mac</title>
+    <link>https://openai.com/index/meet-skydive/</link>
+    <guid isPermaLink="false">2026-12-21:g9343</guid>
+    <description>Why it matters: OpenAI’s Skydive shows computer-control agents becoming faster and more steerable, potentially changing how knowledge work and software operations are performed. Skydive can take control of a Mac, perform a task, and be redirected while running. Some developer tests went from 11 minutes to 2, with similar accuracy.</description>
+    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
+    <category>The Neuron</category>
+  </item>
+  <item>
+    <title>4. The FDA authorizes the first blood test capable of detecting multiple cancers</title>
     <link>https://interestingengineering.com/health/fda-approves-galleri-multi-cancer-blood-test</link>
-    <guid isPermaLink="false">2026-12-20:g9815</guid>
-    <description>Why it matters: The FDA authorization of Galleri marks a major step for multi-cancer early detection, although its clinical limitations and false-positive risks will shape adoption and reimbursement. The FDA has authorized Galleri to screen adults aged 50 and over for signals associated with multiple cancers. The test analyzes DNA fragments and can suggest the affected organ, but it does not replace mammograms or colonoscopies.</description>
+    <guid isPermaLink="false">2026-12-21:g9815</guid>
+    <description>Why it matters: The FDA’s authorization of a multi-cancer blood test marks a significant regulatory and healthcare milestone for liquid biopsy technology, even though it does not replace standard screening. The FDA has authorized Galleri to screen adults aged 50 and over for signals associated with multiple cancers. The test analyzes DNA fragments and may suggest the affected organ, but it does not replace mammograms or colonoscopies.</description>
     <pubDate>Sun, 20 Dec 2026 16:07:00 GMT</pubDate>
     <category>Superhuman</category>
   </item>
   <item>
-    <title>3. Black Forest Labs acquires robotics startup Mimic</title>
-    <link>https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/</link>
-    <guid isPermaLink="false">2026-12-20:g9981</guid>
-    <description>Why it matters: Black Forest Labs’ nine-figure acquisition of Mimic signals accelerating convergence between generative AI and industrial robotics, with potential implications for automation and training data. Black Forest Labs, which specializes in image models, has acquired Swiss startup Mimic in a nine-figure transaction. The company plans to combine its visual models with robotic arms for assembly, packaging and cable work, while generating new training data.</description>
-    <pubDate>Sun, 20 Dec 2026 16:01:00 GMT</pubDate>
-    <category>AI Gen Art</category>
-  </item>
-  <item>
-    <title>4. Researchers recycle used cement in 60 seconds</title>
-    <link>https://interestingengineering.com/innovation/demolition-waste-turn-into-reusable-cement</link>
-    <guid isPermaLink="false">2026-12-20:g10002</guid>
-    <description>Why it matters: A flash-heating process that rapidly regenerates cement could materially reduce construction’s energy use, emissions and costs if it scales commercially. Scientists at Rice University regenerated demolition cement using flash Joule heating at about 1,800 °C. The method could reduce energy use by 40%, emissions by 60% and costs by 35%.</description>
-    <pubDate>Sun, 20 Dec 2026 16:07:00 GMT</pubDate>
-    <category>Superhuman</category>
-  </item>
-  <item>
-    <title>5. Google launches Gemini Live Duplex 1 for creating voice agents</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
-    <guid isPermaLink="false">2026-12-20:g9634</guid>
-    <description>Why it matters: Google’s Gemini Live Duplex 1 lowers the barrier to building real-time voice agents, intensifying competition in customer service and other conversational applications. Google has launched Gemini Live Duplex 1, which allows developers to create voice agents capable of listening and speaking simultaneously through the Gemini API.</description>
-    <pubDate>Sun, 20 Dec 2026 16:01:00 GMT</pubDate>
-    <category>AI Gen Art</category>
+    <title>5. Anthropic offers $100 million to test Claude-generated ideas</title>
+    <link>https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTdNKbFWjgLNDOP-KWu7IB1M3epMItlivvnQoEYbdkBJ99w1SmqF4Q_YGE1F_Wj6Kq8mpqGASuIfGvX1mrG-z16ahjQCJvhjUrBZ2Yk9KrTuSmdm6oc-rSCudce9lJmvuRcm3dbShVhfL4esSCDkP8ifL0ywURWxaXbl60M1Kg9TGVni2iLJH7ThYMIB5RYMAS94J66v6glURB0hEPZPSUhhlfR668xSmpYqdh0LlmWCERgWARwc5KVtQG85V_MsmHa1TXPVk0Mne2pp2cYeociTFOtxHhjNoaLdCji3XqnIFTxLSWemq55Izfi5_tvaQtx3rNygDCx1SBKQSbyK-T3h32S9ETD7sgmTK4T0rME9oGVlaYOx6WWuE_mllZAEdqYOBmRiJQVJ-210o7CZU06DlFGxqwX1e7U_HpKzi0xzBLQ5oWZqdh57RJntNaiQXeMUrYPmhBnBTjRQc4OuIg2GbX6meu5tjKVatjTdzOZqHp39LhkfzF-7eO2_OtTvPV-3QqPCbltUHOEO6Iw-croV-NF5_wT1as7ZHIrIoK4u08luieg5EsIaWCQDTcCb8FNxNlpQTqKRjJ4fJtJVa8UB5sXkNjg7HkORTiFPaRr0KM2enLESyKAC1DMoqqXAW7WfvTmn5dYVs97ijlrnVjt3cT75YKdcwDhkf6hMs_Hw4NJWpUGALbttiEZk5BTfmYWJ6dFxsaLLXZ7su7o1t-TN1zE21CU491V4jEUibsz6Z3uC4mWhZngLth0o-yWwieICTDOtbx0PRvOQ8KCOkrAsQ4a7RZ5pyFcITYgsg0gEvQ/4wq/R3kFuM7TShyO-CwXsbSdlA/h37/h001.sfQcNCsSBOtr5AFowsFTPcpoXzxeobcg7RjXSxjCsGs</link>
+    <guid isPermaLink="false">2026-12-21:g9776</guid>
+    <description>Why it matters: Anthropic’s offer of up to $100 million for scientists to test ideas generated by Claude could accelerate AI-driven research while providing an early test of whether models can produce experimentally valuable hypotheses. Anthropic has offered scientists up to $100 million to test research ideas generated by Claude.</description>
+    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
+    <category>The Neuron</category>
   </item>
 </channel>
 </rss>
