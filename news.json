@@ -1,11 +1,337 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "period": {
-    "from": "2026-12-19T19:25+01:00",
-    "to": "2026-12-20T19:25+01:00"
+    "from": "2026-12-20T06:25+01:00",
+    "to": "2026-12-21T06:25+01:00"
   },
-  "news_count": 21,
+  "news_count": 45,
   "news": [
+    {
+      "id": "g9963",
+      "title": "ChatGPT Live follows the camera and screen during a conversation",
+      "description": "OpenAI has improved ChatGPT Live so it can follow a phone’s camera or a shared screen while chatting. The GPT-Live-1.2 model better understands interruptions and scored 94% on a test of conversations with background noise.",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9343",
+      "title": "OpenAI rolls out Skydive, an agent capable of controlling a Mac",
+      "description": "Skydive can take control of a Mac, perform a task, and be redirected while running. Some tests conducted by developers went from 11 to 2 minutes, with similar accuracy.",
+      "link": "https://openai.com/index/meet-skydive/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10010",
+      "title": "Lovable creates native mobile apps from a conversation",
+      "description": "Lovable can now produce native iPhone and Android apps from a conversation. The service also lets users test them on their phones and prepare them for app store review.",
+      "link": "https://link.mail.beehiiv.com/ss/c/u001.RjKihdSXQJpczgerpPUj1pcDboP45Qii9pl8AtjEcIUndTGi-pu5ezNJDH02GZN7nSScMXCbTBkXHWfWqc9438ZXHu5lims1bEekDqFhSC7CsqjqyOlIfLw8ymyPY1hKSHCiEA5pzm6ITOC0WYoLvQNox_hkbDzzBdkKpLkBC11F2E7XF28fPsHXAuOuCEXiTCM2X2PJXxE6SFWyA1b-ldSwcxjHls9CqAmwYU0z00WnYp4_miTWijqGiyr_Byzu1_sqeIDUnY7jJe1UBzuCMa-oy0MDbc1Hi24CpmdsKMQ/4wq/R3kFuM7TShyO-CwXsbSdlA/h25/h001.qmPY6ihD4m-5wX7HolsK3AN_Ocx0YYhPAnDRk9cGibg",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g10012",
+      "title": "The OpenAI Foundation grants 200 million dollars to six projects",
+      "description": "The OpenAI Foundation has committed 200 million dollars through six grants to fund research on tuberculosis and neonatal mortality.",
+      "link": "https://openaifoundation.org/news/high-burden-diseases",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10018",
+      "title": "Raycast brings Claude and ChatGPT agents together on Mac",
+      "description": "Raycast integrates Claude and ChatGPT agents into a single Mac app, with the ability to switch models during a task.",
+      "link": "https://www.raycast.com/agents",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9600",
+      "title": "Gemini Titanium finds more than 100 software vulnerabilities in 48 hours",
+      "description": "Gemini Titanium helped security researchers discover more than 100 previously unknown software vulnerabilities in 48 hours.",
+      "link": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTfYeFmZFZSB4GjidL_4OTRvfbi64UyGj8Idos1mHF9WJ9xiH_8n8Cs4hiqXNlMkquynfUiMKNgjzjldDq29GhDZKPE0uXxeDUfkX5E4WE4fC9KkIsfiI8JkCddQA5ZDxCK3nvR9np_NCz_rLmNwl91H3W_jLTgbfFv9R8xTVFjcL_pevCky5gf2vTyFYo39UGalqq-r1kP0sZxQoN0sfziJOOuwFJDy0gZiAHYtrCAuazwvDGGIV5iM2mCJ5nE-ePuK8kU-F7K1lwv0iCsO_VeseG_XJEoq3LbCe1PNauq9pq6taziad4ivgiN7AGfjRiQj15HraD9g5SVsFZcDht7RZJeDbMIcYzYO19pvp-yrhzrWAV5YQLJB5wzoCY093mzy4GDa4elh_h9DEp1qPKyEFT5L3twZFaEHC0PWoerLqplTGpTJkCddfCW4dy5xm1qVE4mno1CD5t9v5ngZ0h6LB2nS7Q7fvUtQ2MaVkAskiCR4QgaorfCJRw9RNyVkSlRWV92rqbL1Ou3tnJ3CX7d9_FSIH70GIHQdRuRc0ZlSpJV9aXxuGUbPlc153i4NSQIjpxyb4xsd7uU6OeIXyUja_DB-tiq-GM8GAHbKKgK-ZgnVz56_ixY6qu1QHskHIpDMYzCXNyYW_AgnmezNrTiD6wvcTT1wpe68t1xjLgIvsAnZy_IRDBuJQAUVRYVCy7sogLKyn7nj4MyBsNboEszRafZl7VkSujz-2NeM3UR4zD0AdXGIMyYX1ORKBEUqdqs/4wq/R3kFuM7TShyO-CwXsbSdlA/h38/h001.Lu1BUqt-7KgiXmo-J3eL4tbpaQkZSZzRb9TVpZk75Q8",
+      "sources": [
+        "The Neuron",
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10021",
+      "title": "Claude uses a dedicated skill to create and edit PowerPoint presentations",
+      "description": "When Claude creates, edits, or reads a PowerPoint file, it uses this skill. The article explains how it works and how to use it in your own setup.",
+      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8121-93e7-c811149b3ebf",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-20T21:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10022",
+      "title": "Brag turns a completed project into a short launch video",
+      "description": "The Brag skill turns a completed project into a short launch video.",
+      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8148-bd16-d65ba18fae5c",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-20T21:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10023",
+      "title": "Prompt Master turns a simple request into a ready-to-use prompt",
+      "description": "The Prompt Master skill turns an ordinary request into a ready-to-use prompt for any AI.",
+      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8130-bdee-dd629f2905c6",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-20T21:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10024",
+      "title": "/awwwards generates a complete website from a single sentence",
+      "description": "The /awwwards skill builds a complete website from a single line.",
+      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8194-a8d4-e87b6ec2ebd1",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-20T21:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10025",
+      "title": "pptx creates editable PowerPoint presentations",
+      "description": "The pptx skill lets users create PowerPoint presentations that they can still edit.",
+      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8121-93e7-c811149b3ebf",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-20T21:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10026",
+      "title": "cold-email writes prospecting emails that recipients respond to",
+      "description": "The cold-email skill writes prospecting emails that recipients respond to.",
+      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8108-a0de-ede0e3949447",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-20T21:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10027",
+      "title": "launch plans a launch from end to end",
+      "description": "The launch skill plans a launch from end to end.",
+      "link": "https://app.thecentral.ai/item/434656dd-7b67-81dd-b1a1-cebf1cf6ced4",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-20T21:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10028",
+      "title": "copywriting writes page copy that converts",
+      "description": "The copywriting skill produces page copy designed to convert.",
+      "link": "https://app.thecentral.ai/item/434656dd-7b67-8151-af9a-f7f4bd07c851",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-20T21:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10029",
+      "title": "Unslop gives AI-generated interfaces a polished look",
+      "description": "The Unslop skill gives AI-generated screens a designer-crafted appearance.",
+      "link": "https://app.thecentral.ai/item/434656dd-7b67-8161-bac5-db84adb98129",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-20T21:35+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9787",
+      "title": "Inkling Interaction performs tasks in parallel during a conversation",
+      "description": "Inkling Interaction can carry out a secondary task without interrupting the conversation. A demonstration shows the tool simultaneously building a chart, a 3D model, and a webpage while the user continues talking.",
+      "link": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10008",
+      "title": "Blacklight flags 500 scientific studies with suspicious data",
+      "description": "Blacklight Science flagged 500 published studies after finding that some numbers presented as measurements matched outputs from random-number generators.",
+      "link": "https://blacklight.science/posts/papers-report-rng-data/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10009",
+      "title": "Louisiana authorizes seven additional gas turbines for Meta",
+      "description": "Louisiana authorities approved seven additional gas turbines to power Meta’s data center. Critics question whether grid customers might bear part of the costs.",
+      "link": "https://lailluminator.com/2026/12/16/entergy-meta-2/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10011",
+      "title": "Study recommends limiting the documents supplied to AI models",
+      "description": "Researchers from MIT and Harvard made fine-tuning more memory-efficient by compressing a model’s temporary notes. The paper recommends starting with the document most likely to answer a question, then adding more only if necessary.",
+      "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10013",
+      "title": "Students remain uncertain about the safety of AI tools",
+      "description": "Researchers at NYU found that about 30% of surveyed students still lacked confidence in judging whether AI tools were safe, even after extensive training from their teachers.",
+      "link": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9927",
+      "title": "Apple and Micron sign an 8.5 billion dollar agreement",
+      "description": "Apple and Micron announced an 8.5 billion dollar agreement covering memory manufactured in the United States for Apple’s cellular modems. Production in Virginia is scheduled to begin in 2028.",
+      "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10015",
+      "title": "Faraday Future seeks a buyer for its automotive business",
+      "description": "Faraday Future has begun seeking buyers for its electric-car business so it can focus on physical AI, particularly humanoid robots.",
+      "link": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10016",
+      "title": "S2-Bonk detects mouth-made sound effects",
+      "description": "Superwhisper’s open-licensed, locally executable S2-Bonk audio model detects explosions, laser sounds, beatboxing, and humming made with the mouth while ignoring normal speech.",
+      "link": "https://huggingface.co/superwhisper/s2-bonk",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10017",
+      "title": "Suno Spin modifies tracks while they are being generated",
+      "description": "Suno Spin continues generating a song while it is being listened to and lets users adjust the genre, instruments, or vocals on the fly.",
+      "link": "https://help.suno.com/en/articles/15345601",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9776",
+      "title": "Anthropic offers 100 million dollars to test Claude’s ideas",
+      "description": "Anthropic has offered scientists up to 100 million dollars to test research ideas generated by Claude.",
+      "link": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTdNKbFWjgLNDOP-KWu7IB1M3epMItlivvnQoEYbdkBJ99w1SmqF4Q_YGE1F_Wj6Kq8mpqGASuIfGvX1mrG-z16ahjQCJvhjUrBZ2Yk9KrTuSmdm6oc-rSCudce9lJmvuRcm3dbShVhfL4esSCDkP8ifL0ywURWxaXbl60M1Kg9TGVni2iLJH7ThYMIB5RYMAS94J66v6glURB0hEPZPSUhhlfR668xSmpYqdh0LlmWCERgWARwc5KVtQG85V_MsmHa1TXPVk0Mne2pp2cYeociTFOtxHhjNoaLdCji3XqnIFTxLSWemq55Izfi5_tvaQtx3rNygDCx1SBKQSbyK-T3h32S9ETD7sgmTK4T0rME9oGVlaYOx6WWuE_mllZAEdqYOBmRiJQVJ-210o7CZU06DlFGxqwX1e7U_HpKzi0xzBLQ5oWZqdh57RJntNaiQXeMUrYPmhBnBTjRQc4OuIg2GbX6meu5tjKVatjTdzOZqHp39LhkfzF-7eO2_OtTvPV-3QqPCbltUHOEO6Iw-croV-NF5_wT1as7ZHIrIoK4u08luieg5EsIaWCQDTcCb8FNxNlpQTqKRjJ4fJtJVa8UB5sXkNjg7HkORTiFPaRr0KM2enLESyKAC1DMoqqXAW7WfvTmn5dYVs97ijlrnVjt3cT75YKdcwDhkf6hMs_Hw4NJWpUGALbttiEZk5BTfmYWJ6dFxsaLLXZ7su7o1t-TN1zE21CU491V4jEUibsz6Z3uC4mWhZngLth0o-yWwieICTDOtbx0PRvOQ8KCOkrAsQ4a7RZ5pyFcITYgsg0gEvQ/4wq/R3kFuM7TShyO-CwXsbSdlA/h37/h001.sfQcNCsSBOtr5AFowsFTPcpoXzxeobcg7RjXSxjCsGs",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-20T20:32+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
     {
       "id": "g10004",
       "title": "Trapped emails can manipulate AI assistants",
@@ -189,9 +515,9 @@
       "followed_topic": null
     },
     {
-      "id": "g9981",
+      "id": "g9943",
       "title": "Black Forest Labs acquires robotics startup Mimic",
-      "description": "Black Forest Labs, which specializes in image models, has acquired Swiss startup Mimic in a nine-figure deal. The company wants to combine its visual models with robotic arms for assembly, packaging and cable work, while generating new training data.",
+      "description": "Black Forest Labs, which specializes in image models, has acquired Swiss startup Mimic in a nine-figure transaction. The company wants to combine its visual models with robotic arms for assembly, packaging, and cable work while generating new training data.",
       "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
       "sources": [
         "AI Gen Art"
@@ -228,19 +554,6 @@
       "followed_topic": null
     },
     {
-      "id": "g9600",
-      "title": "Google introduces Gemini Titanium, a cybersecurity model",
-      "description": "Google has introduced Gemini Titanium, a cybersecurity model that scored 63.5% on the ExploitBench PLUS benchmark. Access is currently limited to vetted partners.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "sources": [
-        "AI Gen Art"
-      ],
-      "received_at": "2026-12-20T17:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g9644",
       "title": "Krisp launches a voice-isolation API",
       "description": "Krisp has launched a Voice Isolation API that filters surrounding voices before transcription by a voice agent. The service allows users to compare transcription errors with and without isolation.",
@@ -254,9 +567,9 @@
       "followed_topic": null
     },
     {
-      "id": "g9986",
-      "title": "Pocket says it has sold more than 600,000 AI note-taking devices",
-      "description": "Pocket announced that it has sold more than 600,000 AI-powered note-taking devices. The company is also developing an agent designed to automate professional tasks.",
+      "id": "g9804",
+      "title": "Pocket announces it has sold more than 600,000 AI note-taking devices",
+      "description": "Pocket announced that it has sold more than 600,000 AI-powered note-taking devices. The company is also preparing an agent designed to automate professional tasks.",
       "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "sources": [
         "AI Gen Art"
