@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "news_count": 133,
+  "news_count": 112,
   "top5": [
     {
       "rank": 1,
@@ -10,38 +10,53 @@
       "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
       "sources": [
         "The Neuron",
-        "Vision IA",
-        "Techpresso",
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-22T11:59+01:00",
-      "covered_by": 4,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "The Senate’s proposed tighter controls on advanced AI-chip exports could reshape semiconductor supply chains, Nvidia’s market access, and U.S.-China technology tensions if enacted."
-    },
-    {
-      "rank": 2,
-      "id": "g10167",
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
-      "description": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, with improvements in programming, analysis, and visual processing. Both models can also create interactive 3D models through the 3D Builds feature.",
-      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "sources": [
-        "The Neuron",
         "Vision IA"
       ],
       "received_at": "2026-12-22T11:59+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Anthropic’s release of Claude Opus 5.6 and Sonnet 5.6 raises the competitive bar for enterprise coding, analysis, visual processing, and interactive AI applications."
+      "why": "The Senate’s proposed tougher controls on advanced AI chips could reshape global semiconductor supply chains and US-China technology competition if enacted."
+    },
+    {
+      "rank": 2,
+      "id": "g10167",
+      "title": "Anthropic launches Claude Opus and Sonnet 5.6 with expanded usage limits",
+      "description": "Opus 5.6 notably improves vision and spatial understanding, while Sonnet 5.6 becomes more intelligent at the same price. Opus 5.6 also offers the 3D Builds feature, and usage limits for paid plans are doubled through January 3.",
+      "link": "https://claude.com/resources/articles/claude-3d-builds",
+      "sources": [
+        "Superhuman",
+        "TLDR",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-22T15:09+01:00",
+      "covered_by": 4,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Anthropic’s Claude 5.6 releases raise the competitive bar for frontier AI while expanded limits and improved vision make the models more commercially usable."
     },
     {
       "rank": 3,
-      "id": "g10188",
-      "title": "New York requires AI developers to disclose their training data",
-      "description": "Two laws signed by Governor Kathy Hochul require developers to publish a summary of their training data and add metadata about the origin of AI-generated content. The implications of these requirements for authors and artists remain uncertain.",
-      "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "id": "g10242",
+      "title": "AI giants hire energy specialists",
+      "description": "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon and Microsoft have recently posted openings for energy traders, contract negotiators and engineers. The hiring addresses their growing energy needs driven by the rise of AI.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzkxODgzNywiZXhwIjoxNzk4NTIzNjM3LCJhcnRpY2xlSWQiOiJUUUU3WURLR1pBSjEwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.sZ5beMJs_WCp7wkLPZZomUD6kbbFtz0fMLUVm95P-Nc",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-22T13:07+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "AI companies are hiring energy specialists, signaling that electricity procurement and data-center power constraints are becoming strategic factors in the AI market."
+    },
+    {
+      "rank": 4,
+      "id": "g10195",
+      "title": "FTC sues Roblox over child safety",
+      "description": "The FTC accuses Roblox of repeatedly misleading children and their parents about the effectiveness of its protections. Roblox disputes the claims, highlights its age verification, and is already facing more than 200 lawsuits in the United States.",
+      "link": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
       "sources": [
         "Vision IA"
       ],
@@ -49,42 +64,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "New York’s training-data disclosure and AI-content metadata laws could establish compliance requirements that influence national standards for AI transparency, copyright, and provenance."
-    },
-    {
-      "rank": 4,
-      "id": "g10100",
-      "title": "Internal security analysis causes major Azure outage",
-      "description": "Microsoft attributed the December 13 Azure outage to an internal security analysis that triggered a bug in the software monitoring storage servers. Full recovery took more than 18 hours, and Microsoft now plans phased analyses and a permanent fix by April.",
-      "link": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
-      "sources": [
-        "TLDR IT"
-      ],
-      "received_at": "2026-12-21T14:57+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Microsoft’s 18-hour Azure outage, triggered by an internal security analysis, highlights operational risks for enterprises relying on cloud infrastructure and AI workloads."
+      "why": "The FTC’s lawsuit against Roblox could establish significant new expectations and liabilities for online platforms’ child-safety and age-verification practices."
     },
     {
       "rank": 5,
-      "id": "g10089",
-      "title": "AI-accelerated cyberattacks outpace remediation capabilities",
-      "description": "AI models are discovering vulnerabilities faster than they can be fixed, reducing the time available to deploy critical patches. Every advance in AI’s offensive capabilities leads to more numerous and faster attacks.",
-      "link": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
+      "id": "g10141",
+      "title": "OpenAI opens Voyager and its GPT-Ada model by invitation",
+      "description": "OpenAI announced Voyager, an early-access program whose first model is GPT-Ada. It has designed, among other things, a 64-bit processor core, a laptop and a video game, but access remains invitation-only.",
+      "link": "https://openai.com/index/voyager/",
       "sources": [
-        "TLDR"
+        "Vision IA"
       ],
-      "received_at": "2026-12-21T13:30+01:00",
+      "received_at": "2026-12-22T11:03+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": null,
-      "why": "Evidence that AI systems are finding vulnerabilities faster than organizations can remediate them signals a worsening cybersecurity imbalance and urgent need to strengthen defensive capacity."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "OpenAI’s invitation-only Voyager program suggests a shift toward selling highly capable internal models to selected organizations for complex engineering and knowledge work."
     }
   ],
   "period": {
-    "from": "2026-12-21T13:25+01:00",
-    "to": "2026-12-22T13:25+01:00"
+    "from": "2026-12-21T19:25+01:00",
+    "to": "2026-12-22T19:25+01:00"
   },
-  "generated_at": "2026-12-22T13:25+01:00"
+  "generated_at": "2026-12-22T19:25+01:00"
 }
