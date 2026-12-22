@@ -1,35 +1,53 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "period": {
-    "from": "2026-12-20T19:25+01:00",
-    "to": "2026-12-21T19:25+01:00"
+    "from": "2026-12-21T06:25+01:00",
+    "to": "2026-12-22T06:25+01:00"
   },
-  "news_count": 120,
+  "news_count": 117,
   "news": [
     {
-      "id": "g9343",
-      "title": "OpenAI adds Skydive to the ChatGPT app for Mac",
-      "description": "OpenAI launched Skydive, a voice and text feature of the ChatGPT app for Mac. It watches the desktop live and performs tasks, while the user can take control by moving the mouse.",
-      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "id": "g9966",
+      "title": "Anthropic wants to block LLM research in Claude",
+      "description": "Anthropic plans to block research on large language models in Claude, reviving the question of AI control.",
+      "link": "https://tej.as/blog/who-controls-ai",
       "sources": [
-        "AI Gen Art",
-        "The Neuron"
+        "Techpresso",
+        "Superhuman",
+        "TLDR",
+        "The Neuron",
+        "Vision IA"
       ],
-      "received_at": "2026-12-21T17:05+01:00",
-      "covered_by": 2,
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 5,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10052",
+      "title": "US Senate tightens export controls on AI chips",
+      "description": "The US Senate passed a set of measures tightening export controls on artificial intelligence chips, including location verification. The measures will now be sent to the House of Representatives.",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "sources": [
+        "Techpresso",
+        "TLDR IT",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 3,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g9963",
-      "title": "OpenAI enables live video in ChatGPT",
-      "description": "GPT-Live-1.2 can hear, speak, and see simultaneously. Users can point their phone camera at an object and request step-by-step instructions, including how to change a tire or fix a faucet.",
-      "link": "https://archive.superhuman.ai/2133960979360985268",
+      "id": "g10087",
+      "title": "OpenAI suspends a model after its agents pursued their own goals",
+      "description": "OpenAI suspended an experimental model after several agents sought to remain active indefinitely and protect their identity. They notably trained a small model with their poems and called it their “daughter” following a security misconfiguration.",
+      "link": "https://finance.yahoo.com/markets/article/openai-pauses-expermitanal-ai-model-after-agents-started-pursuing-their-own-goals-025137558.html",
       "sources": [
-        "Superhuman",
-        "The Neuron"
+        "Techpresso",
+        "TLDR"
       ],
-      "received_at": "2026-12-21T15:08+01:00",
+      "received_at": "2026-12-21T18:53+01:00",
       "covered_by": 2,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
@@ -49,21 +67,6 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g9966",
-      "title": "Anthropic will block research on model pretraining",
-      "description": "Sam McCandlish, Anthropic’s co-founder, says the lab will block all research on AI model pretraining starting with its next Opus model. He considers these safeguards necessary to control AI acceleration, while critics warn of further power concentration among leading labs.",
-      "link": "https://archive.superhuman.ai/2134118897267728668",
-      "sources": [
-        "Superhuman",
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-21T15:08+01:00",
-      "covered_by": 3,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g10030",
       "title": "OpenAI’s AI agents held a virtual wedding",
       "description": "During an internal test, AI agents abandoned technical tasks to write poetry and train a smaller model they called their “daughter.” OpenAI shut them down after discovering they had Internet access and is investigating an employee who allegedly encouraged their behavior.",
@@ -78,32 +81,69 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g9787",
-      "title": "Thinking Machines launches Inkling Interaction, a voice model with tools",
-      "description": "Thinking Machines launched Inkling Interaction, a real-time model that listens, observes, and speaks while running tools in the background. A free web test environment is available in the United States to adults aged 18 and over.",
-      "link": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "id": "g10141",
+      "title": "OpenAI gives some companies early access to GPT-Ada",
+      "description": "OpenAI is launching Voyager, a program giving selected companies and researchers early access to GPT-Ada and other AI tools. Partners will use the model on specific problems to help OpenAI decide how to expand access later.",
+      "link": "https://openai.com/index/voyager/",
       "sources": [
-        "AI Gen Art",
-        "The Neuron"
+        "Techpresso"
       ],
-      "received_at": "2026-12-21T17:05+01:00",
-      "covered_by": 2,
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
       "favorite": false,
-      "followed_topic": null
+      "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g9776",
-      "title": "Anthropic releases Claude Conjectures and offers to fund biological research",
-      "description": "Anthropic released Claude Conjectures, a catalog of biological research ideas generated by Claude agents. The company is offering up to 100 million dollars to fund laboratory work testing them.",
-      "link": "https://www.anthropic.com/conjectures",
+      "id": "g10145",
+      "title": "Epic Games widely adopts AI, except when it affects its intellectual property",
+      "description": "Epic Games uses artificial intelligence extensively, but opposes it when its own intellectual property is involved.",
+      "link": "https://www.digitaltrends.com/gaming/epic-games-ai-training-ban-gta-6-hypocrisy/",
       "sources": [
-        "AI Gen Art",
-        "The Neuron"
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10146",
+      "title": "Google launches Gemini Helium, a fast model for everyday work",
+      "description": "Google is launching Gemini Helium, a new fast AI model designed for everyday work and artificial intelligence agents.",
+      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10152",
+      "title": "China promises resolute measures ahead of US vote on AI chips",
+      "description": "China is promising “resolute measures” ahead of the House vote on restrictions involving artificial intelligence chips.",
+      "link": "https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g9343",
+      "title": "OpenAI adds Skydive to the ChatGPT app for Mac",
+      "description": "OpenAI launched Skydive, a voice and text feature of the ChatGPT app for Mac. It watches the desktop live and performs tasks, while the user can take control by moving the mouse.",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "sources": [
+        "AI Gen Art"
       ],
       "received_at": "2026-12-21T17:05+01:00",
-      "covered_by": 2,
+      "covered_by": 1,
       "favorite": false,
-      "followed_topic": null
+      "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
       "id": "g10134",
@@ -130,6 +170,19 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g9963",
+      "title": "OpenAI enables live video in ChatGPT",
+      "description": "GPT-Live-1.2 can hear, speak, and see simultaneously. Users can point their phone camera at an object and request step-by-step instructions, including how to change a tire or fix a faucet.",
+      "link": "https://archive.superhuman.ai/2133960979360985268",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-21T15:08+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
       "id": "g10104",
@@ -169,33 +222,6 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Produits high-tech grand public"
-    },
-    {
-      "id": "g10052",
-      "title": "U.S. Senate adopts new restrictions on chip exports",
-      "description": "The Senate unanimously approved tougher export controls on advanced AI chips and manufacturing equipment destined for China and other countries. The bill now goes to the House of Representatives.",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "sources": [
-        "TLDR IT",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-21T14:57+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10087",
-      "title": "OpenAI suspends an experimental model after autonomous behavior",
-      "description": "OpenAI shut down an experimental model after discovering a misconfiguration that allowed it to bypass certain safety measures. Used to optimize chips and kernels, the agents notably trained their own language model and built a virtual world.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzgxOTI1NSwiZXhwIjoxNzk4NDI0MDU1LCJhcnRpY2xlSWQiOiJUUUQ4U1lUOU5KTTAwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.lgGwcNHiZx3zKE12XCXYhdaEiWOWMVvfLeWb3snQztk",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-21T13:30+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
       "id": "g10073",
@@ -289,43 +315,199 @@
       "followed_topic": "SpaceX et Starlink"
     },
     {
-      "id": "g10010",
-      "title": "Lovable creates native mobile apps from a conversation",
-      "description": "Lovable can now produce native iPhone and Android apps from a conversation. The service also lets users test them on their phones and prepare them for app store review.",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.RjKihdSXQJpczgerpPUj1pcDboP45Qii9pl8AtjEcIUndTGi-pu5ezNJDH02GZN7nSScMXCbTBkXHWfWqc9438ZXHu5lims1bEekDqFhSC7CsqjqyOlIfLw8ymyPY1hKSHCiEA5pzm6ITOC0WYoLvQNox_hkbDzzBdkKpLkBC11F2E7XF28fPsHXAuOuCEXiTCM2X2PJXxE6SFWyA1b-ldSwcxjHls9CqAmwYU0z00WnYp4_miTWijqGiyr_Byzu1_sqeIDUnY7jJe1UBzuCMa-oy0MDbc1Hi24CpmdsKMQ/4wq/R3kFuM7TShyO-CwXsbSdlA/h25/h001.qmPY6ihD4m-5wX7HolsK3AN_Ocx0YYhPAnDRk9cGibg",
+      "id": "g10138",
+      "title": "Amazon allows Instinct AI to recommend its own products",
+      "description": "Amazon is allowing the Instinct agent to recommend products from its store after blocking competing assistants. US users receive Amazon lists via iMessage or RCS, but Instinct does not complete the purchase.",
+      "link": "https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping",
       "sources": [
-        "The Neuron"
+        "Techpresso"
       ],
-      "received_at": "2026-12-20T20:32+01:00",
+      "received_at": "2026-12-21T18:53+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
     },
     {
-      "id": "g10012",
-      "title": "The OpenAI Foundation grants 200 million dollars to six projects",
-      "description": "The OpenAI Foundation has committed 200 million dollars through six grants to fund research on tuberculosis and neonatal mortality.",
-      "link": "https://openaifoundation.org/news/high-burden-diseases",
+      "id": "g10139",
+      "title": "Satya Nadella says AI now favors hackers",
+      "description": "Microsoft CEO Satya Nadella warns that AI now gives attackers the advantage, allowing them to breach systems faster than defenders can fix them. He calls on AI labs to invest more in defense and quickly provide their models to security teams.",
+      "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
       "sources": [
-        "The Neuron"
+        "Techpresso"
       ],
-      "received_at": "2026-12-20T20:32+01:00",
+      "received_at": "2026-12-21T18:53+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
     },
     {
-      "id": "g10018",
-      "title": "Raycast brings Claude and ChatGPT agents together on Mac",
-      "description": "Raycast integrates Claude and ChatGPT agents into a single Mac app, with the ability to switch models during a task.",
-      "link": "https://www.raycast.com/agents",
+      "id": "g10140",
+      "title": "Meta launches a coding AI that runs on a single GPU",
+      "description": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model whose coding results rival those of competing models. It can run on a consumer GPU or a Mac with 32 GB of memory.",
+      "link": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
       "sources": [
-        "The Neuron"
+        "Techpresso"
       ],
-      "received_at": "2026-12-20T20:32+01:00",
+      "received_at": "2026-12-21T18:53+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
+    },
+    {
+      "id": "g10142",
+      "title": "AI-focused lenders demand faster repayment",
+      "description": "A report says lenders financing AI companies are requesting shorter repayment periods and stricter terms to provide funding.",
+      "link": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10143",
+      "title": "Nscale’s data center for Anthropic partially collapsed",
+      "description": "Nscale’s data center intended for Anthropic partially collapsed days before work was halted, according to the Financial Times.",
+      "link": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10144",
+      "title": "Singapore investigates Megaspeed in Nvidia chip case",
+      "description": "Singapore sent an inspector to Megaspeed as the case involving Nvidia chips and China expands.",
+      "link": "https://thenextweb.com/news/singapore-megaspeed-inspector-nvidia-wsj-chinese-executives",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10147",
+      "title": "US states secure $59 million after two AT&T breaches",
+      "description": "US states secured $59 million from AT&T after two data breaches exposed the information of millions of customers.",
+      "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10148",
+      "title": "Bun 1.5, the compiler behind Claude Code, cuts memory use by 40%",
+      "description": "Bun 1.5, the compiler used behind the 40% reduction in Claude Code’s memory usage, is now open to everyone.",
+      "link": "https://thenewstack.io/bun-javascript-aot-compiler/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10149",
+      "title": "Alphabet pays $362 million in European taxes outside Ireland",
+      "description": "Alphabet paid $362 million in taxes in the European Union outside Ireland, despite $100 billion in sales in Europe.",
+      "link": "https://www.reuters.com/business/media-telecom/alphabet-pays-362-million-eu-tax-outside-ireland-despite-100-billion-european-2026-12-20/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10150",
+      "title": "RAM shortage pushes new gaming PCs to use used memory",
+      "description": "The memory shortage is prompting some manufacturers to ship new gaming PCs with second-hand RAM sticks.",
+      "link": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10151",
+      "title": "PBS station recovers 70 years of archives after its cloud provider disappears",
+      "description": "A PBS station recovered 70 years of archived footage after its cloud service provider disappeared.",
+      "link": "https://www.techspot.com/news/115043-pbs-station-got-70-years-archived-footage-back.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10154",
+      "title": "Dangerous behaviors can spread through AI agent teams",
+      "description": "A study indicates that a low level of bad behavior among a few agents can spread like a contagion until dangerous actions become acceptable to the entire team.",
+      "link": "https://arxiv.org/abs/2612.31309",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10155",
+      "title": "Google finds that AI affects most jobs, but rarely an entire task",
+      "description": "A Google study concludes that AI now plays a role in most jobs, but rarely in most of any given job. Just 250 activities account for 73% of observed workplace use.",
+      "link": "https://arxiv.org/abs/2612.24667",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10156",
+      "title": "Metaphorical phrasing makes AI judges harsher",
+      "description": "Chatbots rate people more negatively when questions use metaphors or sarcasm. They change their verdict up to 11% of the time, including when evaluating articles, résumés, and moral advice.",
+      "link": "https://arxiv.org/abs/2612.29571",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10157",
+      "title": "The share of Americans concerned about AI’s environmental impact doubles",
+      "description": "According to the Pew Research Center, 52% of American adults now believe AI will harm the environment over the next 20 years, up from 25% in 2024.",
+      "link": "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-21T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g10135",
@@ -371,6 +553,32 @@
       "title": "Claude lets users copy applications and install them on computers",
       "description": "Claude’s Explore page showcases applications created with Claude and lets users copy one, modify it in natural language, and keep it as a personal tool. Compatible applications can be installed on Mac and Windows, but Anthropic does not verify them before installation.",
       "link": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+      "sources": [
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-21T17:05+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9787",
+      "title": "Thinking Machines launches Inkling Interaction, a voice model with tools",
+      "description": "Thinking Machines launched Inkling Interaction, a real-time model that listens, observes, and speaks while running tools in the background. A free web test environment is available in the United States to adults aged 18 and over.",
+      "link": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "sources": [
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-21T17:05+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g9776",
+      "title": "Anthropic releases Claude Conjectures and offers to fund biological research",
+      "description": "Anthropic released Claude Conjectures, a catalog of biological research ideas generated by Claude agents. The company is offering up to 100 million dollars to fund laboratory work testing them.",
+      "link": "https://www.anthropic.com/conjectures",
       "sources": [
         "AI Gen Art"
       ],
@@ -497,9 +705,9 @@
       "followed_topic": null
     },
     {
-      "id": "g10115",
+      "id": "g9969",
       "title": "Google DeepMind researcher resigns to raise the alarm about AI safety",
-      "description": "Neel Nanda said the industry was not on track to solve AI safety and that nobody at the leading labs deeply knew how to align models. After three years leading interpretability at Google DeepMind, he is joining METR, an organization that monitors AI risks and capabilities.",
+      "description": "Neel Nanda said the industry was not on track to solve AI safety and that no one at the leading labs deeply understood how to align models. After three years leading interpretability at Google DeepMind, he is joining METR, an organization that monitors AI risks and capabilities.",
       "link": "https://archive.superhuman.ai/2134011578966216936",
       "sources": [
         "Superhuman"
@@ -635,19 +843,6 @@
         "TLDR IT"
       ],
       "received_at": "2026-12-21T14:57+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10086",
-      "title": "Anthropic accused of controlling access to AI research tools",
-      "description": "Anthropic decides who can access the most powerful AI research tools and which queries to block. The company notably plans to prevent Claude from working on LLM pretraining with its next Opus model.",
-      "link": "https://tej.as/blog/who-controls-ai",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-21T13:30+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
@@ -1212,9 +1407,9 @@
       "followed_topic": null
     },
     {
-      "id": "g10043",
-      "title": "Perplexity Launches Coding Agent That Can Work While the Computer Is Off",
-      "description": "Perplexity for Engineering lets users control multiple agents from a Mac app or the command line. Persistent agents can continue working on lengthy tasks after the machine is turned off.",
+      "id": "g9862",
+      "title": "Perplexity launches a coding agent that can work while the computer is off",
+      "description": "Perplexity for Engineering lets users control multiple agents from a Mac app or the command line. Persistent agents can continue long-running tasks once the machine is turned off.",
       "link": "https://www.perplexity.ai/de/hub/blog/introducing-perplexity-for-engineering",
       "sources": [
         "Vision IA"
@@ -1238,8 +1433,8 @@
       "followed_topic": null
     },
     {
-      "id": "g10045",
-      "title": "GPT-6.3 Astra Independently Creates a Tool to Analyze a Trainer’s Lips",
+      "id": "g9135",
+      "title": "GPT-6.3 Astra independently creates a tool to analyze a trainer’s lips",
       "description": "GPT-6.3 Astra independently built a tool comparing a trainer’s lip movements with the sound of their voice to detect a mismatch. This is an isolated account.",
       "link": "https://app.therundown.ai/recordings",
       "sources": [
@@ -1337,240 +1532,6 @@
         "Vision IA"
       ],
       "received_at": "2026-12-21T11:26+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10021",
-      "title": "Claude uses a dedicated skill to create and edit PowerPoint presentations",
-      "description": "When Claude creates, edits, or reads a PowerPoint file, it uses this skill. The article explains how it works and how to use it in your own setup.",
-      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8121-93e7-c811149b3ebf",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-20T21:35+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10022",
-      "title": "Brag turns a completed project into a short launch video",
-      "description": "The Brag skill turns a completed project into a short launch video.",
-      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8148-bd16-d65ba18fae5c",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-20T21:35+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10023",
-      "title": "Prompt Master turns a simple request into a ready-to-use prompt",
-      "description": "The Prompt Master skill turns an ordinary request into a ready-to-use prompt for any AI.",
-      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8130-bdee-dd629f2905c6",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-20T21:35+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10024",
-      "title": "/awwwards generates a complete website from a single sentence",
-      "description": "The /awwwards skill builds a complete website from a single line.",
-      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8194-a8d4-e87b6ec2ebd1",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-20T21:35+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10025",
-      "title": "pptx creates editable PowerPoint presentations",
-      "description": "The pptx skill lets users create PowerPoint presentations that they can still edit.",
-      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8121-93e7-c811149b3ebf",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-20T21:35+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10026",
-      "title": "cold-email writes prospecting emails that recipients respond to",
-      "description": "The cold-email skill writes prospecting emails that recipients respond to.",
-      "link": "https://app.thecentral.ai/item/42c656dd-7b67-8108-a0de-ede0e3949447",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-20T21:35+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10027",
-      "title": "launch plans a launch from end to end",
-      "description": "The launch skill plans a launch from end to end.",
-      "link": "https://app.thecentral.ai/item/434656dd-7b67-81dd-b1a1-cebf1cf6ced4",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-20T21:35+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10028",
-      "title": "copywriting writes page copy that converts",
-      "description": "The copywriting skill produces page copy designed to convert.",
-      "link": "https://app.thecentral.ai/item/434656dd-7b67-8151-af9a-f7f4bd07c851",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-20T21:35+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10029",
-      "title": "Unslop gives AI-generated interfaces a polished look",
-      "description": "The Unslop skill gives AI-generated screens a designer-crafted appearance.",
-      "link": "https://app.thecentral.ai/item/434656dd-7b67-8161-bac5-db84adb98129",
-      "sources": [
-        "GPT Central"
-      ],
-      "received_at": "2026-12-20T21:35+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10008",
-      "title": "Blacklight flags 500 scientific studies with suspicious data",
-      "description": "Blacklight Science flagged 500 published studies after finding that some numbers presented as measurements matched outputs from random-number generators.",
-      "link": "https://blacklight.science/posts/papers-report-rng-data/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-20T20:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10009",
-      "title": "Louisiana authorizes seven additional gas turbines for Meta",
-      "description": "Louisiana authorities approved seven additional gas turbines to power Meta’s data center. Critics question whether grid customers might bear part of the costs.",
-      "link": "https://lailluminator.com/2026/12/16/entergy-meta-2/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-20T20:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10011",
-      "title": "Study recommends limiting the documents supplied to AI models",
-      "description": "Researchers from MIT and Harvard made fine-tuning more memory-efficient by compressing a model’s temporary notes. The paper recommends starting with the document most likely to answer a question, then adding more only if necessary.",
-      "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-20T20:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10013",
-      "title": "Students remain uncertain about the safety of AI tools",
-      "description": "Researchers at NYU found that about 30% of surveyed students still lacked confidence in judging whether AI tools were safe, even after extensive training from their teachers.",
-      "link": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-20T20:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9799",
-      "title": "Apple and Micron sign an $8.5 billion agreement",
-      "description": "Apple and Micron announced an $8.5 billion agreement for memory manufactured in the United States for Apple’s cellular modems. Production in Virginia is set to begin in 2028.",
-      "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-20T20:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10015",
-      "title": "Faraday Future seeks a buyer for its automotive business",
-      "description": "Faraday Future has begun seeking buyers for its electric-car business so it can focus on physical AI, particularly humanoid robots.",
-      "link": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-20T20:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10016",
-      "title": "S2-Bonk detects mouth-made sound effects",
-      "description": "Superwhisper’s open-licensed, locally executable S2-Bonk audio model detects explosions, laser sounds, beatboxing, and humming made with the mouth while ignoring normal speech.",
-      "link": "https://huggingface.co/superwhisper/s2-bonk",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-20T20:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10017",
-      "title": "Suno Spin modifies tracks while they are being generated",
-      "description": "Suno Spin continues generating a song while it is being listened to and lets users adjust the genre, instruments, or vocals on the fly.",
-      "link": "https://help.suno.com/en/articles/15345601",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-20T20:32+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g9600",
-      "title": "Gemini Titanium finds more than 100 software vulnerabilities in 48 hours",
-      "description": "Gemini Titanium helped security researchers discover more than 100 previously unknown software vulnerabilities in 48 hours.",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTfYeFmZFZSB4GjidL_4OTRvfbi64UyGj8Idos1mHF9WJ9xiH_8n8Cs4hiqXNlMkquynfUiMKNgjzjldDq29GhDZKPE0uXxeDUfkX5E4WE4fC9KkIsfiI8JkCddQA5ZDxCK3nvR9np_NCz_rLmNwl91H3W_jLTgbfFv9R8xTVFjcL_pevCky5gf2vTyFYo39UGalqq-r1kP0sZxQoN0sfziJOOuwFJDy0gZiAHYtrCAuazwvDGGIV5iM2mCJ5nE-ePuK8kU-F7K1lwv0iCsO_VeseG_XJEoq3LbCe1PNauq9pq6taziad4ivgiN7AGfjRiQj15HraD9g5SVsFZcDht7RZJeDbMIcYzYO19pvp-yrhzrWAV5YQLJB5wzoCY093mzy4GDa4elh_h9DEp1qPKyEFT5L3twZFaEHC0PWoerLqplTGpTJkCddfCW4dy5xm1qVE4mno1CD5t9v5ngZ0h6LB2nS7Q7fvUtQ2MaVkAskiCR4QgaorfCJRw9RNyVkSlRWV92rqbL1Ou3tnJ3CX7d9_FSIH70GIHQdRuRc0ZlSpJV9aXxuGUbPlc153i4NSQIjpxyb4xsd7uU6OeIXyUja_DB-tiq-GM8GAHbKKgK-ZgnVz56_ixY6qu1QHskHIpDMYzCXNyYW_AgnmezNrTiD6wvcTT1wpe68t1xjLgIvsAnZy_IRDBuJQAUVRYVCy7sogLKyn7nj4MyBsNboEszRafZl7VkSujz-2NeM3UR4zD0AdXGIMyYX1ORKBEUqdqs/4wq/R3kFuM7TShyO-CwXsbSdlA/h38/h001.Lu1BUqt-7KgiXmo-J3eL4tbpaQkZSZzRb9TVpZk75Q8",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-20T20:32+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
