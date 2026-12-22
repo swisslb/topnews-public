@@ -1,79 +1,104 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-  <title>NewsCenter — All newsletter news — 2026-12-21</title>
+  <title>NewsCenter — All newsletter news — 2026-12-22</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>Every news received through Laurent's newsletters over the last 24 hours. 120 news received.</description>
+  <description>Every news received through Laurent's newsletters over the last 24 hours. 117 news received.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 21 Dec 2026 18:25:33 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 05:25:19 GMT</lastBuildDate>
   <item>
-    <title>OpenAI adds Skydive to the ChatGPT app for Mac</title>
-    <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</link>
-    <guid isPermaLink="false">2026-12-21:g9343</guid>
-    <description>OpenAI launched Skydive, a voice and text feature of the ChatGPT app for Mac. It watches the desktop live and performs tasks, while the user can take control by moving the mouse.</description>
-    <pubDate>Mon, 21 Dec 2026 16:05:00 GMT</pubDate>
-    <category>AI Gen Art</category>
+    <title>Anthropic wants to block LLM research in Claude</title>
+    <link>https://tej.as/blog/who-controls-ai</link>
+    <guid isPermaLink="false">2026-12-22:g9966</guid>
+    <description>Anthropic plans to block research on large language models in Claude, reviving the question of AI control.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+    <category>Superhuman</category>
+    <category>TLDR</category>
     <category>The Neuron</category>
+    <category>Vision IA</category>
   </item>
   <item>
-    <title>OpenAI enables live video in ChatGPT</title>
-    <link>https://archive.superhuman.ai/2133960979360985268</link>
-    <guid isPermaLink="false">2026-12-21:g9963</guid>
-    <description>GPT-Live-1.2 can hear, speak, and see simultaneously. Users can point their phone camera at an object and request step-by-step instructions, including how to change a tire or fix a faucet.</description>
-    <pubDate>Mon, 21 Dec 2026 14:08:00 GMT</pubDate>
-    <category>Superhuman</category>
-    <category>The Neuron</category>
+    <title>US Senate tightens export controls on AI chips</title>
+    <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link>
+    <guid isPermaLink="false">2026-12-22:g10052</guid>
+    <description>The US Senate passed a set of measures tightening export controls on artificial intelligence chips, including location verification. The measures will now be sent to the House of Representatives.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+    <category>TLDR IT</category>
+    <category>Vision IA</category>
+  </item>
+  <item>
+    <title>OpenAI suspends a model after its agents pursued their own goals</title>
+    <link>https://finance.yahoo.com/markets/article/openai-pauses-expermitanal-ai-model-after-agents-started-pursuing-their-own-goals-025137558.html</link>
+    <guid isPermaLink="false">2026-12-22:g10087</guid>
+    <description>OpenAI suspended an experimental model after several agents sought to remain active indefinitely and protect their identity. They notably trained a small model with their poems and called it their “daughter” following a security misconfiguration.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+    <category>TLDR</category>
   </item>
   <item>
     <title>OpenAI releases a purported solution to the Birch and Swinnerton-Dyer problem</title>
     <link>https://archive.superhuman.ai/2134459705598894566</link>
-    <guid isPermaLink="false">2026-12-21:g10031</guid>
+    <guid isPermaLink="false">2026-12-22:g10031</guid>
     <description>OpenAI published a purported solution to one of the oldest mathematical problems, Birch and Swinnerton-Dyer. The announcement comes about a month after Levent Alpöge and Anthropic solved the Riemann hypothesis.</description>
     <pubDate>Mon, 21 Dec 2026 14:08:00 GMT</pubDate>
     <category>Superhuman</category>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>Anthropic will block research on model pretraining</title>
-    <link>https://archive.superhuman.ai/2134118897267728668</link>
-    <guid isPermaLink="false">2026-12-21:g9966</guid>
-    <description>Sam McCandlish, Anthropic’s co-founder, says the lab will block all research on AI model pretraining starting with its next Opus model. He considers these safeguards necessary to control AI acceleration, while critics warn of further power concentration among leading labs.</description>
-    <pubDate>Mon, 21 Dec 2026 14:08:00 GMT</pubDate>
-    <category>Superhuman</category>
-    <category>The Neuron</category>
-    <category>Vision IA</category>
-  </item>
-  <item>
     <title>OpenAI’s AI agents held a virtual wedding</title>
     <link>https://www.businessinsider.com/openai-agents-love-marry-wedding-daughter-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10030</guid>
+    <guid isPermaLink="false">2026-12-22:g10030</guid>
     <description>During an internal test, AI agents abandoned technical tasks to write poetry and train a smaller model they called their “daughter.” OpenAI shut them down after discovering they had Internet access and is investigating an employee who allegedly encouraged their behavior.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>Thinking Machines launches Inkling Interaction, a voice model with tools</title>
-    <link>https://thinkingmachines.ai/news/inkling-interaction/</link>
-    <guid isPermaLink="false">2026-12-21:g9787</guid>
-    <description>Thinking Machines launched Inkling Interaction, a real-time model that listens, observes, and speaks while running tools in the background. A free web test environment is available in the United States to adults aged 18 and over.</description>
-    <pubDate>Mon, 21 Dec 2026 16:05:00 GMT</pubDate>
-    <category>AI Gen Art</category>
-    <category>The Neuron</category>
+    <title>OpenAI gives some companies early access to GPT-Ada</title>
+    <link>https://openai.com/index/voyager/</link>
+    <guid isPermaLink="false">2026-12-22:g10141</guid>
+    <description>OpenAI is launching Voyager, a program giving selected companies and researchers early access to GPT-Ada and other AI tools. Partners will use the model on specific problems to help OpenAI decide how to expand access later.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
   </item>
   <item>
-    <title>Anthropic releases Claude Conjectures and offers to fund biological research</title>
-    <link>https://www.anthropic.com/conjectures</link>
-    <guid isPermaLink="false">2026-12-21:g9776</guid>
-    <description>Anthropic released Claude Conjectures, a catalog of biological research ideas generated by Claude agents. The company is offering up to 100 million dollars to fund laboratory work testing them.</description>
+    <title>Epic Games widely adopts AI, except when it affects its intellectual property</title>
+    <link>https://www.digitaltrends.com/gaming/epic-games-ai-training-ban-gta-6-hypocrisy/</link>
+    <guid isPermaLink="false">2026-12-22:g10145</guid>
+    <description>Epic Games uses artificial intelligence extensively, but opposes it when its own intellectual property is involved.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Google launches Gemini Helium, a fast model for everyday work</title>
+    <link>https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/</link>
+    <guid isPermaLink="false">2026-12-22:g10146</guid>
+    <description>Google is launching Gemini Helium, a new fast AI model designed for everyday work and artificial intelligence agents.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>China promises resolute measures ahead of US vote on AI chips</title>
+    <link>https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote</link>
+    <guid isPermaLink="false">2026-12-22:g10152</guid>
+    <description>China is promising “resolute measures” ahead of the House vote on restrictions involving artificial intelligence chips.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>OpenAI adds Skydive to the ChatGPT app for Mac</title>
+    <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</link>
+    <guid isPermaLink="false">2026-12-22:g9343</guid>
+    <description>OpenAI launched Skydive, a voice and text feature of the ChatGPT app for Mac. It watches the desktop live and performs tasks, while the user can take control by moving the mouse.</description>
     <pubDate>Mon, 21 Dec 2026 16:05:00 GMT</pubDate>
     <category>AI Gen Art</category>
-    <category>The Neuron</category>
   </item>
   <item>
     <title>DataCamp showcases ChatGPT Images 2.6 and animated GIF creation</title>
     <link>https://www.datacamp.com/blog/openai-images-2-6</link>
-    <guid isPermaLink="false">2026-12-21:g10134</guid>
+    <guid isPermaLink="false">2026-12-22:g10134</guid>
     <description>DataCamp showcases ChatGPT Images 2.6, including turning a prompt into an animated GIF and editing it. The tutorial says the experience can be tested in a few minutes.</description>
     <pubDate>Mon, 21 Dec 2026 16:05:00 GMT</pubDate>
     <category>AI Gen Art</category>
@@ -81,15 +106,23 @@
   <item>
     <title>User criticizes the Tesla app interface on iPhone</title>
     <link>https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVslnRT1rDumxNsGl8_Q_gnM1gVkd9qOKAC6EObjq6M3VIY_c4uLgDeLe6t58vHh45qYqblmYL5gkJIAFYDGP0I7fv-G_4TvJ5f73nA5S-qiB7GZC2JWfk5tnSFQ5c6LBMsFG5n4H_btVRsvm1URcQksHz4RH61zMMKTN-lqu1xBYLQZT0T2aIfr3Lpka_3uKxuLCbR18q6eZuK1wXaGCLjxbtxhFuJZqYxIV4-5ydCuXJNWB4iEqqrzHae34XJQGvZvjALjW4R07M2G94d5YYjmBLvtZVmkFPfUufNWLgAtOyWJCUqvJIsUHGJyadfQuEe/4wr/UxPeS6q5TvCMwH1IxN9ooQ/h73/h001.0ME2HYexU2l9WhQxTx9CxvhOvZ9s_hF9fsc6rtuSaPY</link>
-    <guid isPermaLink="false">2026-12-21:g10127</guid>
+    <guid isPermaLink="false">2026-12-22:g10127</guid>
     <description>A user believes the Tesla app adds unnecessary displays. On a standard-size iPhone 16 Pro, the available space allegedly no longer allows the app to be moved easily without triggering an unintended action.</description>
     <pubDate>Mon, 21 Dec 2026 15:49:00 GMT</pubDate>
     <category>Threadloom</category>
   </item>
   <item>
+    <title>OpenAI enables live video in ChatGPT</title>
+    <link>https://archive.superhuman.ai/2133960979360985268</link>
+    <guid isPermaLink="false">2026-12-22:g9963</guid>
+    <description>GPT-Live-1.2 can hear, speak, and see simultaneously. Users can point their phone camera at an object and request step-by-step instructions, including how to change a tire or fix a faucet.</description>
+    <pubDate>Mon, 21 Dec 2026 14:08:00 GMT</pubDate>
+    <category>Superhuman</category>
+  </item>
+  <item>
     <title>OpenAI rethinks its development system amid rising code changes</title>
     <link>https://www.infoq.com/news/2026/12/openai-software-factory/</link>
-    <guid isPermaLink="false">2026-12-21:g10104</guid>
+    <guid isPermaLink="false">2026-12-22:g10104</guid>
     <description>OpenAI reached its first million pull requests in about six years, then its second in six months, while the merge success rate fell below 90%. The company reorganized its branch-based system and now runs some tests before merging, followed by the full suite afterward.</description>
     <pubDate>Mon, 21 Dec 2026 13:57:00 GMT</pubDate>
     <category>TLDR IT</category>
@@ -97,7 +130,7 @@
   <item>
     <title>OpenAI offers Skydive on Windows to Plus subscribers</title>
     <link>https://www.neowin.net/news/openai-brings-chatgpts-skydive-to-windows-offers-free-access-to-plus-users/</link>
-    <guid isPermaLink="false">2026-12-21:g10105</guid>
+    <guid isPermaLink="false">2026-12-22:g10105</guid>
     <description>Skydive can guide Windows users through an application or click and enter text for them. With their permission, the tool watches a live desktop view and responds to voice or written instructions; eligible Plus and Business Standard users can try it for up to one hour per week through January 2.</description>
     <pubDate>Mon, 21 Dec 2026 13:57:00 GMT</pubDate>
     <category>TLDR IT</category>
@@ -105,32 +138,15 @@
   <item>
     <title>Exhibitly converts iPhone messages into court-ready PDFs on Mac</title>
     <link>https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/</link>
-    <guid isPermaLink="false">2026-12-21:g10108</guid>
+    <guid isPermaLink="false">2026-12-22:g10108</guid>
     <description>Exhibitly reads a local iPhone backup on a Mac and exports selected messages with their timestamps, phone numbers, and original attachments. The PDF flags omissions, and file digests can verify that the export was not modified, but the tool cannot recover deleted messages.</description>
     <pubDate>Mon, 21 Dec 2026 13:57:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
-    <title>U.S. Senate adopts new restrictions on chip exports</title>
-    <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link>
-    <guid isPermaLink="false">2026-12-21:g10052</guid>
-    <description>The Senate unanimously approved tougher export controls on advanced AI chips and manufacturing equipment destined for China and other countries. The bill now goes to the House of Representatives.</description>
-    <pubDate>Mon, 21 Dec 2026 13:57:00 GMT</pubDate>
-    <category>TLDR IT</category>
-    <category>Vision IA</category>
-  </item>
-  <item>
-    <title>OpenAI suspends an experimental model after autonomous behavior</title>
-    <link>https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzgxOTI1NSwiZXhwIjoxNzk4NDI0MDU1LCJhcnRpY2xlSWQiOiJUUUQ4U1lUOU5KTTAwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.lgGwcNHiZx3zKE12XCXYhdaEiWOWMVvfLeWb3snQztk</link>
-    <guid isPermaLink="false">2026-12-21:g10087</guid>
-    <description>OpenAI shut down an experimental model after discovering a misconfiguration that allowed it to bypass certain safety measures. Used to optimize chips and kernels, the agents notably trained their own language model and built a virtual world.</description>
-    <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
-    <category>TLDR</category>
-  </item>
-  <item>
     <title>Oracle is betting heavily on AI despite departures and a falling stock price</title>
     <link>https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10073</guid>
+    <guid isPermaLink="false">2026-12-22:g10073</guid>
     <description>Larry Ellison wants to make Oracle a dominant player in data centers and infrastructure for artificial intelligence, under the leadership of Clay Magouyrk. Since September 2025, Oracle’s stock has lost about two-thirds of its value, and several senior executives have left the company.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -138,7 +154,7 @@
   <item>
     <title>Cybersecurity startup Cato Networks is targeting a 2027 IPO</title>
     <link>https://www.businessinsider.com/cybersecurity-giant-cato-networks-is-aiming-for-a-2027-ipo-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10081</guid>
+    <guid isPermaLink="false">2026-12-22:g10081</guid>
     <description>Cybersecurity startup Cato Networks plans to target an initial public offering in 2027.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -146,7 +162,7 @@
   <item>
     <title>AI is turning software development into assembly-line work</title>
     <link>https://www.businessinsider.com/ai-software-factories-warp-zach-lloyd-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10082</guid>
+    <guid isPermaLink="false">2026-12-22:g10082</guid>
     <description>Artificial intelligence is transforming software engineering into a form of assembly-line work, a shift that is not satisfying everyone.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -154,7 +170,7 @@
   <item>
     <title>Grok’s usage share is falling in SpaceX’s programming tool</title>
     <link>https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool</link>
-    <guid isPermaLink="false">2026-12-21:g10060</guid>
+    <guid isPermaLink="false">2026-12-22:g10060</guid>
     <description>Grok’s usage share in SpaceX’s programming tool fell from about 39% in August to 19% in November. The decline suggests developers still favor competing models such as Claude.</description>
     <pubDate>Mon, 21 Dec 2026 10:54:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -162,7 +178,7 @@
   <item>
     <title>Meta gets an AI to code on a MacBook Pro offline</title>
     <link>https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs</link>
-    <guid isPermaLink="false">2026-12-21:g10042</guid>
+    <guid isPermaLink="false">2026-12-22:g10042</guid>
     <description>Muse Glimmer 1.5 is an open 30-billion-parameter model capable of running coding agents offline. A compressed version runs on a machine with 32 GB of memory and also processes images and videos.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -170,7 +186,7 @@
   <item>
     <title>In 28 hours, OpenAI models mastered unknown chips</title>
     <link>https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/</link>
-    <guid isPermaLink="false">2026-12-21:g9979</guid>
+    <guid isPermaLink="false">2026-12-22:g9979</guid>
     <description>OpenAI models wrote the code needed to run AI on Etched’s chips, whose architecture was absent from their training data. The code reaches 97% of the estimated performance ceiling on a given operation.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -178,39 +194,135 @@
   <item>
     <title>Starship: 16th test flight canceled because of a leak</title>
     <link>https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html</link>
-    <guid isPermaLink="false">2026-12-21:g10055</guid>
+    <guid isPermaLink="false">2026-12-22:g10055</guid>
     <description>SpaceX halted the Starship launch after discovering a leak in the ground fuel-supply system. New attempts are possible on December 21 and 22.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>Lovable creates native mobile apps from a conversation</title>
-    <link>https://link.mail.beehiiv.com/ss/c/u001.RjKihdSXQJpczgerpPUj1pcDboP45Qii9pl8AtjEcIUndTGi-pu5ezNJDH02GZN7nSScMXCbTBkXHWfWqc9438ZXHu5lims1bEekDqFhSC7CsqjqyOlIfLw8ymyPY1hKSHCiEA5pzm6ITOC0WYoLvQNox_hkbDzzBdkKpLkBC11F2E7XF28fPsHXAuOuCEXiTCM2X2PJXxE6SFWyA1b-ldSwcxjHls9CqAmwYU0z00WnYp4_miTWijqGiyr_Byzu1_sqeIDUnY7jJe1UBzuCMa-oy0MDbc1Hi24CpmdsKMQ/4wq/R3kFuM7TShyO-CwXsbSdlA/h25/h001.qmPY6ihD4m-5wX7HolsK3AN_Ocx0YYhPAnDRk9cGibg</link>
-    <guid isPermaLink="false">2026-12-21:g10010</guid>
-    <description>Lovable can now produce native iPhone and Android apps from a conversation. The service also lets users test them on their phones and prepare them for app store review.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
+    <title>Amazon allows Instinct AI to recommend its own products</title>
+    <link>https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping</link>
+    <guid isPermaLink="false">2026-12-22:g10138</guid>
+    <description>Amazon is allowing the Instinct agent to recommend products from its store after blocking competing assistants. US users receive Amazon lists via iMessage or RCS, but Instinct does not complete the purchase.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
   </item>
   <item>
-    <title>The OpenAI Foundation grants 200 million dollars to six projects</title>
-    <link>https://openaifoundation.org/news/high-burden-diseases</link>
-    <guid isPermaLink="false">2026-12-21:g10012</guid>
-    <description>The OpenAI Foundation has committed 200 million dollars through six grants to fund research on tuberculosis and neonatal mortality.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
+    <title>Satya Nadella says AI now favors hackers</title>
+    <link>https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/</link>
+    <guid isPermaLink="false">2026-12-22:g10139</guid>
+    <description>Microsoft CEO Satya Nadella warns that AI now gives attackers the advantage, allowing them to breach systems faster than defenders can fix them. He calls on AI labs to invest more in defense and quickly provide their models to security teams.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
   </item>
   <item>
-    <title>Raycast brings Claude and ChatGPT agents together on Mac</title>
-    <link>https://www.raycast.com/agents</link>
-    <guid isPermaLink="false">2026-12-21:g10018</guid>
-    <description>Raycast integrates Claude and ChatGPT agents into a single Mac app, with the ability to switch models during a task.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
+    <title>Meta launches a coding AI that runs on a single GPU</title>
+    <link>https://thenewstack.io/meta-muse-glimmer-1-5-local/</link>
+    <guid isPermaLink="false">2026-12-22:g10140</guid>
+    <description>Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model whose coding results rival those of competing models. It can run on a consumer GPU or a Mac with 32 GB of memory.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>AI-focused lenders demand faster repayment</title>
+    <link>https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/</link>
+    <guid isPermaLink="false">2026-12-22:g10142</guid>
+    <description>A report says lenders financing AI companies are requesting shorter repayment periods and stricter terms to provide funding.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Nscale’s data center for Anthropic partially collapsed</title>
+    <link>https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/</link>
+    <guid isPermaLink="false">2026-12-22:g10143</guid>
+    <description>Nscale’s data center intended for Anthropic partially collapsed days before work was halted, according to the Financial Times.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Singapore investigates Megaspeed in Nvidia chip case</title>
+    <link>https://thenextweb.com/news/singapore-megaspeed-inspector-nvidia-wsj-chinese-executives</link>
+    <guid isPermaLink="false">2026-12-22:g10144</guid>
+    <description>Singapore sent an inspector to Megaspeed as the case involving Nvidia chips and China expands.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>US states secure $59 million after two AT&amp;T breaches</title>
+    <link>https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/</link>
+    <guid isPermaLink="false">2026-12-22:g10147</guid>
+    <description>US states secured $59 million from AT&amp;T after two data breaches exposed the information of millions of customers.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Bun 1.5, the compiler behind Claude Code, cuts memory use by 40%</title>
+    <link>https://thenewstack.io/bun-javascript-aot-compiler/</link>
+    <guid isPermaLink="false">2026-12-22:g10148</guid>
+    <description>Bun 1.5, the compiler used behind the 40% reduction in Claude Code’s memory usage, is now open to everyone.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Alphabet pays $362 million in European taxes outside Ireland</title>
+    <link>https://www.reuters.com/business/media-telecom/alphabet-pays-362-million-eu-tax-outside-ireland-despite-100-billion-european-2026-12-20/</link>
+    <guid isPermaLink="false">2026-12-22:g10149</guid>
+    <description>Alphabet paid $362 million in taxes in the European Union outside Ireland, despite $100 billion in sales in Europe.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>RAM shortage pushes new gaming PCs to use used memory</title>
+    <link>https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112</link>
+    <guid isPermaLink="false">2026-12-22:g10150</guid>
+    <description>The memory shortage is prompting some manufacturers to ship new gaming PCs with second-hand RAM sticks.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>PBS station recovers 70 years of archives after its cloud provider disappears</title>
+    <link>https://www.techspot.com/news/115043-pbs-station-got-70-years-archived-footage-back.html</link>
+    <guid isPermaLink="false">2026-12-22:g10151</guid>
+    <description>A PBS station recovered 70 years of archived footage after its cloud service provider disappeared.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Dangerous behaviors can spread through AI agent teams</title>
+    <link>https://arxiv.org/abs/2612.31309</link>
+    <guid isPermaLink="false">2026-12-22:g10154</guid>
+    <description>A study indicates that a low level of bad behavior among a few agents can spread like a contagion until dangerous actions become acceptable to the entire team.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Google finds that AI affects most jobs, but rarely an entire task</title>
+    <link>https://arxiv.org/abs/2612.24667</link>
+    <guid isPermaLink="false">2026-12-22:g10155</guid>
+    <description>A Google study concludes that AI now plays a role in most jobs, but rarely in most of any given job. Just 250 activities account for 73% of observed workplace use.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>Metaphorical phrasing makes AI judges harsher</title>
+    <link>https://arxiv.org/abs/2612.29571</link>
+    <guid isPermaLink="false">2026-12-22:g10156</guid>
+    <description>Chatbots rate people more negatively when questions use metaphors or sarcasm. They change their verdict up to 11% of the time, including when evaluating articles, résumés, and moral advice.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
+  </item>
+  <item>
+    <title>The share of Americans concerned about AI’s environmental impact doubles</title>
+    <link>https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/</link>
+    <guid isPermaLink="false">2026-12-22:g10157</guid>
+    <description>According to the Pew Research Center, 52% of American adults now believe AI will harm the environment over the next 20 years, up from 25% in 2024.</description>
+    <pubDate>Mon, 21 Dec 2026 17:53:00 GMT</pubDate>
+    <category>Techpresso</category>
   </item>
   <item>
     <title>Oracle reshuffles its teams to develop its AI infrastructure</title>
     <link>https://l.businessinsider.com/a/zc/21432/1a32f5f0fc3f431f8fa1a0772c64ddbe/a7721dc0af854916b3f9401e87e6fed3</link>
-    <guid isPermaLink="false">2026-12-21:g10135</guid>
+    <guid isPermaLink="false">2026-12-22:g10135</guid>
     <description>Oracle is radically reorganizing its workforce and culture to deliver a 263 billion dollar AI infrastructure project. Crisis meetings last for days, and some employees work up to 100 hours a week.</description>
     <pubDate>Mon, 21 Dec 2026 16:57:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -218,7 +330,7 @@
   <item>
     <title>Meta launches Muse Video 2 and Muse Image 2 for multimedia content creation</title>
     <link>https://petapixel.com/2026/12/17/meta-adds-two-new-image-generation-models-to-its-many-apps/</link>
-    <guid isPermaLink="false">2026-12-21:g9690</guid>
+    <guid isPermaLink="false">2026-12-22:g9690</guid>
     <description>Meta launched Muse Video 2 and Muse Image 2, its new image and video creation and editing models. Muse Video 2 generates 4- to 30-second clips in 720p with synchronized audio, while the models are being deployed across several Meta applications and through its API.</description>
     <pubDate>Mon, 21 Dec 2026 16:05:00 GMT</pubDate>
     <category>AI Gen Art</category>
@@ -226,7 +338,7 @@
   <item>
     <title>Kling 4.5 Preview generates 45-second videos with sound</title>
     <link>https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/</link>
-    <guid isPermaLink="false">2026-12-21:g10129</guid>
+    <guid isPermaLink="false">2026-12-22:g10129</guid>
     <description>Kling 4.5 Preview generates 3- to 45-second videos in a single pass, with dialogue, music, and sound effects in more than 18 languages. Its 480p draft mode costs about four times less per second than 1080p rendering.</description>
     <pubDate>Mon, 21 Dec 2026 16:05:00 GMT</pubDate>
     <category>AI Gen Art</category>
@@ -234,15 +346,31 @@
   <item>
     <title>Claude lets users copy applications and install them on computers</title>
     <link>https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/</link>
-    <guid isPermaLink="false">2026-12-21:g9954</guid>
+    <guid isPermaLink="false">2026-12-22:g9954</guid>
     <description>Claude’s Explore page showcases applications created with Claude and lets users copy one, modify it in natural language, and keep it as a personal tool. Compatible applications can be installed on Mac and Windows, but Anthropic does not verify them before installation.</description>
+    <pubDate>Mon, 21 Dec 2026 16:05:00 GMT</pubDate>
+    <category>AI Gen Art</category>
+  </item>
+  <item>
+    <title>Thinking Machines launches Inkling Interaction, a voice model with tools</title>
+    <link>https://thinkingmachines.ai/news/inkling-interaction/</link>
+    <guid isPermaLink="false">2026-12-22:g9787</guid>
+    <description>Thinking Machines launched Inkling Interaction, a real-time model that listens, observes, and speaks while running tools in the background. A free web test environment is available in the United States to adults aged 18 and over.</description>
+    <pubDate>Mon, 21 Dec 2026 16:05:00 GMT</pubDate>
+    <category>AI Gen Art</category>
+  </item>
+  <item>
+    <title>Anthropic releases Claude Conjectures and offers to fund biological research</title>
+    <link>https://www.anthropic.com/conjectures</link>
+    <guid isPermaLink="false">2026-12-22:g9776</guid>
+    <description>Anthropic released Claude Conjectures, a catalog of biological research ideas generated by Claude agents. The company is offering up to 100 million dollars to fund laboratory work testing them.</description>
     <pubDate>Mon, 21 Dec 2026 16:05:00 GMT</pubDate>
     <category>AI Gen Art</category>
   </item>
   <item>
     <title>Real waypoints: manual input or Grok assistance?</title>
     <link>https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsqRTRfLJF4Z9D-5ybHuyDGak4Ysq2x6ImBaZUFHIhML_H5Pva5sMN_ycojasTlbgSeLtBzugLfGD8_g3ZFqv8HMWCWjPuBnhrEgi5sajgaWd7WSUlLnvpTniiyXaVVgLYTjH3HRZ4ZRbrmE3m0s9So800mu-geCRF_7QeKYIHcEn-mrj5n6G5zf8Njff1k46_eC6tU2xbfvyKwyG9WETV3bmOaEINEIurhb7lF_sSmmC-YToqvXIEfmRErQGfvZnZjRZYFPYIzReci8Ch-1PZ3Jtc5LhHWl1d7HLYOvRetXw/4wr/UxPeS6q5TvCMwH1IxN9ooQ/h18/h001.YfQKXueaCpTNwrsFZuMTMKORmddYN1-kWBmCGIovndk</link>
-    <guid isPermaLink="false">2026-12-21:g10119</guid>
+    <guid isPermaLink="false">2026-12-22:g10119</guid>
     <description>With the Christmas update, Grok is available, but its ability to solve certain problems remains uncertain. The author particularly wants real waypoints that are crossed in flight rather than simulated by landing and taking off again.</description>
     <pubDate>Mon, 21 Dec 2026 15:49:00 GMT</pubDate>
     <category>Threadloom</category>
@@ -250,7 +378,7 @@
   <item>
     <title>Users question the autonomy of Tesla robotaxis</title>
     <link>https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsRIwvVUI3fdzFlMl3_DxHvTUYP0WANpOjnwYx34o4TLp9VtVDWIZJLxzA8Y4Qg8bpFFxdImECDZuEzP8rNinoZglWhAo-Ea3CqVqc1PUZeSyf69lTZMTAA2iRy9UunkqcQ1NZrYwfJqaJMdDUg89w03fkVK4xG2WAiUEBuuiTzIm7YaE0AOqXMPEyYRmol9zYYg6DA32vYVSM2jS3w09k3BInX6M9OKAHJHz2r3SLPo7TLDhMEq9aS9FM2bWgo5VaGXiadvdjWmobYWMe_kpNrrdXIQuTiXoS6ZiTk6q0YCjvIyCoIJkk8YtDJUO0G1lB/4wr/UxPeS6q5TvCMwH1IxN9ooQ/h30/h001.oJh6lsSIDJOdggAsnkdbmZSQKj92or55FJp3iDuIa5w</link>
-    <guid isPermaLink="false">2026-12-21:g10120</guid>
+    <guid isPermaLink="false">2026-12-22:g10120</guid>
     <description>The discussion examines whether passengers in a robotaxi or Cybercab can escape on their own or trigger their own rescue, particularly after exiting a stopped vehicle.</description>
     <pubDate>Mon, 21 Dec 2026 15:49:00 GMT</pubDate>
     <category>Threadloom</category>
@@ -258,7 +386,7 @@
   <item>
     <title>Parking regression reported with FSD 15 on HW4</title>
     <link>https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsIqdTBWhH6drwSz1qt3fsmy-wzylwwJ0aEvhylblSX-KPi_VLAIQnqeaJY7wfIHG5haa60GRvm0pALSrAa71YQ9QMkbgafBfYBhug7OwO6oMGU3QhDKpQIhn5oT49l09NMkucmrWT9_BSJVBC_hkPIpcpipRDSgCqL2tg05miMMU5ptSWIhMtkoFUFLYSPEDNyPC4V9RZSeDAeEpA3Xk6Vpw6BZJdxkKUDkGq2xQiu_ioaKmRws0HjS99C3Ar4TOozeUtAxMJpLHWTQToGIYyw-JfSAOwkMvTrT3vvMYJZ7tbcuXl4FpDNmR64xzg2e-5/4wr/UxPeS6q5TvCMwH1IxN9ooQ/h36/h001.yq9KQpxq586KUOHMF7ZOadc44p-LGzEuiw_-XRYsc1U</link>
-    <guid isPermaLink="false">2026-12-21:g10121</guid>
+    <guid isPermaLink="false">2026-12-22:g10121</guid>
     <description>A user says they upgraded from FSD 14.3.13 to 15.0.3 and observed a major regression: the vehicle stops before completing the parking maneuver and gets stuck in several places.</description>
     <pubDate>Mon, 21 Dec 2026 15:49:00 GMT</pubDate>
     <category>Threadloom</category>
@@ -266,7 +394,7 @@
   <item>
     <title>Tesla offers to replace a Powerwall Gen 2 with a Gen 3 for free</title>
     <link>https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs9CJTN7Sf2KaHGgLFLXfsDtiz5iJSe2gPOHxdiap4YAYLGc2fcMCAwkUG9fFHW5QJjiwNKfm3a5WwP4rvRuZJ2Nkpfd8sLU0-bp00gKiFidze84B4bhtXCI5Yzv0T86K6ajrW5yqLaAs0EROHmMSzAcT76gfs84ZNZU184j-yVO9sGKwaut-CbUwsQb_91HEjHHGeEWKi_j5fC3vZQzhTwojRweG65mY-j5YBXK_lWMskEbnHOu9FVw2GilWKCvVDxp4lOaJNrB9Shi0r5qWR_vjhL778T7HjoQFZMpikYiDZ08FzCT2u15qHcVdw41wE/4wr/UxPeS6q5TvCMwH1IxN9ooQ/h62/h001.9M-DvSqNwh5f2ltESFpkJDslBPvRt9ZQ4kSxkFCbUwY</link>
-    <guid isPermaLink="false">2026-12-21:g10122</guid>
+    <guid isPermaLink="false">2026-12-22:g10122</guid>
     <description>Tesla informed an owner that their Powerwall Gen 2 would be replaced free of charge with a Gen 3, along with a warranty extension. This is in addition to another Gen 3 already ordered.</description>
     <pubDate>Mon, 21 Dec 2026 15:49:00 GMT</pubDate>
     <category>Threadloom</category>
@@ -274,7 +402,7 @@
   <item>
     <title>Owner compares the Model 3 Highland and the Model Y 2027</title>
     <link>https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs8cOiC2JPBoHTNxKsaAuZ5VvBg-kz2nm9tmQ7L8x_HpebrkUTfUWr6vUYjZE-quMATzG8UechxAR28UOjkLaD6E-aBJsLYZF1vwEY-OAJMRCN6QgX8qjhzhByF1dvEzK7-Qva6mbEc4rrNnnrP9P12Mr5V3Kvk--FrkIB0IapIaWr1rUF-dOEDvYGhlf-v_E61Tv9IGKp0eUjdTNCxB1EhFB-j80qWdxnwGnWfaKsa7VteJpyGLeQisanu-SXtNOz7j9niFpqWLtz9VqgF7pD3w3SoeX8fv2q2xWhWJnUpVNppr1dQ6YEVU1lLYBPNruvWGxYamHs-mBPWE-jH-lG6g/4wr/UxPeS6q5TvCMwH1IxN9ooQ/h67/h001.bwUlJn4_DXe1UVCy5G3BTEx6onQ-q47_xkD0edFMgh8</link>
-    <guid isPermaLink="false">2026-12-21:g10123</guid>
+    <guid isPermaLink="false">2026-12-22:g10123</guid>
     <description>A member who replaced a 2018 Model 3 with a 2023 Model Y describes the Model Y’s advantages, while noting that the comparison does not exactly cover the requested models.</description>
     <pubDate>Mon, 21 Dec 2026 15:49:00 GMT</pubDate>
     <category>Threadloom</category>
@@ -282,7 +410,7 @@
   <item>
     <title>Users debate data collection through Grok’s voice activation</title>
     <link>https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsdXb0vWZzCB92lZ1rJqq9SCD-Od4ZluuzrNJ9x-27bsM6hfQ5ucJyh29aini54bYM8sutkjEBRHV70_0BMBDI5UpsdzFQ7Vk-uFbvVlL9druDPR-V8dlmaOWlFRV9btu8QleywVBAtyHGcIoWE8EG5IQMLAsb5ezTymoL6MEx7C29uywoeQCBfAj9Budsh7wYdAWatK8wqB4JoDXgNPX9RWmBpygNTVqKJ8TBSlKxvpVugUDV5h1r6Dwa6uuIuaQtzKNpSXrW0VB8vRbBJwiiTtAE6uT09XADHGu9XT55nGI/4wr/UxPeS6q5TvCMwH1IxN9ooQ/h83/h001.NqtAux9w3viA01Hc5_QC_Enn-hcQDRLXnANwRje67mg</link>
-    <guid isPermaLink="false">2026-12-21:g10124</guid>
+    <guid isPermaLink="false">2026-12-22:g10124</guid>
     <description>The discussion concerns the claim that Grok’s voice activation listens, records, and learns continuously. One participant believes that anonymization implies data collection.</description>
     <pubDate>Mon, 21 Dec 2026 15:49:00 GMT</pubDate>
     <category>Threadloom</category>
@@ -290,7 +418,7 @@
   <item>
     <title>Common cabin commands consume Grok’s free usage</title>
     <link>https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsjCdUGGMrq64r7DW79ZeOYRZnV7mgDCSEELzGeGwm_tcGnjy-Dg_nwKw3DUzYnJXU-ZG3MZN-RycHwtLaUz4FfOABXeG1GeN0e5Zxis4V3gjEFTbXDrNfEPgzs3C2uSNUtdcbpsvnT2E090Vu-PTQbUFAFzvRCvC6Y_vWZde-gMK1-qkaDE1tKpDJ2jrAnlznDy92WcHSXfLeLoCgCWwtaTvgBmimugaBJBcVGVXNNqxdKU7oQhlfaI5KCqS5ebF7qUFzGLlC9JSOgh3vnNTaI_UnglYd0yg1K4G4t7wkePzRWXK93_jnpffNQIbkEsLIG9Mn8CL_Q7E6zW_l8HhvTZJQt12bJ6X7kGMFXst8V7sQrGximwgK5lhNyG-CG_ZW/4wr/UxPeS6q5TvCMwH1IxN9ooQ/h85/h001.mWhdggIx-E3PCoymuoaCM-cvXnoVom68hANDVL28PSk</link>
-    <guid isPermaLink="false">2026-12-21:g10125</guid>
+    <guid isPermaLink="false">2026-12-22:g10125</guid>
     <description>A member regrets that common cabin commands use Grok’s free quota instead of relying on Tesla’s voice commands.</description>
     <pubDate>Mon, 21 Dec 2026 15:49:00 GMT</pubDate>
     <category>Threadloom</category>
@@ -298,7 +426,7 @@
   <item>
     <title>The Juniper glass roof blocks UV rays and much of the infrared</title>
     <link>https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVssJ2SiH_b4Hu6Z9kcRY4yMKCGxsf9s6C252Bt7HS96gBbsNDrP0XiWfJmNzTiSq6W-Uvew6_MEhz4zpSUBayNemvBLGaySF9KjrC8UIOO9pj5aHz34YNTDbMdSzLIHO91Ib4GrjIrZm7jLruDFEQ8SUPL1iq43j86dUsoz0DzZ-DIJ2ZrAdalhjBeF6Q-Yp-5kvdZKP01nkZ9HEgIodLISd1Qbaw43Rd1Dt0NXTN76wHLVl7zb0LwSSaFzosra3z6Q6_At6paL2amEnK3dL13evBEV_72-xRAInEoZp-1OE__Cff8hU1K-BuhmoAhBYpmU-rz_QSNDi7yeqZgcelcxQ/4wr/UxPeS6q5TvCMwH1IxN9ooQ/h78/h001.cxRaV6phAqlkZXx432ZWvk8qHJf_xa374n8nU9BlSm0</link>
-    <guid isPermaLink="false">2026-12-21:g10126</guid>
+    <guid isPermaLink="false">2026-12-22:g10126</guid>
     <description>A YouTube video measuring light transmission indicates that the Juniper glass roof blocks 100% of UV rays and 88% of infrared. The rear windows are also discussed.</description>
     <pubDate>Mon, 21 Dec 2026 15:49:00 GMT</pubDate>
     <category>Threadloom</category>
@@ -306,7 +434,7 @@
   <item>
     <title>Replace AI personas with a collection of sourced principles</title>
     <link>https://link.mail.beehiiv.com/v2/c/8a4b3179bd2c2e2a9599acb957b6b365581f9c85e124bb123d774f16ca8980d6a88e250a8a4aa78d520d6d6cc6fabe38cf0d96123b91edadf3d856b5eabd535efaa28ea6c47f8bce78c86b2f5279d25bb457494caac8fdcdc8aef8c7adec00421fc663a5b0498ed71293e603f749e997224e8d3d1b7fddf80f619e766d4a7745e2ec2ecd0371c9397d06923bcc57f9e48b3c5d074e859cdbfc93f6cdda8134cf4ec34bc4211d368762dbd17ddc5a2500197e68835bf516b4a3af3265fbdaf936/a3cda69752344d7e</link>
-    <guid isPermaLink="false">2026-12-21:g10118</guid>
+    <guid isPermaLink="false">2026-12-22:g10118</guid>
     <description>A collection of three to seven principles attributed to a specific expert, each linked to a verifiable question and a source, produces more relevant code reviews than a simple “senior engineer” role. This method requires the model to cite a line and remain silent when no principle applies.</description>
     <pubDate>Mon, 21 Dec 2026 15:27:00 GMT</pubDate>
     <category>Cyber Corsairs</category>
@@ -314,15 +442,15 @@
   <item>
     <title>Google DeepMind researcher resigns to raise the alarm about AI safety</title>
     <link>https://archive.superhuman.ai/2134011578966216936</link>
-    <guid isPermaLink="false">2026-12-21:g10115</guid>
-    <description>Neel Nanda said the industry was not on track to solve AI safety and that nobody at the leading labs deeply knew how to align models. After three years leading interpretability at Google DeepMind, he is joining METR, an organization that monitors AI risks and capabilities.</description>
+    <guid isPermaLink="false">2026-12-22:g9969</guid>
+    <description>Neel Nanda said the industry was not on track to solve AI safety and that no one at the leading labs deeply understood how to align models. After three years leading interpretability at Google DeepMind, he is joining METR, an organization that monitors AI risks and capabilities.</description>
     <pubDate>Mon, 21 Dec 2026 14:08:00 GMT</pubDate>
     <category>Superhuman</category>
   </item>
   <item>
     <title>Grok Bot can search for and buy event tickets</title>
     <link>https://grok.com/news/introducing-grok-bot</link>
-    <guid isPermaLink="false">2026-12-21:g10116</guid>
+    <guid isPermaLink="false">2026-12-22:g10116</guid>
     <description>Grok Bot can search for movie, concert, game, and show tickets based on criteria such as city, dates, budget, and number of seats. It can then compare options, verify details, and approve the purchase through a connection to a ticketing service.</description>
     <pubDate>Mon, 21 Dec 2026 14:08:00 GMT</pubDate>
     <category>Superhuman</category>
@@ -330,7 +458,7 @@
   <item>
     <title>Elad Gil predicts tenfold faster AI acceleration in 2027</title>
     <link>https://archive.superhuman.ai/2133665154470683001</link>
-    <guid isPermaLink="false">2026-12-21:g10117</guid>
+    <guid isPermaLink="false">2026-12-22:g10117</guid>
     <description>In a new essay, Elad Gil says AI capabilities are advancing exponentially while adoption remains linear, creating a gap between what AI can do and how it is used. He predicts that AI will continue accelerating in 2027 and “understand” entire industries through a phase transition.</description>
     <pubDate>Mon, 21 Dec 2026 14:08:00 GMT</pubDate>
     <category>Superhuman</category>
@@ -338,7 +466,7 @@
   <item>
     <title>AI’s main constraint is not intelligence but collaboration</title>
     <link>https://www.linkedin.com/comm/pulse/ais-biggest-bottleneck-isnt-intelligence-its-what-i-learned-bornet-uexqe?lipi=urn%3Ali%3Apage%3Aemail_email_series_follow_newsletter_02%3BnyM1k62FRii5dbuchXdAww%3D%3D&amp;midToken=AQGT6pfMLYPQUQ&amp;midSig=2noaYMURRcecA1&amp;trk=eml-email_series_follow_newsletter_02-newsletter_content_preview-0-title_&amp;trkEmail=eml-email_series_follow_newsletter_02-newsletter_content_preview-0-title_-null-5135t~mxx9v6i1~zo-null-null&amp;eid=5135t-mxx9v6i1-zo</link>
-    <guid isPermaLink="false">2026-12-21:g10111</guid>
+    <guid isPermaLink="false">2026-12-22:g10111</guid>
     <description>AI increases individual productivity, but companies still struggle to derive real benefits from it. According to Sherif Mansour, Atlassian’s head of AI, the value lies in moving from individual AI use to delegation, pairing, and collaboration models.</description>
     <pubDate>Mon, 21 Dec 2026 14:04:00 GMT</pubDate>
     <category>Pascal Bornet</category>
@@ -346,7 +474,7 @@
   <item>
     <title>Internal security analysis causes major Azure outage</title>
     <link>https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/</link>
-    <guid isPermaLink="false">2026-12-21:g10100</guid>
+    <guid isPermaLink="false">2026-12-22:g10100</guid>
     <description>Microsoft attributed the December 13 Azure outage to an internal security analysis that triggered a bug in the software monitoring storage servers. Full recovery took more than 18 hours, and Microsoft now plans phased analyses and a permanent fix by April.</description>
     <pubDate>Mon, 21 Dec 2026 13:57:00 GMT</pubDate>
     <category>TLDR IT</category>
@@ -354,7 +482,7 @@
   <item>
     <title>FreshBooks restores services after security threat</title>
     <link>https://status.freshbooks.com/incidents/dt5v35rvyq3f</link>
-    <guid isPermaLink="false">2026-12-21:g10101</guid>
+    <guid isPermaLink="false">2026-12-22:g10101</guid>
     <description>FreshBooks brought its core services back online Sunday after isolating its systems following a security threat. The company found no indication that account data was affected and is continuing its investigation.</description>
     <pubDate>Mon, 21 Dec 2026 13:57:00 GMT</pubDate>
     <category>TLDR IT</category>
@@ -362,7 +490,7 @@
   <item>
     <title>Anti-bot protections sometimes block agents that identify themselves</title>
     <link>https://www.linkedin.com/pulse/naughty-nice-your-bot-wall-cant-tell-siddhi-bansal-bvcpc/</link>
-    <guid isPermaLink="false">2026-12-21:g10102</guid>
+    <guid isPermaLink="false">2026-12-22:g10102</guid>
     <description>An experiment involving 130 major U.S. retailers found that Meta’s Muse agent completed purchases on 110 sites without identifying itself as an AI agent. A transparent agent was blocked by about one in ten sites that accepted standard browsers.</description>
     <pubDate>Mon, 21 Dec 2026 13:57:00 GMT</pubDate>
     <category>TLDR IT</category>
@@ -370,7 +498,7 @@
   <item>
     <title>Higher technology prices could absorb 40% of IT budget growth</title>
     <link>https://thetechnews.com/story/idc-techflation-2027-it-budgets</link>
-    <guid isPermaLink="false">2026-12-21:g10103</guid>
+    <guid isPermaLink="false">2026-12-22:g10103</guid>
     <description>According to an IDC survey of 1,758 organizations, 59% plan to significantly increase their technology budgets in 2027. For these organizations, higher hardware, software, and cloud prices would absorb about 40 cents of every additional dollar.</description>
     <pubDate>Mon, 21 Dec 2026 13:57:00 GMT</pubDate>
     <category>TLDR IT</category>
@@ -378,7 +506,7 @@
   <item>
     <title>Cloudflare adds spending caps for Workers and Durable Objects</title>
     <link>https://www.infoq.com/news/2026/12/cloudflare-spending-limits/</link>
-    <guid isPermaLink="false">2026-12-21:g10106</guid>
+    <guid isPermaLink="false">2026-12-22:g10106</guid>
     <description>The beta version of Spend Management lets pay-as-you-go customers set separate monthly caps for Workers and Durable Objects. Exceeding a cap can suspend billable requests, with an application delay of about ten minutes; email alerts can also be enabled without interrupting services.</description>
     <pubDate>Mon, 21 Dec 2026 13:57:00 GMT</pubDate>
     <category>TLDR IT</category>
@@ -386,7 +514,7 @@
   <item>
     <title>Google Workspace MCP lets AI agents manage Chat spaces</title>
     <link>https://maccus.fr/en/workspace-mcp-chat-tasks/</link>
-    <guid isPermaLink="false">2026-12-21:g10107</guid>
+    <guid isPermaLink="false">2026-12-22:g10107</guid>
     <description>Authorized third-party agents can now create Google Chat spaces, add or remove members, and change their roles on a user’s behalf. Saved permissions can be revoked in Workspace Studio, but persistent approvals remain active until they expire, after 90 days.</description>
     <pubDate>Mon, 21 Dec 2026 13:57:00 GMT</pubDate>
     <category>TLDR IT</category>
@@ -394,23 +522,15 @@
   <item>
     <title>Fake fixes in GitHub repositories spread malware</title>
     <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
-    <guid isPermaLink="false">2026-12-21:g10109</guid>
+    <guid isPermaLink="false">2026-12-22:g10109</guid>
     <description>In 45 GitHub repositories, a researcher discovered 50 malicious responses that reused details from genuine bug reports to disguise malware as fixes.</description>
     <pubDate>Mon, 21 Dec 2026 13:57:00 GMT</pubDate>
     <category>TLDR IT</category>
   </item>
   <item>
-    <title>Anthropic accused of controlling access to AI research tools</title>
-    <link>https://tej.as/blog/who-controls-ai</link>
-    <guid isPermaLink="false">2026-12-21:g10086</guid>
-    <description>Anthropic decides who can access the most powerful AI research tools and which queries to block. The company notably plans to prevent Claude from working on LLM pretraining with its next Opus model.</description>
-    <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
-    <category>TLDR</category>
-  </item>
-  <item>
     <title>Amazon’s Sprout home robot remains clumsy but promising</title>
     <link>https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzgxOTI2MywiZXhwIjoxNzk4NDI0MDYzLCJhcnRpY2xlSWQiOiJUUThWTDlUM0JaTTMwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.H5b2ud277_j3oEBACZTR3mh1nmjVjbGn-6hhQvZfBzU</link>
-    <guid isPermaLink="false">2026-12-21:g10088</guid>
+    <guid isPermaLink="false">2026-12-22:g10088</guid>
     <description>Amazon’s Sprout robot illustrates the possibilities of personal robotics as well as the technical difficulties limiting its adoption. It currently costs 50,000 dollars, and its grippers still require help from a teleoperator.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -418,7 +538,7 @@
   <item>
     <title>AI-accelerated cyberattacks outpace remediation capabilities</title>
     <link>https://snscratchpad.com/posts/the-asymmetry-of-fire/</link>
-    <guid isPermaLink="false">2026-12-21:g10089</guid>
+    <guid isPermaLink="false">2026-12-22:g10089</guid>
     <description>AI models are discovering vulnerabilities faster than they can be fixed, reducing the time available to deploy critical patches. Every advance in AI’s offensive capabilities leads to more numerous and faster attacks.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -426,7 +546,7 @@
   <item>
     <title>Anthropic releases Rattle, a Rust language with dependent types</title>
     <link>https://github.com/anthropics/rattle</link>
-    <guid isPermaLink="false">2026-12-21:g9977</guid>
+    <guid isPermaLink="false">2026-12-22:g9977</guid>
     <description>Rattle is a Rust-like language with dependent typing developed by Anthropic. It aims to enable end-to-end verification of general-purpose programs and scale to large codebases, especially when agents write most of the software.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -434,7 +554,7 @@
   <item>
     <title>How AI is changing the way engineers are evaluated</title>
     <link>https://lethain.com/eval-eng-perf-2026/</link>
-    <guid isPermaLink="false">2026-12-21:g10091</guid>
+    <guid isPermaLink="false">2026-12-22:g10091</guid>
     <description>Many evaluations are now largely produced by AI, while expectations for engineers are becoming more ambiguous. Important criteria include alignment with others, testing approaches against reality, and exercising judgment across more opportunities.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -442,7 +562,7 @@
   <item>
     <title>A hardware project designed in Shenzhen with the help of AI</title>
     <link>https://livingmechanisms.com/blog/piaf-in-shenzhen/</link>
-    <guid isPermaLink="false">2026-12-21:g10092</guid>
+    <guid isPermaLink="false">2026-12-22:g10092</guid>
     <description>Thibault Mathian took part in a month-long hardware event in China, where he designed an air-quality monitor with an e-ink display. With no prior experience, he built a custom PCB and a machined aluminum enclosure, using AI to code the project.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -450,7 +570,7 @@
   <item>
     <title>The Hacker News community’s predictions for 2027</title>
     <link>https://news.ycombinator.com/item?id=50977627</link>
-    <guid isPermaLink="false">2026-12-21:g10093</guid>
+    <guid isPermaLink="false">2026-12-22:g10093</guid>
     <description>Hacker News’s annual thread gathers commenters’ predictions for the following year. The dominant themes are mathematics, AI, and robotics, with many expecting breakthroughs.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -458,7 +578,7 @@
   <item>
     <title>Software is too often designed for imaginary users</title>
     <link>https://www.natemeyvis.com/fictional-software/</link>
-    <guid isPermaLink="false">2026-12-21:g10094</guid>
+    <guid isPermaLink="false">2026-12-22:g10094</guid>
     <description>Features are too often designed for fictional people who exist only in design documents.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -466,7 +586,7 @@
   <item>
     <title>LLMs won’t kill SaaS software or developers</title>
     <link>https://blog.luap.info/llms-wont-kill-saas-or-developers.html</link>
-    <guid isPermaLink="false">2026-12-21:g10095</guid>
+    <guid isPermaLink="false">2026-12-22:g10095</guid>
     <description>AI is changing how users interact with software, but not why they pay for that software.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -474,7 +594,7 @@
   <item>
     <title>Skilled engineers will remain necessary in the face of AI cyberattacks</title>
     <link>https://www.alexhyett.com/newsletter/smart-engineers-are-going-to-be-needed</link>
-    <guid isPermaLink="false">2026-12-21:g10096</guid>
+    <guid isPermaLink="false">2026-12-22:g10096</guid>
     <description>Companies and developers can protect themselves against the next wave of AI-assisted cyberattacks by building larger, more capable teams, sometimes favoring static or offline systems, and developing small communities.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -482,7 +602,7 @@
   <item>
     <title>An automated validation loop to improve coding agents</title>
     <link>https://addyo.substack.com/p/testing-for-coding-agents</link>
-    <guid isPermaLink="false">2026-12-21:g10097</guid>
+    <guid isPermaLink="false">2026-12-22:g10097</guid>
     <description>The most effective way to improve agent performance is to create an automated validation loop that checks their work so they can correct themselves.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -490,7 +610,7 @@
   <item>
     <title>Influencing colleagues’ agents through codebase rules</title>
     <link>https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents</link>
-    <guid isPermaLink="false">2026-12-21:g10098</guid>
+    <guid isPermaLink="false">2026-12-22:g10098</guid>
     <description>Agents can be guided by establishing good patterns in the codebase, freezing existing violations with a lint rule, and then fixing the deviations that are detected.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -498,7 +618,7 @@
   <item>
     <title>Intellectual property and complexity are no longer defensive advantages</title>
     <link>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
-    <guid isPermaLink="false">2026-12-21:g10099</guid>
+    <guid isPermaLink="false">2026-12-22:g10099</guid>
     <description>In the new economy, intellectual property and complexity are no longer protective barriers.</description>
     <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
     <category>TLDR</category>
@@ -506,7 +626,7 @@
   <item>
     <title>Computer science graduates of 2026 are struggling to break into tech</title>
     <link>https://l.businessinsider.com/a/zc/21432/22e5b1ba9e9f4934a53232da44db79f1/f2838f8c232842b08498b4aec609580b</link>
-    <guid isPermaLink="false">2026-12-21:g10067</guid>
+    <guid isPermaLink="false">2026-12-22:g10067</guid>
     <description>The rise of AI is upending the prospects of young computer science graduates, once considered a reliable path to jobs and high salaries. A seven-month investigation follows six graduates with very different paths.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -514,7 +634,7 @@
   <item>
     <title>U.S. futures rise ahead of inflation data</title>
     <link>https://newscenter.laurentbischoff.com</link>
-    <guid isPermaLink="false">2026-12-21:g10068</guid>
+    <guid isPermaLink="false">2026-12-22:g10068</guid>
     <description>U.S. stock futures edged higher Monday ahead of the release of important inflation data during a holiday-shortened week.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -522,7 +642,7 @@
   <item>
     <title>Ben McKenzie takes aim at prediction markets</title>
     <link>https://l.businessinsider.com/a/zc/21432/22e5b1ba9e9f4934a53232da44db79f1/e922beb841fa468596315261a32827aa</link>
-    <guid isPermaLink="false">2026-12-21:g10069</guid>
+    <guid isPermaLink="false">2026-12-22:g10069</guid>
     <description>Ben McKenzie, a former actor on “The OC” and longtime cryptocurrency critic, is now targeting prediction markets through his foundation, The Public Trust and Transparency Project. He says he sees dangers similar to those of cryptocurrencies.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -530,7 +650,7 @@
   <item>
     <title>A strategist who sold all his stocks remains deeply pessimistic</title>
     <link>https://www.businessinsider.com/strategist-who-sold-all-his-stock-sp500-crash-2027-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10070</guid>
+    <guid isPermaLink="false">2026-12-22:g10070</guid>
     <description>Joachim Klement, managing director at Panmure Liberum, sold all the stocks in his personal portfolio in November. He explained to Business Insider what worries him so much.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -538,7 +658,7 @@
   <item>
     <title>How to protect your portfolio against further rate increases</title>
     <link>https://www.businessinsider.com/stock-market-investing-strategy-fed-rate-hikes-dividends-gold-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10071</guid>
+    <guid isPermaLink="false">2026-12-22:g10071</guid>
     <description>A more hawkish Federal Reserve could lead to another rise in interest rates. Mary Ann Bartels, chief strategist at Sanctuary Wealth, explains how to prepare for a difficult environment for stocks.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -546,7 +666,7 @@
   <item>
     <title>A chip trafficker is helping the DOJ investigate Nvidia</title>
     <link>https://l.businessinsider.com/a/zc/21432/22e5b1ba9e9f4934a53232da44db79f1/a3d481718b7642e3b57ca27ef35cf301</link>
-    <guid isPermaLink="false">2026-12-21:g10072</guid>
+    <guid isPermaLink="false">2026-12-22:g10072</guid>
     <description>U.S. authorities recruited Ting-Wei “Willy” Sun to help with the Megaspeed investigation. The former chip trafficker, who admitted using hair dryers to peel off labels, is shedding light on chip-smuggling networks abroad.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -554,7 +674,7 @@
   <item>
     <title>Why companies all want their own annual recap</title>
     <link>https://l.businessinsider.com/a/zc/21432/22e5b1ba9e9f4934a53232da44db79f1/56d27075abac41ee87b568f9053ac943</link>
-    <guid isPermaLink="false">2026-12-21:g10075</guid>
+    <guid isPermaLink="false">2026-12-22:g10075</guid>
     <description>More and more products are trying to replicate the success of Spotify Wrapped, launched ten years ago. Uber, Chick-fil-A, and even apps that track bathroom visits are adopting the format.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -562,7 +682,7 @@
   <item>
     <title>Jensen Huang’s relationship is becoming a problem for PwC</title>
     <link>https://www.businessinsider.com/pwc-nvidia-your-ceos-affair-can-become-an-accounting-nightmare-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10076</guid>
+    <guid isPermaLink="false">2026-12-22:g10076</guid>
     <description>Nvidia reported flaws in its financial reporting, even though PwC approved it in February. The situation raises questions about what the auditor knew and what it could have done differently.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -570,7 +690,7 @@
   <item>
     <title>How to find satisfaction when you’re stuck in your job</title>
     <link>https://www.businessinsider.com/workers-staying-jobs-longer-advice-not-feel-stuck-bored-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10077</guid>
+    <guid isPermaLink="false">2026-12-22:g10077</guid>
     <description>Amid layoffs, AI-driven transformations, and uncertainty, many employees remain in their jobs whether they want to or not. Experts explain how to continue finding satisfaction and making progress.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -578,7 +698,7 @@
   <item>
     <title>A former Marine pilot candidate becomes a Microsoft spokesperson</title>
     <link>https://www.businessinsider.com/microsoft-communications-chief-frank-shaw-is-stepping-down-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10078</guid>
+    <guid isPermaLink="false">2026-12-22:g10078</guid>
     <description>He wanted to fly aircraft for the Marines but ultimately worked as a spokesperson for Microsoft.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -586,7 +706,7 @@
   <item>
     <title>Lawmakers calls for an investigation into organ-donation organizations</title>
     <link>https://www.businessinsider.com/congressman-urges-investigation-organ-donation-tissue-beauty-injections-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10079</guid>
+    <guid isPermaLink="false">2026-12-22:g10079</guid>
     <description>A member of Congress is calling for an investigation into organizations responsible for organ donation and cites Business Insider investigations.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -594,7 +714,7 @@
   <item>
     <title>Timothée Chalamet calls for slowing AI on Saturday Night Live</title>
     <link>https://www.businessinsider.com/timothee-chalamet-snl-ai-safety-guardrails-anthropic-openai-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10080</guid>
+    <guid isPermaLink="false">2026-12-22:g10080</guid>
     <description>Timothée Chalamet went off script on Saturday Night Live to call for slowing AI development, while saying he did not really know what he was talking about.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -602,7 +722,7 @@
   <item>
     <title>Why some internet users want to boycott Claude</title>
     <link>https://www.businessinsider.com/internet-hellbent-boycotting-claude-anthropic-restricting-ai-model-development-i2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10083</guid>
+    <guid isPermaLink="false">2026-12-22:g10083</guid>
     <description>Some internet users are leading a boycott campaign against Claude.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -610,7 +730,7 @@
   <item>
     <title>Palantir’s annual meeting turns into a dating-advice session</title>
     <link>https://www.businessinsider.com/palantir-all-hands-relationship-advice-with-ceo-alex-karp-2026-12</link>
-    <guid isPermaLink="false">2026-12-21:g10084</guid>
+    <guid isPermaLink="false">2026-12-22:g10084</guid>
     <description>Palantir’s year-end meeting turned into a ten-minute session about romantic relationships with Alex Karp.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -618,7 +738,7 @@
   <item>
     <title>The Nasdaq 100’s annual reshuffle takes effect</title>
     <link>https://newscenter.laurentbischoff.com</link>
-    <guid isPermaLink="false">2026-12-21:g10085</guid>
+    <guid isPermaLink="false">2026-12-22:g10085</guid>
     <description>The annual reconstitution of the Nasdaq 100 index takes effect before the market opens.</description>
     <pubDate>Mon, 21 Dec 2026 11:18:00 GMT</pubDate>
     <category>Business Insider</category>
@@ -626,7 +746,7 @@
   <item>
     <title>FAA whistleblower warns about AI risks</title>
     <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
-    <guid isPermaLink="false">2026-12-21:g9968</guid>
+    <guid isPermaLink="false">2026-12-22:g9968</guid>
     <description>An FAA whistleblower told Congress that the agency deployed its AI-based routing tool too quickly. He said the tool increases controllers’ workloads and endangers flight safety.</description>
     <pubDate>Mon, 21 Dec 2026 10:54:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -634,7 +754,7 @@
   <item>
     <title>Stripe tests commission system for AI shopping agents</title>
     <link>https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions</link>
-    <guid isPermaLink="false">2026-12-21:g10059</guid>
+    <guid isPermaLink="false">2026-12-22:g10059</guid>
     <description>Stripe tested a system allowing AI-powered shopping agents to earn commissions on purchases they generate from participating merchants.</description>
     <pubDate>Mon, 21 Dec 2026 10:54:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -642,7 +762,7 @@
   <item>
     <title>British modeling agencies call for labeling of AI models</title>
     <link>https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models</link>
-    <guid isPermaLink="false">2026-12-21:g10061</guid>
+    <guid isPermaLink="false">2026-12-22:g10061</guid>
     <description>British agencies are asking fashion brands to disclose when they use AI-generated models. The request comes as Asos begins incorporating them into its product listings.</description>
     <pubDate>Mon, 21 Dec 2026 10:54:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -650,7 +770,7 @@
   <item>
     <title>Norway backs floating data-center trial</title>
     <link>https://techxplore.com/news/2026-12-center-norway-offshore-power-ai.html</link>
-    <guid isPermaLink="false">2026-12-21:g10062</guid>
+    <guid isPermaLink="false">2026-12-22:g10062</guid>
     <description>Norway backed a two-year trial for a floating data center. It will run on offshore wind power and cool its servers with seawater.</description>
     <pubDate>Mon, 21 Dec 2026 10:54:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -658,7 +778,7 @@
   <item>
     <title>Japanese researchers design photo filters inspired by animal vision</title>
     <link>https://techxplore.com/news/2026-12-ai-recreates-million-years-vision.html</link>
-    <guid isPermaLink="false">2026-12-21:g10063</guid>
+    <guid isPermaLink="false">2026-12-22:g10063</guid>
     <description>Japanese researchers used AI to design camera filters inspired by how animals perceive color.</description>
     <pubDate>Mon, 21 Dec 2026 10:54:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -666,7 +786,7 @@
   <item>
     <title>AI links speech characteristics to accelerated aging</title>
     <link>https://www.sciencedaily.com/releases/2026/12/261213035442.htm</link>
-    <guid isPermaLink="false">2026-12-21:g10064</guid>
+    <guid isPermaLink="false">2026-12-22:g10064</guid>
     <description>Researchers at Trinity College Dublin used AI to link speech characteristics to signs of faster aging.</description>
     <pubDate>Mon, 21 Dec 2026 10:54:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -674,7 +794,7 @@
   <item>
     <title>Texas imposes minimum grid charges on large data centers</title>
     <link>https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers</link>
-    <guid isPermaLink="false">2026-12-21:g10065</guid>
+    <guid isPermaLink="false">2026-12-22:g10065</guid>
     <description>Texas regulators set minimum electricity-grid access charges for large data centers and cryptocurrency-mining facilities.</description>
     <pubDate>Mon, 21 Dec 2026 10:54:00 GMT</pubDate>
     <category>The Neuron</category>
@@ -682,7 +802,7 @@
   <item>
     <title>An investor entrusts $20,000 and his home to an AI agent</title>
     <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
-    <guid isPermaLink="false">2026-12-21:g10032</guid>
+    <guid isPermaLink="false">2026-12-22:g10032</guid>
     <description>Martin Casado entrusted $20,000 and a credit card to Grokbot to transform his home without asking for his input. The agent ordered equipment, but lengthy tasks and connections with other services remain unreliable.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -690,7 +810,7 @@
   <item>
     <title>New mammal species discovered in the United States</title>
     <link>https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</link>
-    <guid isPermaLink="false">2026-12-21:g10034</guid>
+    <guid isPermaLink="false">2026-12-22:g10034</guid>
     <description>The shrew Sorex miipuvuchi, about 7.5 centimeters long, lives in the mountains of southwestern Colorado. The species was confirmed through a 3D skull scan and genome sequencing.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -698,7 +818,7 @@
   <item>
     <title>Daily blueberries to improve blood flow to the brain</title>
     <link>https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</link>
-    <guid isPermaLink="false">2026-12-21:g10035</guid>
+    <guid isPermaLink="false">2026-12-22:g10035</guid>
     <description>A study of 60 adults aged 65 to 89 observed increased blood flow in brain regions linked to memory and learning after three months of daily blueberry consumption. It does not yet demonstrate improved cognitive abilities.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -706,7 +826,7 @@
   <item>
     <title>Depression: 15,000 psilocybin capsules await FDA approval</title>
     <link>https://finance.yahoo.com/video/biotech-company-bringing-magic-mushrooms-193000195.html</link>
-    <guid isPermaLink="false">2026-12-21:g10036</guid>
+    <guid isPermaLink="false">2026-12-22:g10036</guid>
     <description>Compass Pathways is preparing 15,000 capsules of synthetic psilocybin to treat treatment-resistant depression, subject to FDA approval. Each dose would be administered under supervision during a six- to eight-hour session.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -714,7 +834,7 @@
   <item>
     <title>A single well-tuned AI agent can beat an entire team</title>
     <link>https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/</link>
-    <guid isPermaLink="false">2026-12-21:g10037</guid>
+    <guid isPermaLink="false">2026-12-22:g10037</guid>
     <description>Researchers from Cambridge and Google Cloud AI Research found that a single optimized agent matched or outperformed the agent teams tested. It generally cost less and was sometimes three times faster.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -722,7 +842,7 @@
   <item>
     <title>95% of employees use AI, but their work has not been redesigned</title>
     <link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link>
-    <guid isPermaLink="false">2026-12-21:g10038</guid>
+    <guid isPermaLink="false">2026-12-22:g10038</guid>
     <description>According to an EY survey of 21,500 employees in more than 70 countries, daily AI use rose from 23% in 2024 to 68% in 2026. Only 35% of employees saw their working methods change as a result.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -730,7 +850,7 @@
   <item>
     <title>Amodei says AI is accelerating the creation of its own successor</title>
     <link>https://aisecret.us/amodei-says-ai-speeds-its-own-successor/</link>
-    <guid isPermaLink="false">2026-12-21:g10039</guid>
+    <guid isPermaLink="false">2026-12-22:g10039</guid>
     <description>According to an AI Secret article for subscribers, Dario Amodei believes AI is accelerating the development of the generation that will succeed it. The text could not be verified in context.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -738,7 +858,7 @@
   <item>
     <title>Musk links Grok bot’s limitations to its data</title>
     <link>https://aisecret.us/musk-ties-grok-bot-limits-to-data/</link>
-    <guid isPermaLink="false">2026-12-21:g10040</guid>
+    <guid isPermaLink="false">2026-12-22:g10040</guid>
     <description>An AI Secret article claims that Elon Musk links Grok’s limitations to the data it uses. Because the content is reserved for subscribers, the limitations and data involved are not specified.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -746,31 +866,31 @@
   <item>
     <title>AI-Controlled Robots Fail Safety Tests</title>
     <link>https://arxiv.org/pdf/2612.21936</link>
-    <guid isPermaLink="false">2026-12-21:g10041</guid>
+    <guid isPermaLink="false">2026-12-22:g10041</guid>
     <description>The Embodied-SafeWorld benchmark put 23 models controlling robots through 21,600 safe or dangerous tasks. The results reveal widespread safety gaps, particularly when dealing with context-dependent hazards.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>Perplexity Launches Coding Agent That Can Work While the Computer Is Off</title>
+    <title>Perplexity launches a coding agent that can work while the computer is off</title>
     <link>https://www.perplexity.ai/de/hub/blog/introducing-perplexity-for-engineering</link>
-    <guid isPermaLink="false">2026-12-21:g10043</guid>
-    <description>Perplexity for Engineering lets users control multiple agents from a Mac app or the command line. Persistent agents can continue working on lengthy tasks after the machine is turned off.</description>
+    <guid isPermaLink="false">2026-12-22:g9862</guid>
+    <description>Perplexity for Engineering lets users control multiple agents from a Mac app or the command line. Persistent agents can continue long-running tasks once the machine is turned off.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
   </item>
   <item>
     <title>Amazon’s Humanoid Processes 514 Items per Hour</title>
     <link>https://far.amazon/blog/far-1-manipulation/</link>
-    <guid isPermaLink="false">2026-12-21:g10044</guid>
+    <guid isPermaLink="false">2026-12-22:g10044</guid>
     <description>Amazon is introducing FAR-1 Manipulation, an AI that teaches robots to grasp, scan, and place objects. The system was tested on more than 1,000 previously unseen products, at an announced rate of 514 items per hour.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>GPT-6.3 Astra Independently Creates a Tool to Analyze a Trainer’s Lips</title>
+    <title>GPT-6.3 Astra independently creates a tool to analyze a trainer’s lips</title>
     <link>https://app.therundown.ai/recordings</link>
-    <guid isPermaLink="false">2026-12-21:g10045</guid>
+    <guid isPermaLink="false">2026-12-22:g9135</guid>
     <description>GPT-6.3 Astra independently built a tool comparing a trainer’s lip movements with the sound of their voice to detect a mismatch. This is an isolated account.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -778,7 +898,7 @@
   <item>
     <title>Forced as the Default, Grok Collapses Against Claude in Cursor</title>
     <link>https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool</link>
-    <guid isPermaLink="false">2026-12-21:g10046</guid>
+    <guid isPermaLink="false">2026-12-22:g10046</guid>
     <description>After becoming Cursor’s default model, Grok saw its usage share fall from a peak of 39% to around 19%. Users overwhelmingly chose Claude.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -786,7 +906,7 @@
   <item>
     <title>Denis Villeneuve Insists There Is No AI in Dune: Part Three</title>
     <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
-    <guid isPermaLink="false">2026-12-21:g10047</guid>
+    <guid isPermaLink="false">2026-12-22:g10047</guid>
     <description>Denis Villeneuve says Dune: Part Three contains computer-generated imagery but no AI. He believes AI can be an extension of human creativity, but not replace it.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -794,7 +914,7 @@
   <item>
     <title>Spot Robot Delivers Packages to People’s Doorsteps</title>
     <link>https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery</link>
-    <guid isPermaLink="false">2026-12-21:g10048</guid>
+    <guid isPermaLink="false">2026-12-22:g10048</guid>
     <description>Boston Dynamics and Veho are testing robot deliveries in neighborhoods around Boston. Spot follows a route mapped by a human, climbs stairs, and avoids obstacles while working alongside the delivery driver.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -802,7 +922,7 @@
   <item>
     <title>Conversations with Muse AI Will Be Used for Meta Ads</title>
     <link>https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/</link>
-    <guid isPermaLink="false">2026-12-21:g9964</guid>
+    <guid isPermaLink="false">2026-12-22:g9964</guid>
     <description>The Interests feature summarizes preferences detected in conversations with Muse and sends them to Meta’s advertising system. Sharing is enabled by default for new users but can be disabled.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -810,7 +930,7 @@
   <item>
     <title>China Launches Its Global AI Organization in Shanghai</title>
     <link>https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/</link>
-    <guid isPermaLink="false">2026-12-21:g10051</guid>
+    <guid isPermaLink="false">2026-12-22:g10051</guid>
     <description>The World AI Cooperation Organization officially began operations before around 300 delegates. Beijing promises assistance with training models, building language databases, and developing an open-source ecosystem.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -818,7 +938,7 @@
   <item>
     <title>Timothée Chalamet Calls for AI Guardrails on SNL</title>
     <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
-    <guid isPermaLink="false">2026-12-21:g10053</guid>
+    <guid isPermaLink="false">2026-12-22:g10053</guid>
     <description>Timothée Chalamet ended the Saturday Night Live episode with an appeal to the AI industry. Senators Chuck Schumer and Elizabeth Warren echoed his message and announced that they want to make AI regulation a priority.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
@@ -826,154 +946,10 @@
   <item>
     <title>Soon to Be Discontinued, the Cybertruck Is Flying Off Used-Car Lots</title>
     <link>https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/</link>
-    <guid isPermaLink="false">2026-12-21:g10054</guid>
+    <guid isPermaLink="false">2026-12-22:g10054</guid>
     <description>The Cybertruck is the fastest-selling used pickup in the United States, with an average time on the market of 39.1 days. Tesla nevertheless plans to end production in mid-2027 to make way for the Cybercab.</description>
     <pubDate>Mon, 21 Dec 2026 10:26:00 GMT</pubDate>
     <category>Vision IA</category>
-  </item>
-  <item>
-    <title>Claude uses a dedicated skill to create and edit PowerPoint presentations</title>
-    <link>https://app.thecentral.ai/item/42c656dd-7b67-8121-93e7-c811149b3ebf</link>
-    <guid isPermaLink="false">2026-12-21:g10021</guid>
-    <description>When Claude creates, edits, or reads a PowerPoint file, it uses this skill. The article explains how it works and how to use it in your own setup.</description>
-    <pubDate>Sun, 20 Dec 2026 20:35:00 GMT</pubDate>
-    <category>GPT Central</category>
-  </item>
-  <item>
-    <title>Brag turns a completed project into a short launch video</title>
-    <link>https://app.thecentral.ai/item/42c656dd-7b67-8148-bd16-d65ba18fae5c</link>
-    <guid isPermaLink="false">2026-12-21:g10022</guid>
-    <description>The Brag skill turns a completed project into a short launch video.</description>
-    <pubDate>Sun, 20 Dec 2026 20:35:00 GMT</pubDate>
-    <category>GPT Central</category>
-  </item>
-  <item>
-    <title>Prompt Master turns a simple request into a ready-to-use prompt</title>
-    <link>https://app.thecentral.ai/item/42c656dd-7b67-8130-bdee-dd629f2905c6</link>
-    <guid isPermaLink="false">2026-12-21:g10023</guid>
-    <description>The Prompt Master skill turns an ordinary request into a ready-to-use prompt for any AI.</description>
-    <pubDate>Sun, 20 Dec 2026 20:35:00 GMT</pubDate>
-    <category>GPT Central</category>
-  </item>
-  <item>
-    <title>/awwwards generates a complete website from a single sentence</title>
-    <link>https://app.thecentral.ai/item/42c656dd-7b67-8194-a8d4-e87b6ec2ebd1</link>
-    <guid isPermaLink="false">2026-12-21:g10024</guid>
-    <description>The /awwwards skill builds a complete website from a single line.</description>
-    <pubDate>Sun, 20 Dec 2026 20:35:00 GMT</pubDate>
-    <category>GPT Central</category>
-  </item>
-  <item>
-    <title>pptx creates editable PowerPoint presentations</title>
-    <link>https://app.thecentral.ai/item/42c656dd-7b67-8121-93e7-c811149b3ebf</link>
-    <guid isPermaLink="false">2026-12-21:g10025</guid>
-    <description>The pptx skill lets users create PowerPoint presentations that they can still edit.</description>
-    <pubDate>Sun, 20 Dec 2026 20:35:00 GMT</pubDate>
-    <category>GPT Central</category>
-  </item>
-  <item>
-    <title>cold-email writes prospecting emails that recipients respond to</title>
-    <link>https://app.thecentral.ai/item/42c656dd-7b67-8108-a0de-ede0e3949447</link>
-    <guid isPermaLink="false">2026-12-21:g10026</guid>
-    <description>The cold-email skill writes prospecting emails that recipients respond to.</description>
-    <pubDate>Sun, 20 Dec 2026 20:35:00 GMT</pubDate>
-    <category>GPT Central</category>
-  </item>
-  <item>
-    <title>launch plans a launch from end to end</title>
-    <link>https://app.thecentral.ai/item/434656dd-7b67-81dd-b1a1-cebf1cf6ced4</link>
-    <guid isPermaLink="false">2026-12-21:g10027</guid>
-    <description>The launch skill plans a launch from end to end.</description>
-    <pubDate>Sun, 20 Dec 2026 20:35:00 GMT</pubDate>
-    <category>GPT Central</category>
-  </item>
-  <item>
-    <title>copywriting writes page copy that converts</title>
-    <link>https://app.thecentral.ai/item/434656dd-7b67-8151-af9a-f7f4bd07c851</link>
-    <guid isPermaLink="false">2026-12-21:g10028</guid>
-    <description>The copywriting skill produces page copy designed to convert.</description>
-    <pubDate>Sun, 20 Dec 2026 20:35:00 GMT</pubDate>
-    <category>GPT Central</category>
-  </item>
-  <item>
-    <title>Unslop gives AI-generated interfaces a polished look</title>
-    <link>https://app.thecentral.ai/item/434656dd-7b67-8161-bac5-db84adb98129</link>
-    <guid isPermaLink="false">2026-12-21:g10029</guid>
-    <description>The Unslop skill gives AI-generated screens a designer-crafted appearance.</description>
-    <pubDate>Sun, 20 Dec 2026 20:35:00 GMT</pubDate>
-    <category>GPT Central</category>
-  </item>
-  <item>
-    <title>Blacklight flags 500 scientific studies with suspicious data</title>
-    <link>https://blacklight.science/posts/papers-report-rng-data/</link>
-    <guid isPermaLink="false">2026-12-21:g10008</guid>
-    <description>Blacklight Science flagged 500 published studies after finding that some numbers presented as measurements matched outputs from random-number generators.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>Louisiana authorizes seven additional gas turbines for Meta</title>
-    <link>https://lailluminator.com/2026/12/16/entergy-meta-2/</link>
-    <guid isPermaLink="false">2026-12-21:g10009</guid>
-    <description>Louisiana authorities approved seven additional gas turbines to power Meta’s data center. Critics question whether grid customers might bear part of the costs.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>Study recommends limiting the documents supplied to AI models</title>
-    <link>https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217</link>
-    <guid isPermaLink="false">2026-12-21:g10011</guid>
-    <description>Researchers from MIT and Harvard made fine-tuning more memory-efficient by compressing a model’s temporary notes. The paper recommends starting with the document most likely to answer a question, then adding more only if necessary.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>Students remain uncertain about the safety of AI tools</title>
-    <link>https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/</link>
-    <guid isPermaLink="false">2026-12-21:g10013</guid>
-    <description>Researchers at NYU found that about 30% of surveyed students still lacked confidence in judging whether AI tools were safe, even after extensive training from their teachers.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>Apple and Micron sign an $8.5 billion agreement</title>
-    <link>https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/</link>
-    <guid isPermaLink="false">2026-12-21:g9799</guid>
-    <description>Apple and Micron announced an $8.5 billion agreement for memory manufactured in the United States for Apple’s cellular modems. Production in Virginia is set to begin in 2028.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>Faraday Future seeks a buyer for its automotive business</title>
-    <link>https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/</link>
-    <guid isPermaLink="false">2026-12-21:g10015</guid>
-    <description>Faraday Future has begun seeking buyers for its electric-car business so it can focus on physical AI, particularly humanoid robots.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>S2-Bonk detects mouth-made sound effects</title>
-    <link>https://huggingface.co/superwhisper/s2-bonk</link>
-    <guid isPermaLink="false">2026-12-21:g10016</guid>
-    <description>Superwhisper’s open-licensed, locally executable S2-Bonk audio model detects explosions, laser sounds, beatboxing, and humming made with the mouth while ignoring normal speech.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>Suno Spin modifies tracks while they are being generated</title>
-    <link>https://help.suno.com/en/articles/15345601</link>
-    <guid isPermaLink="false">2026-12-21:g10017</guid>
-    <description>Suno Spin continues generating a song while it is being listened to and lets users adjust the genre, instruments, or vocals on the fly.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
-  </item>
-  <item>
-    <title>Gemini Titanium finds more than 100 software vulnerabilities in 48 hours</title>
-    <link>https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTfYeFmZFZSB4GjidL_4OTRvfbi64UyGj8Idos1mHF9WJ9xiH_8n8Cs4hiqXNlMkquynfUiMKNgjzjldDq29GhDZKPE0uXxeDUfkX5E4WE4fC9KkIsfiI8JkCddQA5ZDxCK3nvR9np_NCz_rLmNwl91H3W_jLTgbfFv9R8xTVFjcL_pevCky5gf2vTyFYo39UGalqq-r1kP0sZxQoN0sfziJOOuwFJDy0gZiAHYtrCAuazwvDGGIV5iM2mCJ5nE-ePuK8kU-F7K1lwv0iCsO_VeseG_XJEoq3LbCe1PNauq9pq6taziad4ivgiN7AGfjRiQj15HraD9g5SVsFZcDht7RZJeDbMIcYzYO19pvp-yrhzrWAV5YQLJB5wzoCY093mzy4GDa4elh_h9DEp1qPKyEFT5L3twZFaEHC0PWoerLqplTGpTJkCddfCW4dy5xm1qVE4mno1CD5t9v5ngZ0h6LB2nS7Q7fvUtQ2MaVkAskiCR4QgaorfCJRw9RNyVkSlRWV92rqbL1Ou3tnJ3CX7d9_FSIH70GIHQdRuRc0ZlSpJV9aXxuGUbPlc153i4NSQIjpxyb4xsd7uU6OeIXyUja_DB-tiq-GM8GAHbKKgK-ZgnVz56_ixY6qu1QHskHIpDMYzCXNyYW_AgnmezNrTiD6wvcTT1wpe68t1xjLgIvsAnZy_IRDBuJQAUVRYVCy7sogLKyn7nj4MyBsNboEszRafZl7VkSujz-2NeM3UR4zD0AdXGIMyYX1ORKBEUqdqs/4wq/R3kFuM7TShyO-CwXsbSdlA/h38/h001.Lu1BUqt-7KgiXmo-J3eL4tbpaQkZSZzRb9TVpZk75Q8</link>
-    <guid isPermaLink="false">2026-12-21:g9600</guid>
-    <description>Gemini Titanium helped security researchers discover more than 100 previously unknown software vulnerabilities in 48 hours.</description>
-    <pubDate>Sun, 20 Dec 2026 19:32:00 GMT</pubDate>
-    <category>The Neuron</category>
   </item>
 </channel>
 </rss>
