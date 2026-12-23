@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-23
 
-Period: 2026-12-22T13:25+01:00 → 2026-12-23T13:25+01:00 · 84 news received
+Period: 2026-12-22T19:25+01:00 → 2026-12-23T19:25+01:00 · 86 news received
 
-## 1. Intel Secures Commitments for More Than Two Million AI Chips
+## 1. OpenAI introduces GPT-6.2 Cyber for authorized offensive research
 
-**Why it matters:** Intel’s claimed commitments for more than two million AI chips could materially strengthen its position in the AI accelerator market, although the lack of firm orders makes the demand signal uncertain.
+**Why it matters:** OpenAI’s GPT-6.2 Cyber signals a major escalation in AI-assisted offensive security capabilities, with significant implications for cybersecurity, national security, and model-access controls.
 
-ByteDance, Alibaba and Tencent are among the companies that have committed to buying more than 2 million Intel AI chips. However, Reuters reported that customers had not yet placed firm orders.
+OpenAI introduces GPT‑6.2 Cyber for authorized offensive security research and expands access to its specialized models through its Daybreak programs. The model achieved 82.7% on ExploitBench Plus and 100% on RemoteExploitBench tasks with maximum reasoning enabled.
 
-- Link: https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561
-- Sources: The Neuron, Techpresso
-- Received: 2026-12-23T11:06+01:00
+- Link: https://openai.com/index/introducing-gpt-6-2-cyber/
+- Sources: TLDR IT, The Neuron
+- Received: 2026-12-23T14:53+01:00
 
-## 2. Google Tests Integrating Ads into AI-Generated Answers
+## 2. US Congress seeks stronger tracking of chips exported to China
 
-**Why it matters:** Google’s testing of ads inside AI-generated answers signals a potentially major change to search monetization and could reshape the economics of web traffic and online advertising.
+**Why it matters:** Congress’s chip-location tracking law would tighten oversight of advanced AI-chip exports to China and increase compliance and geopolitical risks for semiconductor companies.
+
+The US House of Representatives and Senate unanimously approved a law requiring chipmakers to track their location. The bill, primarily intended to monitor Nvidia’s AI chips, must now be submitted to the president.
+
+- Link: https://archive.superhuman.ai/2135303038168686971
+- Sources: Superhuman
+- Received: 2026-12-23T15:10+01:00
+
+## 3. SpaceX recovers a complete orbital launch vehicle for the first time
+
+**Why it matters:** SpaceX’s first complete recovery of an orbital launch vehicle could materially reduce launch costs and strengthen its competitive position in the space industry.
+
+SpaceX successfully recovered the Super Heavy booster and Starship spacecraft during test flight 16. It is the first time an orbital launch vehicle has been recovered in its entirety, and both components are intended for reuse.
+
+- Link: https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/
+- Sources: TLDR, Business Insider
+- Received: 2026-12-23T13:13+01:00
+
+## 4. Google tests integrating ads into AI-generated answers
+
+**Why it matters:** Google’s testing of ads inside AI-generated answers shows how the company is trying to protect its core advertising business as search shifts toward conversational AI.
 
 Google experimented with inserting ads directly into AI-generated answers as its shift toward AI-powered search puts pressure on its advertising business.
 
 - Link: https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtQLHsIRuETMzDxwvGCJZeT4OdPrEqzCXgIqKD0tXcxXVGw2o4GhIqP46GuZGbXjRRDPO6HcrjvoGIQ1doLIZyPZWh66tJ2MBqtmTL977MmNikfGNX9r0StiWlr6aPZXHRgo6EiJAbCoyJRRREk3Ajv5jYvPFuWQsBbx8mfoE-HHCqneRDlZrp13D0xfSUpMvQBxPzGoWZ_SNnxLyZdN2Fbp-dFifgSIcUJv9s6VMIBZK4kxnidsTrAneObVZZxFWE0Oj-NouSHba6pKJlYXc-jXJMSnAehvcvQQFniUR2vzI-_bbirg0y_STsMwkdc5E-mySF89XnlvPMJ2S5Gg0-1mRqRHYbEUgJjC5EcsWvchfOHDyq0TnUCA15T3YOK8qhsgu0O2rzSzTzv917MEG66Y/4wt/HNgR96YzRNymw_vTQY_UxQ/h17/h001.j_ZRgg92m81Y-u2zfjnbUB1LBcS2LW19PK2r5cj02ig
-- Sources: The Neuron, Techpresso
+- Sources: The Neuron
 - Received: 2026-12-23T11:06+01:00
 
-## 3. Anthropic launches Claude Opus 5.6 and Sonnet 5.6
+## 5. Figure AI launches The Loop to train robots at scale
 
-**Why it matters:** Anthropic’s launch of Claude Opus 5.6 and Sonnet 5.6 intensifies competition in enterprise AI, with upgrades aimed at high-value sectors such as coding, healthcare and law.
+**Why it matters:** Figure AI’s fleet-scale reinforcement-learning program illustrates how robotics companies are building the real-world data and training infrastructure needed for commercially capable humanoid robots.
 
-Anthropic has launched two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6, and plans to double usage limits over the holidays. Opus is aimed in particular at collaboration, coding, healthcare and law, while Sonnet becomes the default model for free users.
+Figure AI created The Loop, a research center dedicated to real-world reinforcement learning at fleet scale. Its 400 robots work continuously, transmit their experiences every five minutes, and then receive updated policies.
 
-- Link: https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html
-- Sources: Techpresso, Superhuman
-- Received: 2026-12-22T18:53+01:00
-
-## 4. FTC sues Roblox and its CEO over child safety
-
-**Why it matters:** The FTC’s lawsuit against Roblox over child safety raises significant regulatory and liability risks for platforms serving minors and could set broader compliance precedents.
-
-The article reports that the FTC is suing Roblox and its CEO over allegedly empty promises regarding child safety.
-
-- Link: https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss
-- Sources: Techpresso
-- Received: 2026-12-22T18:53+01:00
-
-## 5. SpaceX Successfully Recovers Its Ship and Booster
-
-**Why it matters:** SpaceX’s recovery of both its spacecraft and booster marks a major advance toward reusable spaceflight, potentially lowering launch costs and strengthening the company’s strategic advantage.
-
-SpaceX achieved a historic milestone by recovering both a spacecraft and its booster. The company described the achievement as the “Holy Grail of space propulsion.”
-
-- Link: https://www.businessinsider.com/spacex-complete-historic-double-catch-starship-booster-video-watch-2026-12
-- Sources: Business Insider, Techpresso
-- Received: 2026-12-23T12:24+01:00
+- Link: https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale
+- Sources: TLDR
+- Received: 2026-12-23T13:13+01:00
