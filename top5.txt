@@ -1,10 +1,10 @@
-# Top 5 news of the day — 2026-12-22
+# Top 5 news of the day — 2026-12-23
 
-Period: 2026-12-21T19:25+01:00 → 2026-12-22T19:25+01:00 · 112 news received
+Period: 2026-12-22T06:25+01:00 → 2026-12-23T06:25+01:00 · 128 news received
 
 ## 1. US Senate tightens export controls on AI chips
 
-**Why it matters:** The Senate’s proposed tougher controls on advanced AI chips could reshape global semiconductor supply chains and US-China technology competition if enacted.
+**Why it matters:** The Senate’s proposed tighter controls on advanced AI chips could reshape semiconductor supply chains, US-China technology competition, and the global AI buildout.
 
 The US Senate passed a bill strengthening export controls on advanced chips intended for AI. The bill must still be approved by the House of Representatives and signed by the president.
 
@@ -12,42 +12,42 @@ The US Senate passed a bill strengthening export controls on advanced chips inte
 - Sources: The Neuron, Vision IA
 - Received: 2026-12-22T11:59+01:00
 
-## 2. Anthropic launches Claude Opus and Sonnet 5.6 with expanded usage limits
+## 2. Anthropic launches Claude Opus 5.6 and Sonnet 5.6
 
-**Why it matters:** Anthropic’s Claude 5.6 releases raise the competitive bar for frontier AI while expanded limits and improved vision make the models more commercially usable.
+**Why it matters:** Anthropic’s launch of Claude Opus 5.6 and Sonnet 5.6 intensifies frontier-model competition while expanding AI capabilities across coding, healthcare, law, and enterprise work.
 
-Opus 5.6 notably improves vision and spatial understanding, while Sonnet 5.6 becomes more intelligent at the same price. Opus 5.6 also offers the 3D Builds feature, and usage limits for paid plans are doubled through January 3.
+Anthropic has launched two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6, and plans to double usage limits over the holidays. Opus is aimed in particular at collaboration, coding, healthcare and law, while Sonnet becomes the default model for free users.
 
-- Link: https://claude.com/resources/articles/claude-3d-builds
-- Sources: Superhuman, TLDR, The Neuron, Vision IA
-- Received: 2026-12-22T15:09+01:00
+- Link: https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html
+- Sources: Techpresso, Superhuman, TLDR, The Neuron, Vision IA
+- Received: 2026-12-22T18:53+01:00
 
-## 3. AI giants hire energy specialists
+## 3. Google’s AI answers compress its advertising business
 
-**Why it matters:** AI companies are hiring energy specialists, signaling that electricity procurement and data-center power constraints are becoming strategic factors in the AI market.
+**Why it matters:** AI-generated answers are putting pressure on Google’s highly profitable search-advertising model, with potentially major consequences for its valuation and the wider web economy.
 
-Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon and Microsoft have recently posted openings for energy traders, contract negotiators and engineers. The hiring addresses their growing energy needs driven by the rise of AI.
+The article analyzes the pressure Google’s AI-generated answers are placing on its previously highly profitable advertising business.
 
-- Link: https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzkxODgzNywiZXhwIjoxNzk4NTIzNjM3LCJhcnRpY2xlSWQiOiJUUUU3WURLR1pBSjEwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.sZ5beMJs_WCp7wkLPZZomUD6kbbFtz0fMLUVm95P-Nc
-- Sources: TLDR
-- Received: 2026-12-22T13:07+01:00
+- Link: https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=e3AemU&reflink=desktopwebshare_permalink&_bhlid=7346ddaa8bf9e5d73f9e83a067ed76600fd50d43
+- Sources: Techpresso, TLDR
+- Received: 2026-12-22T18:53+01:00
 
-## 4. FTC sues Roblox over child safety
+## 4. FTC sues Roblox and its CEO over child safety
 
-**Why it matters:** The FTC’s lawsuit against Roblox could establish significant new expectations and liabilities for online platforms’ child-safety and age-verification practices.
+**Why it matters:** The FTC’s lawsuit against Roblox over child safety signals tougher regulatory scrutiny of platforms whose business models depend on minors and user-generated content.
 
-The FTC accuses Roblox of repeatedly misleading children and their parents about the effectiveness of its protections. Roblox disputes the claims, highlights its age verification, and is already facing more than 200 lawsuits in the United States.
+The article reports that the FTC is suing Roblox and its CEO over allegedly empty promises regarding child safety.
 
-- Link: https://www.engadget.com/2353611/ftc-roblox-lawsuit/
-- Sources: Vision IA
-- Received: 2026-12-22T11:03+01:00
+- Link: https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss
+- Sources: Techpresso, Vision IA
+- Received: 2026-12-22T18:53+01:00
 
-## 5. OpenAI opens Voyager and its GPT-Ada model by invitation
+## 5. SpaceX recovers a Super Heavy booster on a second attempt
 
-**Why it matters:** OpenAI’s invitation-only Voyager program suggests a shift toward selling highly capable internal models to selected organizations for complex engineering and knowledge work.
+**Why it matters:** SpaceX’s successful recovery of a Super Heavy booster is a meaningful step toward reusable Starship operations and could lower the cost and increase the cadence of heavy-lift launches.
 
-OpenAI announced Voyager, an early-access program whose first model is GPT-Ada. It has designed, among other things, a 64-bit processor core, a laptop and a video game, but access remains invitation-only.
+The article covers SpaceX’s recovery of the Super Heavy booster during a second attempt at a dual capture of Starship.
 
-- Link: https://openai.com/index/voyager/
-- Sources: Vision IA
-- Received: 2026-12-22T11:03+01:00
+- Link: https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/
+- Sources: Techpresso, TLDR, Vision IA
+- Received: 2026-12-22T18:53+01:00
