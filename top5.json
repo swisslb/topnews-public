@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "news_count": 112,
+  "date": "2026-12-23",
+  "news_count": 128,
   "top5": [
     {
       "rank": 1,
@@ -16,75 +16,80 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "The Senate’s proposed tougher controls on advanced AI chips could reshape global semiconductor supply chains and US-China technology competition if enacted."
+      "why": "The Senate’s proposed tighter controls on advanced AI chips could reshape semiconductor supply chains, US-China technology competition, and the global AI buildout."
     },
     {
       "rank": 2,
       "id": "g10167",
-      "title": "Anthropic launches Claude Opus and Sonnet 5.6 with expanded usage limits",
-      "description": "Opus 5.6 notably improves vision and spatial understanding, while Sonnet 5.6 becomes more intelligent at the same price. Opus 5.6 also offers the 3D Builds feature, and usage limits for paid plans are doubled through January 3.",
-      "link": "https://claude.com/resources/articles/claude-3d-builds",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+      "description": "Anthropic has launched two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6, and plans to double usage limits over the holidays. Opus is aimed in particular at collaboration, coding, healthcare and law, while Sonnet becomes the default model for free users.",
+      "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
       "sources": [
+        "Techpresso",
         "Superhuman",
         "TLDR",
         "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-22T15:09+01:00",
-      "covered_by": 4,
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 5,
       "favorite": false,
       "followed_topic": null,
-      "why": "Anthropic’s Claude 5.6 releases raise the competitive bar for frontier AI while expanded limits and improved vision make the models more commercially usable."
+      "why": "Anthropic’s launch of Claude Opus 5.6 and Sonnet 5.6 intensifies frontier-model competition while expanding AI capabilities across coding, healthcare, law, and enterprise work."
     },
     {
       "rank": 3,
-      "id": "g10242",
-      "title": "AI giants hire energy specialists",
-      "description": "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon and Microsoft have recently posted openings for energy traders, contract negotiators and engineers. The hiring addresses their growing energy needs driven by the rise of AI.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzkxODgzNywiZXhwIjoxNzk4NTIzNjM3LCJhcnRpY2xlSWQiOiJUUUU3WURLR1pBSjEwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.sZ5beMJs_WCp7wkLPZZomUD6kbbFtz0fMLUVm95P-Nc",
+      "id": "g10245",
+      "title": "Google’s AI answers compress its advertising business",
+      "description": "The article analyzes the pressure Google’s AI-generated answers are placing on its previously highly profitable advertising business.",
+      "link": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=e3AemU&reflink=desktopwebshare_permalink&_bhlid=7346ddaa8bf9e5d73f9e83a067ed76600fd50d43",
       "sources": [
+        "Techpresso",
         "TLDR"
       ],
-      "received_at": "2026-12-22T13:07+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 2,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "AI companies are hiring energy specialists, signaling that electricity procurement and data-center power constraints are becoming strategic factors in the AI market."
+      "followed_topic": null,
+      "why": "AI-generated answers are putting pressure on Google’s highly profitable search-advertising model, with potentially major consequences for its valuation and the wider web economy."
     },
     {
       "rank": 4,
       "id": "g10195",
-      "title": "FTC sues Roblox over child safety",
-      "description": "The FTC accuses Roblox of repeatedly misleading children and their parents about the effectiveness of its protections. Roblox disputes the claims, highlights its age verification, and is already facing more than 200 lawsuits in the United States.",
-      "link": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+      "title": "FTC sues Roblox and its CEO over child safety",
+      "description": "The article reports that the FTC is suing Roblox and its CEO over allegedly empty promises regarding child safety.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "sources": [
+        "Techpresso",
         "Vision IA"
       ],
-      "received_at": "2026-12-22T11:03+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "The FTC’s lawsuit against Roblox could establish significant new expectations and liabilities for online platforms’ child-safety and age-verification practices."
+      "why": "The FTC’s lawsuit against Roblox over child safety signals tougher regulatory scrutiny of platforms whose business models depend on minors and user-generated content."
     },
     {
       "rank": 5,
-      "id": "g10141",
-      "title": "OpenAI opens Voyager and its GPT-Ada model by invitation",
-      "description": "OpenAI announced Voyager, an early-access program whose first model is GPT-Ada. It has designed, among other things, a 64-bit processor core, a laptop and a video game, but access remains invitation-only.",
-      "link": "https://openai.com/index/voyager/",
+      "id": "g10186",
+      "title": "SpaceX recovers a Super Heavy booster on a second attempt",
+      "description": "The article covers SpaceX’s recovery of the Super Heavy booster during a second attempt at a dual capture of Starship.",
+      "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
       "sources": [
+        "Techpresso",
+        "TLDR",
         "Vision IA"
       ],
-      "received_at": "2026-12-22T11:03+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 3,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI’s invitation-only Voyager program suggests a shift toward selling highly capable internal models to selected organizations for complex engineering and knowledge work."
+      "followed_topic": "SpaceX et Starlink",
+      "why": "SpaceX’s successful recovery of a Super Heavy booster is a meaningful step toward reusable Starship operations and could lower the cost and increase the cadence of heavy-lift launches."
     }
   ],
   "period": {
-    "from": "2026-12-21T19:25+01:00",
-    "to": "2026-12-22T19:25+01:00"
+    "from": "2026-12-22T06:25+01:00",
+    "to": "2026-12-23T06:25+01:00"
   },
-  "generated_at": "2026-12-22T19:25+01:00"
+  "generated_at": "2026-12-23T06:25+01:00"
 }
