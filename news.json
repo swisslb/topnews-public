@@ -1,26 +1,100 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "period": {
-    "from": "2026-12-21T19:25+01:00",
-    "to": "2026-12-22T19:25+01:00"
+    "from": "2026-12-22T06:25+01:00",
+    "to": "2026-12-23T06:25+01:00"
   },
-  "news_count": 112,
+  "news_count": 128,
   "news": [
     {
       "id": "g10167",
-      "title": "Anthropic launches Claude Opus and Sonnet 5.6 with expanded usage limits",
-      "description": "Opus 5.6 notably improves vision and spatial understanding, while Sonnet 5.6 becomes more intelligent at the same price. Opus 5.6 also offers the 3D Builds feature, and usage limits for paid plans are doubled through January 3.",
-      "link": "https://claude.com/resources/articles/claude-3d-builds",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+      "description": "Anthropic has launched two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6, and plans to double usage limits over the holidays. Opus is aimed in particular at collaboration, coding, healthcare, and law, while Sonnet becomes the default model for free users.",
+      "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
       "sources": [
+        "Techpresso",
         "Superhuman",
         "TLDR",
         "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-22T15:09+01:00",
-      "covered_by": 4,
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 5,
       "favorite": false,
       "followed_topic": null
+    },
+    {
+      "id": "g10186",
+      "title": "SpaceX recovers a Super Heavy booster on its second attempt",
+      "description": "The article covers SpaceX’s recovery of the Super Heavy booster during a second attempt at a dual capture of Starship.",
+      "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+      "sources": [
+        "Techpresso",
+        "TLDR",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": "SpaceX et Starlink"
+    },
+    {
+      "id": "g9690",
+      "title": "Meta launches Muse Network to connect AI agents",
+      "description": "Meta has rolled out Muse Network, a feature that allows Muse agents to collaborate with those of trusted people to manage shared tasks. The service is available in the Muse app and will later arrive on WhatsApp.",
+      "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+      "sources": [
+        "Techpresso",
+        "TLDR",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10223",
+      "title": "Jensen Huang writes to Nvidia staff: “I let you down”",
+      "description": "The article looks back at the year-end message Jensen Huang sent to Nvidia employees.",
+      "link": "https://thenextweb.com/news/jensen-huang-memo-nvidia-staff-all-in-bloomberg",
+      "sources": [
+        "Techpresso",
+        "TLDR",
+        "Business Insider"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10192",
+      "title": "OpenAI’s GPT-6.2 Cyber detects and fixes vulnerabilities without source code",
+      "description": "The article introduces OpenAI’s GPT-6.2 Cyber, which can find and fix vulnerabilities without access to the source code.",
+      "link": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak",
+      "sources": [
+        "Techpresso",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10187",
+      "title": "SAP reportedly seeks to catch up in AI with Pigment",
+      "description": "The article reports that SAP may be looking to accelerate its AI efforts through a deal with Pigment, valued at $3 billion according to a source.",
+      "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "sources": [
+        "Techpresso",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
       "id": "g10030",
@@ -35,6 +109,113 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10307",
+      "title": "Google’s artificial intelligence at the center of discussions",
+      "description": "The roundup revisits a story about Google’s artificial intelligence among the topics that generated discussion in Silicon Valley.",
+      "link": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-22T22:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10283",
+      "title": "A major Xbox outage blocks most games",
+      "description": "A major Xbox outage is preventing players from loading most games, opening apps, or using social features. Microsoft says it is working on a fix but has provided neither a cause nor a timeline.",
+      "link": "https://betanews.com/article/major-xbox-outage-affects-most-games/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g10195",
+      "title": "FTC sues Roblox and its CEO over child safety",
+      "description": "The article reports that the FTC is suing Roblox and its CEO over what it considers empty promises regarding child safety.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "Techpresso",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10290",
+      "title": "Arc browser shuts down, citing security in the AI era",
+      "description": "The article announces that Arc’s publisher is shutting down the browser, citing security challenges related to artificial intelligence.",
+      "link": "https://thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10292",
+      "title": "Apple fixes an iPhone zero-day flaw used in sophisticated attacks",
+      "description": "The article says Apple has fixed an iPhone zero-day vulnerability to block sophisticated attacks.",
+      "link": "https://cybernews.com/security/apple-patches-actively-exploited-ios-vulnerability/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g10293",
+      "title": "SpaceX shares join the Trump accounts",
+      "description": "The article announces that SpaceX shares are joining the Trump accounts.",
+      "link": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "SpaceX et Starlink"
+    },
+    {
+      "id": "g10233",
+      "title": "Google says the web’s “contract” is breaking, then deletes its post",
+      "description": "The article looks back at a Google post claiming that the web’s contract is deteriorating with AI-based search, before the post was deleted.",
+      "link": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
+      "sources": [
+        "Techpresso",
+        "Business Insider"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10245",
+      "title": "Google’s AI answers squeeze its advertising business",
+      "description": "The article analyzes the pressure Google’s AI-generated answers are putting on its previously highly profitable advertising business.",
+      "link": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=e3AemU&reflink=desktopwebshare_permalink&_bhlid=7346ddaa8bf9e5d73f9e83a067ed76600fd50d43",
+      "sources": [
+        "Techpresso",
+        "TLDR"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g10010",
@@ -87,33 +268,6 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g10170",
-      "title": "Meta launches Muse Network to let personal AI agents collaborate",
-      "description": "Muse Network lets AI agents interact with those of trusted people to complete tasks, coordinate projects, and share information. The service is available in the Muse app and will soon roll out on WhatsApp.",
-      "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-      "sources": [
-        "TLDR",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-22T13:07+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10236",
-      "title": "SpaceX catches the Super Heavy booster in a second dual catch",
-      "description": "SpaceX successfully caught the Super Heavy booster used for Starship’s 16th test flight. The booster returned toward the launch tower after separation and was caught in midair by the tower’s arms.",
-      "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-22T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "SpaceX et Starlink"
     },
     {
       "id": "g10242",
@@ -235,30 +389,173 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g10186",
-      "title": "SpaceX catches the Starship booster and aims for a first double catch",
-      "description": "During Starship’s 16th test flight, the launch tower caught the Super Heavy booster with its mechanical arms. The spacecraft also deployed 24 Starlink V3 satellites and could itself be caught during a later phase of the flight.",
-      "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+      "id": "g10305",
+      "title": "The leaders’ guide to follow",
+      "description": "The newsletter highlights content focused on the practices and strategies of leaders to follow or emulate.",
+      "link": "https://www.businessinsider.com/day-in-the-life-roland-busch-ceo-siemens-germany-2026-8&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
       "sources": [
-        "Vision IA"
+        "Business Insider"
       ],
-      "received_at": "2026-12-22T11:03+01:00",
+      "received_at": "2026-12-22T22:02+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "SpaceX et Starlink"
+      "followed_topic": null
     },
     {
-      "id": "g10192",
-      "title": "OpenAI launches GPT-6.2 Cyber for security teams",
-      "description": "GPT-6.2 Cyber is limited to selected defense teams and can simulate attacks to identify weaknesses in a system. OpenAI says it is better than Gemini Titanium and Claude Mythos 5.2 at turning certain known vulnerabilities into functional attacks.",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "id": "g10308",
+      "title": "Tech leaders at the center of the conversation",
+      "description": "The newsletter highlights content focused on two figures in the technology sector.",
+      "link": "https://www.businessinsider.com/bryan-johnson-kate-tolo-relationship-love-story-2026-9&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
       "sources": [
-        "Vision IA"
+        "Business Insider"
       ],
-      "received_at": "2026-12-22T11:03+01:00",
+      "received_at": "2026-12-22T22:02+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
+    },
+    {
+      "id": "g10309",
+      "title": "Behind Microsoft’s acquisitions",
+      "description": "The newsletter features content about the behind-the-scenes story of Microsoft’s acquisitions.",
+      "link": "https://www.businessinsider.com/microsoft-employee-buyout-offer-2026-10&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-22T22:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10310",
+      "title": "Skydance executives share their experience",
+      "description": "The newsletter highlights content about Skydance executives and what happened behind the scenes.",
+      "link": "https://www.businessinsider.com/skydance-org-charts-direct-reports-paramount-warner-bros-david-ellison-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-22T22:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10311",
+      "title": "The market analysis that sparked conversation",
+      "description": "The newsletter presents a market analysis that prompted particularly strong reactions from readers.",
+      "link": "https://www.businessinsider.com/four-percent-rule-retirement-savings-401k-investment-strategy-spend-more-2026-8&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-22T22:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10312",
+      "title": "The workplace conversation that defined Generation Z",
+      "description": "The newsletter highlights a story about Generation Z and the world of work.",
+      "link": "https://www.businessinsider.com/employers-colleges-gen-z-workplace-readiness-2026-8&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-22T22:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10281",
+      "title": "Anthropic expects AI capable of improving itself by next summer",
+      "description": "Dario Amodei proposes requiring a 60- to 90-day waiting period before a lab uses a new model to build its successor. Anthropic believes this self-improvement loop could produce AI capable of performing the most important economic tasks as soon as next summer.",
+      "link": "https://www.digitaltrends.com/computing/anthropic-self-improving-ai-2027-speed-limit/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10282",
+      "title": "US Congress bans bets on wars and deaths",
+      "description": "The US Congress approved the Death Bets Act, which would prohibit regulated prediction markets from offering bets on deaths, wars, assassinations, and military operations. The bill still needs to be signed by President Trump.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10284",
+      "title": "Intel could secure $22 billion in AI chip contracts in China",
+      "description": "ByteDance, Alibaba, and Tencent have reportedly committed to buying more than two million of Intel’s Crescent Island AI chips in China, potentially worth more than $20 billion. No firm orders have yet been placed, and US restrictions could jeopardize the project.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10289",
+      "title": "Kimi K3.2 Flash matches Pro on benchmarks, with far more tokens",
+      "description": "The article compares Moonshot’s Kimi K3.2 Flash with the Pro version and highlights its significantly higher token consumption.",
+      "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10291",
+      "title": "Democrats ask DOJ to investigate Nvidia’s acquisition of Hugging Face",
+      "description": "The article reports that Democrats are asking the US Department of Justice to investigate Nvidia’s acquisition of Hugging Face.",
+      "link": "https://www.politico.com/live-updates/2026/12/21/congress/democrats-call-on-doj-to-probe-nvidia-acquisition-of-hugging-face-01223072",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10294",
+      "title": "Chinese memory makers aim to conquer the world in 2027",
+      "description": "The article covers the global ambitions of Chinese memory chip manufacturers by 2027.",
+      "link": "https://spectrum.ieee.org/chinese-memory-industry",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10298",
+      "title": "Machines I built in my sleep",
+      "description": "The article is presented under the title “Machines I built in my sleep”.",
+      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "sources": [
+        "Techpresso"
+      ],
+      "received_at": "2026-12-22T18:53+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g10278",
@@ -677,32 +974,6 @@
       "followed_topic": null
     },
     {
-      "id": "g10245",
-      "title": "Google’s AI answers reduce clicks on its ads",
-      "description": "Google says the number of queries received by its search engine is growing at the fastest rate in five years. However, a growing share of users do not click on the ads displayed in the results.",
-      "link": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=e3AemU&reflink=desktopwebshare_permalink",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-22T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10246",
-      "title": "Jensen Huang wants to regain the trust of Nvidia employees",
-      "description": "Nvidia shares have lost more than 40% since their October record. In a year-end letter, Jensen Huang pledges to work tirelessly to regain their trust.",
-      "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-22T13:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g10247",
       "title": "Could security save SaaS software?",
       "description": "AI-powered SaaS software secures a codebase once, then extends that protection to thousands of customers.",
@@ -820,19 +1091,6 @@
       "followed_topic": null
     },
     {
-      "id": "g10223",
-      "title": "Jensen Huang shares his year-end memo with Nvidia employees",
-      "description": "Nvidia CEO Jensen Huang sent a year-end memo to the company’s employees.",
-      "link": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-22T12:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g10224",
       "title": "Former USC students win a $25 million ruling",
       "description": "Former students of the University of Southern California won a ruling described as historic, concluding that the institution misled student loan borrowers.",
@@ -941,19 +1199,6 @@
       "title": "MKBHD gives up interviews with tech executives",
       "description": "Content creator MKBHD says he will no longer interview tech executives.",
       "link": "https://www.businessinsider.com/mkbhd-tech-ceo-interviews-youtube-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-22T12:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10233",
-      "title": "Google removes message claiming AI had broken its contract with the web",
-      "description": "Google said that AI had broken a 25-year-old contract with the web before removing the post.",
-      "link": "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12",
       "sources": [
         "Business Insider"
       ],
@@ -1262,19 +1507,6 @@
       "followed_topic": null
     },
     {
-      "id": "g10187",
-      "title": "SAP negotiates to acquire Paris-based startup Pigment",
-      "description": "SAP has entered exclusive talks to acquire Pigment, a Paris-based startup whose AI agent helps finance teams analyze their data. The reported price is around three billion dollars, without confirmation, with completion expected in the first half of 2027.",
-      "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-22T11:03+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g10188",
       "title": "New York requires AI developers to disclose their training data",
       "description": "Two laws signed by Governor Kathy Hochul require developers to publish a summary of their training data and add metadata about the origin of AI-generated content. The implications of these requirements for authors and artists remain uncertain.",
@@ -1331,19 +1563,6 @@
       "title": "Former security executive calls Anthropic unreliable",
       "description": "Mrinank Sharma said, in a sworn statement cited in a lawsuit, that Anthropic had not been sufficiently honest about changes to its security commitments. He believes version 3.0 of its internal policy removed some ambitious promises.",
       "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-22T11:03+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10195",
-      "title": "FTC sues Roblox over child safety",
-      "description": "The FTC accuses Roblox of repeatedly misleading children and their parents about the effectiveness of its protections. Roblox disputes the claims, highlights its age verification, and is already facing more than 200 lawsuits in the United States.",
-      "link": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
       "sources": [
         "Vision IA"
       ],
