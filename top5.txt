@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-24
 
-Period: 2026-12-23T06:25+01:00 → 2026-12-24T06:25+01:00 · 88 news received
+Period: 2026-12-23T13:25+01:00 → 2026-12-24T13:25+01:00 · 106 news received
 
-## 1. OpenAI introduces GPT-6.2 Cyber for authorized offensive research
+## 1. U.S. Congress adopts restrictions on AI chip exports
 
-**Why it matters:** OpenAI’s GPT-6.2 Cyber signals a significant advance in AI-assisted offensive security, with implications for cybersecurity defenses, national security, and model-access controls.
+**Why it matters:** Congress’s unanimous restrictions on AI-chip exports could reshape Nvidia’s access to China and intensify U.S.-China technology tensions.
 
-OpenAI introduces GPT‑6.2 Cyber for authorized offensive security research and expands access to its specialized models through its Daybreak programs. The model achieved 82.7% on ExploitBench Plus and 100% on RemoteExploitBench tasks with maximum reasoning enabled.
+The U.S. Congress unanimously adopted restrictions on AI chip exports, citing their consequences for American manufacturers and relations with China.
 
-- Link: https://openai.com/index/introducing-gpt-6-2-cyber/
-- Sources: TLDR IT, The Neuron
-- Received: 2026-12-23T14:53+01:00
-
-## 2. SpaceX recovers a complete orbital launch vehicle for the first time
-
-**Why it matters:** SpaceX’s first successful recovery of an entire orbital launch vehicle could materially reduce launch costs and accelerate the commercial space industry.
-
-SpaceX successfully recovered the Super Heavy booster and Starship spacecraft during test flight 16. It is the first time an orbital launch vehicle has been recovered in its entirety, and both components are intended for reuse.
-
-- Link: https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/
-- Sources: TLDR, Business Insider
-- Received: 2026-12-23T13:13+01:00
-
-## 3. US Congress seeks stronger tracking of chips exported to China
-
-**Why it matters:** A bipartisan US bill requiring tracking of AI chips exported to China would tighten enforcement of technology controls and intensify the strategic semiconductor conflict.
-
-The US House of Representatives and Senate unanimously approved a bill requiring chipmakers to track their location. The legislation, primarily intended to monitor Nvidia’s AI chips, must now be submitted to the president.
-
-- Link: https://archive.superhuman.ai/2135303038168686971
-- Sources: Superhuman
-- Received: 2026-12-23T15:10+01:00
-
-## 4. Ivanti takes its cloud services offline after an AI-driven cyberattack
-
-**Why it matters:** Ivanti’s decision to take cloud services offline after an AI-driven attack highlights how autonomous attacks can rapidly disrupt critical enterprise infrastructure.
-
-Ivanti suspended all of its IT service management cloud environments after an AI-powered cyberattack spread beyond its Washington data center. Initial containment attempts using VPN restrictions and service blocks failed.
-
-- Link: https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/
-- Sources: TLDR IT
-- Received: 2026-12-23T14:53+01:00
-
-## 5. European Commission examines NVIDIA’s proposed acquisition of Hugging Face
-
-**Why it matters:** The European Commission’s review of Nvidia’s proposed Hugging Face acquisition puts a strategically important AI deal under regulatory and potential competition scrutiny.
-
-The European Commission has agreed to examine NVIDIA’s bid for Hugging Face. NVIDIA requested a single European review because Germany, Ireland, and Italy could each have examined the deal.
-
-- Link: https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUTyQh073ehTWQ7IxHbQlfZO09SdELPWLmqR2WO5F577Kkm9ZjwqW-Bx2EVaeNdpa6BCiwkaIS1hkzwGVgAghCc7Iz9KvXHup07GTceuDQBZZCsTWeEDCX9u3-V_jIVcJhNNp7IHDnttEoQFOdmMzGsiSpcSNhe6o0HO0LsUKi2oLald4R-w3ol_ZqQF9xwuJqDgoNydnkcJTeWJdjmZ6PvzjeRd_ptWHq-OUuOssiNRwvZAHDNeyU_iTRqvNjUD2Ozfa0tS3SigC_vMMRRpxu-ofBJkzO52JyVCKMTfdDA2LSFIiZC9XK54Y2kTY0hpK4GPdyDZ24pd8n2Dv6WcnV9cA/4wt/HNgR96YzRNymw_vTQY_UxQ/h18/h001.JtKzrLDuxENkv3Q5lKHX7Y-YcjmBvaiLJDD9-8Y9n0E
+- Link: https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711
 - Sources: The Neuron
-- Received: 2026-12-23T11:06+01:00
+- Received: 2026-12-24T12:04+01:00
+
+## 2. Nvidia heavily funds companies that buy its chips
+
+**Why it matters:** Nvidia’s $70 billion investment in companies that buy its chips raises important questions about circular financing, customer dependence, and the sustainability of the AI infrastructure boom.
+
+Nvidia participated in 148 funding rounds in 2026 and committed at least $70 billion, including investments in OpenAI and Anthropic. Much of that money returns to Nvidia as chip orders, deepening the sector’s dependence on the company.
+
+- Link: https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html
+- Sources: Vision IA
+- Received: 2026-12-24T11:01+01:00
+
+## 3. AI cuts some cyberattacks from several weeks to three hours
+
+**Why it matters:** The FBI’s finding that AI can compress cyberattacks from weeks to under three hours signals a sharp escalation in enterprise security risk and defensive spending.
+
+According to the FBI, AI enables hackers to carry out attacks in under three hours that previously took weeks or months. CrowdStrike recorded around 600 AI-assisted intrusions in October and November.
+
+- Link: https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html
+- Sources: Vision IA
+- Received: 2026-12-24T11:01+01:00
+
+## 4. Sam Altman proposes a federal agency to oversee powerful AI
+
+**Why it matters:** Sam Altman’s proposal for a dedicated U.S. frontier-AI regulator could influence how powerful models are licensed, tested, and constrained.
+
+The head of OpenAI wants a U.S. agency dedicated to frontier labs and systems capable of causing catastrophic harm. He proposes common capability limits and proof of safety before surpassing them.
+
+- Link: https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+- Sources: Vision IA
+- Received: 2026-12-24T11:01+01:00
+
+## 5. Downloadable AI models could match Claude Fable 5 in 2027
+
+**Why it matters:** The prospect of downloadable models matching leading proprietary systems on a 48 GB laptop by 2027 could undermine the moat of frontier labs and accelerate local, open AI adoption.
+
+According to Epoch AI, a downloadable model that fits on a 48 GB MacBook Pro could reach Claude Fable 5’s overall score by mid-2027. Open models are rapidly catching up with the top-performing systems while becoming less memory-intensive.
+
+- Link: https://epoch.ai/data-insights/laptop-open-models-eci-gap
+- Sources: The Neuron
+- Received: 2026-12-24T12:04+01:00
