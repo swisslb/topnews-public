@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "period": {
-    "from": "2026-12-22T19:25+01:00",
-    "to": "2026-12-23T19:25+01:00"
+    "from": "2026-12-23T06:25+01:00",
+    "to": "2026-12-24T06:25+01:00"
   },
-  "news_count": 86,
+  "news_count": 88,
   "news": [
     {
       "id": "g10192",
@@ -33,6 +33,59 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": "SpaceX et Starlink"
+    },
+    {
+      "id": "g10403",
+      "title": "iPhone Duo 2 could get three rear cameras",
+      "description": "According to a source with a mixed track record, the iPhone Duo 2 would feature the iPhone 18 Pro’s triple-lens camera system. It might also drop support for MagSafe wallets.",
+      "link": "https://us.list-manage.com/18soW2LTS75?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-23T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g10404",
+      "title": "Apple could cut iPhone 18 manufacturing costs",
+      "description": "The standard iPhone 18 model could replace its sculpted glass back with a cold-cut version. The cost-cutting measure is already drawing criticism and may not necessarily lower the phone’s price.",
+      "link": "https://us.list-manage.com/DidekCkLKtx?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-23T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
+    },
+    {
+      "id": "g10190",
+      "title": "Jensen Huang promises more oversight after new controversies",
+      "description": "Nvidia CEO Jensen Huang has promised to strengthen executive oversight as new cases emerge. He had previously resigned after an international espionage scandal before being reinstated.",
+      "link": "https://us.list-manage.com/Soo_wu5kRrZ?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "sources": [
+        "AppleInsider",
+        "The Neuron"
+      ],
+      "received_at": "2026-12-23T22:39+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10407",
+      "title": "BOE still hopes to make OLED displays for iPad Air",
+      "description": "BOE still hopes to reach an agreement with Apple to manufacture OLED displays for the iPad Air. Previous attempts to secure the contract had not succeeded, however.",
+      "link": "https://us.list-manage.com/hmcLmqWI_bK?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-23T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Produits high-tech grand public"
     },
     {
       "id": "g10400",
@@ -139,17 +192,69 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g10307",
-      "title": "Google’s artificial intelligence at the center of discussions",
-      "description": "The roundup revisits a story about Google’s artificial intelligence among the topics that sparked discussion in Silicon Valley.",
-      "link": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "id": "g10402",
+      "title": "Apple is testing redesigns for Photos, Fitness and Apple Music",
+      "description": "iOS beta code reveals new navigation for Photos, workout summary cards in Fitness and a Stories-style view for Apple Music. Apple notes, however, that these changes could be modified or abandoned before release.",
+      "link": "https://us.list-manage.com/aXZO9HMNFM9?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
       "sources": [
-        "Business Insider"
+        "AppleInsider"
       ],
-      "received_at": "2026-12-22T22:02+01:00",
+      "received_at": "2026-12-23T22:39+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
+    },
+    {
+      "id": "g10405",
+      "title": "Hackers threaten to publish Apple’s confidential data",
+      "description": "A ransomware group allegedly stole confidential data and files related to future Apple devices. It threatens to publish the stolen documents, employee emails and schematics unless Apple pays by January 14, 2027.",
+      "link": "https://us.list-manage.com/qdcGRLowtBy?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-23T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10408",
+      "title": "Apple explains how to cluster Macs to run large AI models",
+      "description": "Apple’s MLX and RDMA frameworks can use the Neural Engines in multiple Macs for local AI processing. A guide explains how to create a Mac cluster for these purposes.",
+      "link": "https://us.list-manage.com/NEyTaKU4xAz?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-23T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10409",
+      "title": "How Steve Jobs’ NeXT helped shape macOS and the web",
+      "description": "Steve Jobs’ NeXT laid the foundations for modern macOS before being acquired by Apple. The acquisition enabled Jobs to return as CEO and helped Apple survive.",
+      "link": "https://us.list-manage.com/WTPWGLv2Sa6?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "sources": [
+        "AppleInsider"
+      ],
+      "received_at": "2026-12-23T22:39+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10167",
+      "title": "Anthropic launches its new Opus 5.6 AI model",
+      "description": "Anthropic has released Opus 5.6, the latest model in the Claude Opus series. It sits between Sonnet, intended for everyday tasks, and Fable, designed for the most complex problems.",
+      "link": "https://app.thecentral.ai/item/43e656dd-7b67-814a-8852-eb8f1696d7f7",
+      "sources": [
+        "GPT Central"
+      ],
+      "received_at": "2026-12-23T19:03+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g10394",
@@ -204,9 +309,9 @@
       "followed_topic": null
     },
     {
-      "id": "g10399",
+      "id": "g10138",
       "title": "Amazon lets the Instinct agent browse its catalog by text",
-      "description": "Amazon reached an agreement allowing US users of the Instinct agent to browse its catalog using text queries. Payment is then transferred to Alexa.",
+      "description": "Amazon has reached an agreement allowing U.S. users of the Instinct agent to browse its catalog using text queries. Payment is then transferred to Alexa.",
       "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
       "sources": [
         "AI Gen Art"
@@ -1044,84 +1149,6 @@
         "The Neuron"
       ],
       "received_at": "2026-12-23T11:06+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10305",
-      "title": "The guide to leaders worth following",
-      "description": "The newsletter highlights content about the practices and strategies of leaders worth following or emulating.",
-      "link": "https://www.businessinsider.com/day-in-the-life-roland-busch-ceo-siemens-germany-2026-8&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-22T22:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10308",
-      "title": "Tech leaders at the center of the conversation",
-      "description": "The newsletter highlights content about two figures in the technology sector.",
-      "link": "https://www.businessinsider.com/bryan-johnson-kate-tolo-relationship-love-story-2026-9&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-22T22:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10309",
-      "title": "Behind Microsoft’s acquisitions",
-      "description": "The newsletter features content about the behind-the-scenes details of Microsoft’s acquisitions.",
-      "link": "https://www.businessinsider.com/microsoft-employee-buyout-offer-2026-10&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-22T22:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10310",
-      "title": "Skydance leaders tell their story",
-      "description": "The newsletter highlights content about Skydance’s leaders and what happened behind the scenes.",
-      "link": "https://www.businessinsider.com/skydance-org-charts-direct-reports-paramount-warner-bros-david-ellison-2026-11&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-22T22:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10311",
-      "title": "The market analysis that got people talking",
-      "description": "The newsletter presents a market analysis that drew particularly strong reactions from readers.",
-      "link": "https://www.businessinsider.com/four-percent-rule-retirement-savings-401k-investment-strategy-spend-more-2026-8&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-22T22:02+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10312",
-      "title": "The workplace conversation that defined Generation Z",
-      "description": "The newsletter highlights a story about Generation Z and the workplace.",
-      "link": "https://www.businessinsider.com/employers-colleges-gen-z-workplace-readiness-2026-8&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-22T22:02+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
