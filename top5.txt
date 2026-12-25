@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-25
 
-Period: 2026-12-24T06:25+01:00 → 2026-12-25T06:25+01:00 · 94 news received
+Period: 2026-12-24T13:25+01:00 → 2026-12-25T13:25+01:00 · 36 news received
 
-## 1. U.S. Congress adopts restrictions on AI chip exports
+## 1. The FCC authorizes SpaceX to launch up to one million data center satellites
 
-**Why it matters:** Congress’s unanimous restrictions on AI-chip exports could reshape Nvidia’s addressable market, U.S.-China technology competition, and the global supply chain.
+**Why it matters:** The FCC’s authorization for up to one million SpaceX data-center satellites could reshape AI infrastructure, orbital regulation, and the economics of cloud computing while intensifying concerns about space congestion.
 
-The U.S. Congress unanimously adopted restrictions on AI chip exports, citing their consequences for American manufacturers and relations with China.
+The U.S. telecoms regulator has authorized SpaceX’s Starmind program, which could place up to one million satellites in low Earth orbit to host data centers. The Verge is particularly concerned about their impact on the night sky.
 
-- Link: https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711
-- Sources: The Neuron
-- Received: 2026-12-24T12:04+01:00
-
-## 2. Tesla delivers its first Cybercab to a private customer
-
-**Why it matters:** Tesla’s first sale of a steering-wheel-free Cybercab marks a shift from autonomous-vehicle trials toward a commercial robotaxi business, albeit initially within tightly limited areas.
-
-Tesla delivered its first Cybercab to an external customer. The two-seat robotaxi, which has no steering wheel or pedals, is being sold to certain individuals for 29 990 dollars, with an additional monthly subscription of 299 dollars, and can operate only in limited areas.
-
-- Link: https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
-- Sources: TLDR, Business Insider
-- Received: 2026-12-24T13:05+01:00
-
-## 3. Nvidia heavily funds companies that buy its chips
-
-**Why it matters:** Nvidia’s reported $70 billion in investments in companies that buy its chips highlights both its extraordinary ecosystem influence and the potential circularity of AI-sector financing.
-
-Nvidia participated in 148 funding rounds in 2026 and committed at least $70 billion, including investments in OpenAI and Anthropic. Much of that money returns to Nvidia as chip orders, deepening the sector’s dependence on the company.
-
-- Link: https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html
+- Link: https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky
 - Sources: Vision IA
-- Received: 2026-12-24T11:01+01:00
+- Received: 2026-12-25T11:37+01:00
 
-## 4. AI cuts some cyberattacks from several weeks to three hours
+## 2. Singapore prepares to charge Megaspeed over sending Nvidia chips to China
 
-**Why it matters:** The FBI’s finding that AI can compress cyberattacks from weeks to hours signals a rapidly worsening threat for every organization’s security posture.
+**Why it matters:** Singapore’s planned prosecution over an alleged $12 billion Nvidia-chip diversion highlights the escalating enforcement and geopolitical risks surrounding advanced-semiconductor exports to China.
 
-According to the FBI, AI enables hackers to carry out attacks in under three hours that previously took weeks or months. CrowdStrike recorded around 600 AI-assisted intrusions in October and November.
+Singapore plans to prosecute Megaspeed, which allegedly arranged the shipment of $12 billion worth of chips to China between March 2024 and June 2025. The company denies any criminal wrongdoing.
 
-- Link: https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html
+- Link: https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/
 - Sources: Vision IA
-- Received: 2026-12-24T11:01+01:00
+- Received: 2026-12-25T11:37+01:00
 
-## 5. AI designs a 3D-printed alloy that is 46% harder at high temperatures
+## 3. Nvidia aims to become a major AI model player
 
-**Why it matters:** An AI-designed alloy that is 46% harder at 600°C demonstrates a concrete path for AI to accelerate materials innovation in industrial and high-temperature applications.
+**Why it matters:** Nvidia’s push into open AI models would extend its influence beyond chips and put pressure on established model providers, distributors, and AI-platform economics.
 
-Researchers at the University of Toronto told an AI that a 3D-printed alloy had cracked. The next recipe produced a metal 46% harder than the comparison material at 600°C.
+Nvidia is developing an open model foundation that partners such as Perplexity, Mistral and Cognition can specialize. The company claims five model families and is preparing Nemotron-4, as well as Mistral models pre-trained by its teams.
 
-- Link: https://www.theneuron.ai/news/ai-is-starting-to-invent-materials-that-have-never-existed/
-- Sources: The Neuron
-- Received: 2026-12-24T12:04+01:00
+- Link: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+- Sources: Vision IA
+- Received: 2026-12-25T11:37+01:00
+
+## 4. Top AI agents still fail nearly one-third of tasks
+
+**Why it matters:** DeepMind’s finding that leading AI agents still fail roughly 30% of office tasks shows that autonomous workplace automation remains materially unreliable despite rapid progress.
+
+Google DeepMind tested 12 models on office tasks across 35 simulated services, and the best achieved about a 70% success rate. Agents often fail because they guess instead of asking for missing information.
+
+- Link: https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/
+- Sources: Vision IA
+- Received: 2026-12-25T11:37+01:00
+
+## 5. The Netherlands bans sales of Meta’s smart glasses
+
+**Why it matters:** The Dutch ban on Meta’s smart glasses establishes a significant privacy and AI-training precedent for wearable cameras and could affect the product’s rollout across Europe.
+
+An Amsterdam court ordered Meta to immediately stop selling its glasses, ruling that they are too conducive to recording people without their knowledge. Meta is also barred from retaining images of Dutch residents or using them to train its AI systems.
+
+- Link: https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/
+- Sources: Vision IA
+- Received: 2026-12-25T11:37+01:00
