@@ -1,40 +1,30 @@
 # Top 5 news of the day — 2026-12-25
 
-Period: 2026-12-24T13:25+01:00 → 2026-12-25T13:25+01:00 · 36 news received
+Period: 2026-12-24T19:25+01:00 → 2026-12-25T19:25+01:00 · 71 news received
 
-## 1. The FCC authorizes SpaceX to launch up to one million data center satellites
+## 1. Trump plans to sign restrictions on chip exports to China
 
-**Why it matters:** The FCC’s authorization for up to one million SpaceX data-center satellites could reshape AI infrastructure, orbital regulation, and the economics of cloud computing while intensifying concerns about space congestion.
+**Why it matters:** Planned U.S. restrictions on advanced-chip exports to China could reshape semiconductor markets, Nvidia’s business, and technology competition between the two countries.
 
-The U.S. telecoms regulator has authorized SpaceX’s Starmind program, which could place up to one million satellites in low Earth orbit to host data centers. The Verge is particularly concerned about their impact on the night sky.
+President Trump plans to sign legislation limiting the export of advanced chips to United States adversaries. He previously said that the legislation could harm the US chip industry and trigger a trade war with China.
 
-- Link: https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky
-- Sources: Vision IA
-- Received: 2026-12-25T11:37+01:00
+- Link: https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink
+- Sources: TLDR
+- Received: 2026-12-25T12:42+01:00
 
-## 2. Singapore prepares to charge Megaspeed over sending Nvidia chips to China
+## 2. Canceled Nvidia orders create a surplus of used AI chips
 
-**Why it matters:** Singapore’s planned prosecution over an alleged $12 billion Nvidia-chip diversion highlights the escalating enforcement and geopolitical risks surrounding advanced-semiconductor exports to China.
+**Why it matters:** A surplus of used AI chips and GPU-backed debt raises questions about the durability of AI infrastructure valuations and potential losses for institutional investors.
 
-Singapore plans to prosecute Megaspeed, which allegedly arranged the shipment of $12 billion worth of chips to China between March 2024 and June 2025. The company denies any criminal wrongdoing.
+Billions of dollars in debt backed by GPUs are being sold on public markets and held by institutional investors and pension funds. The viability of these loans depends on GPUs retaining their value in secondary markets.
 
-- Link: https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/
-- Sources: Vision IA
-- Received: 2026-12-25T11:37+01:00
+- Link: https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other
+- Sources: TLDR
+- Received: 2026-12-25T12:42+01:00
 
-## 3. Nvidia aims to become a major AI model player
+## 3. Top AI agents still fail nearly one-third of tasks
 
-**Why it matters:** Nvidia’s push into open AI models would extend its influence beyond chips and put pressure on established model providers, distributors, and AI-platform economics.
-
-Nvidia is developing an open model foundation that partners such as Perplexity, Mistral and Cognition can specialize. The company claims five model families and is preparing Nemotron-4, as well as Mistral models pre-trained by its teams.
-
-- Link: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
-- Sources: Vision IA
-- Received: 2026-12-25T11:37+01:00
-
-## 4. Top AI agents still fail nearly one-third of tasks
-
-**Why it matters:** DeepMind’s finding that leading AI agents still fail roughly 30% of office tasks shows that autonomous workplace automation remains materially unreliable despite rapid progress.
+**Why it matters:** Benchmark results showing leading AI agents still fail nearly one-third of office tasks highlight the reliability gap limiting enterprise automation.
 
 Google DeepMind tested 12 models on office tasks across 35 simulated services, and the best achieved about a 70% success rate. Agents often fail because they guess instead of asking for missing information.
 
@@ -42,12 +32,22 @@ Google DeepMind tested 12 models on office tasks across 35 simulated services, a
 - Sources: Vision IA
 - Received: 2026-12-25T11:37+01:00
 
-## 5. The Netherlands bans sales of Meta’s smart glasses
+## 4. The Netherlands bans sales of Meta’s smart glasses
 
-**Why it matters:** The Dutch ban on Meta’s smart glasses establishes a significant privacy and AI-training precedent for wearable cameras and could affect the product’s rollout across Europe.
+**Why it matters:** The Dutch ban on Meta’s smart glasses sets an important privacy precedent for camera-equipped wearables and restricts Meta’s ability to use captured data for AI training.
 
 An Amsterdam court ordered Meta to immediately stop selling its glasses, ruling that they are too conducive to recording people without their knowledge. Meta is also barred from retaining images of Dutch residents or using them to train its AI systems.
 
 - Link: https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/
 - Sources: Vision IA
 - Received: 2026-12-25T11:37+01:00
+
+## 5. Meta knew its AI could reduce publishers’ traffic
+
+**Why it matters:** Court documents indicating Meta knew its AI could divert traffic from publishers intensify legal and commercial pressure on the company’s content ecosystem.
+
+Meta employees are aware that the company profits from publishers’ content without sharing the proceeds, according to a court document.
+
+- Link: https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing
+- Sources: TLDR, Vision IA
+- Received: 2026-12-25T12:42+01:00
