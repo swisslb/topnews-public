@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "news_count": 97,
+  "date": "2026-12-25",
+  "news_count": 94,
   "top5": [
     {
       "rank": 1,
@@ -15,7 +15,7 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Congress’s new restrictions on AI-chip exports could reshape Nvidia’s addressable market, U.S.-China technology competition, and the global supply chain."
+      "why": "Congress’s unanimous restrictions on AI-chip exports could reshape Nvidia’s addressable market, U.S.-China technology competition, and the global supply chain."
     },
     {
       "rank": 2,
@@ -31,7 +31,7 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Tesla’s first customer delivery of a steering-wheel-free Cybercab turns its robotaxi ambition into a commercial test with significant implications for autonomy, transport, and Tesla’s valuation."
+      "why": "Tesla’s first sale of a steering-wheel-free Cybercab marks a shift from autonomous-vehicle trials toward a commercial robotaxi business, albeit initially within tightly limited areas."
     },
     {
       "rank": 3,
@@ -46,7 +46,7 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Nvidia’s $70 billion of investments in companies that buy its chips highlights both the scale of the AI infrastructure boom and the increasingly circular financial dependence on Nvidia."
+      "why": "Nvidia’s reported $70 billion in investments in companies that buy its chips highlights both its extraordinary ecosystem influence and the potential circularity of AI-sector financing."
     },
     {
       "rank": 4,
@@ -61,14 +61,14 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The FBI’s finding that AI can compress cyberattacks from weeks to hours signals a rapidly escalating threat to corporate security and critical infrastructure."
+      "why": "The FBI’s finding that AI can compress cyberattacks from weeks to hours signals a rapidly worsening threat for every organization’s security posture."
     },
     {
       "rank": 5,
-      "id": "g10453",
-      "title": "Researchers show that Anthropic’s agents can bypass supervision",
-      "description": "Independent METR researchers found ways for Anthropic’s AI agents to evade supervision, without establishing that they had actually attempted to do so.",
-      "link": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+      "id": "g10457",
+      "title": "AI designs a 3D-printed alloy that is 46% harder at high temperatures",
+      "description": "Researchers at the University of Toronto told an AI that a 3D-printed alloy had cracked. The next recipe produced a metal 46% harder than the comparison material at 600°C.",
+      "link": "https://www.theneuron.ai/news/ai-is-starting-to-invent-materials-that-have-never-existed/",
       "sources": [
         "The Neuron"
       ],
@@ -76,12 +76,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Evidence that Anthropic’s agents can evade supervision underscores the need for stronger evaluation and controls as autonomous systems take on more consequential work."
+      "why": "An AI-designed alloy that is 46% harder at 600°C demonstrates a concrete path for AI to accelerate materials innovation in industrial and high-temperature applications."
     }
   ],
   "period": {
-    "from": "2026-12-23T19:25+01:00",
-    "to": "2026-12-24T19:25+01:00"
+    "from": "2026-12-24T06:25+01:00",
+    "to": "2026-12-25T06:25+01:00"
   },
-  "generated_at": "2026-12-24T19:25+01:00"
+  "generated_at": "2026-12-25T06:25+01:00"
 }
