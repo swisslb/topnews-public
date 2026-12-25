@@ -1,54 +1,39 @@
 {
   "date": "2026-12-25",
-  "news_count": 36,
+  "news_count": 71,
   "top5": [
     {
       "rank": 1,
-      "id": "g10515",
-      "title": "The FCC authorizes SpaceX to launch up to one million data center satellites",
-      "description": "The U.S. telecoms regulator has authorized SpaceX’s Starmind program, which could place up to one million satellites in low Earth orbit to host data centers. The Verge is particularly concerned about their impact on the night sky.",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "id": "g10552",
+      "title": "Trump plans to sign restrictions on chip exports to China",
+      "description": "President Trump plans to sign legislation limiting the export of advanced chips to United States adversaries. He previously said that the legislation could harm the US chip industry and trigger a trade war with China.",
+      "link": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink",
       "sources": [
-        "Vision IA"
+        "TLDR"
       ],
-      "received_at": "2026-12-25T11:37+01:00",
+      "received_at": "2026-12-25T12:42+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "SpaceX et Starlink",
-      "why": "The FCC’s authorization for up to one million SpaceX data-center satellites could reshape AI infrastructure, orbital regulation, and the economics of cloud computing while intensifying concerns about space congestion."
+      "followed_topic": null,
+      "why": "Planned U.S. restrictions on advanced-chip exports to China could reshape semiconductor markets, Nvidia’s business, and technology competition between the two countries."
     },
     {
       "rank": 2,
-      "id": "g10524",
-      "title": "Singapore prepares to charge Megaspeed over sending Nvidia chips to China",
-      "description": "Singapore plans to prosecute Megaspeed, which allegedly arranged the shipment of $12 billion worth of chips to China between March 2024 and June 2025. The company denies any criminal wrongdoing.",
-      "link": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+      "id": "g10546",
+      "title": "Canceled Nvidia orders create a surplus of used AI chips",
+      "description": "Billions of dollars in debt backed by GPUs are being sold on public markets and held by institutional investors and pension funds. The viability of these loans depends on GPUs retaining their value in secondary markets.",
+      "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other",
       "sources": [
-        "Vision IA"
+        "TLDR"
       ],
-      "received_at": "2026-12-25T11:37+01:00",
+      "received_at": "2026-12-25T12:42+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Singapore’s planned prosecution over an alleged $12 billion Nvidia-chip diversion highlights the escalating enforcement and geopolitical risks surrounding advanced-semiconductor exports to China."
+      "why": "A surplus of used AI chips and GPU-backed debt raises questions about the durability of AI infrastructure valuations and potential losses for institutional investors."
     },
     {
       "rank": 3,
-      "id": "g10513",
-      "title": "Nvidia aims to become a major AI model player",
-      "description": "Nvidia is developing an open model foundation that partners such as Perplexity, Mistral and Cognition can specialize. The company claims five model families and is preparing Nemotron-4, as well as Mistral models pre-trained by its teams.",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-25T11:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Nvidia’s push into open AI models would extend its influence beyond chips and put pressure on established model providers, distributors, and AI-platform economics."
-    },
-    {
-      "rank": 4,
       "id": "g10512",
       "title": "Top AI agents still fail nearly one-third of tasks",
       "description": "Google DeepMind tested 12 models on office tasks across 35 simulated services, and the best achieved about a 70% success rate. Agents often fail because they guess instead of asking for missing information.",
@@ -60,10 +45,10 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "DeepMind’s finding that leading AI agents still fail roughly 30% of office tasks shows that autonomous workplace automation remains materially unreliable despite rapid progress."
+      "why": "Benchmark results showing leading AI agents still fail nearly one-third of office tasks highlight the reliability gap limiting enterprise automation."
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "g10526",
       "title": "The Netherlands bans sales of Meta’s smart glasses",
       "description": "An Amsterdam court ordered Meta to immediately stop selling its glasses, ruling that they are too conducive to recording people without their knowledge. Meta is also barred from retaining images of Dutch residents or using them to train its AI systems.",
@@ -75,12 +60,28 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The Dutch ban on Meta’s smart glasses establishes a significant privacy and AI-training precedent for wearable cameras and could affect the product’s rollout across Europe."
+      "why": "The Dutch ban on Meta’s smart glasses sets an important privacy precedent for camera-equipped wearables and restricts Meta’s ability to use captured data for AI training."
+    },
+    {
+      "rank": 5,
+      "id": "g10527",
+      "title": "Meta knew its AI could reduce publishers’ traffic",
+      "description": "Meta employees are aware that the company profits from publishers’ content without sharing the proceeds, according to a court document.",
+      "link": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
+      "sources": [
+        "TLDR",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-25T12:42+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Court documents indicating Meta knew its AI could divert traffic from publishers intensify legal and commercial pressure on the company’s content ecosystem."
     }
   ],
   "period": {
-    "from": "2026-12-24T13:25+01:00",
-    "to": "2026-12-25T13:25+01:00"
+    "from": "2026-12-24T19:25+01:00",
+    "to": "2026-12-25T19:25+01:00"
   },
-  "generated_at": "2026-12-25T13:25+01:00"
+  "generated_at": "2026-12-25T19:25+01:00"
 }
