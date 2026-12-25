@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "period": {
-    "from": "2026-12-23T19:25+01:00",
-    "to": "2026-12-24T19:25+01:00"
+    "from": "2026-12-24T06:25+01:00",
+    "to": "2026-12-25T06:25+01:00"
   },
-  "news_count": 97,
+  "news_count": 94,
   "news": [
     {
       "id": "g9936",
-      "title": "OpenAI unveils GPT-Ada, a model that creates 3D game worlds",
+      "title": "OpenAI introduces GPT-Ada, a model that creates 3D game worlds",
       "description": "GPT-Ada creates fully editable 3D worlds in Codex, including their geometry, textures, materials, and character animations. Access is currently limited to certain companies and research organizations.",
       "link": "https://openai.com/index/next-generation-game-development/",
       "sources": [
@@ -35,7 +35,7 @@
     {
       "id": "g10478",
       "title": "Tesla delivers its first Cybercab to a private customer",
-      "description": "Tesla delivered its first Cybercab to an external customer. The two-seat robotaxi, which has no steering wheel or pedals, is being sold to certain individuals for $29,990, plus a $299 monthly subscription, and can operate only in limited areas.",
+      "description": "Tesla delivered its first Cybercab to an external customer. The two-seat robotaxi, which has no steering wheel or pedals, is being sold to certain individuals for 29 990 dollars, with an additional monthly subscription of 299 dollars, and can operate only in limited areas.",
       "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "sources": [
         "TLDR",
@@ -49,7 +49,7 @@
     {
       "id": "g10480",
       "title": "Sam Altman proposes a federal agency dedicated to AI safety",
-      "description": "The OpenAI CEO is calling on the US government to create a federal agency tasked with protecting the public from AI risks while ensuring that people benefit from the technology. The agency would oversee the most advanced AI labs and impose common capability limits and safety requirements.",
+      "description": "The OpenAI CEO is calling on the U.S. government to create a federal agency tasked with protecting the public from AI risks while ensuring that people benefit from the technology. The agency would oversee the most advanced AI labs and impose shared capability limits and safety requirements.",
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "sources": [
         "TLDR"
@@ -204,43 +204,82 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g10403",
-      "title": "The iPhone Duo 2 could get three rear cameras",
-      "description": "According to a source with a mixed track record, the iPhone Duo 2 would feature the iPhone 18 Pro’s triple-lens camera system. It could also drop compatibility with MagSafe wallets.",
-      "link": "https://us.list-manage.com/18soW2LTS75?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "id": "g10505",
+      "title": "Lessons from Warren Buffett’s final chapter",
+      "description": "Nearly a month after the legendary investor Warren Buffett’s death, his will and succession planning offer new insights into his life and how he prepared for a future without him.",
+      "link": "https://l.businessinsider.com/a/zc/21432/81200a4c293046528a3eed40885c7d3f/99f555df13b84a9987c5bafab173b3d2",
       "sources": [
-        "AppleInsider"
+        "Business Insider"
       ],
-      "received_at": "2026-12-23T22:39+01:00",
+      "received_at": "2026-12-24T19:03+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
     },
     {
-      "id": "g10404",
-      "title": "Apple could reduce iPhone 18 manufacturing costs",
-      "description": "The standard iPhone 18 model could replace its sculpted glass back with a cold-cut version. The cost-cutting measure is already drawing criticism, without necessarily lowering the phone’s price.",
-      "link": "https://us.list-manage.com/DidekCkLKtx?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "id": "g10476",
+      "title": "Warren Buffett’s final chapter: succession and final stock pick",
+      "description": "This article looks back at Warren Buffett’s final chapter, including the surprise, his succession and one last stock pick.",
+      "link": "https://www.businessinsider.com/warren-buffett-death-will-succession-berkshire-stocks-investing-leadership-transition-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
       "sources": [
-        "AppleInsider"
+        "Business Insider"
       ],
-      "received_at": "2026-12-23T22:39+01:00",
+      "received_at": "2026-12-24T19:03+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
     },
     {
-      "id": "g10407",
-      "title": "BOE still hopes to produce OLED displays for the iPad Air",
-      "description": "BOE still hopes to reach a deal with Apple to manufacture OLED displays for the iPad Air. Previous attempts to win the contract had nevertheless failed.",
-      "link": "https://us.list-manage.com/hmcLmqWI_bK?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
+      "id": "g10507",
+      "title": "Warren Buffett’s will angers Elon Musk and sparks an online uproar",
+      "description": "This article explores why Warren Buffett’s will angered Elon Musk and sparked an online uproar.",
+      "link": "https://www.businessinsider.com/warren-buffett-will-wealth-family-inheritance-estate-musk-berkshire-stock-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
       "sources": [
-        "AppleInsider"
+        "Business Insider"
       ],
-      "received_at": "2026-12-23T22:39+01:00",
+      "received_at": "2026-12-24T19:03+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Produits high-tech grand public"
+      "followed_topic": null
+    },
+    {
+      "id": "g10508",
+      "title": "Warren Buffett’s will reveals the extent of his frugality",
+      "description": "This article examines Warren Buffett’s will and the depth of his frugality.",
+      "link": "https://www.businessinsider.com/warren-buffett-will-inheritance-estate-planning-berkshire-stock-philanthropy-wealth-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-24T19:03+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10509",
+      "title": "Warren Buffett’s career lesson for standing out at work",
+      "description": "This article presents a lesson from Warren Buffett on how to stand out at work.",
+      "link": "https://www.businessinsider.com/warren-buffett-business-lesson-stand-out-work-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-24T19:03+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10510",
+      "title": "Warren Buffett’s guide to succession planning",
+      "description": "This article presents Warren Buffett’s guide to estate planning.",
+      "link": "https://www.businessinsider.com/warren-buffett-death-estate-planning-guide-wealth-philanthropy-foundations-inheritance-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-24T19:03+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g10499",
@@ -258,7 +297,7 @@
     {
       "id": "g10501",
       "title": "Google opens its Antigravity cloud agents to free users",
-      "description": "Antigravity’s Remote Agents can now perform tasks in the cloud for free accounts, with a weekly quota for Gemini Helium and Hydrogen. Scheduled runs, called Cloud Automations, are not included in the free plan.",
+      "description": "Antigravity’s Remote Agents can now run tasks in the cloud for free accounts, with a weekly quota for Gemini Helium and Hydrogen. Scheduled runs, called Cloud Automations, are not included in the free plan.",
       "link": "https://antigravity.google/docs/remote-agents/",
       "sources": [
         "AI Gen Art"
@@ -271,7 +310,7 @@
     {
       "id": "g10502",
       "title": "Google publishes 70 AI tips and prompts from 2026",
-      "description": "Google published 70 tips and prompts for experimenting with uses such as editing photos with a simple request.",
+      "description": "Google published 70 tips and prompts for experimenting with uses such as editing photos through simple requests.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "sources": [
         "AI Gen Art"
@@ -310,7 +349,7 @@
     {
       "id": "g10494",
       "title": "Openbar release notes detail new scheduling options",
-      "description": "The release notes present the two new scheduling options as well as installation steps for each version.",
+      "description": "The release notes present the two new scheduling options, along with installation steps for each version.",
       "link": "https://github.com/wrr-studio/Openbar/releases",
       "sources": [
         "Cyber Corsairs"
@@ -336,7 +375,7 @@
     {
       "id": "g10496",
       "title": "Claude explains how its usage limits work",
-      "description": "This article explains the five-hour and weekly resets, as well as where to check the remaining time.",
+      "description": "This article explains the five-hour and weekly resets, as well as where to check the time remaining.",
       "link": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
       "sources": [
         "Cyber Corsairs"
@@ -349,7 +388,7 @@
     {
       "id": "g10497",
       "title": "Anthropic’s guide shows how to use worktrees",
-      "description": "The guide explains how to give a session its own separate copy of the files so it does not interfere with the main work.",
+      "description": "The guide explains how to give a session its own separate copy of the files so that it does not interfere with the main work.",
       "link": "https://code.claude.com/docs/en/worktrees",
       "sources": [
         "Cyber Corsairs"
@@ -362,7 +401,7 @@
     {
       "id": "g10498",
       "title": "Five ways to run Claude Code unattended",
-      "description": "This article compares five ways to run Claude Code unattended and outlines what to configure before leaving your workstation.",
+      "description": "This article compares five ways to run Claude Code unattended and outlines what to configure before stepping away from your computer.",
       "link": "https://wotai.co/blog/claude-code-automation",
       "sources": [
         "Cyber Corsairs"
@@ -401,7 +440,7 @@
     {
       "id": "g10483",
       "title": "The future of frontend lies in malleable software",
-      "description": "Malleable software allows users to add features themselves and create custom tools. The article shows how this approach could be applied to an online store through a software factory.",
+      "description": "Malleable software lets users add features themselves and create customized tools. The article shows how this approach could be applied to an online store through a software factory.",
       "link": "https://alexop.dev/posts/the-future-of-frontends/",
       "sources": [
         "TLDR"
@@ -427,7 +466,7 @@
     {
       "id": "g10485",
       "title": "Capabilities are not enough to think about AI replacement",
-      "description": "The author believes capabilities are the wrong lens for thinking about replacing humans. The question mainly depends on who can shape the outcomes of cognitive work and who must live with them, while AI systems can already perform most human cognitive tasks.",
+      "description": "The author believes capabilities are a poor lens for thinking about replacing humans. The question depends mainly on who can shape the outcomes of cognitive work and who must live with them, while AI systems can already perform most human cognitive tasks.",
       "link": "https://eigenthoughts.substack.com/p/capabilities-replacement-and-power",
       "sources": [
         "TLDR"
@@ -440,7 +479,7 @@
     {
       "id": "g10486",
       "title": "AI adoption does not necessarily improve quality at Amazon",
-      "description": "AI adoption has not produced the abundance promised by AI labs. The article emphasizes that speed does not replace decision quality and that an increase in mediocre content can lead to a spiral of disengagement and poorly informed decisions.",
+      "description": "AI adoption has not produced the abundance promised by AI labs. The article emphasizes that speed does not replace decision quality and that the proliferation of mediocre content can lead to a spiral of disengagement and poorly informed decisions.",
       "link": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/",
       "sources": [
         "TLDR"
@@ -504,7 +543,7 @@
     },
     {
       "id": "g10491",
-      "title": "fframes renders videos from Rust code",
+      "title": "fframes renders video from Rust code",
       "description": "fframes is a framework for rendering video from code. Each frame is an SVG tree returned by a Rust function.",
       "link": "https://github.com/dmtrKovalenko/fframes",
       "sources": [
@@ -518,7 +557,7 @@
     {
       "id": "g10492",
       "title": "Some skills are becoming obsolete with new AI models",
-      "description": "Many skills and rules designed for previous generations of AI models are now obsolete and may even become a hindrance.",
+      "description": "Many skills and rules designed for previous generations of AI models are now obsolete and may even become an obstacle.",
       "link": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way",
       "sources": [
         "TLDR"
@@ -689,19 +728,6 @@
       "title": "GoDaddy CEO reveals three interview red flags",
       "description": "GoDaddy’s CEO outlines three red flags during job interviews that prompt him to reconsider a candidate.",
       "link": "https://www.businessinsider.com/godaddy-ceo-aman-bhutani-interview-red-flags-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-24T12:19+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10476",
-      "title": "Warren Buffett prepares for succession and one final stock pick",
-      "description": "The final chapter of Warren Buffett’s career is framed around succession, surprises and one last stock pick.",
-      "link": "https://www.businessinsider.com/warren-buffett-death-will-succession-berkshire-stocks-investing-leadership-transition-2026-12",
       "sources": [
         "Business Insider"
       ],
@@ -1200,71 +1226,6 @@
         "Vision IA"
       ],
       "received_at": "2026-12-24T11:01+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10402",
-      "title": "Apple tests redesigns for Photos, Fitness, and Apple Music",
-      "description": "iOS beta code reveals new navigation for Photos, workout summary cards in Fitness, and a Stories-like view for Apple Music. Apple says these changes could nevertheless be modified or abandoned before release.",
-      "link": "https://us.list-manage.com/aXZO9HMNFM9?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-23T22:39+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10405",
-      "title": "Hackers threaten to publish Apple’s confidential data",
-      "description": "A ransomware group allegedly stole confidential data and files related to future Apple devices. It threatens to publish the stolen documents, employee emails, and schematics unless Apple pays by January 14, 2027.",
-      "link": "https://us.list-manage.com/qdcGRLowtBy?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-23T22:39+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10190",
-      "title": "Jensen Huang promises more oversight after new controversies",
-      "description": "Nvidia CEO Jensen Huang has promised to strengthen executive oversight as new cases come to light. He had previously resigned after an international espionage scandal before being reinstated.",
-      "link": "https://us.list-manage.com/Soo_wu5kRrZ?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-23T22:39+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10408",
-      "title": "Apple explains how to cluster Macs to run large AI models",
-      "description": "Apple’s MLX and RDMA frameworks can use the Neural Engine in multiple Macs for local AI processing. A guide explains how to create a Mac cluster for these purposes.",
-      "link": "https://us.list-manage.com/NEyTaKU4xAz?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-23T22:39+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10409",
-      "title": "How Steve Jobs’ NeXT helped shape macOS and the Web",
-      "description": "Steve Jobs’ NeXT laid the foundations for modern macOS before being acquired by Apple. The acquisition enabled Jobs to return as CEO and helped Apple survive.",
-      "link": "https://us.list-manage.com/WTPWGLv2Sa6?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
-      "sources": [
-        "AppleInsider"
-      ],
-      "received_at": "2026-12-23T22:39+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
