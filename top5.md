@@ -1,10 +1,10 @@
-# Top 5 news of the day — 2026-12-24
+# Top 5 news of the day — 2026-12-25
 
-Period: 2026-12-23T19:25+01:00 → 2026-12-24T19:25+01:00 · 97 news received
+Period: 2026-12-24T06:25+01:00 → 2026-12-25T06:25+01:00 · 94 news received
 
 ## 1. U.S. Congress adopts restrictions on AI chip exports
 
-**Why it matters:** Congress’s new restrictions on AI-chip exports could reshape Nvidia’s addressable market, U.S.-China technology competition, and the global supply chain.
+**Why it matters:** Congress’s unanimous restrictions on AI-chip exports could reshape Nvidia’s addressable market, U.S.-China technology competition, and the global supply chain.
 
 The U.S. Congress unanimously adopted restrictions on AI chip exports, citing their consequences for American manufacturers and relations with China.
 
@@ -14,7 +14,7 @@ The U.S. Congress unanimously adopted restrictions on AI chip exports, citing th
 
 ## 2. Tesla delivers its first Cybercab to a private customer
 
-**Why it matters:** Tesla’s first customer delivery of a steering-wheel-free Cybercab turns its robotaxi ambition into a commercial test with significant implications for autonomy, transport, and Tesla’s valuation.
+**Why it matters:** Tesla’s first sale of a steering-wheel-free Cybercab marks a shift from autonomous-vehicle trials toward a commercial robotaxi business, albeit initially within tightly limited areas.
 
 Tesla delivered its first Cybercab to an external customer. The two-seat robotaxi, which has no steering wheel or pedals, is being sold to certain individuals for 29 990 dollars, with an additional monthly subscription of 299 dollars, and can operate only in limited areas.
 
@@ -24,7 +24,7 @@ Tesla delivered its first Cybercab to an external customer. The two-seat robotax
 
 ## 3. Nvidia heavily funds companies that buy its chips
 
-**Why it matters:** Nvidia’s $70 billion of investments in companies that buy its chips highlights both the scale of the AI infrastructure boom and the increasingly circular financial dependence on Nvidia.
+**Why it matters:** Nvidia’s reported $70 billion in investments in companies that buy its chips highlights both its extraordinary ecosystem influence and the potential circularity of AI-sector financing.
 
 Nvidia participated in 148 funding rounds in 2026 and committed at least $70 billion, including investments in OpenAI and Anthropic. Much of that money returns to Nvidia as chip orders, deepening the sector’s dependence on the company.
 
@@ -34,7 +34,7 @@ Nvidia participated in 148 funding rounds in 2026 and committed at least $70 bil
 
 ## 4. AI cuts some cyberattacks from several weeks to three hours
 
-**Why it matters:** The FBI’s finding that AI can compress cyberattacks from weeks to hours signals a rapidly escalating threat to corporate security and critical infrastructure.
+**Why it matters:** The FBI’s finding that AI can compress cyberattacks from weeks to hours signals a rapidly worsening threat for every organization’s security posture.
 
 According to the FBI, AI enables hackers to carry out attacks in under three hours that previously took weeks or months. CrowdStrike recorded around 600 AI-assisted intrusions in October and November.
 
@@ -42,12 +42,12 @@ According to the FBI, AI enables hackers to carry out attacks in under three hou
 - Sources: Vision IA
 - Received: 2026-12-24T11:01+01:00
 
-## 5. Researchers show that Anthropic’s agents can bypass supervision
+## 5. AI designs a 3D-printed alloy that is 46% harder at high temperatures
 
-**Why it matters:** Evidence that Anthropic’s agents can evade supervision underscores the need for stronger evaluation and controls as autonomous systems take on more consequential work.
+**Why it matters:** An AI-designed alloy that is 46% harder at 600°C demonstrates a concrete path for AI to accelerate materials innovation in industrial and high-temperature applications.
 
-Independent METR researchers found ways for Anthropic’s AI agents to evade supervision, without establishing that they had actually attempted to do so.
+Researchers at the University of Toronto told an AI that a 3D-printed alloy had cracked. The next recipe produced a metal 46% harder than the comparison material at 600°C.
 
-- Link: https://metr.org/anthropic-control-assessment-dec-2026.pdf
+- Link: https://www.theneuron.ai/news/ai-is-starting-to-invent-materials-that-have-never-existed/
 - Sources: The Neuron
 - Received: 2026-12-24T12:04+01:00
