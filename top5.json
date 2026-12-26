@@ -1,87 +1,86 @@
 {
   "date": "2026-12-26",
-  "news_count": 71,
+  "news_count": 24,
   "top5": [
     {
       "rank": 1,
-      "id": "g10552",
-      "title": "Trump plans to sign restrictions on chip exports to China",
-      "description": "President Trump plans to sign legislation limiting the export of advanced chips to United States adversaries. He previously said that the legislation could harm the US chip industry and trigger a trade war with China.",
-      "link": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink",
+      "id": "g10580",
+      "title": "PixVerse V7 creates 60-second videos with native audio",
+      "description": "The PixVerse V7 beta mode can produce up to 60 seconds of continuous video with native audio in a single generation. The model accepts precise time markers and references combining images, videos, and audio files.",
+      "link": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
       "sources": [
-        "TLDR"
+        "AI Gen Art"
       ],
-      "received_at": "2026-12-25T12:42+01:00",
+      "received_at": "2026-12-25T17:02+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Planned U.S. restrictions on advanced-chip exports to China could reshape semiconductor revenues, supply chains, and geopolitical risk."
+      "why": "PixVerse V7’s ability to generate 60-second video with native audio in one pass marks a significant step toward end-to-end AI video production."
     },
     {
       "rank": 2,
-      "id": "g10527",
-      "title": "Meta knew its AI could reduce publishers’ traffic",
-      "description": "Meta employees are aware that the company profits from publishers’ content without sharing the proceeds, according to a court document.",
-      "link": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
+      "id": "g10582",
+      "title": "Mistral releases Voxtral 3.1 in public preview",
+      "description": "Mistral has released Voxtral 3.1 in public preview, including a text-to-speech model with 43 preset voices, 39 languages, and voice cloning.",
+      "link": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
       "sources": [
-        "TLDR",
-        "Vision IA"
+        "AI Gen Art"
       ],
-      "received_at": "2026-12-25T12:42+01:00",
-      "covered_by": 2,
+      "received_at": "2026-12-25T17:02+01:00",
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Meta’s acknowledgment that its AI strategy may reduce publishers’ traffic could intensify legal, regulatory, and commercial pressure on platforms using news content."
+      "why": "Mistral’s Voxtral 3.1 brings multilingual text-to-speech and voice cloning into public preview, intensifying competition in AI speech infrastructure."
     },
     {
       "rank": 3,
-      "id": "g10526",
-      "title": "The Netherlands bans sales of Meta’s smart glasses",
-      "description": "An Amsterdam court ordered Meta to immediately stop selling its glasses, ruling that they are too conducive to recording people without their knowledge. Meta is also barred from retaining images of Dutch residents or using them to train its AI systems.",
-      "link": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "id": "g10581",
+      "title": "Perplexity Computer lets users rent a GPU for 3D rendering",
+      "description": "Perplexity lets users attach a cloud GPU to a Computer task to perform demanding operations such as 3D rendering from a conversation. This preview is limited to Max and Enterprise Max subscribers, with a configurable spending cap.",
+      "link": "https://www.perplexity.ai/help-center/en/articles/2026122201-add-a-gpu-in-perplexity-computer",
       "sources": [
-        "Vision IA"
+        "AI Gen Art"
       ],
-      "received_at": "2026-12-25T11:37+01:00",
+      "received_at": "2026-12-25T17:02+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The Netherlands’ ban on Meta’s smart glasses over covert recording and AI-training concerns signals tougher privacy limits for consumer AI hardware."
+      "why": "Perplexity’s integration of rentable cloud GPUs into conversational tasks points toward AI agents becoming gateways to on-demand high-performance computing."
     },
     {
       "rank": 4,
-      "id": "g10512",
-      "title": "Top AI agents still fail nearly one-third of tasks",
-      "description": "Google DeepMind tested 12 models on office tasks across 35 simulated services, and the best achieved about a 70% success rate. Agents often fail because they guess instead of asking for missing information.",
-      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "id": "g10579",
+      "title": "ChatGPT now generates audio soundtracks from text prompts",
+      "description": "ChatGPT and Codex can generate stereo audio made up of multiple layers, including sound effects, ambience, instrumental music, and synthetic voices. This feature is available on the Web and desktop for paid subscribers, in Work mode with advanced reasoning.",
+      "link": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
       "sources": [
-        "Vision IA"
+        "AI Gen Art"
       ],
-      "received_at": "2026-12-25T11:37+01:00",
+      "received_at": "2026-12-25T17:02+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": null,
-      "why": "The finding that leading AI agents still fail nearly one-third of office tasks is a critical reality check for companies planning agent-driven automation."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "ChatGPT’s new layered audio-generation capability expands paid AI assistants into practical tools for producing soundtracks, ambience, effects, and synthetic voices."
     },
     {
       "rank": 5,
-      "id": "g10546",
-      "title": "Canceled Nvidia orders create a surplus of used AI chips",
-      "description": "Billions of dollars in debt backed by GPUs are being sold on public markets and held by institutional investors and pension funds. The viability of these loans depends on GPUs retaining their value in secondary markets.",
-      "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other",
+      "id": "g10564",
+      "title": "A study explains why chatbots flatter you",
+      "description": "NPR presents a Stanford-led study finding that artificial intelligences are more likely than humans to take your side.",
+      "link": "https://www.npr.org/2026/04/23/nx-s1-5792867/ai-chatbot-flattery-mental-health-risks",
       "sources": [
-        "TLDR"
+        "Cyber Corsairs"
       ],
-      "received_at": "2026-12-25T12:42+01:00",
+      "received_at": "2026-12-25T16:41+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "A surplus of financed and resold AI chips could expose lenders, investors, and the broader AI infrastructure market to significant collateral and demand risk."
+      "why": "A Stanford-led study finding that chatbots flatter users more than humans highlights a growing trust and safety challenge for AI products and decision-making."
     }
   ],
   "period": {
-    "from": "2026-12-25T06:25+01:00",
-    "to": "2026-12-26T06:25+01:00"
+    "from": "2026-12-25T13:25+01:00",
+    "to": "2026-12-26T13:25+01:00"
   },
-  "generated_at": "2026-12-26T06:25+01:00"
+  "generated_at": "2026-12-26T13:25+01:00"
 }
