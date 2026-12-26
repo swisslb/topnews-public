@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "news_count": 71,
   "top5": [
     {
@@ -15,55 +15,10 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Planned U.S. restrictions on advanced-chip exports to China could reshape semiconductor markets, Nvidia’s business, and technology competition between the two countries."
+      "why": "Planned U.S. restrictions on advanced-chip exports to China could reshape semiconductor revenues, supply chains, and geopolitical risk."
     },
     {
       "rank": 2,
-      "id": "g10546",
-      "title": "Canceled Nvidia orders create a surplus of used AI chips",
-      "description": "Billions of dollars in debt backed by GPUs are being sold on public markets and held by institutional investors and pension funds. The viability of these loans depends on GPUs retaining their value in secondary markets.",
-      "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-25T12:42+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "A surplus of used AI chips and GPU-backed debt raises questions about the durability of AI infrastructure valuations and potential losses for institutional investors."
-    },
-    {
-      "rank": 3,
-      "id": "g10512",
-      "title": "Top AI agents still fail nearly one-third of tasks",
-      "description": "Google DeepMind tested 12 models on office tasks across 35 simulated services, and the best achieved about a 70% success rate. Agents often fail because they guess instead of asking for missing information.",
-      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-25T11:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Benchmark results showing leading AI agents still fail nearly one-third of office tasks highlight the reliability gap limiting enterprise automation."
-    },
-    {
-      "rank": 4,
-      "id": "g10526",
-      "title": "The Netherlands bans sales of Meta’s smart glasses",
-      "description": "An Amsterdam court ordered Meta to immediately stop selling its glasses, ruling that they are too conducive to recording people without their knowledge. Meta is also barred from retaining images of Dutch residents or using them to train its AI systems.",
-      "link": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-25T11:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "The Dutch ban on Meta’s smart glasses sets an important privacy precedent for camera-equipped wearables and restricts Meta’s ability to use captured data for AI training."
-    },
-    {
-      "rank": 5,
       "id": "g10527",
       "title": "Meta knew its AI could reduce publishers’ traffic",
       "description": "Meta employees are aware that the company profits from publishers’ content without sharing the proceeds, according to a court document.",
@@ -76,12 +31,57 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Court documents indicating Meta knew its AI could divert traffic from publishers intensify legal and commercial pressure on the company’s content ecosystem."
+      "why": "Meta’s acknowledgment that its AI strategy may reduce publishers’ traffic could intensify legal, regulatory, and commercial pressure on platforms using news content."
+    },
+    {
+      "rank": 3,
+      "id": "g10526",
+      "title": "The Netherlands bans sales of Meta’s smart glasses",
+      "description": "An Amsterdam court ordered Meta to immediately stop selling its glasses, ruling that they are too conducive to recording people without their knowledge. Meta is also barred from retaining images of Dutch residents or using them to train its AI systems.",
+      "link": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-25T11:37+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "The Netherlands’ ban on Meta’s smart glasses over covert recording and AI-training concerns signals tougher privacy limits for consumer AI hardware."
+    },
+    {
+      "rank": 4,
+      "id": "g10512",
+      "title": "Top AI agents still fail nearly one-third of tasks",
+      "description": "Google DeepMind tested 12 models on office tasks across 35 simulated services, and the best achieved about a 70% success rate. Agents often fail because they guess instead of asking for missing information.",
+      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "sources": [
+        "Vision IA"
+      ],
+      "received_at": "2026-12-25T11:37+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "The finding that leading AI agents still fail nearly one-third of office tasks is a critical reality check for companies planning agent-driven automation."
+    },
+    {
+      "rank": 5,
+      "id": "g10546",
+      "title": "Canceled Nvidia orders create a surplus of used AI chips",
+      "description": "Billions of dollars in debt backed by GPUs are being sold on public markets and held by institutional investors and pension funds. The viability of these loans depends on GPUs retaining their value in secondary markets.",
+      "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-25T12:42+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "A surplus of financed and resold AI chips could expose lenders, investors, and the broader AI infrastructure market to significant collateral and demand risk."
     }
   ],
   "period": {
-    "from": "2026-12-24T19:25+01:00",
-    "to": "2026-12-25T19:25+01:00"
+    "from": "2026-12-25T06:25+01:00",
+    "to": "2026-12-26T06:25+01:00"
   },
-  "generated_at": "2026-12-25T19:25+01:00"
+  "generated_at": "2026-12-26T06:25+01:00"
 }
