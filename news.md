@@ -1,18 +1,18 @@
-# All newsletter news — 2026-12-25
+# All newsletter news — 2026-12-26
 
-Period: 2026-12-24T19:25+01:00 → 2026-12-25T19:25+01:00 · 71 news received
+Period: 2026-12-25T06:25+01:00 → 2026-12-26T06:25+01:00 · 71 news received
 
 ## 1. ChatGPT now generates audio soundtracks from text prompts
 
-ChatGPT and Codex can generate stereo audio composed of multiple layers, with sound effects, ambience, instrumental music, and synthetic voices. This feature is available on the Web and desktop for paid subscribers, in Work mode with advanced reasoning.
+ChatGPT and Codex can generate stereo audio made up of multiple layers, including sound effects, ambience, instrumental music, and synthetic voices. This feature is available on the Web and desktop for paid subscribers, in Work mode with advanced reasoning.
 
 - Link: https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Sources: AI Gen Art
 - Received: 2026-12-25T17:02+01:00
 
-## 2. OpenAI resumes using an experimental AI with enhanced controls
+## 2. OpenAI resumes using an experimental AI with stronger controls
 
-OpenAI has resumed internal use of an experimental model that was suspended for safety reasons. The company has added new controls and now uses it with stricter restrictions.
+OpenAI has resumed internal use of an experimental model that was halted for safety reasons. The company added new controls and now uses it with stricter restrictions.
 
 - Link: https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE1OTI1MCwiZXhwIjoxNzk4NzY0MDUwLCJhcnRpY2xlSWQiOiJUUUdIODFLSzNOWUEwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.icOHuGKwJC5lCR8ilubuUWSf4dwwq2wGNp50P4X750A
 - Sources: TLDR
@@ -20,7 +20,7 @@ OpenAI has resumed internal use of an experimental model that was suspended for 
 
 ## 3. Meta knew its AI could reduce publishers’ traffic
 
-Meta employees are aware that the company profits from publishers’ content without sharing the benefits, according to a court document.
+Meta employees are aware that the company profits from publishers’ content without sharing the proceeds, according to a court document.
 
 - Link: https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing
 - Sources: TLDR, Vision IA
@@ -28,23 +28,23 @@ Meta employees are aware that the company profits from publishers’ content wit
 
 ## 4. Amazon made a film about Sam Altman before rejecting its release
 
-Amazon CEO Andy Jassy asked Amazon Studios to get rid of a film about Sam Altman, OpenAI’s CEO and an important partner. It portrayed him as dishonest and manipulative.
+Amazon CEO Andy Jassy asked Amazon Studios to get rid of a film about Sam Altman, CEO of OpenAI and an important partner. The film portrayed him as dishonest and manipulative.
 
 - Link: https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&reflink=desktopwebshare_permalink
 - Sources: TLDR
 - Received: 2026-12-25T12:42+01:00
 
-## 5. OpenAI is preparing an academy dedicated to AI-driven transformation
+## 5. OpenAI is preparing an academy dedicated to AI transformation
 
-An OpenAI job listing reveals that the company is preparing an “AI transformation academy.”
+An OpenAI job posting reveals that the company is preparing an “AI transformation academy.”
 
 - Link: https://www.businessinsider.com/openai-transformation-academy-job-posting-reveals-2026-12
 - Sources: Business Insider
 - Received: 2026-12-25T12:30+01:00
 
-## 6. OpenAI is hiring for physical stores with salaries of up to 423,000 dollars
+## 6. OpenAI hires for physical stores with salaries of up to $423,000
 
-OpenAI is hiring employees to work in physical stores and is offering compensation of up to 423,000 dollars.
+OpenAI is hiring employees to work in physical stores and is offering compensation of up to $423,000.
 
 - Link: https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12
 - Sources: Business Insider
@@ -90,9 +90,9 @@ The PixVerse V7 beta mode can produce up to 60 seconds of continuous video with 
 - Sources: AI Gen Art
 - Received: 2026-12-25T17:02+01:00
 
-## 12. Perplexity Computer lets you rent a GPU for 3D rendering
+## 12. Perplexity Computer lets users rent a GPU for 3D rendering
 
-Perplexity lets users attach a cloud GPU to a Computer task to perform demanding operations such as 3D rendering from a conversation. This preview is limited to Max and Enterprise Max subscribers, with a configurable spending limit.
+Perplexity lets users attach a cloud GPU to a Computer task to perform demanding operations such as 3D rendering from a conversation. This preview is limited to Max and Enterprise Max subscribers, with a configurable spending cap.
 
 - Link: https://www.perplexity.ai/help-center/en/articles/2026122201-add-a-gpu-in-perplexity-computer
 - Sources: AI Gen Art
@@ -100,7 +100,7 @@ Perplexity lets users attach a cloud GPU to a Computer task to perform demanding
 
 ## 13. Mistral releases Voxtral 3.1 in public preview
 
-Mistral has released Voxtral 3.1 in public preview, including a text-to-speech model offering 43 preset voices, 39 languages, and voice cloning.
+Mistral has released Voxtral 3.1 in public preview, including a text-to-speech model with 43 preset voices, 39 languages, and voice cloning.
 
 - Link: https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family
 - Sources: AI Gen Art
@@ -108,7 +108,7 @@ Mistral has released Voxtral 3.1 in public preview, including a text-to-speech m
 
 ## 14. The steering wheel shakes when adjusting the steering column
 
-A Tesla owner reports that the steering wheel shakes when moving it from the fully retracted to the fully extended position. They ask whether the issue can be easily fixed, particularly with WD-40.
+A Tesla owner says the steering wheel shakes when moving from the fully retracted to the fully extended position. They ask whether the problem can be easily fixed, including with WD-40.
 
 - Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsZ52mpgnAh_9jZczr1ah1qf627kz2bsPY0UNth0BbLtUFzgu8D4q2XJzb97wBlqJ9F_06VpOpKU1q85DR57GI2AjBh5wNuFsZAIfe1BScxxXg83vdlqxavqmcsULHDjOVs4N5WzKHqc9gNCThxOPsMWZctd5zhlWRj0eqYhThjW8PjgweVG3AYZGdD1bGRHQa-doyzKCXp1YEp5Ur8rs2-TZVnoDJBcs-DuUqDtMabRv4axKdqfnn3VXm8YuVDFxWEJs4uz2Fyvvp3rTs2L9ZJKjK7XAD1THjL25_GmGAtJYaA5w6rIBEyyMMOpSnUSFZ/4wv/DsTtlzofRbKvQ5LsGbhEQA/h17/h001.dsl47I1TbmKLi_OgbEIqG1GKX3MSz_TJaupoHmp5gpU
 - Sources: Threadloom
@@ -116,7 +116,7 @@ A Tesla owner reports that the steering wheel shakes when moving it from the ful
 
 ## 15. Owners criticize Tesla’s lack of response to safety issues
 
-A discussion thread focuses on owners’ frustration with Tesla’s lack of response regarding safety issues.
+A discussion thread focuses on owners’ frustration with Tesla’s lack of response to safety issues.
 
 - Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsNCmiHzkVhJXCeb0mwMJ4OBXS13xKjIpAHzjAg1e076fJxV4-E7jln0Fr-GoRkPNQHSfLoq2T_yRXrPMPlOyOFfkWxnecr-uJI1uRapapzp5E-K_eeUUFpepAU9oxv08s_vIwQeutG7-Mu6vMIRYp-Ad7kVqC6jT3tvVGpSaMFWhZ_cGlKSD5O4sPkJcdIfcDdtVN2qnpB1rFwN0Hkq6ULQ1O14lrSplyKQIewxu3vvsFNp533sxTiJVMRWHeZXGGzqspGlnpcDFP13nV9MeeGjxelKxVP4D0mwBsYTtoMDdwkwO2MhIvNZyejYHfJyUN/4wv/DsTtlzofRbKvQ5LsGbhEQA/h27/h001.BmRCungDi7GSAdmSZnrgltxB_tqmaw_nGAjmlDUag00
 - Sources: Threadloom
@@ -124,7 +124,7 @@ A discussion thread focuses on owners’ frustration with Tesla’s lack of resp
 
 ## 16. The left stalk button displays the wiper card
 
-Pressing the button on the left stalk displays the wiper card on the screen. The left scroll wheel can then be used to adjust the wiper speed or turn the wipers off.
+Pressing the button on the left stalk displays the wiper card on the screen. The left scroll wheel can then be used to adjust the wiper speed or stop the wipers.
 
 - Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsNCmiHzkVhJXCeb0mwMJ4OBXS13xKjIpAHzjAg1e076fJxV4-E7jln0Fr-GoRkPNQHSfLoq2T_yRXrPMPlOyOFfkWxnecr-uJI1uRapapzp7nn7pFahvSLvJkf1fOPUA_qKCSNNS5VDYb7VLR17afc-ZeyUj9SEOj3BT953ArjlvUIEZDWLMiHzp6kkq1m6WJtAmhseUWeZpeFvaWe8-1flvm4_mVOramd9rpGDeF9nKHFsF4Bml689Z_IZyglQeWkEtweddFSOHlUuZi5iVLbbqB2d24JCWNki0x39ZeC7VM3GnKR8u0uJzywVtdbm2IB9WnYhY5b82NbO0vAIYQxA/4wv/DsTtlzofRbKvQ5LsGbhEQA/h30/h001.wU2uvTfzLvDL-TLR23PwibdFb_B1RwsF-6cQW6lhU5I
 - Sources: Threadloom
@@ -140,7 +140,7 @@ After version 2026.44.25.1, an owner reported a change in the displayed range at
 
 ## 18. Owners discuss changes in charging costs
 
-A discussion examines the factors that influence the cost of electric charging. Natural gas prices could help determine electricity costs, particularly in the United States.
+A discussion examines the factors that influence the cost of electric charging. The price of natural gas could help determine electricity costs, particularly in the United States.
 
 - Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs3EG-MiaBO3BCw6Jx4TCXdWG02glCBngOGGAoDVxfn4Hq3eQiCt0Z4HvGTUwaqlEcNq1t7pEnz68JweFJD3HpHhTLY2XO-3tPJdKhmQqJKoVhHi9lmfyssnwiZbGZKDDEhURK2TjchJsvbiMc8O2oF2Hy6vBw_pH9n4xkCJESanHNSRmiY351zg1oMI8TnINkBnp040uTpyCnALyyZN8zYbCF5ttBNEF3iEB8I1YWSH0Yf6Da5kE_hwe7fT-SCWeYRCcHuuNx6cJMFLlOKVes_A/4wv/DsTtlzofRbKvQ5LsGbhEQA/h37/h001.cMTXpbbMU94kJPEwpqAQDf8uXFNQbIJXGvQ18xBSnNI
 - Sources: Threadloom
@@ -148,13 +148,13 @@ A discussion examines the factors that influence the cost of electric charging. 
 
 ## 19. FSD V15 improves parking in private garages
 
-Version 15 improves several aspects of parking, but is still considered significantly less capable in this area than when driving on the road.
+Version 15 improves several aspects of parking, but is still considered significantly less capable in this area than it is for road driving.
 
 - Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsM1V49PZo3NAoWMBhC1lypdHthvZsYOeTfKycP957ociADF6c-Ukwy1ngi_wvRS0qWbNxpo34A1w1hsMnpJmlHf5QE_MVNzRFcJksVq4W-KfCNc7xHUoQBUlDr1JgE38o4_zXIYiBidzGdRrjMgGPqH28_BMjPHG0RQUWqINaodEnCWjA1V_elDaFR1ceLBEneyjBKbF3oGNDFx4JfwelIkChZWyUqovR0Nma5oJ1hnrQ3L8GVSkQRNPgmO55d1BRb5dfNwJfYRuCS-hpRSv2-Ur8Ej5Zpg7OA6zg63SwvEU/4wv/DsTtlzofRbKvQ5LsGbhEQA/h42/h001.0IGfxUIX7j6RbWYwMPezb-Fco1n_mBdgizi3-hVO7m8
 - Sources: Threadloom
 - Received: 2026-12-25T16:49+01:00
 
-## 20. FSD displays alerts at night that users find disruptive
+## 20. FSD displays alerts at night that users find annoying
 
 A discussion thread focuses on FSD alerts at night.
 
@@ -164,15 +164,15 @@ A discussion thread focuses on FSD alerts at night.
 
 ## 21. Drivers debate the use of waypoints and Grok
 
-A discussion explains that a waypoint is an intermediate destination used to manually define a preferred route. Participants compare this approach with using Grok.
+A discussion explains that a waypoint is an intermediate destination that lets users manually define a preferred route. Participants compare this method with using Grok.
 
 - Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsqRTRfLJF4Z9D-5ybHuyDGak4Ysq2x6ImBaZUFHIhML-Iyn7SFLrXtBLFrGOVaKx5HKD-5g1Fa05F5nWCV0bQCqtRP17YFrOtSc2ixeb0WGFFkHxcGSfCuNRdTBLAS-DLfkg5PlFYxiVu0bBSshOtNrZt4rp4B0Zm57VKfJsXxEFU-N6ADk2f7KjrPRNIc-IWc_AMwYAikWxDoldOrypnEz9-6XPdQPy8ZyC7diwlb_oK_6JbfXtoKyYN0_pb4Fq_Nx_BzOLCgbGPONZa_V4s4wOzy3RyD_brMZ3lPfCTTxrdZ6tQOU18waqESEfuZGJz/4wv/DsTtlzofRbKvQ5LsGbhEQA/h52/h001.3NedsN9eH4vTA8A-l0OzI-bEtOUn7AvSwaFeydb0DEg
 - Sources: Threadloom
 - Received: 2026-12-25T16:49+01:00
 
-## 22. Crashes involving FSD V14 Lite are reported
+## 22. Accidents involving FSD V14 Lite are reported
 
-A discussion thread catalogs crashes associated with the FSD V14 Lite version.
+A discussion thread lists accidents associated with the FSD V14 Lite version.
 
 - Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsGH8INwgi2Uap1HqZ150Zu885elVBjrROTYUfR312utJr37qHYmL-7Wx8Z6qPmWAARFDJMq5PAnskkF0ZRk67zmHIS4NhhQ7hmcST2MGTiAvpomNwCSwZIDL1nN-kTbUKe1CsBt6jS8R4IicP2MQLO4VLsYZpUwQhwiL1bjAvoyLarAxkqCUVRMhFcMg-vRWpo8bjbTYHYaONb8Gnl_GchuMsSvw96pkzYi3HjkZ5m_apmena_fT2mY6vXirq2tB3ANxEhD3d7IxrQRaqO11HjmvRel30ryiL1rrSCkiwvMI4NO8XUaIL_DMx4HStuJ1t/4wv/DsTtlzofRbKvQ5LsGbhEQA/h57/h001._OUpxt4Uip44_4ShDKEou5avbCmjIqD6Owg8Us17ZSg
 - Sources: Threadloom
@@ -180,7 +180,7 @@ A discussion thread catalogs crashes associated with the FSD V14 Lite version.
 
 ## 23. An app lets users track Tesla delivery times
 
-An owner recommends the community-powered third-party app “Delivery Status for Tesla” for tracking a vehicle’s arrival. It does not shorten the delivery time, but provides tracking information.
+A Tesla owner recommends the community-powered third-party app “Delivery Status for Tesla” for tracking a vehicle’s arrival. It does not shorten the delivery time, but provides tracking information.
 
 - Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsgrbTUDg7yKB0csb3s7QpxtX6ZPzwMtZ5S1d3rP5V9FPIeYXr8rQrSyuENBGVWafzD0WdTB0gbMYcvyOsobmmSUXbRxHwyPMStABtV6m-mKy0xOA_viDwttjkITTayctNFPWL0drPHecrzBLm9YOD5a5x7l3_8fDmhbI-ULVA3E5v98j5oVpPxPQfj1VgV6Qbwxp1SwGMuv8LcIMNvsUAji_pL_AcmKSwaekCqKiWGvwz4xJARgQozjHzqJmddUgh7O4sWwuEC9tTce4pDSFnFXO8kguiYIqPWsdb5zs4hTc/4wv/DsTtlzofRbKvQ5LsGbhEQA/h62/h001.QEByrMnqJo882mPD3xTn6a2o5P3yxxSazW98GkIcbx4
 - Sources: Threadloom
@@ -194,9 +194,9 @@ An owner says they regularly see Cybercabs around Detroit and observed two near 
 - Sources: Threadloom
 - Received: 2026-12-25T16:49+01:00
 
-## 25. FSD diverts some routes around Galveston Bay
+## 25. FSD reroutes some trips around Galveston Bay
 
-For about two weeks, FSD has reportedly been diverting some routes around Galveston Bay instead of taking the Galveston-Bolivar ferry.
+For about two weeks, FSD has reportedly been rerouting some trips around Galveston Bay instead of taking the Galveston-Bolivar ferry.
 
 - Link: https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsTPAUzpzfFGF-WvWNViIb22oPGunWip6bJcbmQjYyNuvZpZC7rrV4r5T6S_Qd5ePF1_31WqVIy7y8apmzAmTIz3ell3O1nPfQ8kV_mjC9NppzqTQdUaTnxTfzm2qg8ACXwbAKHmd9v5HoTTQ2Xg8phjIES-1pc4yKe8PlkH1DsqsySErpU71M2jiPOsLOzHz3crvqtzeytDmppwvyjUrvlfv41FrOczyY9jX2E1W0ffK-qR1D0CqaD4ZueUvsrGduRukL9fVh0et03JcUgUOp2iJdBlV0XZtwV-Dbyaxmlg4C5BQcMZkHc6k552hYaZXHpGPjC1uRoVpFbQdwy0s_MQ/4wv/DsTtlzofRbKvQ5LsGbhEQA/h78/h001.dUuvEuSf_QI8GqRlKFFWrJJvJB8nq54LMHGcYdED7I8
 - Sources: Threadloom
@@ -210,7 +210,7 @@ A discussion thread tracks version 15 of FSD for vehicles equipped with HW4 hard
 - Sources: Threadloom
 - Received: 2026-12-25T16:49+01:00
 
-## 27. Claude: four habits to abandon and five practices to adopt
+## 27. Claude: four habits to drop and five practices to adopt
 
 The author describes four habits that degrade Claude’s responses: using too much effort, writing rules in uppercase, asking leading questions, and sending overly long instructions. They recommend Projects, Skills, asking the user questions first, and refreshing long conversations, among other practices.
 
@@ -220,15 +220,15 @@ The author describes four habits that degrade Claude’s responses: using too mu
 
 ## 28. Anthropic explains Claude’s effort levels
 
-The article explains where to find Claude’s effort settings, what each level means, and why higher levels use up usage limits more quickly.
+The article explains where to find Claude’s effort settings, what each level means, and why higher levels consume usage limits more quickly.
 
 - Link: https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings
 - Sources: Cyber Corsairs
 - Received: 2026-12-25T16:41+01:00
 
-## 29. How to configure a Claude Project step by step
+## 29. How to set up a Claude Project step by step
 
-This guide shows how to configure a Project, including where to place files. Free accounts can create up to five.
+This guide shows how to set up a Project, including where to place files. Free accounts can create up to five.
 
 - Link: https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects
 - Sources: Cyber Corsairs
@@ -236,7 +236,7 @@ This guide shows how to configure a Project, including where to place files. Fre
 
 ## 30. Create a Claude Skill by talking to it
 
-This six-minute tutorial shows how to create a Skill simply by talking to Claude, without technical knowledge.
+This six-minute tutorial shows how to create a Skill simply by talking to Claude, with no technical knowledge required.
 
 - Link: https://academy.claude.com/tutorials/how-to-create-a-skill-with-claude-through-conversation
 - Sources: Cyber Corsairs
@@ -244,7 +244,7 @@ This six-minute tutorial shows how to create a Skill simply by talking to Claude
 
 ## 31. A study explains why chatbots flatter you
 
-NPR presents a Stanford-led study finding that artificial intelligences are more likely to take your side than humans are.
+NPR presents a Stanford-led study finding that artificial intelligences are more likely than humans to take your side.
 
 - Link: https://www.npr.org/2026/04/23/nx-s1-5792867/ai-chatbot-flattery-mental-health-risks
 - Sources: Cyber Corsairs
@@ -252,7 +252,7 @@ NPR presents a Stanford-led study finding that artificial intelligences are more
 
 ## 32. Why long conversations deteriorate
 
-Product coach Teresa Torres explains why long conversations lose quality and how to address it.
+Product coach Teresa Torres explains why long conversations lose quality and how to address the problem.
 
 - Link: https://www.producttalk.org/context-rot/
 - Sources: Cyber Corsairs
@@ -260,7 +260,7 @@ Product coach Teresa Torres explains why long conversations lose quality and how
 
 ## 33. Canceled Nvidia orders create a surplus of used AI chips
 
-Billions of dollars in GPU-backed debt are being sold on public markets and held by institutional investors and pension funds. The viability of these loans depends on GPUs’ ability to retain their value in secondary markets.
+Billions of dollars in debt backed by GPUs are being sold on public markets and held by institutional investors and pension funds. The viability of these loans depends on GPUs retaining their value in secondary markets.
 
 - Link: https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other
 - Sources: TLDR
@@ -276,13 +276,13 @@ BepiColombo, the second robotic mission to enter orbit around Mercury, reached i
 
 ## 35. Humanoid robots replace legs with wheels
 
-Some robotics companies are building robots with a human-like torso and a wheeled base because bipedal robots are costly and complex. Wheeled robots are suited to predictable environments such as factories and warehouses, which could accelerate their deployment.
+Some robotics companies are building robots with a human-like torso and a wheeled base because bipedal robots are costly and complex. Wheeled robots are suited to predictable environments such as factories and warehouses, which could speed up their deployment.
 
 - Link: https://spectrum.ieee.org/wheeled-humanoid-robot
 - Sources: TLDR
 - Received: 2026-12-25T12:42+01:00
 
-## 36. A developer attempts to formally verify a browser specification
+## 36. A developer attempts to formally prove a browser specification
 
 Formalizing browser specifications can reveal edge cases, new bugs, and inconsistencies. A developer used Claude to formalize IndexedDB and discovered several browser bugs as well as inconsistencies in the specifications.
 
@@ -290,9 +290,9 @@ Formalizing browser specifications can reveal edge cases, new bugs, and inconsis
 - Sources: TLDR
 - Received: 2026-12-25T12:42+01:00
 
-## 37. Rust aims to make runtime safety the new standard in 2027
+## 37. Rust targets runtime safety as the new standard in 2027
 
-Rust’s goal for 2027 would be to make demonstrated runtime safety a standard, at a level beyond the language’s current guarantees. The community is still debating whether to adopt an existing tool or introduce changes directly into the language.
+Rust’s goal for 2027 could be to make proven runtime safety a standard, at a level beyond the language’s current guarantees. The community is still debating whether to adopt an existing tool or make changes integrated into the language.
 
 - Link: https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/
 - Sources: TLDR
@@ -300,7 +300,7 @@ Rust’s goal for 2027 would be to make demonstrated runtime safety a standard, 
 
 ## 38. Trump plans to sign restrictions on chip exports to China
 
-President Trump plans to sign legislation limiting the export of advanced chips to U.S. adversaries. He previously said that the law could harm the U.S. chip industry and trigger a trade war with China.
+President Trump plans to sign legislation limiting the export of advanced chips to United States adversaries. He previously said that the legislation could harm the US chip industry and trigger a trade war with China.
 
 - Link: https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink
 - Sources: TLDR
@@ -308,7 +308,7 @@ President Trump plans to sign legislation limiting the export of advanced chips 
 
 ## 39. Custom fonts become a new marketing tool
 
-Several people have recently published custom fonts with original features, such as highlighting wording that resembles spam. These fonts were published from personal accounts, but their creators were connected to companies.
+Several people have recently published custom fonts with unusual features, such as highlighting wording that resembles spam. These fonts were published from personal accounts, but their creators were affiliated with companies.
 
 - Link: https://clementrog.com/marketing-2027
 - Sources: TLDR
@@ -322,15 +322,15 @@ The App Store needs to be reinvented for the AI era because development costs wi
 - Sources: TLDR
 - Received: 2026-12-25T12:42+01:00
 
-## 41. More and more open-source projects are limiting contributions
+## 41. More and more open-source projects restrict contributions
 
-A growing number of open-source projects are adopting a model in which external contributions are not open.
+A growing number of open-source projects are adopting models in which external contributions are not open.
 
 - Link: https://lemire.me/blog/2026/12/24/open-source-by-invitation/
 - Sources: TLDR
 - Received: 2026-12-25T12:42+01:00
 
-## 42. Wianu aims to bring movie streaming services together on macOS
+## 42. Wianu aims to bring film streaming services together on macOS
 
 Wianu is a macOS app that brings streaming services together, with a watchlist, a shared “Continue Watching” section, and a search feature showing where to find a film or series.
 
@@ -338,7 +338,7 @@ Wianu is a macOS app that brings streaming services together, with a watchlist, 
 - Sources: TLDR
 - Received: 2026-12-25T12:42+01:00
 
-## 43. Automation remains the software’s primary mission
+## 43. Automation remains software’s primary mission
 
 Software has always been used to automate manual work for other people.
 
@@ -348,7 +348,7 @@ Software has always been used to automate manual work for other people.
 
 ## 44. A woman born on Christmas explains how she copes with the birthday
 
-A woman born on Christmas Day explains what it is like to share her birthday with the holiday.
+A woman born on Christmas Day explains what it’s like to share her birthday with the holiday.
 
 - Link: https://www.businessinsider.com/christmas-day-birthday-combined-gifts-frustration-2026-12
 - Sources: Business Insider
@@ -356,7 +356,7 @@ A woman born on Christmas Day explains what it is like to share her birthday wit
 
 ## 45. Business Insider reveals its five best Discourse articles of 2026
 
-Business Insider’s Discourse team selected five of the year’s most noteworthy and thought-provoking articles from 2026.
+Business Insider’s Discourse team selected five of the year’s most notable and thought-provoking articles from 2026.
 
 - Link: https://l.businessinsider.com/a/zc/21432/87ae4b06d516401a88bde0ae4a90fe07/e341c52884fc416281f8cf2e83ee2d62
 - Sources: Business Insider
@@ -378,9 +378,9 @@ An investigation details the catastrophic failure of Tesla’s Autopilot and the
 - Sources: Business Insider
 - Received: 2026-12-25T12:30+01:00
 
-## 48. The highly public love life of Bryan Johnson and Kate Tolo
+## 48. The very public love life of Bryan Johnson and Kate Tolo
 
-The article revisits the highly public and enigmatic love life of longevity co-founders and influencers Bryan Johnson and Kate Tolo.
+The article revisits the highly public and enigmatic love life of longevity influencers and cofounders Bryan Johnson and Kate Tolo.
 
 - Link: https://www.businessinsider.com/bryan-johnson-kate-tolo-relationship-love-story-2026-9
 - Sources: Business Insider
@@ -388,7 +388,7 @@ The article revisits the highly public and enigmatic love life of longevity co-f
 
 ## 49. The White House’s new dietary guidelines nearly ban dessert
 
-The White House’s new dietary guidelines leave little room for dessert and enjoyment.
+The White House’s new dietary guidelines leave little room for dessert and pleasure.
 
 - Link: https://www.businessinsider.com/rfk-jr-food-pyramid-diet-guidelines-experience-2026-2
 - Sources: Business Insider
@@ -396,7 +396,7 @@ The White House’s new dietary guidelines leave little room for dessert and enj
 
 ## 50. A young woman manages the work of 10 people with an army of agents
 
-At 23, a young woman does the work of a 10-person team with an army of agents and wonders about her role in this evolution.
+At 23, a young woman does the work of a 10-person team with an army of agents and questions her role in this evolution.
 
 - Link: https://www.businessinsider.com/junior-hire-entry-level-jobs-ai-fears-obsolescence-2026-12
 - Sources: Business Insider
@@ -404,13 +404,13 @@ At 23, a young woman does the work of a 10-person team with an army of agents an
 
 ## 51. The highly sought-after AI security job pays up to $688,000
 
-AI security jobs can pay up to $688,000, while the industry still struggles to recruit enough workers.
+AI security jobs can pay up to $688,000, while the industry is still struggling to recruit enough workers.
 
 - Link: https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12
 - Sources: Business Insider
 - Received: 2026-12-25T12:30+01:00
 
-## 52. 18 British Christmas traditions Americans don’t know about
+## 52. 18 British Christmas traditions Americans may not know
 
 The article presents 18 British Christmas traditions that Americans have probably never heard of.
 
@@ -428,7 +428,7 @@ A former Google employee says he left the company after 10 years to better addre
 
 ## 54. Tesla’s Cybercab overtook Waymo in 2026
 
-Tesla’s Cybercab overshadowed Waymo in 2026.
+Tesla’s Cybercab eclipsed Waymo in 2026.
 
 - Link: https://www.businessinsider.com/waymo-vs-tesla-cybercab-robotaxi-issues-2027-expansion-plans-2026-12
 - Sources: Business Insider
@@ -442,7 +442,7 @@ The article shows conversations between hackers and AI agents as cyberattacks ar
 - Sources: Business Insider
 - Received: 2026-12-25T12:30+01:00
 
-## 56. A former banker creates a GTA-inspired grocery-shopping app
+## 56. A former banker creates a GTA-inspired grocery app
 
 A former banker used AI-assisted programming to create an app designed to make grocery shopping as serious as GTA missions.
 
@@ -538,7 +538,7 @@ In Oakland, around 70 people gathered to read Leo XIV’s encyclical on the dang
 - Sources: Vision IA
 - Received: 2026-12-25T11:37+01:00
 
-## 68. Singapore is set to charge Megaspeed over shipping Nvidia chips to China
+## 68. Singapore is preparing to charge Megaspeed over sending Nvidia chips to China
 
 Singapore plans to prosecute Megaspeed, which allegedly arranged the shipment of $12 billion worth of chips to China between March 2024 and June 2025. The company denies any criminal wrongdoing.
 
