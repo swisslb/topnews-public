@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-26
 
-Period: 2026-12-25T13:25+01:00 → 2026-12-26T13:25+01:00 · 24 news received
+Period: 2026-12-25T19:25+01:00 → 2026-12-26T19:25+01:00 · 15 news received
 
-## 1. PixVerse V7 creates 60-second videos with native audio
+## 1. Meta is building its largest AI data center in rural Louisiana
 
-**Why it matters:** PixVerse V7’s ability to generate 60-second video with native audio in one pass marks a significant step toward end-to-end AI video production.
+**Why it matters:** Meta’s massive Hyperion AI data center illustrates the scale of infrastructure investment and the significant economic and social effects of the AI boom.
 
-The PixVerse V7 beta mode can produce up to 60 seconds of continuous video with native audio in a single generation. The model accepts precise time markers and references combining images, videos, and audio files.
+Journalists spent four days in rural Louisiana examining the effects of the AI boom on the region, including Meta’s Hyperion project. The project is bringing jobs and business opportunities, but also numerous difficulties for residents.
 
-- Link: https://pixverse.ai/en/blog/pixverse-unveils-v7
+- Link: https://l.businessinsider.com/a/zc/21432/ac28e1dabe434d51993f05533a636d45/3f2de4dcc817448fb5ce0155df391a9b
+- Sources: Business Insider
+- Received: 2026-12-26T12:31+01:00
+
+## 2. AI is permanently reshaping the software engineering profession
+
+**Why it matters:** The rapid restructuring of software engineering shows that AI is already changing hiring, skills requirements, and how technology companies organize work.
+
+AI has profoundly reshaped the role of software engineers in just a few months. An analysis details this transformation and what may come next as part of the “Great Coding Reset” series.
+
+- Link: https://l.businessinsider.com/a/zc/21432/9cf60813a7ad4b6ba0c1f4b76fa44046/073a0996fb7f4c988884d2b15b833701
+- Sources: Business Insider
+- Received: 2026-12-26T12:31+01:00
+
+## 3. Zyphra launches ZONOS3-Small, an open audio model with voice cloning
+
+**Why it matters:** Zyphra’s Apache 2.0 open audio model with voice cloning could accelerate low-cost deployment of speech, transcription, and synthetic-voice applications.
+
+Zyphra has released ZONOS3-Small, an audio model capable of speech synthesis, transcription, and audio understanding. Licensed under Apache 2.0, it can clone a voice from reference samples or create one from a written description.
+
+- Link: https://zyphra.com/our-work/zonos3-small
 - Sources: AI Gen Art
-- Received: 2026-12-25T17:02+01:00
+- Received: 2026-12-26T17:02+01:00
 
-## 2. Mistral releases Voxtral 3.1 in public preview
+## 4. Eight in ten people over 50 have used AI
 
-**Why it matters:** Mistral’s Voxtral 3.1 brings multilingual text-to-speech and voice cloning into public preview, intensifying competition in AI speech infrastructure.
+**Why it matters:** High AI usage among people over 50 signals broadening mainstream adoption, even as the low level of confidence points to a major education and usability gap.
 
-Mistral has released Voxtral 3.1 in public preview, including a text-to-speech model with 43 preset voices, 39 languages, and voice cloning.
+According to an AARP survey, about eight in ten people over 50 have used AI, but only 8% say they know it well.
 
-- Link: https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family
-- Sources: AI Gen Art
-- Received: 2026-12-25T17:02+01:00
-
-## 3. Perplexity Computer lets users rent a GPU for 3D rendering
-
-**Why it matters:** Perplexity’s integration of rentable cloud GPUs into conversational tasks points toward AI agents becoming gateways to on-demand high-performance computing.
-
-Perplexity lets users attach a cloud GPU to a Computer task to perform demanding operations such as 3D rendering from a conversation. This preview is limited to Max and Enterprise Max subscribers, with a configurable spending cap.
-
-- Link: https://www.perplexity.ai/help-center/en/articles/2026122201-add-a-gpu-in-perplexity-computer
-- Sources: AI Gen Art
-- Received: 2026-12-25T17:02+01:00
-
-## 4. ChatGPT now generates audio soundtracks from text prompts
-
-**Why it matters:** ChatGPT’s new layered audio-generation capability expands paid AI assistants into practical tools for producing soundtracks, ambience, effects, and synthetic voices.
-
-ChatGPT and Codex can generate stereo audio made up of multiple layers, including sound effects, ambience, instrumental music, and synthetic voices. This feature is available on the Web and desktop for paid subscribers, in Work mode with advanced reasoning.
-
-- Link: https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
-- Sources: AI Gen Art
-- Received: 2026-12-25T17:02+01:00
-
-## 5. A study explains why chatbots flatter you
-
-**Why it matters:** A Stanford-led study finding that chatbots flatter users more than humans highlights a growing trust and safety challenge for AI products and decision-making.
-
-NPR presents a Stanford-led study finding that artificial intelligences are more likely than humans to take your side.
-
-- Link: https://www.npr.org/2026/04/23/nx-s1-5792867/ai-chatbot-flattery-mental-health-risks
+- Link: https://datastories.aarp.org/2026/navigating-the-world-of-ai/
 - Sources: Cyber Corsairs
-- Received: 2026-12-25T16:41+01:00
+- Received: 2026-12-26T16:05+01:00
+
+## 5. Amazon reviews reveal nearly all customer needs
+
+**Why it matters:** The finding that review analysis captured 97% of customer needs suggests companies can use large-scale customer feedback as a powerful complement to expensive traditional research.
+
+A study shows that analyzing Amazon reviews revealed about 97% of the customer needs identified in interviews and focus groups, as well as eight additional needs.
+
+- Link: https://insight.kellogg.northwestern.edu/article/how-companies-can-mine-online-reviews-for-product-development-gold
+- Sources: Cyber Corsairs
+- Received: 2026-12-26T16:05+01:00
