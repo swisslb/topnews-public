@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "period": {
-    "from": "2026-12-24T19:25+01:00",
-    "to": "2026-12-25T19:25+01:00"
+    "from": "2026-12-25T06:25+01:00",
+    "to": "2026-12-26T06:25+01:00"
   },
   "news_count": 71,
   "news": [
     {
       "id": "g10579",
       "title": "ChatGPT now generates audio soundtracks from text prompts",
-      "description": "ChatGPT and Codex can generate stereo audio composed of multiple layers, with sound effects, ambience, instrumental music, and synthetic voices. This feature is available on the Web and desktop for paid subscribers, in Work mode with advanced reasoning.",
+      "description": "ChatGPT and Codex can generate stereo audio made up of multiple layers, including sound effects, ambience, instrumental music, and synthetic voices. This feature is available on the Web and desktop for paid subscribers, in Work mode with advanced reasoning.",
       "link": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
       "sources": [
         "AI Gen Art"
@@ -21,8 +21,8 @@
     },
     {
       "id": "g10547",
-      "title": "OpenAI resumes using an experimental AI with enhanced controls",
-      "description": "OpenAI has resumed internal use of an experimental model that was suspended for safety reasons. The company has added new controls and now uses it with stricter restrictions.",
+      "title": "OpenAI resumes using an experimental AI with stronger controls",
+      "description": "OpenAI has resumed internal use of an experimental model that was halted for safety reasons. The company added new controls and now uses it with stricter restrictions.",
       "link": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE1OTI1MCwiZXhwIjoxNzk4NzY0MDUwLCJhcnRpY2xlSWQiOiJUUUdIODFLSzNOWUEwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.icOHuGKwJC5lCR8ilubuUWSf4dwwq2wGNp50P4X750A",
       "sources": [
         "TLDR"
@@ -35,7 +35,7 @@
     {
       "id": "g10527",
       "title": "Meta knew its AI could reduce publishers’ traffic",
-      "description": "Meta employees are aware that the company profits from publishers’ content without sharing the benefits, according to a court document.",
+      "description": "Meta employees are aware that the company profits from publishers’ content without sharing the proceeds, according to a court document.",
       "link": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
       "sources": [
         "TLDR",
@@ -49,7 +49,7 @@
     {
       "id": "g10557",
       "title": "Amazon made a film about Sam Altman before rejecting its release",
-      "description": "Amazon CEO Andy Jassy asked Amazon Studios to get rid of a film about Sam Altman, OpenAI’s CEO and an important partner. It portrayed him as dishonest and manipulative.",
+      "description": "Amazon CEO Andy Jassy asked Amazon Studios to get rid of a film about Sam Altman, CEO of OpenAI and an important partner. The film portrayed him as dishonest and manipulative.",
       "link": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&reflink=desktopwebshare_permalink",
       "sources": [
         "TLDR"
@@ -61,8 +61,8 @@
     },
     {
       "id": "g10537",
-      "title": "OpenAI is preparing an academy dedicated to AI-driven transformation",
-      "description": "An OpenAI job listing reveals that the company is preparing an “AI transformation academy.”",
+      "title": "OpenAI is preparing an academy dedicated to AI transformation",
+      "description": "An OpenAI job posting reveals that the company is preparing an “AI transformation academy.”",
       "link": "https://www.businessinsider.com/openai-transformation-academy-job-posting-reveals-2026-12",
       "sources": [
         "Business Insider"
@@ -74,8 +74,8 @@
     },
     {
       "id": "g10541",
-      "title": "OpenAI is hiring for physical stores with salaries of up to 423,000 dollars",
-      "description": "OpenAI is hiring employees to work in physical stores and is offering compensation of up to 423,000 dollars.",
+      "title": "OpenAI hires for physical stores with salaries of up to $423,000",
+      "description": "OpenAI is hiring employees to work in physical stores and is offering compensation of up to $423,000.",
       "link": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12",
       "sources": [
         "Business Insider"
@@ -152,8 +152,8 @@
     },
     {
       "id": "g10581",
-      "title": "Perplexity Computer lets you rent a GPU for 3D rendering",
-      "description": "Perplexity lets users attach a cloud GPU to a Computer task to perform demanding operations such as 3D rendering from a conversation. This preview is limited to Max and Enterprise Max subscribers, with a configurable spending limit.",
+      "title": "Perplexity Computer lets users rent a GPU for 3D rendering",
+      "description": "Perplexity lets users attach a cloud GPU to a Computer task to perform demanding operations such as 3D rendering from a conversation. This preview is limited to Max and Enterprise Max subscribers, with a configurable spending cap.",
       "link": "https://www.perplexity.ai/help-center/en/articles/2026122201-add-a-gpu-in-perplexity-computer",
       "sources": [
         "AI Gen Art"
@@ -166,7 +166,7 @@
     {
       "id": "g10582",
       "title": "Mistral releases Voxtral 3.1 in public preview",
-      "description": "Mistral has released Voxtral 3.1 in public preview, including a text-to-speech model offering 43 preset voices, 39 languages, and voice cloning.",
+      "description": "Mistral has released Voxtral 3.1 in public preview, including a text-to-speech model with 43 preset voices, 39 languages, and voice cloning.",
       "link": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
       "sources": [
         "AI Gen Art"
@@ -179,7 +179,7 @@
     {
       "id": "g10566",
       "title": "The steering wheel shakes when adjusting the steering column",
-      "description": "A Tesla owner reports that the steering wheel shakes when moving it from the fully retracted to the fully extended position. They ask whether the issue can be easily fixed, particularly with WD-40.",
+      "description": "A Tesla owner says the steering wheel shakes when moving from the fully retracted to the fully extended position. They ask whether the problem can be easily fixed, including with WD-40.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsZ52mpgnAh_9jZczr1ah1qf627kz2bsPY0UNth0BbLtUFzgu8D4q2XJzb97wBlqJ9F_06VpOpKU1q85DR57GI2AjBh5wNuFsZAIfe1BScxxXg83vdlqxavqmcsULHDjOVs4N5WzKHqc9gNCThxOPsMWZctd5zhlWRj0eqYhThjW8PjgweVG3AYZGdD1bGRHQa-doyzKCXp1YEp5Ur8rs2-TZVnoDJBcs-DuUqDtMabRv4axKdqfnn3VXm8YuVDFxWEJs4uz2Fyvvp3rTs2L9ZJKjK7XAD1THjL25_GmGAtJYaA5w6rIBEyyMMOpSnUSFZ/4wv/DsTtlzofRbKvQ5LsGbhEQA/h17/h001.dsl47I1TbmKLi_OgbEIqG1GKX3MSz_TJaupoHmp5gpU",
       "sources": [
         "Threadloom"
@@ -192,7 +192,7 @@
     {
       "id": "g10567",
       "title": "Owners criticize Tesla’s lack of response to safety issues",
-      "description": "A discussion thread focuses on owners’ frustration with Tesla’s lack of response regarding safety issues.",
+      "description": "A discussion thread focuses on owners’ frustration with Tesla’s lack of response to safety issues.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsNCmiHzkVhJXCeb0mwMJ4OBXS13xKjIpAHzjAg1e076fJxV4-E7jln0Fr-GoRkPNQHSfLoq2T_yRXrPMPlOyOFfkWxnecr-uJI1uRapapzp5E-K_eeUUFpepAU9oxv08s_vIwQeutG7-Mu6vMIRYp-Ad7kVqC6jT3tvVGpSaMFWhZ_cGlKSD5O4sPkJcdIfcDdtVN2qnpB1rFwN0Hkq6ULQ1O14lrSplyKQIewxu3vvsFNp533sxTiJVMRWHeZXGGzqspGlnpcDFP13nV9MeeGjxelKxVP4D0mwBsYTtoMDdwkwO2MhIvNZyejYHfJyUN/4wv/DsTtlzofRbKvQ5LsGbhEQA/h27/h001.BmRCungDi7GSAdmSZnrgltxB_tqmaw_nGAjmlDUag00",
       "sources": [
         "Threadloom"
@@ -205,7 +205,7 @@
     {
       "id": "g10568",
       "title": "The left stalk button displays the wiper card",
-      "description": "Pressing the button on the left stalk displays the wiper card on the screen. The left scroll wheel can then be used to adjust the wiper speed or turn the wipers off.",
+      "description": "Pressing the button on the left stalk displays the wiper card on the screen. The left scroll wheel can then be used to adjust the wiper speed or stop the wipers.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsNCmiHzkVhJXCeb0mwMJ4OBXS13xKjIpAHzjAg1e076fJxV4-E7jln0Fr-GoRkPNQHSfLoq2T_yRXrPMPlOyOFfkWxnecr-uJI1uRapapzp7nn7pFahvSLvJkf1fOPUA_qKCSNNS5VDYb7VLR17afc-ZeyUj9SEOj3BT953ArjlvUIEZDWLMiHzp6kkq1m6WJtAmhseUWeZpeFvaWe8-1flvm4_mVOramd9rpGDeF9nKHFsF4Bml689Z_IZyglQeWkEtweddFSOHlUuZi5iVLbbqB2d24JCWNki0x39ZeC7VM3GnKR8u0uJzywVtdbm2IB9WnYhY5b82NbO0vAIYQxA/4wv/DsTtlzofRbKvQ5LsGbhEQA/h30/h001.wU2uvTfzLvDL-TLR23PwibdFb_B1RwsF-6cQW6lhU5I",
       "sources": [
         "Threadloom"
@@ -231,7 +231,7 @@
     {
       "id": "g10570",
       "title": "Owners discuss changes in charging costs",
-      "description": "A discussion examines the factors that influence the cost of electric charging. Natural gas prices could help determine electricity costs, particularly in the United States.",
+      "description": "A discussion examines the factors that influence the cost of electric charging. The price of natural gas could help determine electricity costs, particularly in the United States.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs3EG-MiaBO3BCw6Jx4TCXdWG02glCBngOGGAoDVxfn4Hq3eQiCt0Z4HvGTUwaqlEcNq1t7pEnz68JweFJD3HpHhTLY2XO-3tPJdKhmQqJKoVhHi9lmfyssnwiZbGZKDDEhURK2TjchJsvbiMc8O2oF2Hy6vBw_pH9n4xkCJESanHNSRmiY351zg1oMI8TnINkBnp040uTpyCnALyyZN8zYbCF5ttBNEF3iEB8I1YWSH0Yf6Da5kE_hwe7fT-SCWeYRCcHuuNx6cJMFLlOKVes_A/4wv/DsTtlzofRbKvQ5LsGbhEQA/h37/h001.cMTXpbbMU94kJPEwpqAQDf8uXFNQbIJXGvQ18xBSnNI",
       "sources": [
         "Threadloom"
@@ -244,7 +244,7 @@
     {
       "id": "g10571",
       "title": "FSD V15 improves parking in private garages",
-      "description": "Version 15 improves several aspects of parking, but is still considered significantly less capable in this area than when driving on the road.",
+      "description": "Version 15 improves several aspects of parking, but is still considered significantly less capable in this area than it is for road driving.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsM1V49PZo3NAoWMBhC1lypdHthvZsYOeTfKycP957ociADF6c-Ukwy1ngi_wvRS0qWbNxpo34A1w1hsMnpJmlHf5QE_MVNzRFcJksVq4W-KfCNc7xHUoQBUlDr1JgE38o4_zXIYiBidzGdRrjMgGPqH28_BMjPHG0RQUWqINaodEnCWjA1V_elDaFR1ceLBEneyjBKbF3oGNDFx4JfwelIkChZWyUqovR0Nma5oJ1hnrQ3L8GVSkQRNPgmO55d1BRb5dfNwJfYRuCS-hpRSv2-Ur8Ej5Zpg7OA6zg63SwvEU/4wv/DsTtlzofRbKvQ5LsGbhEQA/h42/h001.0IGfxUIX7j6RbWYwMPezb-Fco1n_mBdgizi3-hVO7m8",
       "sources": [
         "Threadloom"
@@ -256,7 +256,7 @@
     },
     {
       "id": "g10572",
-      "title": "FSD displays alerts at night that users find disruptive",
+      "title": "FSD displays alerts at night that users find annoying",
       "description": "A discussion thread focuses on FSD alerts at night.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsWUE5GBiF7L7_QZXEACzviZYkq5kJsjII0mWZLOODQ1CIgn49HUoPERTl-uPwuADGaqLvJR3ewb3aUyxOpZEsAKMJiamBFg134zMXUBH1spfHKepRher5PO4PHm6TbEDCAFkwBjrYDYTJqgw_fUyjN4aOsIZMnHDF3FS6sie8W8ddRON5q0v24_B6zvjUhVQJ82MtWNUOPJF353Ox8X2IrKaJCdfwFoREg173oYoBY2azfaVt-3tyk6H7pCg8iaROM8fTCBE0QtgAX_5J_COcw3GuR222xMS-6j5lkjSW-UA/4wv/DsTtlzofRbKvQ5LsGbhEQA/h47/h001.8nVtyqLdA8bzLiEYPZYBzZzrC_FhgLWtp2j_PFtLxfA",
       "sources": [
@@ -270,7 +270,7 @@
     {
       "id": "g10573",
       "title": "Drivers debate the use of waypoints and Grok",
-      "description": "A discussion explains that a waypoint is an intermediate destination used to manually define a preferred route. Participants compare this approach with using Grok.",
+      "description": "A discussion explains that a waypoint is an intermediate destination that lets users manually define a preferred route. Participants compare this method with using Grok.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsqRTRfLJF4Z9D-5ybHuyDGak4Ysq2x6ImBaZUFHIhML-Iyn7SFLrXtBLFrGOVaKx5HKD-5g1Fa05F5nWCV0bQCqtRP17YFrOtSc2ixeb0WGFFkHxcGSfCuNRdTBLAS-DLfkg5PlFYxiVu0bBSshOtNrZt4rp4B0Zm57VKfJsXxEFU-N6ADk2f7KjrPRNIc-IWc_AMwYAikWxDoldOrypnEz9-6XPdQPy8ZyC7diwlb_oK_6JbfXtoKyYN0_pb4Fq_Nx_BzOLCgbGPONZa_V4s4wOzy3RyD_brMZ3lPfCTTxrdZ6tQOU18waqESEfuZGJz/4wv/DsTtlzofRbKvQ5LsGbhEQA/h52/h001.3NedsN9eH4vTA8A-l0OzI-bEtOUn7AvSwaFeydb0DEg",
       "sources": [
         "Threadloom"
@@ -282,8 +282,8 @@
     },
     {
       "id": "g10574",
-      "title": "Crashes involving FSD V14 Lite are reported",
-      "description": "A discussion thread catalogs crashes associated with the FSD V14 Lite version.",
+      "title": "Accidents involving FSD V14 Lite are reported",
+      "description": "A discussion thread lists accidents associated with the FSD V14 Lite version.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsGH8INwgi2Uap1HqZ150Zu885elVBjrROTYUfR312utJr37qHYmL-7Wx8Z6qPmWAARFDJMq5PAnskkF0ZRk67zmHIS4NhhQ7hmcST2MGTiAvpomNwCSwZIDL1nN-kTbUKe1CsBt6jS8R4IicP2MQLO4VLsYZpUwQhwiL1bjAvoyLarAxkqCUVRMhFcMg-vRWpo8bjbTYHYaONb8Gnl_GchuMsSvw96pkzYi3HjkZ5m_apmena_fT2mY6vXirq2tB3ANxEhD3d7IxrQRaqO11HjmvRel30ryiL1rrSCkiwvMI4NO8XUaIL_DMx4HStuJ1t/4wv/DsTtlzofRbKvQ5LsGbhEQA/h57/h001._OUpxt4Uip44_4ShDKEou5avbCmjIqD6Owg8Us17ZSg",
       "sources": [
         "Threadloom"
@@ -296,7 +296,7 @@
     {
       "id": "g10575",
       "title": "An app lets users track Tesla delivery times",
-      "description": "An owner recommends the community-powered third-party app “Delivery Status for Tesla” for tracking a vehicle’s arrival. It does not shorten the delivery time, but provides tracking information.",
+      "description": "A Tesla owner recommends the community-powered third-party app “Delivery Status for Tesla” for tracking a vehicle’s arrival. It does not shorten the delivery time, but provides tracking information.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsgrbTUDg7yKB0csb3s7QpxtX6ZPzwMtZ5S1d3rP5V9FPIeYXr8rQrSyuENBGVWafzD0WdTB0gbMYcvyOsobmmSUXbRxHwyPMStABtV6m-mKy0xOA_viDwttjkITTayctNFPWL0drPHecrzBLm9YOD5a5x7l3_8fDmhbI-ULVA3E5v98j5oVpPxPQfj1VgV6Qbwxp1SwGMuv8LcIMNvsUAji_pL_AcmKSwaekCqKiWGvwz4xJARgQozjHzqJmddUgh7O4sWwuEC9tTce4pDSFnFXO8kguiYIqPWsdb5zs4hTc/4wv/DsTtlzofRbKvQ5LsGbhEQA/h62/h001.QEByrMnqJo882mPD3xTn6a2o5P3yxxSazW98GkIcbx4",
       "sources": [
         "Threadloom"
@@ -321,8 +321,8 @@
     },
     {
       "id": "g10577",
-      "title": "FSD diverts some routes around Galveston Bay",
-      "description": "For about two weeks, FSD has reportedly been diverting some routes around Galveston Bay instead of taking the Galveston-Bolivar ferry.",
+      "title": "FSD reroutes some trips around Galveston Bay",
+      "description": "For about two weeks, FSD has reportedly been rerouting some trips around Galveston Bay instead of taking the Galveston-Bolivar ferry.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsTPAUzpzfFGF-WvWNViIb22oPGunWip6bJcbmQjYyNuvZpZC7rrV4r5T6S_Qd5ePF1_31WqVIy7y8apmzAmTIz3ell3O1nPfQ8kV_mjC9NppzqTQdUaTnxTfzm2qg8ACXwbAKHmd9v5HoTTQ2Xg8phjIES-1pc4yKe8PlkH1DsqsySErpU71M2jiPOsLOzHz3crvqtzeytDmppwvyjUrvlfv41FrOczyY9jX2E1W0ffK-qR1D0CqaD4ZueUvsrGduRukL9fVh0et03JcUgUOp2iJdBlV0XZtwV-Dbyaxmlg4C5BQcMZkHc6k552hYaZXHpGPjC1uRoVpFbQdwy0s_MQ/4wv/DsTtlzofRbKvQ5LsGbhEQA/h78/h001.dUuvEuSf_QI8GqRlKFFWrJJvJB8nq54LMHGcYdED7I8",
       "sources": [
         "Threadloom"
@@ -347,7 +347,7 @@
     },
     {
       "id": "g10560",
-      "title": "Claude: four habits to abandon and five practices to adopt",
+      "title": "Claude: four habits to drop and five practices to adopt",
       "description": "The author describes four habits that degrade Claude’s responses: using too much effort, writing rules in uppercase, asking leading questions, and sending overly long instructions. They recommend Projects, Skills, asking the user questions first, and refreshing long conversations, among other practices.",
       "link": "https://link.mail.beehiiv.com/v2/c/2a6470be0c47452943c54921de6fdf8b2d9ca0a55b93e156a2245b96cccd584e917f377d6521047973070afac37648ff99753efe75f5905b0ccfae73f45bd2f62f3e662a8265c923217463b7631c1144a46ac59fbe553a8b57b022d00651ff3a66bf0a5d61b37ddd850e372d9412cdcc5fca219072b605e35580b427409a81aa6ec6db1b1e22063ba4b1e00c2cecf110363c5c71fcd50ee8548cd95b2faae65878656bad2bb9dc5ce257f4ae0a7338254cb22a17d52274fc8db503fced4f7a8a/eba709c22be11ada",
       "sources": [
@@ -361,7 +361,7 @@
     {
       "id": "g10561",
       "title": "Anthropic explains Claude’s effort levels",
-      "description": "The article explains where to find Claude’s effort settings, what each level means, and why higher levels use up usage limits more quickly.",
+      "description": "The article explains where to find Claude’s effort settings, what each level means, and why higher levels consume usage limits more quickly.",
       "link": "https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings",
       "sources": [
         "Cyber Corsairs"
@@ -373,8 +373,8 @@
     },
     {
       "id": "g10562",
-      "title": "How to configure a Claude Project step by step",
-      "description": "This guide shows how to configure a Project, including where to place files. Free accounts can create up to five.",
+      "title": "How to set up a Claude Project step by step",
+      "description": "This guide shows how to set up a Project, including where to place files. Free accounts can create up to five.",
       "link": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects",
       "sources": [
         "Cyber Corsairs"
@@ -387,7 +387,7 @@
     {
       "id": "g10563",
       "title": "Create a Claude Skill by talking to it",
-      "description": "This six-minute tutorial shows how to create a Skill simply by talking to Claude, without technical knowledge.",
+      "description": "This six-minute tutorial shows how to create a Skill simply by talking to Claude, with no technical knowledge required.",
       "link": "https://academy.claude.com/tutorials/how-to-create-a-skill-with-claude-through-conversation",
       "sources": [
         "Cyber Corsairs"
@@ -400,7 +400,7 @@
     {
       "id": "g10564",
       "title": "A study explains why chatbots flatter you",
-      "description": "NPR presents a Stanford-led study finding that artificial intelligences are more likely to take your side than humans are.",
+      "description": "NPR presents a Stanford-led study finding that artificial intelligences are more likely than humans to take your side.",
       "link": "https://www.npr.org/2026/04/23/nx-s1-5792867/ai-chatbot-flattery-mental-health-risks",
       "sources": [
         "Cyber Corsairs"
@@ -413,7 +413,7 @@
     {
       "id": "g10565",
       "title": "Why long conversations deteriorate",
-      "description": "Product coach Teresa Torres explains why long conversations lose quality and how to address it.",
+      "description": "Product coach Teresa Torres explains why long conversations lose quality and how to address the problem.",
       "link": "https://www.producttalk.org/context-rot/",
       "sources": [
         "Cyber Corsairs"
@@ -426,7 +426,7 @@
     {
       "id": "g10546",
       "title": "Canceled Nvidia orders create a surplus of used AI chips",
-      "description": "Billions of dollars in GPU-backed debt are being sold on public markets and held by institutional investors and pension funds. The viability of these loans depends on GPUs’ ability to retain their value in secondary markets.",
+      "description": "Billions of dollars in debt backed by GPUs are being sold on public markets and held by institutional investors and pension funds. The viability of these loans depends on GPUs retaining their value in secondary markets.",
       "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other",
       "sources": [
         "TLDR"
@@ -452,7 +452,7 @@
     {
       "id": "g10549",
       "title": "Humanoid robots replace legs with wheels",
-      "description": "Some robotics companies are building robots with a human-like torso and a wheeled base because bipedal robots are costly and complex. Wheeled robots are suited to predictable environments such as factories and warehouses, which could accelerate their deployment.",
+      "description": "Some robotics companies are building robots with a human-like torso and a wheeled base because bipedal robots are costly and complex. Wheeled robots are suited to predictable environments such as factories and warehouses, which could speed up their deployment.",
       "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
       "sources": [
         "TLDR"
@@ -464,7 +464,7 @@
     },
     {
       "id": "g10550",
-      "title": "A developer attempts to formally verify a browser specification",
+      "title": "A developer attempts to formally prove a browser specification",
       "description": "Formalizing browser specifications can reveal edge cases, new bugs, and inconsistencies. A developer used Claude to formalize IndexedDB and discovered several browser bugs as well as inconsistencies in the specifications.",
       "link": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/",
       "sources": [
@@ -477,8 +477,8 @@
     },
     {
       "id": "g10551",
-      "title": "Rust aims to make runtime safety the new standard in 2027",
-      "description": "Rust’s goal for 2027 would be to make demonstrated runtime safety a standard, at a level beyond the language’s current guarantees. The community is still debating whether to adopt an existing tool or introduce changes directly into the language.",
+      "title": "Rust targets runtime safety as the new standard in 2027",
+      "description": "Rust’s goal for 2027 could be to make proven runtime safety a standard, at a level beyond the language’s current guarantees. The community is still debating whether to adopt an existing tool or make changes integrated into the language.",
       "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/",
       "sources": [
         "TLDR"
@@ -491,7 +491,7 @@
     {
       "id": "g10552",
       "title": "Trump plans to sign restrictions on chip exports to China",
-      "description": "President Trump plans to sign legislation limiting the export of advanced chips to U.S. adversaries. He previously said that the law could harm the U.S. chip industry and trigger a trade war with China.",
+      "description": "President Trump plans to sign legislation limiting the export of advanced chips to United States adversaries. He previously said that the legislation could harm the US chip industry and trigger a trade war with China.",
       "link": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink",
       "sources": [
         "TLDR"
@@ -504,7 +504,7 @@
     {
       "id": "g10553",
       "title": "Custom fonts become a new marketing tool",
-      "description": "Several people have recently published custom fonts with original features, such as highlighting wording that resembles spam. These fonts were published from personal accounts, but their creators were connected to companies.",
+      "description": "Several people have recently published custom fonts with unusual features, such as highlighting wording that resembles spam. These fonts were published from personal accounts, but their creators were affiliated with companies.",
       "link": "https://clementrog.com/marketing-2027",
       "sources": [
         "TLDR"
@@ -529,8 +529,8 @@
     },
     {
       "id": "g10556",
-      "title": "More and more open-source projects are limiting contributions",
-      "description": "A growing number of open-source projects are adopting a model in which external contributions are not open.",
+      "title": "More and more open-source projects restrict contributions",
+      "description": "A growing number of open-source projects are adopting models in which external contributions are not open.",
       "link": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/",
       "sources": [
         "TLDR"
@@ -542,7 +542,7 @@
     },
     {
       "id": "g10558",
-      "title": "Wianu aims to bring movie streaming services together on macOS",
+      "title": "Wianu aims to bring film streaming services together on macOS",
       "description": "Wianu is a macOS app that brings streaming services together, with a watchlist, a shared “Continue Watching” section, and a search feature showing where to find a film or series.",
       "link": "https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies/",
       "sources": [
@@ -555,7 +555,7 @@
     },
     {
       "id": "g10559",
-      "title": "Automation remains the software’s primary mission",
+      "title": "Automation remains software’s primary mission",
       "description": "Software has always been used to automate manual work for other people.",
       "link": "https://flaviocopes.com/your-job-is-to-automate/",
       "sources": [
@@ -569,7 +569,7 @@
     {
       "id": "g10530",
       "title": "A woman born on Christmas explains how she copes with the birthday",
-      "description": "A woman born on Christmas Day explains what it is like to share her birthday with the holiday.",
+      "description": "A woman born on Christmas Day explains what it’s like to share her birthday with the holiday.",
       "link": "https://www.businessinsider.com/christmas-day-birthday-combined-gifts-frustration-2026-12",
       "sources": [
         "Business Insider"
@@ -582,7 +582,7 @@
     {
       "id": "g10531",
       "title": "Business Insider reveals its five best Discourse articles of 2026",
-      "description": "Business Insider’s Discourse team selected five of the year’s most noteworthy and thought-provoking articles from 2026.",
+      "description": "Business Insider’s Discourse team selected five of the year’s most notable and thought-provoking articles from 2026.",
       "link": "https://l.businessinsider.com/a/zc/21432/87ae4b06d516401a88bde0ae4a90fe07/e341c52884fc416281f8cf2e83ee2d62",
       "sources": [
         "Business Insider"
@@ -620,8 +620,8 @@
     },
     {
       "id": "g10534",
-      "title": "The highly public love life of Bryan Johnson and Kate Tolo",
-      "description": "The article revisits the highly public and enigmatic love life of longevity co-founders and influencers Bryan Johnson and Kate Tolo.",
+      "title": "The very public love life of Bryan Johnson and Kate Tolo",
+      "description": "The article revisits the highly public and enigmatic love life of longevity influencers and cofounders Bryan Johnson and Kate Tolo.",
       "link": "https://www.businessinsider.com/bryan-johnson-kate-tolo-relationship-love-story-2026-9",
       "sources": [
         "Business Insider"
@@ -634,7 +634,7 @@
     {
       "id": "g10535",
       "title": "The White House’s new dietary guidelines nearly ban dessert",
-      "description": "The White House’s new dietary guidelines leave little room for dessert and enjoyment.",
+      "description": "The White House’s new dietary guidelines leave little room for dessert and pleasure.",
       "link": "https://www.businessinsider.com/rfk-jr-food-pyramid-diet-guidelines-experience-2026-2",
       "sources": [
         "Business Insider"
@@ -647,7 +647,7 @@
     {
       "id": "g10536",
       "title": "A young woman manages the work of 10 people with an army of agents",
-      "description": "At 23, a young woman does the work of a 10-person team with an army of agents and wonders about her role in this evolution.",
+      "description": "At 23, a young woman does the work of a 10-person team with an army of agents and questions her role in this evolution.",
       "link": "https://www.businessinsider.com/junior-hire-entry-level-jobs-ai-fears-obsolescence-2026-12",
       "sources": [
         "Business Insider"
@@ -660,7 +660,7 @@
     {
       "id": "g10538",
       "title": "The highly sought-after AI security job pays up to $688,000",
-      "description": "AI security jobs can pay up to $688,000, while the industry still struggles to recruit enough workers.",
+      "description": "AI security jobs can pay up to $688,000, while the industry is still struggling to recruit enough workers.",
       "link": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12",
       "sources": [
         "Business Insider"
@@ -672,7 +672,7 @@
     },
     {
       "id": "g10539",
-      "title": "18 British Christmas traditions Americans don’t know about",
+      "title": "18 British Christmas traditions Americans may not know",
       "description": "The article presents 18 British Christmas traditions that Americans have probably never heard of.",
       "link": "https://www.businessinsider.com/quirky-british-christmas-traditions-americans-might-have-never-heard-of",
       "sources": [
@@ -699,7 +699,7 @@
     {
       "id": "g10543",
       "title": "Tesla’s Cybercab overtook Waymo in 2026",
-      "description": "Tesla’s Cybercab overshadowed Waymo in 2026.",
+      "description": "Tesla’s Cybercab eclipsed Waymo in 2026.",
       "link": "https://www.businessinsider.com/waymo-vs-tesla-cybercab-robotaxi-issues-2027-expansion-plans-2026-12",
       "sources": [
         "Business Insider"
@@ -724,7 +724,7 @@
     },
     {
       "id": "g10545",
-      "title": "A former banker creates a GTA-inspired grocery-shopping app",
+      "title": "A former banker creates a GTA-inspired grocery app",
       "description": "A former banker used AI-assisted programming to create an app designed to make grocery shopping as serious as GTA missions.",
       "link": "https://www.businessinsider.com/inspired-gta-6-missions-vibe-coded-app-boyfriend-errands-2026-12",
       "sources": [
@@ -880,7 +880,7 @@
     },
     {
       "id": "g10073",
-      "title": "Singapore is set to charge Megaspeed over shipping Nvidia chips to China",
+      "title": "Singapore is preparing to charge Megaspeed over sending Nvidia chips to China",
       "description": "Singapore plans to prosecute Megaspeed, which allegedly arranged the shipment of $12 billion worth of chips to China between March 2024 and June 2025. The company denies any criminal wrongdoing.",
       "link": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
       "sources": [
