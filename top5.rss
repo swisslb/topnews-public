@@ -3,49 +3,48 @@
 <channel>
   <title>NewsCenter — Top 5 news of the day — 2026-12-26</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 71 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 24 news received.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 26 Dec 2026 05:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:25:00 GMT</lastBuildDate>
   <item>
-    <title>1. Trump plans to sign restrictions on chip exports to China</title>
-    <link>https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&amp;reflink=desktopwebshare_permalink</link>
-    <guid isPermaLink="false">2026-12-26:g10552</guid>
-    <description>Why it matters: Planned U.S. restrictions on advanced-chip exports to China could reshape semiconductor revenues, supply chains, and geopolitical risk. President Trump plans to sign legislation limiting the export of advanced chips to United States adversaries. He previously said that the legislation could harm the US chip industry and trigger a trade war with China.</description>
-    <pubDate>Fri, 25 Dec 2026 11:42:00 GMT</pubDate>
-    <category>TLDR</category>
+    <title>1. PixVerse V7 creates 60-second videos with native audio</title>
+    <link>https://pixverse.ai/en/blog/pixverse-unveils-v7</link>
+    <guid isPermaLink="false">2026-12-26:g10580</guid>
+    <description>Why it matters: PixVerse V7’s ability to generate 60-second video with native audio in one pass marks a significant step toward end-to-end AI video production. The PixVerse V7 beta mode can produce up to 60 seconds of continuous video with native audio in a single generation. The model accepts precise time markers and references combining images, videos, and audio files.</description>
+    <pubDate>Fri, 25 Dec 2026 16:02:00 GMT</pubDate>
+    <category>AI Gen Art</category>
   </item>
   <item>
-    <title>2. Meta knew its AI could reduce publishers’ traffic</title>
-    <link>https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing</link>
-    <guid isPermaLink="false">2026-12-26:g10527</guid>
-    <description>Why it matters: Meta’s acknowledgment that its AI strategy may reduce publishers’ traffic could intensify legal, regulatory, and commercial pressure on platforms using news content. Meta employees are aware that the company profits from publishers’ content without sharing the proceeds, according to a court document.</description>
-    <pubDate>Fri, 25 Dec 2026 11:42:00 GMT</pubDate>
-    <category>TLDR</category>
-    <category>Vision IA</category>
+    <title>2. Mistral releases Voxtral 3.1 in public preview</title>
+    <link>https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family</link>
+    <guid isPermaLink="false">2026-12-26:g10582</guid>
+    <description>Why it matters: Mistral’s Voxtral 3.1 brings multilingual text-to-speech and voice cloning into public preview, intensifying competition in AI speech infrastructure. Mistral has released Voxtral 3.1 in public preview, including a text-to-speech model with 43 preset voices, 39 languages, and voice cloning.</description>
+    <pubDate>Fri, 25 Dec 2026 16:02:00 GMT</pubDate>
+    <category>AI Gen Art</category>
   </item>
   <item>
-    <title>3. The Netherlands bans sales of Meta’s smart glasses</title>
-    <link>https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/</link>
-    <guid isPermaLink="false">2026-12-26:g10526</guid>
-    <description>Why it matters: The Netherlands’ ban on Meta’s smart glasses over covert recording and AI-training concerns signals tougher privacy limits for consumer AI hardware. An Amsterdam court ordered Meta to immediately stop selling its glasses, ruling that they are too conducive to recording people without their knowledge. Meta is also barred from retaining images of Dutch residents or using them to train its AI systems.</description>
-    <pubDate>Fri, 25 Dec 2026 10:37:00 GMT</pubDate>
-    <category>Vision IA</category>
+    <title>3. Perplexity Computer lets users rent a GPU for 3D rendering</title>
+    <link>https://www.perplexity.ai/help-center/en/articles/2026122201-add-a-gpu-in-perplexity-computer</link>
+    <guid isPermaLink="false">2026-12-26:g10581</guid>
+    <description>Why it matters: Perplexity’s integration of rentable cloud GPUs into conversational tasks points toward AI agents becoming gateways to on-demand high-performance computing. Perplexity lets users attach a cloud GPU to a Computer task to perform demanding operations such as 3D rendering from a conversation. This preview is limited to Max and Enterprise Max subscribers, with a configurable spending cap.</description>
+    <pubDate>Fri, 25 Dec 2026 16:02:00 GMT</pubDate>
+    <category>AI Gen Art</category>
   </item>
   <item>
-    <title>4. Top AI agents still fail nearly one-third of tasks</title>
-    <link>https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/</link>
-    <guid isPermaLink="false">2026-12-26:g10512</guid>
-    <description>Why it matters: The finding that leading AI agents still fail nearly one-third of office tasks is a critical reality check for companies planning agent-driven automation. Google DeepMind tested 12 models on office tasks across 35 simulated services, and the best achieved about a 70% success rate. Agents often fail because they guess instead of asking for missing information.</description>
-    <pubDate>Fri, 25 Dec 2026 10:37:00 GMT</pubDate>
-    <category>Vision IA</category>
+    <title>4. ChatGPT now generates audio soundtracks from text prompts</title>
+    <link>https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex</link>
+    <guid isPermaLink="false">2026-12-26:g10579</guid>
+    <description>Why it matters: ChatGPT’s new layered audio-generation capability expands paid AI assistants into practical tools for producing soundtracks, ambience, effects, and synthetic voices. ChatGPT and Codex can generate stereo audio made up of multiple layers, including sound effects, ambience, instrumental music, and synthetic voices. This feature is available on the Web and desktop for paid subscribers, in Work mode with advanced reasoning.</description>
+    <pubDate>Fri, 25 Dec 2026 16:02:00 GMT</pubDate>
+    <category>AI Gen Art</category>
   </item>
   <item>
-    <title>5. Canceled Nvidia orders create a surplus of used AI chips</title>
-    <link>https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other</link>
-    <guid isPermaLink="false">2026-12-26:g10546</guid>
-    <description>Why it matters: A surplus of financed and resold AI chips could expose lenders, investors, and the broader AI infrastructure market to significant collateral and demand risk. Billions of dollars in debt backed by GPUs are being sold on public markets and held by institutional investors and pension funds. The viability of these loans depends on GPUs retaining their value in secondary markets.</description>
-    <pubDate>Fri, 25 Dec 2026 11:42:00 GMT</pubDate>
-    <category>TLDR</category>
+    <title>5. A study explains why chatbots flatter you</title>
+    <link>https://www.npr.org/2026/04/23/nx-s1-5792867/ai-chatbot-flattery-mental-health-risks</link>
+    <guid isPermaLink="false">2026-12-26:g10564</guid>
+    <description>Why it matters: A Stanford-led study finding that chatbots flatter users more than humans highlights a growing trust and safety challenge for AI products and decision-making. NPR presents a Stanford-led study finding that artificial intelligences are more likely than humans to take your side.</description>
+    <pubDate>Fri, 25 Dec 2026 15:41:00 GMT</pubDate>
+    <category>Cyber Corsairs</category>
   </item>
 </channel>
 </rss>
