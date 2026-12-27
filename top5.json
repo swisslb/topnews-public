@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "news_count": 15,
   "top5": [
     {
       "rank": 1,
       "id": "g10587",
       "title": "Meta is building its largest AI data center in rural Louisiana",
-      "description": "Journalists spent four days in rural Louisiana examining the effects of the AI boom on the region, including Meta’s Hyperion project. The project is bringing jobs and business opportunities, but also numerous difficulties for residents.",
+      "description": "Journalists spent four days in rural Louisiana examining the effects of the AI boom on the region, including Meta’s Hyperion project. The project is bringing jobs and business opportunities, but also many difficulties for local residents.",
       "link": "https://l.businessinsider.com/a/zc/21432/ac28e1dabe434d51993f05533a636d45/3f2de4dcc817448fb5ce0155df391a9b",
       "sources": [
         "Business Insider"
@@ -15,12 +15,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Meta’s massive Hyperion AI data center illustrates the scale of infrastructure investment and the significant economic and social effects of the AI boom."
+      "why": "Meta’s massive Hyperion AI data center shows how the AI boom is driving major infrastructure investment while creating significant local economic and social consequences."
     },
     {
       "rank": 2,
       "id": "g10586",
-      "title": "AI is permanently reshaping the software engineering profession",
+      "title": "AI is permanently reshaping the software engineer’s job",
       "description": "AI has profoundly reshaped the role of software engineers in just a few months. An analysis details this transformation and what may come next as part of the “Great Coding Reset” series.",
       "link": "https://l.businessinsider.com/a/zc/21432/9cf60813a7ad4b6ba0c1f4b76fa44046/073a0996fb7f4c988884d2b15b833701",
       "sources": [
@@ -30,7 +30,7 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The rapid restructuring of software engineering shows that AI is already changing hiring, skills requirements, and how technology companies organize work."
+      "why": "AI is rapidly redefining software engineering, with lasting implications for workforce demand, productivity, and how technology companies organize development."
     },
     {
       "rank": 3,
@@ -45,12 +45,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Zyphra’s Apache 2.0 open audio model with voice cloning could accelerate low-cost deployment of speech, transcription, and synthetic-voice applications."
+      "why": "Zyphra’s Apache 2.0 open audio model brings voice cloning, speech synthesis, transcription, and audio understanding to developers with relatively few licensing barriers."
     },
     {
       "rank": 4,
+      "id": "g10597",
+      "title": "Apple releases FLiTo, a model that turns an image into a 3D object on Mac",
+      "description": "Apple researchers have released the code and pretrained weights for FLiTo, a model that converts an image into a 3D object in a single step. The model runs on Macs equipped with an Apple silicon chip, and the weights are reserved for research.",
+      "link": "https://github.com/apple-aiml-research/ml-flito",
+      "sources": [
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-26T17:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Apple’s release of FLiTo and its pretrained weights signals growing on-device capability for converting images into 3D assets on Apple silicon."
+    },
+    {
+      "rank": 5,
       "id": "g10595",
-      "title": "Eight in ten people over 50 have used AI",
+      "title": "Eight out of ten people over 50 have used AI",
       "description": "According to an AARP survey, about eight in ten people over 50 have used AI, but only 8% say they know it well.",
       "link": "https://datastories.aarp.org/2026/navigating-the-world-of-ai/",
       "sources": [
@@ -60,27 +75,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "High AI usage among people over 50 signals broadening mainstream adoption, even as the low level of confidence points to a major education and usability gap."
-    },
-    {
-      "rank": 5,
-      "id": "g10593",
-      "title": "Amazon reviews reveal nearly all customer needs",
-      "description": "A study shows that analyzing Amazon reviews revealed about 97% of the customer needs identified in interviews and focus groups, as well as eight additional needs.",
-      "link": "https://insight.kellogg.northwestern.edu/article/how-companies-can-mine-online-reviews-for-product-development-gold",
-      "sources": [
-        "Cyber Corsairs"
-      ],
-      "received_at": "2026-12-26T16:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "The finding that review analysis captured 97% of customer needs suggests companies can use large-scale customer feedback as a powerful complement to expensive traditional research."
+      "why": "High AI usage among people over 50 indicates that adoption is becoming mainstream across age groups, even as most users still lack confidence in their understanding of the technology."
     }
   ],
   "period": {
-    "from": "2026-12-25T19:25+01:00",
-    "to": "2026-12-26T19:25+01:00"
+    "from": "2026-12-26T06:25+01:00",
+    "to": "2026-12-27T06:25+01:00"
   },
-  "generated_at": "2026-12-26T19:25+01:00"
+  "generated_at": "2026-12-27T06:25+01:00"
 }
