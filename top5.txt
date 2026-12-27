@@ -1,20 +1,20 @@
-# Top 5 news of the day — 2026-12-26
+# Top 5 news of the day — 2026-12-27
 
-Period: 2026-12-25T19:25+01:00 → 2026-12-26T19:25+01:00 · 15 news received
+Period: 2026-12-26T06:25+01:00 → 2026-12-27T06:25+01:00 · 15 news received
 
 ## 1. Meta is building its largest AI data center in rural Louisiana
 
-**Why it matters:** Meta’s massive Hyperion AI data center illustrates the scale of infrastructure investment and the significant economic and social effects of the AI boom.
+**Why it matters:** Meta’s massive Hyperion AI data center shows how the AI boom is driving major infrastructure investment while creating significant local economic and social consequences.
 
-Journalists spent four days in rural Louisiana examining the effects of the AI boom on the region, including Meta’s Hyperion project. The project is bringing jobs and business opportunities, but also numerous difficulties for residents.
+Journalists spent four days in rural Louisiana examining the effects of the AI boom on the region, including Meta’s Hyperion project. The project is bringing jobs and business opportunities, but also many difficulties for local residents.
 
 - Link: https://l.businessinsider.com/a/zc/21432/ac28e1dabe434d51993f05533a636d45/3f2de4dcc817448fb5ce0155df391a9b
 - Sources: Business Insider
 - Received: 2026-12-26T12:31+01:00
 
-## 2. AI is permanently reshaping the software engineering profession
+## 2. AI is permanently reshaping the software engineer’s job
 
-**Why it matters:** The rapid restructuring of software engineering shows that AI is already changing hiring, skills requirements, and how technology companies organize work.
+**Why it matters:** AI is rapidly redefining software engineering, with lasting implications for workforce demand, productivity, and how technology companies organize development.
 
 AI has profoundly reshaped the role of software engineers in just a few months. An analysis details this transformation and what may come next as part of the “Great Coding Reset” series.
 
@@ -24,7 +24,7 @@ AI has profoundly reshaped the role of software engineers in just a few months. 
 
 ## 3. Zyphra launches ZONOS3-Small, an open audio model with voice cloning
 
-**Why it matters:** Zyphra’s Apache 2.0 open audio model with voice cloning could accelerate low-cost deployment of speech, transcription, and synthetic-voice applications.
+**Why it matters:** Zyphra’s Apache 2.0 open audio model brings voice cloning, speech synthesis, transcription, and audio understanding to developers with relatively few licensing barriers.
 
 Zyphra has released ZONOS3-Small, an audio model capable of speech synthesis, transcription, and audio understanding. Licensed under Apache 2.0, it can clone a voice from reference samples or create one from a written description.
 
@@ -32,22 +32,22 @@ Zyphra has released ZONOS3-Small, an audio model capable of speech synthesis, tr
 - Sources: AI Gen Art
 - Received: 2026-12-26T17:02+01:00
 
-## 4. Eight in ten people over 50 have used AI
+## 4. Apple releases FLiTo, a model that turns an image into a 3D object on Mac
 
-**Why it matters:** High AI usage among people over 50 signals broadening mainstream adoption, even as the low level of confidence points to a major education and usability gap.
+**Why it matters:** Apple’s release of FLiTo and its pretrained weights signals growing on-device capability for converting images into 3D assets on Apple silicon.
+
+Apple researchers have released the code and pretrained weights for FLiTo, a model that converts an image into a 3D object in a single step. The model runs on Macs equipped with an Apple silicon chip, and the weights are reserved for research.
+
+- Link: https://github.com/apple-aiml-research/ml-flito
+- Sources: AI Gen Art
+- Received: 2026-12-26T17:02+01:00
+
+## 5. Eight out of ten people over 50 have used AI
+
+**Why it matters:** High AI usage among people over 50 indicates that adoption is becoming mainstream across age groups, even as most users still lack confidence in their understanding of the technology.
 
 According to an AARP survey, about eight in ten people over 50 have used AI, but only 8% say they know it well.
 
 - Link: https://datastories.aarp.org/2026/navigating-the-world-of-ai/
-- Sources: Cyber Corsairs
-- Received: 2026-12-26T16:05+01:00
-
-## 5. Amazon reviews reveal nearly all customer needs
-
-**Why it matters:** The finding that review analysis captured 97% of customer needs suggests companies can use large-scale customer feedback as a powerful complement to expensive traditional research.
-
-A study shows that analyzing Amazon reviews revealed about 97% of the customer needs identified in interviews and focus groups, as well as eight additional needs.
-
-- Link: https://insight.kellogg.northwestern.edu/article/how-companies-can-mine-online-reviews-for-product-development-gold
 - Sources: Cyber Corsairs
 - Received: 2026-12-26T16:05+01:00
