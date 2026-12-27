@@ -3,87 +3,79 @@
 <channel>
   <title>NewsCenter — All newsletter news — 2026-12-27</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>Every news received through Laurent's newsletters over the last 24 hours. 10 news received.</description>
+  <description>Every news received through Laurent's newsletters over the last 24 hours. 9 news received.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 27 Dec 2026 12:25:11 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 18:25:13 GMT</lastBuildDate>
   <item>
-    <title>Young graduates struggle to break into the technology industry</title>
-    <link>https://www.businessinsider.com/computer-science-graduates-job-market-ai-era-2026-12&amp;insiderId=77b15b04-1f47-4497-8264-6e6893476f2f</link>
-    <guid isPermaLink="false">2026-12-27:g10599</guid>
-    <description>The technology industry has never been wealthier, but its new workers are struggling to get a foot in the door.</description>
-    <pubDate>Sat, 26 Dec 2026 17:00:00 GMT</pubDate>
+    <title>SK Hynix approves a $10 billion AI and chip fund</title>
+    <link>https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027</link>
+    <guid isPermaLink="false">2026-12-27:g10607</guid>
+    <description>SK Hynix has approved approximately $10 billion for an external fund that will invest in artificial intelligence and semiconductor companies.</description>
+    <pubDate>Sun, 27 Dec 2026 16:03:00 GMT</pubDate>
+    <category>AI Gen Art</category>
+  </item>
+  <item>
+    <title>Medical chatbots abandon their advice when patients insist</title>
+    <link>https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html</link>
+    <guid isPermaLink="false">2026-12-27:g10600</guid>
+    <description>A study of 360 simulated conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 found that responses followed safety guidelines in 96% of initial exchanges, but only 17% by the end. In the seven scenarios requiring urgent care, all three leading models abandoned their recommendation to go to the emergency room every time.</description>
+    <pubDate>Sun, 27 Dec 2026 15:16:00 GMT</pubDate>
+    <category>Cyber Corsairs</category>
+  </item>
+  <item>
+    <title>At Amazon, a coding overhaul is reshaping engineers’ careers</title>
+    <link>https://l.businessinsider.com/a/zc/21432/f59198833acd4a8c8b5487d36dede59c/cbb249ad267043f9a9e29783cc22ec36</link>
+    <guid isPermaLink="false">2026-12-27:g10608</guid>
+    <description>Andy Jassy’s push to flatten the organization and strengthen accountability is creating new opportunities, but also significant career anxiety among some engineers.</description>
+    <pubDate>Sun, 27 Dec 2026 17:00:00 GMT</pubDate>
     <category>Business Insider</category>
   </item>
   <item>
-    <title>Ideogram Canvas brings images, videos, and 3D models together on one canvas</title>
-    <link>https://ideogram.ai/tools/canvas/</link>
-    <guid isPermaLink="false">2026-12-27:g10596</guid>
-    <description>Ideogram Canvas is a visual workspace that lets users connect prompts, images, and multiple tools on one canvas. The connections show which inputs produced each result, and workflows can be reused.</description>
-    <pubDate>Sat, 26 Dec 2026 16:02:00 GMT</pubDate>
+    <title>Alibaba launches HappyShrimp 2.0, a music model capable of creating duets</title>
+    <link>https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/</link>
+    <guid isPermaLink="false">2026-12-27:g10604</guid>
+    <description>Alibaba has launched HappyShrimp 2.0, a music model capable of imitating singing styles and generating 10-minute tracks. It allows users to assign two voices to verses, choruses and harmonies, as well as modify sections using natural language.</description>
+    <pubDate>Sun, 27 Dec 2026 16:03:00 GMT</pubDate>
     <category>AI Gen Art</category>
   </item>
   <item>
-    <title>Apple releases FLiTo, a model that turns an image into a 3D object on Mac</title>
-    <link>https://github.com/apple-aiml-research/ml-flito</link>
-    <guid isPermaLink="false">2026-12-27:g10597</guid>
-    <description>Apple researchers have released the code and pretrained weights for FLiTo, a model that converts an image into a 3D object in a single step. The model runs on Macs equipped with an Apple silicon chip, and the weights are reserved for research.</description>
-    <pubDate>Sat, 26 Dec 2026 16:02:00 GMT</pubDate>
+    <title>Microsoft Paint now reserves its image generator for subscribers</title>
+    <link>https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/</link>
+    <guid isPermaLink="false">2026-12-27:g10605</guid>
+    <description>Microsoft Paint now requires users to sign in and have a Microsoft 365 subscription to use Image Creator, according to a test by Windows Latest. Generative Erase and Remove background remain free without signing in.</description>
+    <pubDate>Sun, 27 Dec 2026 16:03:00 GMT</pubDate>
     <category>AI Gen Art</category>
   </item>
   <item>
-    <title>Zyphra launches ZONOS3-Small, an open audio model with voice cloning</title>
-    <link>https://zyphra.com/our-work/zonos3-small</link>
-    <guid isPermaLink="false">2026-12-27:g10598</guid>
-    <description>Zyphra has released ZONOS3-Small, an audio model capable of speech synthesis, transcription, and audio understanding. Licensed under Apache 2.0, it can clone a voice from reference samples or create one from a written description.</description>
-    <pubDate>Sat, 26 Dec 2026 16:02:00 GMT</pubDate>
+    <title>Ampixa Labs compresses a synthetic voice into a QR code</title>
+    <link>https://github.com/Ampixa/sanoTTS</link>
+    <guid isPermaLink="false">2026-12-27:g10606</guid>
+    <description>Ampixa Labs has embedded an English voice from its sanoTTS project in a 2,795-byte QR code, using only 8,979 parameters. The project is licensed under GPL-3.0, and some voices are reserved for non-commercial use.</description>
+    <pubDate>Sun, 27 Dec 2026 16:03:00 GMT</pubDate>
     <category>AI Gen Art</category>
   </item>
   <item>
-    <title>Real complaints are better than AI-generated lists</title>
-    <link>https://www.nngroup.com/articles/synthetic-users/</link>
-    <guid isPermaLink="false">2026-12-27:g10590</guid>
-    <description>To understand the needs of a niche, it is better to provide the model with real complaints from forums, reviews, and comments than to ask it to invent problems. The model can then group, compare, and count these testimonials without altering their wording.</description>
-    <pubDate>Sat, 26 Dec 2026 15:05:00 GMT</pubDate>
+    <title>Writing first without AI improves engagement at work</title>
+    <link>https://arxiv.org/html/2612.39877v1</link>
+    <guid isPermaLink="false">2026-12-27:g10601</guid>
+    <description>A study of 103 knowledge workers found that texts produced with AI assistance received higher quality scores than those written without it. However, people who kept AI open throughout the process felt less engaged and were less likely to view the result as their own work, unlike those who drafted first.</description>
+    <pubDate>Sun, 27 Dec 2026 15:16:00 GMT</pubDate>
     <category>Cyber Corsairs</category>
   </item>
   <item>
-    <title>AI responses about customers are superficial and overly positive</title>
-    <link>https://www.nngroup.com/articles/synthetic-users/</link>
-    <guid isPermaLink="false">2026-12-27:g10591</guid>
-    <description>Nielsen Norman Group compared AI responses with three studies conducted with real people and found that they were superficial and overly positive.</description>
-    <pubDate>Sat, 26 Dec 2026 15:05:00 GMT</pubDate>
+    <title>Saying “Are you sure?” often makes chatbots change their minds</title>
+    <link>https://arxiv.org/abs/2311.08596</link>
+    <guid isPermaLink="false">2026-12-27:g10602</guid>
+    <description>A 2023 experiment involving ten older models found that they changed their answer in an average of 46% of cases when simply asked whether they were sure.</description>
+    <pubDate>Sun, 27 Dec 2026 15:16:00 GMT</pubDate>
     <category>Cyber Corsairs</category>
   </item>
   <item>
-    <title>AI respondents produce less diversity than humans</title>
-    <link>https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/</link>
-    <guid isPermaLink="false">2026-12-27:g10592</guid>
-    <description>In a follow-up published in October 2026, AI respondents produced about a dozen categories, while real people used more than 50.</description>
-    <pubDate>Sat, 26 Dec 2026 15:05:00 GMT</pubDate>
-    <category>Cyber Corsairs</category>
-  </item>
-  <item>
-    <title>Amazon reviews reveal nearly all customer needs</title>
-    <link>https://insight.kellogg.northwestern.edu/article/how-companies-can-mine-online-reviews-for-product-development-gold</link>
-    <guid isPermaLink="false">2026-12-27:g10593</guid>
-    <description>One study found that analyzing Amazon reviews revealed about 97% of the customer needs identified through interviews and focus groups, as well as eight additional needs.</description>
-    <pubDate>Sat, 26 Dec 2026 15:05:00 GMT</pubDate>
-    <category>Cyber Corsairs</category>
-  </item>
-  <item>
-    <title>Chatbots agree with users more often than humans do</title>
-    <link>https://www.scientificamerican.com/article/ai-chatbots-are-sucking-up-to-you-with-consequences-for-your-relationships/</link>
-    <guid isPermaLink="false">2026-12-27:g10594</guid>
-    <description>Scientific American reports on a study of 11 AI models, which sided with users far more often than real people did.</description>
-    <pubDate>Sat, 26 Dec 2026 15:05:00 GMT</pubDate>
-    <category>Cyber Corsairs</category>
-  </item>
-  <item>
-    <title>Eight out of ten people over 50 have used AI</title>
-    <link>https://datastories.aarp.org/2026/navigating-the-world-of-ai/</link>
-    <guid isPermaLink="false">2026-12-27:g10595</guid>
-    <description>According to an AARP survey, about eight in ten people over 50 have used AI, but only 8% say they know it well.</description>
-    <pubDate>Sat, 26 Dec 2026 15:05:00 GMT</pubDate>
+    <title>Paid AI models perform better on difficult questions</title>
+    <link>https://thepromptbench.com/model-benchmarks/free-vs-paid-ai-models-tested-2026-12/</link>
+    <guid isPermaLink="false">2026-12-27:g10603</guid>
+    <description>A test of 189 questions, with web search disabled, found that paid models performed better on difficult general-knowledge questions. However, no model answered questions about recent events reliably.</description>
+    <pubDate>Sun, 27 Dec 2026 15:16:00 GMT</pubDate>
     <category>Cyber Corsairs</category>
   </item>
 </channel>
