@@ -1,6 +1,6 @@
 # All newsletter news — 2026-12-27
 
-Period: 2026-12-26T06:25+01:00 → 2026-12-27T06:25+01:00 · 15 news received
+Period: 2026-12-26T13:25+01:00 → 2026-12-27T13:25+01:00 · 10 news received
 
 ## 1. Young graduates struggle to break into the technology industry
 
@@ -81,43 +81,3 @@ According to an AARP survey, about eight in ten people over 50 have used AI, but
 - Link: https://datastories.aarp.org/2026/navigating-the-world-of-ai/
 - Sources: Cyber Corsairs
 - Received: 2026-12-26T16:05+01:00
-
-## 11. Executive warns of a possible societal catastrophe linked to AI
-
-In a Christmas message, the executive warned that AI could cause a “societal-level catastrophe” before concluding with holiday greetings.
-
-- Link: https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12
-- Sources: Business Insider
-- Received: 2026-12-26T12:31+01:00
-
-## 12. AI programmers carry partially open laptops
-
-Programmers were leaving their laptops partially open in airports, school hallways, offices, or ice rinks to keep their AI agents running. As models have improved, Geoff Chan now says he codes more on his phone and keeps his computer closed in his bag.
-
-- Link: https://l.businessinsider.com/a/zc/21432/ac28e1dabe434d51993f05533a636d45/57f78231a968435ea324a2b889ab7950
-- Sources: Business Insider
-- Received: 2026-12-26T12:31+01:00
-
-## 13. AI is permanently reshaping the software engineer’s job
-
-AI has profoundly reshaped the role of software engineers in just a few months. An analysis details this transformation and what may come next as part of the “Great Coding Reset” series.
-
-- Link: https://l.businessinsider.com/a/zc/21432/9cf60813a7ad4b6ba0c1f4b76fa44046/073a0996fb7f4c988884d2b15b833701
-- Sources: Business Insider
-- Received: 2026-12-26T12:31+01:00
-
-## 14. Meta is building its largest AI data center in rural Louisiana
-
-Journalists spent four days in rural Louisiana examining the effects of the AI boom on the region, including Meta’s Hyperion project. The project is bringing jobs and business opportunities, but also many difficulties for local residents.
-
-- Link: https://l.businessinsider.com/a/zc/21432/ac28e1dabe434d51993f05533a636d45/3f2de4dcc817448fb5ce0155df391a9b
-- Sources: Business Insider
-- Received: 2026-12-26T12:31+01:00
-
-## 15. Journalist becomes a real estate agent after covering the industry
-
-Correspondent James Rodriguez took classes, passed the licensing exam, and secured a broker’s sponsorship to become a real estate agent. He describes the process as a “terrifying and far too easy” quest.
-
-- Link: https://l.businessinsider.com/a/zc/21432/ac28e1dabe434d51993f05533a636d45/5c55175a690346ef98e188aa29bb3459
-- Sources: Business Insider
-- Received: 2026-12-26T12:31+01:00
