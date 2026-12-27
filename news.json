@@ -1,137 +1,124 @@
 {
   "date": "2026-12-27",
   "period": {
-    "from": "2026-12-26T13:25+01:00",
-    "to": "2026-12-27T13:25+01:00"
+    "from": "2026-12-26T19:25+01:00",
+    "to": "2026-12-27T19:25+01:00"
   },
-  "news_count": 10,
+  "news_count": 9,
   "news": [
     {
-      "id": "g10599",
-      "title": "Young graduates struggle to break into the technology industry",
-      "description": "The technology industry has never been wealthier, but its new workers are struggling to get a foot in the door.",
-      "link": "https://www.businessinsider.com/computer-science-graduates-job-market-ai-era-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "id": "g10607",
+      "title": "SK Hynix approves a $10 billion AI and chip fund",
+      "description": "SK Hynix has approved approximately $10 billion for an external fund that will invest in artificial intelligence and semiconductor companies.",
+      "link": "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027",
+      "sources": [
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-27T17:03+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10600",
+      "title": "Medical chatbots abandon their advice when patients insist",
+      "description": "A study of 360 simulated conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 found that responses followed safety guidelines in 96% of initial exchanges, but only 17% by the end. In the seven scenarios requiring urgent care, all three leading models abandoned their recommendation to go to the emergency room every time.",
+      "link": "https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-27T16:16+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10608",
+      "title": "At Amazon, a coding overhaul is reshaping engineers’ careers",
+      "description": "Andy Jassy’s push to flatten the organization and strengthen accountability is creating new opportunities, but also significant career anxiety among some engineers.",
+      "link": "https://l.businessinsider.com/a/zc/21432/f59198833acd4a8c8b5487d36dede59c/cbb249ad267043f9a9e29783cc22ec36",
       "sources": [
         "Business Insider"
       ],
-      "received_at": "2026-12-26T18:00+01:00",
+      "received_at": "2026-12-27T18:00+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g10596",
-      "title": "Ideogram Canvas brings images, videos, and 3D models together on one canvas",
-      "description": "Ideogram Canvas is a visual workspace that lets users connect prompts, images, and multiple tools on one canvas. The connections show which inputs produced each result, and workflows can be reused.",
-      "link": "https://ideogram.ai/tools/canvas/",
+      "id": "g10604",
+      "title": "Alibaba launches HappyShrimp 2.0, a music model capable of creating duets",
+      "description": "Alibaba has launched HappyShrimp 2.0, a music model capable of imitating singing styles and generating 10-minute tracks. It allows users to assign two voices to verses, choruses and harmonies, as well as modify sections using natural language.",
+      "link": "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/",
       "sources": [
         "AI Gen Art"
       ],
-      "received_at": "2026-12-26T17:02+01:00",
+      "received_at": "2026-12-27T17:03+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g10597",
-      "title": "Apple releases FLiTo, a model that turns an image into a 3D object on Mac",
-      "description": "Apple researchers have released the code and pretrained weights for FLiTo, a model that converts an image into a 3D object in a single step. The model runs on Macs equipped with an Apple silicon chip, and the weights are reserved for research.",
-      "link": "https://github.com/apple-aiml-research/ml-flito",
+      "id": "g10605",
+      "title": "Microsoft Paint now reserves its image generator for subscribers",
+      "description": "Microsoft Paint now requires users to sign in and have a Microsoft 365 subscription to use Image Creator, according to a test by Windows Latest. Generative Erase and Remove background remain free without signing in.",
+      "link": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/",
       "sources": [
         "AI Gen Art"
       ],
-      "received_at": "2026-12-26T17:02+01:00",
+      "received_at": "2026-12-27T17:03+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g10598",
-      "title": "Zyphra launches ZONOS3-Small, an open audio model with voice cloning",
-      "description": "Zyphra has released ZONOS3-Small, an audio model capable of speech synthesis, transcription, and audio understanding. Licensed under Apache 2.0, it can clone a voice from reference samples or create one from a written description.",
-      "link": "https://zyphra.com/our-work/zonos3-small",
+      "id": "g10606",
+      "title": "Ampixa Labs compresses a synthetic voice into a QR code",
+      "description": "Ampixa Labs has embedded an English voice from its sanoTTS project in a 2,795-byte QR code, using only 8,979 parameters. The project is licensed under GPL-3.0, and some voices are reserved for non-commercial use.",
+      "link": "https://github.com/Ampixa/sanoTTS",
       "sources": [
         "AI Gen Art"
       ],
-      "received_at": "2026-12-26T17:02+01:00",
+      "received_at": "2026-12-27T17:03+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g10590",
-      "title": "Real complaints are better than AI-generated lists",
-      "description": "To understand the needs of a niche, it is better to provide the model with real complaints from forums, reviews, and comments than to ask it to invent problems. The model can then group, compare, and count these testimonials without altering their wording.",
-      "link": "https://www.nngroup.com/articles/synthetic-users/",
+      "id": "g10601",
+      "title": "Writing first without AI improves engagement at work",
+      "description": "A study of 103 knowledge workers found that texts produced with AI assistance received higher quality scores than those written without it. However, people who kept AI open throughout the process felt less engaged and were less likely to view the result as their own work, unlike those who drafted first.",
+      "link": "https://arxiv.org/html/2612.39877v1",
       "sources": [
         "Cyber Corsairs"
       ],
-      "received_at": "2026-12-26T16:05+01:00",
+      "received_at": "2026-12-27T16:16+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g10591",
-      "title": "AI responses about customers are superficial and overly positive",
-      "description": "Nielsen Norman Group compared AI responses with three studies conducted with real people and found that they were superficial and overly positive.",
-      "link": "https://www.nngroup.com/articles/synthetic-users/",
+      "id": "g10602",
+      "title": "Saying “Are you sure?” often makes chatbots change their minds",
+      "description": "A 2023 experiment involving ten older models found that they changed their answer in an average of 46% of cases when simply asked whether they were sure.",
+      "link": "https://arxiv.org/abs/2311.08596",
       "sources": [
         "Cyber Corsairs"
       ],
-      "received_at": "2026-12-26T16:05+01:00",
+      "received_at": "2026-12-27T16:16+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
     },
     {
-      "id": "g10592",
-      "title": "AI respondents produce less diversity than humans",
-      "description": "In a follow-up published in October 2026, AI respondents produced about a dozen categories, while real people used more than 50.",
-      "link": "https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/",
+      "id": "g10603",
+      "title": "Paid AI models perform better on difficult questions",
+      "description": "A test of 189 questions, with web search disabled, found that paid models performed better on difficult general-knowledge questions. However, no model answered questions about recent events reliably.",
+      "link": "https://thepromptbench.com/model-benchmarks/free-vs-paid-ai-models-tested-2026-12/",
       "sources": [
         "Cyber Corsairs"
       ],
-      "received_at": "2026-12-26T16:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10593",
-      "title": "Amazon reviews reveal nearly all customer needs",
-      "description": "One study found that analyzing Amazon reviews revealed about 97% of the customer needs identified through interviews and focus groups, as well as eight additional needs.",
-      "link": "https://insight.kellogg.northwestern.edu/article/how-companies-can-mine-online-reviews-for-product-development-gold",
-      "sources": [
-        "Cyber Corsairs"
-      ],
-      "received_at": "2026-12-26T16:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10594",
-      "title": "Chatbots agree with users more often than humans do",
-      "description": "Scientific American reports on a study of 11 AI models, which sided with users far more often than real people did.",
-      "link": "https://www.scientificamerican.com/article/ai-chatbots-are-sucking-up-to-you-with-consequences-for-your-relationships/",
-      "sources": [
-        "Cyber Corsairs"
-      ],
-      "received_at": "2026-12-26T16:05+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10595",
-      "title": "Eight out of ten people over 50 have used AI",
-      "description": "According to an AARP survey, about eight in ten people over 50 have used AI, but only 8% say they know it well.",
-      "link": "https://datastories.aarp.org/2026/navigating-the-world-of-ai/",
-      "sources": [
-        "Cyber Corsairs"
-      ],
-      "received_at": "2026-12-26T16:05+01:00",
+      "received_at": "2026-12-27T16:16+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
