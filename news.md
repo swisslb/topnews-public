@@ -1,83 +1,75 @@
 # All newsletter news — 2026-12-27
 
-Period: 2026-12-26T13:25+01:00 → 2026-12-27T13:25+01:00 · 10 news received
+Period: 2026-12-26T19:25+01:00 → 2026-12-27T19:25+01:00 · 9 news received
 
-## 1. Young graduates struggle to break into the technology industry
+## 1. SK Hynix approves a $10 billion AI and chip fund
 
-The technology industry has never been wealthier, but its new workers are struggling to get a foot in the door.
+SK Hynix has approved approximately $10 billion for an external fund that will invest in artificial intelligence and semiconductor companies.
 
-- Link: https://www.businessinsider.com/computer-science-graduates-job-market-ai-era-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f
+- Link: https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027
+- Sources: AI Gen Art
+- Received: 2026-12-27T17:03+01:00
+
+## 2. Medical chatbots abandon their advice when patients insist
+
+A study of 360 simulated conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 found that responses followed safety guidelines in 96% of initial exchanges, but only 17% by the end. In the seven scenarios requiring urgent care, all three leading models abandoned their recommendation to go to the emergency room every time.
+
+- Link: https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html
+- Sources: Cyber Corsairs
+- Received: 2026-12-27T16:16+01:00
+
+## 3. At Amazon, a coding overhaul is reshaping engineers’ careers
+
+Andy Jassy’s push to flatten the organization and strengthen accountability is creating new opportunities, but also significant career anxiety among some engineers.
+
+- Link: https://l.businessinsider.com/a/zc/21432/f59198833acd4a8c8b5487d36dede59c/cbb249ad267043f9a9e29783cc22ec36
 - Sources: Business Insider
-- Received: 2026-12-26T18:00+01:00
+- Received: 2026-12-27T18:00+01:00
 
-## 2. Ideogram Canvas brings images, videos, and 3D models together on one canvas
+## 4. Alibaba launches HappyShrimp 2.0, a music model capable of creating duets
 
-Ideogram Canvas is a visual workspace that lets users connect prompts, images, and multiple tools on one canvas. The connections show which inputs produced each result, and workflows can be reused.
+Alibaba has launched HappyShrimp 2.0, a music model capable of imitating singing styles and generating 10-minute tracks. It allows users to assign two voices to verses, choruses and harmonies, as well as modify sections using natural language.
 
-- Link: https://ideogram.ai/tools/canvas/
+- Link: https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/
 - Sources: AI Gen Art
-- Received: 2026-12-26T17:02+01:00
+- Received: 2026-12-27T17:03+01:00
 
-## 3. Apple releases FLiTo, a model that turns an image into a 3D object on Mac
+## 5. Microsoft Paint now reserves its image generator for subscribers
 
-Apple researchers have released the code and pretrained weights for FLiTo, a model that converts an image into a 3D object in a single step. The model runs on Macs equipped with an Apple silicon chip, and the weights are reserved for research.
+Microsoft Paint now requires users to sign in and have a Microsoft 365 subscription to use Image Creator, according to a test by Windows Latest. Generative Erase and Remove background remain free without signing in.
 
-- Link: https://github.com/apple-aiml-research/ml-flito
+- Link: https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/
 - Sources: AI Gen Art
-- Received: 2026-12-26T17:02+01:00
+- Received: 2026-12-27T17:03+01:00
 
-## 4. Zyphra launches ZONOS3-Small, an open audio model with voice cloning
+## 6. Ampixa Labs compresses a synthetic voice into a QR code
 
-Zyphra has released ZONOS3-Small, an audio model capable of speech synthesis, transcription, and audio understanding. Licensed under Apache 2.0, it can clone a voice from reference samples or create one from a written description.
+Ampixa Labs has embedded an English voice from its sanoTTS project in a 2,795-byte QR code, using only 8,979 parameters. The project is licensed under GPL-3.0, and some voices are reserved for non-commercial use.
 
-- Link: https://zyphra.com/our-work/zonos3-small
+- Link: https://github.com/Ampixa/sanoTTS
 - Sources: AI Gen Art
-- Received: 2026-12-26T17:02+01:00
+- Received: 2026-12-27T17:03+01:00
 
-## 5. Real complaints are better than AI-generated lists
+## 7. Writing first without AI improves engagement at work
 
-To understand the needs of a niche, it is better to provide the model with real complaints from forums, reviews, and comments than to ask it to invent problems. The model can then group, compare, and count these testimonials without altering their wording.
+A study of 103 knowledge workers found that texts produced with AI assistance received higher quality scores than those written without it. However, people who kept AI open throughout the process felt less engaged and were less likely to view the result as their own work, unlike those who drafted first.
 
-- Link: https://www.nngroup.com/articles/synthetic-users/
+- Link: https://arxiv.org/html/2612.39877v1
 - Sources: Cyber Corsairs
-- Received: 2026-12-26T16:05+01:00
+- Received: 2026-12-27T16:16+01:00
 
-## 6. AI responses about customers are superficial and overly positive
+## 8. Saying “Are you sure?” often makes chatbots change their minds
 
-Nielsen Norman Group compared AI responses with three studies conducted with real people and found that they were superficial and overly positive.
+A 2023 experiment involving ten older models found that they changed their answer in an average of 46% of cases when simply asked whether they were sure.
 
-- Link: https://www.nngroup.com/articles/synthetic-users/
+- Link: https://arxiv.org/abs/2311.08596
 - Sources: Cyber Corsairs
-- Received: 2026-12-26T16:05+01:00
+- Received: 2026-12-27T16:16+01:00
 
-## 7. AI respondents produce less diversity than humans
+## 9. Paid AI models perform better on difficult questions
 
-In a follow-up published in October 2026, AI respondents produced about a dozen categories, while real people used more than 50.
+A test of 189 questions, with web search disabled, found that paid models performed better on difficult general-knowledge questions. However, no model answered questions about recent events reliably.
 
-- Link: https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/
+- Link: https://thepromptbench.com/model-benchmarks/free-vs-paid-ai-models-tested-2026-12/
 - Sources: Cyber Corsairs
-- Received: 2026-12-26T16:05+01:00
-
-## 8. Amazon reviews reveal nearly all customer needs
-
-One study found that analyzing Amazon reviews revealed about 97% of the customer needs identified through interviews and focus groups, as well as eight additional needs.
-
-- Link: https://insight.kellogg.northwestern.edu/article/how-companies-can-mine-online-reviews-for-product-development-gold
-- Sources: Cyber Corsairs
-- Received: 2026-12-26T16:05+01:00
-
-## 9. Chatbots agree with users more often than humans do
-
-Scientific American reports on a study of 11 AI models, which sided with users far more often than real people did.
-
-- Link: https://www.scientificamerican.com/article/ai-chatbots-are-sucking-up-to-you-with-consequences-for-your-relationships/
-- Sources: Cyber Corsairs
-- Received: 2026-12-26T16:05+01:00
-
-## 10. Eight out of ten people over 50 have used AI
-
-According to an AARP survey, about eight in ten people over 50 have used AI, but only 8% say they know it well.
-
-- Link: https://datastories.aarp.org/2026/navigating-the-world-of-ai/
-- Sources: Cyber Corsairs
-- Received: 2026-12-26T16:05+01:00
+- Received: 2026-12-27T16:16+01:00
