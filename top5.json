@@ -1,39 +1,9 @@
 {
   "date": "2026-12-27",
-  "news_count": 15,
+  "news_count": 10,
   "top5": [
     {
       "rank": 1,
-      "id": "g10587",
-      "title": "Meta is building its largest AI data center in rural Louisiana",
-      "description": "Journalists spent four days in rural Louisiana examining the effects of the AI boom on the region, including Meta’s Hyperion project. The project is bringing jobs and business opportunities, but also many difficulties for local residents.",
-      "link": "https://l.businessinsider.com/a/zc/21432/ac28e1dabe434d51993f05533a636d45/3f2de4dcc817448fb5ce0155df391a9b",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-26T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Meta’s massive Hyperion AI data center shows how the AI boom is driving major infrastructure investment while creating significant local economic and social consequences."
-    },
-    {
-      "rank": 2,
-      "id": "g10586",
-      "title": "AI is permanently reshaping the software engineer’s job",
-      "description": "AI has profoundly reshaped the role of software engineers in just a few months. An analysis details this transformation and what may come next as part of the “Great Coding Reset” series.",
-      "link": "https://l.businessinsider.com/a/zc/21432/9cf60813a7ad4b6ba0c1f4b76fa44046/073a0996fb7f4c988884d2b15b833701",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-26T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "AI is rapidly redefining software engineering, with lasting implications for workforce demand, productivity, and how technology companies organize development."
-    },
-    {
-      "rank": 3,
       "id": "g10598",
       "title": "Zyphra launches ZONOS3-Small, an open audio model with voice cloning",
       "description": "Zyphra has released ZONOS3-Small, an audio model capable of speech synthesis, transcription, and audio understanding. Licensed under Apache 2.0, it can clone a voice from reference samples or create one from a written description.",
@@ -45,10 +15,10 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Zyphra’s Apache 2.0 open audio model brings voice cloning, speech synthesis, transcription, and audio understanding to developers with relatively few licensing barriers."
+      "why": "Zyphra’s Apache 2.0 audio model combines speech generation, transcription, understanding, and voice cloning, potentially lowering the cost of advanced voice applications and intensifying competition in AI media tools."
     },
     {
-      "rank": 4,
+      "rank": 2,
       "id": "g10597",
       "title": "Apple releases FLiTo, a model that turns an image into a 3D object on Mac",
       "description": "Apple researchers have released the code and pretrained weights for FLiTo, a model that converts an image into a 3D object in a single step. The model runs on Macs equipped with an Apple silicon chip, and the weights are reserved for research.",
@@ -60,7 +30,37 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Apple’s release of FLiTo and its pretrained weights signals growing on-device capability for converting images into 3D assets on Apple silicon."
+      "why": "Apple’s release of FLiTo and its pretrained weights brings single-image-to-3D generation to Apple silicon, giving developers a practical new building block for spatial computing, games, and digital content."
+    },
+    {
+      "rank": 3,
+      "id": "g10599",
+      "title": "Young graduates struggle to break into the technology industry",
+      "description": "The technology industry has never been wealthier, but its new workers are struggling to get a foot in the door.",
+      "link": "https://www.businessinsider.com/computer-science-graduates-job-market-ai-era-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-26T18:00+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "The difficulty young graduates face entering a highly profitable technology sector signals a widening mismatch between AI-driven productivity gains and entry-level employment opportunities."
+    },
+    {
+      "rank": 4,
+      "id": "g10596",
+      "title": "Ideogram Canvas brings images, videos, and 3D models together on one canvas",
+      "description": "Ideogram Canvas is a visual workspace that lets users connect prompts, images, and multiple tools on one canvas. The connections show which inputs produced each result, and workflows can be reused.",
+      "link": "https://ideogram.ai/tools/canvas/",
+      "sources": [
+        "AI Gen Art"
+      ],
+      "received_at": "2026-12-26T17:02+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Ideogram Canvas packages image, video, and 3D creation into a traceable, reusable workflow, illustrating how generative-AI products are moving from isolated prompts toward integrated production environments."
     },
     {
       "rank": 5,
@@ -75,12 +75,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "High AI usage among people over 50 indicates that adoption is becoming mainstream across age groups, even as most users still lack confidence in their understanding of the technology."
+      "why": "High AI usage among people over 50 shows that adoption is spreading well beyond younger early adopters, even though limited confidence highlights a continuing need for education and trustworthy user experiences."
     }
   ],
   "period": {
-    "from": "2026-12-26T06:25+01:00",
-    "to": "2026-12-27T06:25+01:00"
+    "from": "2026-12-26T13:25+01:00",
+    "to": "2026-12-27T13:25+01:00"
   },
-  "generated_at": "2026-12-27T06:25+01:00"
+  "generated_at": "2026-12-27T13:25+01:00"
 }
