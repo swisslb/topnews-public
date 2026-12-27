@@ -1,6 +1,6 @@
-# All newsletter news — 2026-12-26
+# All newsletter news — 2026-12-27
 
-Period: 2026-12-25T19:25+01:00 → 2026-12-26T19:25+01:00 · 15 news received
+Period: 2026-12-26T06:25+01:00 → 2026-12-27T06:25+01:00 · 15 news received
 
 ## 1. Young graduates struggle to break into the technology industry
 
