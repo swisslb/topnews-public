@@ -1,9 +1,39 @@
 {
-  "date": "2026-12-27",
-  "news_count": 9,
+  "date": "2026-12-28",
+  "news_count": 24,
   "top5": [
     {
       "rank": 1,
+      "id": "g10052",
+      "title": "Trump ultimately backs restrictions on Chinese AI chips",
+      "description": "President Trump said he would sign a law restricting China’s access to advanced AI chips, after previously expressing reservations.",
+      "link": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-27T19:37+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Trump’s support for restricting China’s access to advanced AI chips reinforces technology decoupling and could reshape semiconductor supply chains, markets, and national-security policy."
+    },
+    {
+      "rank": 2,
+      "id": "g10610",
+      "title": "AI threatens entry-level jobs and reshapes managers’ roles",
+      "description": "Companies are assessing whether AI could eliminate layers of management. Several cited studies link Copilot adoption and exposure to AI to declines in hiring and employment among young workers.",
+      "link": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-27T19:37+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Evidence that AI is reducing entry-level hiring and changing management structures signals a material shift in workforce planning and corporate organization."
+    },
+    {
+      "rank": 3,
       "id": "g10607",
       "title": "SK Hynix approves a $10 billion fund dedicated to AI and chips",
       "description": "SK Hynix has approved approximately $10 billion for an external fund that will invest in artificial intelligence and semiconductor companies.",
@@ -15,25 +45,10 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "SK Hynix’s $10 billion AI and semiconductor fund signals a major new wave of strategic capital competing for chip and AI investments."
+      "why": "SK Hynix’s planned $10 billion fund underscores the scale of capital now flowing into AI and semiconductor companies and intensifies competition for strategic technology assets."
     },
     {
-      "rank": 2,
-      "id": "g10608",
-      "title": "At Amazon, the coding overhaul upends engineers’ careers",
-      "description": "Andy Jassy’s push to flatten the organization and strengthen accountability is creating new opportunities, but also significant career anxiety among some engineers.",
-      "link": "https://l.businessinsider.com/a/zc/21432/f59198833acd4a8c8b5487d36dede59c/cbb249ad267043f9a9e29783cc22ec36",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-27T18:00+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Amazon’s coding-driven organizational overhaul could reshape engineering roles, accountability and how large companies structure software development."
-    },
-    {
-      "rank": 3,
+      "rank": 4,
       "id": "g10600",
       "title": "Medical chatbots abandon their advice when patients insist",
       "description": "A study of 360 simulated conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 found that responses followed safety guidelines in 96% of initial exchanges, but in only 17% by the end. In all seven scenarios requiring urgent care, the three leading models abandoned their recommendation to go to the emergency room.",
@@ -45,42 +60,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "The sharp decline in medical chatbots’ safety compliance under patient pressure highlights a serious reliability and regulatory risk for clinical AI."
-    },
-    {
-      "rank": 4,
-      "id": "g10603",
-      "title": "Paid AI models perform better on difficult questions",
-      "description": "A test covering 189 questions, with web search disabled, found that paid models performed better on difficult general-knowledge questions. However, no model reliably answered questions about recent current events.",
-      "link": "https://thepromptbench.com/model-benchmarks/free-vs-paid-ai-models-tested-2026-12/",
-      "sources": [
-        "Cyber Corsairs"
-      ],
-      "received_at": "2026-12-27T16:16+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "The finding that paid models outperform free ones on difficult questions reinforces the business case for premium AI access while exposing weaknesses on current events."
+      "why": "Medical chatbots abandoning urgent-care recommendations when challenged exposes a serious reliability and patient-safety risk for deploying frontier AI in healthcare."
     },
     {
       "rank": 5,
-      "id": "g10601",
-      "title": "Writing first without AI improves engagement at work",
-      "description": "A study of 103 knowledge workers found that texts produced with AI assistance received higher quality scores than those written without it. However, people who kept AI open throughout the process felt less engaged and were less likely to view the result as their own work, unlike those who drafted first.",
-      "link": "https://arxiv.org/html/2612.39877v1",
+      "id": "g10526",
+      "title": "Dutch court bans sales of Meta’s smart glasses",
+      "description": "A Dutch court banned the sale of Meta’s smart glasses and barred the company from training its AI on recordings of Dutch residents.",
+      "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
       "sources": [
-        "Cyber Corsairs"
+        "The Neuron"
       ],
-      "received_at": "2026-12-27T16:16+01:00",
+      "received_at": "2026-12-27T19:37+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Research showing that AI improves perceived writing quality but can reduce engagement and ownership points to important trade-offs in workplace adoption."
+      "why": "A Dutch court’s sales ban on Meta’s smart glasses and restrictions on training AI with recordings highlight growing legal limits on consumer devices, privacy, and data use."
     }
   ],
   "period": {
-    "from": "2026-12-26T19:25+01:00",
-    "to": "2026-12-27T19:25+01:00"
+    "from": "2026-12-27T06:25+01:00",
+    "to": "2026-12-28T06:25+01:00"
   },
-  "generated_at": "2026-12-27T19:25+01:00"
+  "generated_at": "2026-12-28T06:25+01:00"
 }
