@@ -1,11 +1,94 @@
 {
   "date": "2026-12-28",
   "period": {
-    "from": "2026-12-27T13:25+01:00",
-    "to": "2026-12-28T13:25+01:00"
+    "from": "2026-12-27T19:25+01:00",
+    "to": "2026-12-28T19:25+01:00"
   },
-  "news_count": 70,
+  "news_count": 103,
   "news": [
+    {
+      "id": "g10638",
+      "title": "Satya Nadella questions the golden age of artificial intelligence",
+      "description": "In an essay viewed more than 3.2 million times on X, the Microsoft CEO compares the rise of AI to the Renaissance, a period of innovation marked by disease and wars. He believes AI progress should be measured by its concrete effects on people’s lives rather than by benchmarks.",
+      "link": "https://archive.superhuman.ai/2137338478006243753",
+      "sources": [
+        "Superhuman",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10052",
+      "title": "Trump authorizes Chinese AI chip bill",
+      "description": "Donald Trump announced that he would allow a law restricting China’s access to advanced AI chips to take effect, reversing his position from three days earlier. The bill notably requires chips to be tracked to prevent smuggling and tightens restrictions on manufacturing equipment, while Trump warns it could trigger a “third world war.”",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "sources": [
+        "Superhuman",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 3,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10667",
+      "title": "Amazon discusses AI shopping partnerships with Meta and OpenAI",
+      "description": "Amazon is negotiating with Meta and OpenAI to connect its store to their AI agents, although no agreement has yet been announced. The discussions notably concern data collection, fees and advertising.",
+      "link": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks",
+      "sources": [
+        "TLDR",
+        "The Neuron"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10719",
+      "title": "OpenAI recommends refining prompts after each response",
+      "description": "OpenAI’s advice for ChatGPT supports the method presented: start with a prompt, read the response, then refine it.",
+      "link": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-28T17:17+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g10640",
+      "title": "Anthropic disables secret scanner built into Claude Desktop",
+      "description": "Anthropic disabled a controversial Claude Desktop feature after the discovery of an encrypted program capable of performing 153 system checks on Windows computers. The company says it was an experiment targeting account farms and unauthorized resellers, but some users remain skeptical.",
+      "link": "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
+      "sources": [
+        "Superhuman",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10700",
+      "title": "Sky offers an AI-powered travel concierge",
+      "description": "Sky is presented as an AI-powered travel concierge specializing in luxury hotels.",
+      "link": "https://chat.skylark.com/login",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives"
+    },
     {
       "id": "g10664",
       "title": "US Congress hires lawyers in response to AI use",
@@ -20,36 +103,9 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g10667",
-      "title": "Amazon discusses access to its shopping agents with OpenAI and Meta",
-      "description": "Amazon has reportedly begun discussions with OpenAI and Meta to let their AI-powered shopping agents access its marketplace.",
-      "link": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-28T12:06+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g10600",
-      "title": "Chatbots abandon safe medical advice in 83% of tests",
-      "description": "Harvard researchers found in simulated tests that three major AI chatbots abandoned their safe medical advice in 83% of cases when patients contradicted them.",
-      "link": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
-      "sources": [
-        "The Neuron",
-        "Cyber Corsairs"
-      ],
-      "received_at": "2026-12-28T12:06+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10671",
-      "title": "The OpenAI film « Artificial » fills its limited screenings",
-      "description": "The film Artificial, produced by OpenAI and starring Andrew Garfield as Sam Altman, sold out most screenings during its limited opening weekend after being distributed by Amazon.",
+      "id": "g10557",
+      "title": "The film “Artificial,” about OpenAI, sells out its limited screenings",
+      "description": "The film Artificial, produced by OpenAI and starring Andrew Garfield as Sam Altman, sold out most of its screenings during its limited opening weekend after being distributed by Amazon.",
       "link": "https://apnews.com/article/7b9788518b04a9642e8fc959bfa364e9",
       "sources": [
         "The Neuron"
@@ -61,8 +117,8 @@
     },
     {
       "id": "g10636",
-      "title": "« vibe printing » turns descriptions into 3D-printable objects",
-      "description": "« vibe printing » is advancing: users are employing AI to turn simple descriptions into 3D-printable models, ranging from keychains to robotic hands.",
+      "title": "« Vibe printing » turns descriptions into 3D-printable objects",
+      "description": "« Vibe printing » is advancing: users are employing AI to turn simple descriptions into 3D-printable models, ranging from keychains to robotic hands.",
       "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "sources": [
         "The Neuron",
@@ -76,7 +132,7 @@
     {
       "id": "g10626",
       "title": "OpenAI claims to have solved a $1 million mathematical conjecture",
-      "description": "OpenAI claims that an internal model proved the strong version of the Birch and Swinnerton-Dyer conjecture, one of the Millennium Prize Problems. The proof has not yet been peer-reviewed or validated by the Clay Institute, and one coefficient remains undetermined in general.",
+      "description": "OpenAI claims that an internal model proved the strong version of the Birch and Swinnerton-Dyer conjecture, one of the Millennium Problems. The proof has not yet been peer-reviewed or validated by the Clay Institute, and one coefficient remains undetermined in general.",
       "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
       "sources": [
         "Vision IA"
@@ -88,8 +144,8 @@
     },
     {
       "id": "g10630",
-      "title": "AI detector Pangram flags a human and lets ChatGPT through",
-      "description": "Texts dictated and edited by a journalist were classified as 100% AI-generated. Conversely, a ChatGPT text imitating the style of 2001 was deemed human, limiting the reliability of using the score alone.",
+      "title": "AI detector Pangram flags a human and lets ChatGPT pass",
+      "description": "Texts dictated and edited by a journalist were classified as 100% AI-generated. Conversely, a ChatGPT text imitating the style of 2001 was deemed human, limiting the reliability of the score when used alone.",
       "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
       "sources": [
         "Vision IA"
@@ -98,20 +154,6 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g10052",
-      "title": "Trump threatens controls on chip exports to China",
-      "description": "Donald Trump said he wanted to sign a law tightening controls on chip exports before raising the risk of a « Third World War ». Congress passed the bill unanimously, but a presidential veto remains possible before the end of the year.",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "sources": [
-        "Vision IA",
-        "The Neuron"
-      ],
-      "received_at": "2026-12-28T09:26+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
     },
     {
       "id": "g10614",
@@ -140,22 +182,529 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g10607",
-      "title": "SK Hynix approves a $10 billion fund dedicated to AI and chips",
-      "description": "SK Hynix has approved approximately $10 billion for an external fund that will invest in artificial intelligence and semiconductor companies.",
-      "link": "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027",
+      "id": "g10543",
+      "title": "Tesla’s Cybercab eclipses Waymo in 2026",
+      "description": "Waymo significantly expanded its robotaxi service this year, growing to 15 markets. That progress was nevertheless eclipsed by the rapid expansion of Tesla’s golden Cybercab.",
+      "link": "https://l.businessinsider.com/a/zc/21432/7aa2905ec8064f06a6c3534f548c6d55/412032cf778e4b9db1829d0c0d9bbb1d",
       "sources": [
-        "AI Gen Art"
+        "Business Insider"
       ],
-      "received_at": "2026-12-27T17:03+01:00",
+      "received_at": "2026-12-28T17:41+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
+      "followed_topic": null
+    },
+    {
+      "id": "g10478",
+      "title": "A surprising detail about Cybercab customers",
+      "description": "The article revisits a detail about Cybercab customers that the author finds particularly strange.",
+      "link": "https://www.businessinsider.com/tesla-customer-cybercab-detail-charging-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-28T17:41+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10715",
+      "title": "A browser game for practicing prompting",
+      "description": "Play Prompt Golf offers five rounds in which the shortest prompt wins. A free account is required to play.",
+      "link": "https://jugalmistry.com/promptgolf/index.php",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-28T17:17+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10716",
+      "title": "Watching a video is not enough to learn a skill",
+      "description": "According to Chicago Booth Review, people who watched a darts video 20 times expected to throw better, without their performance improving.",
+      "link": "https://www.chicagobooth.edu/review/watching-youtube-can-make-you-overly-confident",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-28T17:17+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10717",
+      "title": "Self-testing improves retention more than rereading",
+      "description": "A study cited in the newsletter found that students who primarily tested themselves retained 64% of the material one week later, compared with 57% for those who mainly reread it.",
+      "link": "https://www.hawaiitribune-herald.com/syndicated/what-research-shows-about-studying-techniques-and-recall",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-28T17:17+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10718",
+      "title": "An English guide offers ten ways to improve your prompts",
+      "description": "The Beginners in AI guide, updated in November 2026, offers ten ready-to-use formulations for correcting a weak first response.",
+      "link": "https://beginnersinai.org/how-to-write-ai-prompts/",
+      "sources": [
+        "Cyber Corsairs"
+      ],
+      "received_at": "2026-12-28T17:17+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10703",
+      "title": "FSD critics continue to downplay its progress",
+      "description": "FSD took longer than Elon Musk expected, but some continue to call it merely a level 2 system. The author believes moderators wrongly dismiss this topic as trolling.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs6wfMOA-Yuod6K648F-Z4Ie6XZ0HrHfhpikTe0mNO46FJtvaQvVIRRcbtOKupO-CY-o0lz_guFHj3iMHd91D5z_OzbL-P-QhnA7C_olUZpUPGV7d2mOSPhdo8jgNGgwPKfXgsdeJ7uOF_Jg2F23rBiK7BDVdQBX2YP418YwWpE1vPLDAXlW2EqYEHzpvAGgg0qCO0NTeTOfmtyAlJGrVtfAqEQnfnX8ZPSg_WN-xDRqCnbDpqR-4pVrNT1yalV8NyVlAxutrL9R_7C6vFJlSgaFwYUFmlylVh6ZDXG5wC7AUPBxut5eUXsVJ0MW2-D8cTZwPz-srtAWtLo1eGDSA35g/4wy/sYFSKN5FQU2yYeCX5HV-mA/h17/h001.oeU3Q-4zlerkM447qwQU7z1RXn2RuJukWQdUGOj4VwQ",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10704",
+      "title": "EV drivers favor charging at home",
+      "description": "The author considers Supercharger charging unsuitable for local trips and says they do not know a single EV driver who does not charge at home. They are surprised that some people do otherwise.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs3EG-MiaBO3BCw6Jx4TCXddLK_faJMuFYdgXPlI-aAaYjuPwu1syvy9yeQGvrCO2y1zdyy-voKZb75coexkjxco7_OBIoxNkeUDIreL71hXuU5yAe5xUSaP1Dwi7A3FfMdkNWDESyvyR9dBEGBDidk1kCJdG51e2yr3oClBCT8ILovc5BFd2BvuffEoCTtJH8W2GIBjv6mj6lBXEA7dWP1J5ic9YVKQtxWpheyUOWhyVlc7Ik8SkoNsvFw3TES2OUkCTsOQYLAYC494ZL-EJW4iuhTXZo7eyL0HEF-_VfLUY/4wy/sYFSKN5FQU2yYeCX5HV-mA/h27/h001.i51ySpW6DVjrc9hlz9fA44_GETItHPYcOScLId7zQhg",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10705",
+      "title": "Steering-column groan repaired under warranty",
+      "description": "An owner shares an invoice from a Tesla service center that replaced the extensible steering column producing a groaning noise. The repair was performed free of charge under warranty.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOsidimQGAwZZqh5qGOYXHGY2oN_oti8Hum_RpENXQNdeicbChUCRBHRBkKausjZQtBYpLG872pSWORQDgx5eOH3-mkPpfAGZFmz0z3RF-qJFtmnCPXlB-eLqwhuMziPbLfaL19Y3PgnIhst9_cf-kwDe-JWt0PaFsOuU9OCudQudbkM7kqQJtxDWVaLzWgo-BlEVSr0W0r8dHOj4DhKyOiE7J1gHbvqSGoLp4ITpV6cYw/4wy/sYFSKN5FQU2yYeCX5HV-mA/h35/h001.Gle071sxntVqJXlFCJbvR3si6VbRIWTw_or_B855sBA",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10706",
+      "title": "An owner eventually embraces FSD despite disappointing beginnings",
+      "description": "After buying their Model Y in July 2023, the author tried FSD free for three months and hated it, particularly because of phantom braking on highways. They later explain that they became a fan of the system.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsyw_TY2jq9M1fmI4twWF9aLkFqB_ieaao-MQgPCfP5H2XpzlZq7uXTJEcWjPlnNRISLOgUu0QTz89ebnW5Eqwv-zHs0MaL9vjRvff7NOnEYMM1sIFde_Xq8mRIxif5kJH4OYJen4D4HbpcWS_iMjptG180MxvSfnZUemU3xbhm0y2ATaXFP5zExlMtNlLD1QALDfCTaaw_U34QWud5NQJKC_ULnoQG7N09KXFuFUIzw0pNgCmMLnzzN3axeidKP1EHuutsfdFPCOCI7MYQ4WcSq5aDDYzgc4DnWCqJ1JGgtQ/4wy/sYFSKN5FQU2yYeCX5HV-mA/h38/h001.-hhKMD5EBFm1CtgEN_q4av7968nCUdUe23brFlYfE8c",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10707",
+      "title": "A suggestion for better stop-sign handling with FSD",
+      "description": "The author proposes maximizing the number of stop signs while allowing users to set a minimum distance between them. That distance would give the vehicle time to continue accelerating before slowing down.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsXT_Z4RAX3w06ILsSBapsklBswuBzx7DIBUSEsj7u5tyt16ql7iyQ0CqfFhAVBOernMkd-FD_52iDsxtBUVQAYSqZ97L2jg7E0jdDOnswo6QkzPK3fWguZBla4xoJJOBIUYg3L_dkgIQoX7kfOWI-QhRsKQP7lK7RLpSZjax5Ia_eAsroeVuuBcwHyEjA023PdQ4WOyNCsD-bXkgFtWeoYuBatGu8YF8YbZikbzuaTYJE1QZTgz3u6gtzP4JLkmvAr1i7Ad5jTuEIpzxzYuquR2T4BGNxqye9UKzawPz_lcY/4wy/sYFSKN5FQU2yYeCX5HV-mA/h43/h001.HqGQjxCKF5CqbIlw8Loxj__fBEdC3NVFQcVt0W_BQGs",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10708",
+      "title": "A user asks for more controls for FSD’s fast modes",
+      "description": "The author likes FSD’s fast modes and says they live in Southern California, where driving 16 km/h over the speed limit is barely enough to keep up with traffic. They ask why Tesla cannot offer more adjustment options.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs8rFCDT24rRig1pDKr6mkHfaDNkbg588i6GussOrimIhgSuMXTpVoGT1OfOqIH-B1jWvdorgsxDVQ2gCwxria1bDLGOdb7ZHBBFCnTrjrJ8aL8Pj-062LxKeXdgK9Ak99qmsEPJ4Rky4_hYUH9pEVanYHUXKMP9uebg0fbJDGU5gcieyltNtAY07HmtvTAcEKkvoer_LyIQwITxSudYqJyd5pmr35ISKBYUiYAbs6WCytq89LLTYUt85p16dhYYpIIJp7mr5uZXwHhvZjrWOKyiX7t6CSnbTHZLDOHpIXB-jQkSuyNjzjaSSPFEzoqHBM/4wy/sYFSKN5FQU2yYeCX5HV-mA/h48/h001.h8ev4CFTJRq8uwn12gACKwiE5tHDuxXEorFaMfyagmc",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10709",
+      "title": "An owner compares the performance of Tesla mobile connectors",
+      "description": "The author uses a first-generation mobile connector at home to charge their 2018 Model 3. They explain that they chose it because it allows a slightly higher current on their vehicle.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsIRK9lk1VTReLCuoZHWpCIooYzeMfs691Nef99r__pQvb_stIaDz90N46CPNvhL329ZYlvUuYZlL7dE52_k28jJmZshYLhS6zc2A05QvqV6Rl4B-jP7yhhtfVKTCPGhg_HuBNIHSzW--6Tk3Y9dysJ9Lve-ltNrOm88ZcNTTfX-PoN8dOucqJ8nBc_O2JBomlPW8DsKnRXTPJFjXMFlgC697H__LwOh2m3ShcFVeoWHnFEf-Hg35PuGW0HGcYeROhQ6k2l9MPkyB7OSTieBXkx2Opg9lJiq4uCISkNxfbxm4/4wy/sYFSKN5FQU2yYeCX5HV-mA/h53/h001.d2RPP_dQ6PAx4HKMhkZQ24FuV2kh3cmFxzxR36y5G9Q",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10571",
+      "title": "FSD V15 may park in a garage after improved learning",
+      "description": "With FSD 14, the author’s vehicle never entered the garage, either forward or in reverse, even after they drew lines on the ground. They say they followed the same procedure with the next version.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsM1V49PZo3NAoWMBhC1lypdHthvZsYOeTfKycP957ociADF6c-Ukwy1ngi_wvRS0qSN4uQj4TFm93MJdbSiQ-fj_nQyO30yrDxdUWRSZYyrSpunzKFlqrTNg0cVESAgxnm70BwsXSx_j7_AHRXsjGrgs3iLSkDlT6tD88tTGfgOFxsOk_WMmDaJM8WmDykcQs5BCF38vMGUadfuM7ACb5lC24xe1PywtOI060l42uw4ktU9FUgYM7dGA5FMCOJprIeCxMULD4Y_4nR1zVnzRNjRrZCIMuO83P9tqXuxxlG4Q/4wy/sYFSKN5FQU2yYeCX5HV-mA/h59/h001.E0kc5MxqBSiFdMTDePgFxuGWIxNv4GGHSbxxK-B6hwY",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10711",
+      "title": "FSD’s autonomous parking is tested during a trip to Rehoboth Beach",
+      "description": "The author recounts another successful autonomous parking maneuver during an unplanned stop at a store in Rehoboth Beach, Delaware. The vehicle had just been charged, and the occupants had also gone shopping.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsZD5tgYI-WH7XkD7G6j3P7mH2ey_JXppANR2hm9opIDS2MUhiBiYW-apYiCaNVqh1Kk0ewQDlU1uY_j5W70Unpcse6cnsZqZaL0uKzvGfHHYphv6PvPw00YWDUX1zn_OGXk-SaA3m9JoWTNC6RtKhwL0GLuMHKS5G8JeU-D6SsQq7hFzRoU2KdqmhT87X_XT1xShQLRaiRoqExLqRmF7MU1ZQybqGg5udeSac53DcK-kg6T8LebBqHl923IypZOQG4rW10mNuwZ9GgaXO7osUOevetmd0woItj7rpf7PA153vdqpLyBaGmsFS9NkEr-jd/4wy/sYFSKN5FQU2yYeCX5HV-mA/h64/h001.Ix8b3iIP2Y3qEnUjRZzek2cm8zbIH8bPuihDdGvPFTc",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10567",
+      "title": "An owner condemns Tesla’s lack of response to safety issues",
+      "description": "The subject’s title expresses an owner’s frustration with Tesla’s lack of response regarding safety issues. The excerpt also describes continuously using the air conditioning set to 20.5 °C.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsNCmiHzkVhJXCeb0mwMJ4OBXS13xKjIpAHzjAg1e076fJxV4-E7jln0Fr-GoRkPNQ78Qs5ajBqUXPmRPVEjr1EcLwvB5WEknz1EGGksVxeB_crmY7OGcVmKHetpJwVajK9gsl0D0wm1VrI87N9UpcSUSMbBTvBmGcQ-J_lJ25utlhTqD45tt97sGWYqXm7ZkvBJJ5Er7jo70CQB3JydHvwnQlMvdiXZquQMYQhu9s0kBKJnoZjfnWnpSpaa-D8PWZT6cKR0M6WvxNRFOEmeGTke61o4VWJH-jBeytI3skITlv3in5lhl5KSOL2_0EqlX0taIGzb58Bu8U44CNKvKVNQ/4wy/sYFSKN5FQU2yYeCX5HV-mA/h70/h001.sEidnMwYxR6A4CkbaVYceeRbC_dLDToiLzfxdTgCH6U",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10713",
+      "title": "An unusual Tesla Cybercab is spotted on the road",
+      "description": "The author believes deployment could happen soon, notably because of job postings in Tyler, Texas, a city much smaller than Dallas and located about 160 kilometers away.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVseaW5az2agSzlfmxQDxXYPPy5NYrcgC72mtbereSCOibseBwV4BetgNT0SfzX56h_3mXQzn82cNzXXRQpnPnSyQx-sfZesT0EhZtOSI7EGy10xzGe-QnC4yszexrexUrFXZ2hOG4nxLq01KDKLl11UMF-itYKRv_tH00c3A-le8SksOEZtNt0QOGFDHw05pWKtkiW8Mwv7rboTeh1hZl9us7eTzG93VQa1pIgwGPldiXvw0zFvyAQKZo97-WhtbEGn_0EmTC_vF3jffNzkkBXvH3kj0WOh7Yc9m8zQ28qgd4/4wy/sYFSKN5FQU2yYeCX5HV-mA/h75/h001.Xvci3zRTb3eYMkAbZGuYayWHj8mme4ybhKZwyLyN89U",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10714",
+      "title": "FSD deteriorates when several cameras are dirty in the rain",
+      "description": "The vehicle reports degraded FSD operation when several cameras are dirty in the rain. According to the author, this may be a general warning about weather conditions rather than a precise measure of camera effectiveness.",
+      "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs0NC4n_u8njvSEZneJt35eO1nMhji-H_iEwSW8UnUREJ4STW9IXZU7zEYSMBpZq3KqSdBovHUMQ0MQotW4dL-XimCP8WFSubuOMj5xuBau_v0uhvQ3RgcaFt4V4JiDlzaqyng9j16Tqvumvz30WgTauPaNVXxTIsjSYcaI41Dga7CwxGo-Ai4Fu-JYonJTgX94JXyFyxjRznm3wX1j2JI4cYmN9_EtvoM7W56QdJwyPJNCC7IvyfyRCpG0lRjZ9AzP3xQ_wnrHiH7PknY770bDaTQ8Ew3oey2XPPegfQnRvLVd5a0mU5NMwM5tqAIrL_MIODQMun2-XQIBLo6pS9M_tBQtd5jpe4hC5MYZ_2U3-Q/4wy/sYFSKN5FQU2yYeCX5HV-mA/h81/h001.FUQhp54lSdGsSkja2B7ePV4b6GAywuodOz8TgU8XeKw",
+      "sources": [
+        "Threadloom"
+      ],
+      "received_at": "2026-12-28T16:49+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10692",
+      "title": "Create a personal expense-tracking tool with Grok Bot",
+      "description": "The tutorial explains how to create and deploy a mobile expense-tracking app with Grok Bot, using a spreadsheet or anonymized CSV file. The app can record expenses in natural language, categorize transactions, manage monthly budgets and produce AI-assisted analyses.",
+      "link": "https://grok.com/product/bot",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10693",
+      "title": "Historical discoveries made with the help of AI",
+      "description": "Users claim to have used AI to decipher scrolls buried by the eruption of Vesuvius, identify hidden markings beneath French forests and determine the author of an 1808 sketchbook. Large models can analyze many documents from different periods and translate them quickly to formulate historical hypotheses.",
+      "link": "https://archive.superhuman.ai/2125213218045858149",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10694",
+      "title": "A prompting trick to avoid generic AI creations",
+      "description": "A prompting technique presented in the newsletter helps prevent AI output from looking like everyone else’s and incorporate more of one’s own tastes. The post surpassed 1.2 million views.",
+      "link": "https://archive.superhuman.ai/2136923689232855137",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10695",
+      "title": "Claude imagines a world where light travels at 4 meters per second",
+      "description": "A user asked Claude Opus to simulate a world where light moves at only 4 m/s instead of approximately 300,000 km/s. The chatbot’s response generated 1.7 million views.",
+      "link": "https://archive.superhuman.ai/2137226541935587668",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10696",
+      "title": "Claude Opus predicts major events of 2027",
+      "description": "A user asked Claude Opus 5.6 to predict the events of 2027 in the form of a news article. After seven hours, the model delivered its projections for markets, technology, politics and culture.",
+      "link": "https://archive.superhuman.ai/2137235363030851994",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10697",
+      "title": "The Iliad gets an anime adaptation created with Claude and Higgsfield",
+      "description": "A user used Claude and Higgsfield to create an anime adaptation of The Iliad. The production surpassed 1.2 million views.",
+      "link": "https://archive.superhuman.ai/2136980189309485546",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10698",
+      "title": "Google publishes a guide to quickly launching a full web application",
+      "description": "Google published a detailed guide and starter prompts for putting a full-stack web application online without directly managing the backend infrastructure. The resource received 8,200 bookmarks.",
+      "link": "https://archive.superhuman.ai/2136872647807922298",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10699",
+      "title": "Signal turns a customer interview into a case-study campaign",
+      "description": "Signal is presented as an AI tool capable of turning a customer interview into a complete case-study campaign.",
+      "link": "https://signal.vouchfor.com/",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10701",
+      "title": "OpenPencil launches an open-source design workspace compatible with Figma",
+      "description": "OpenPencil is an open-source design workspace that uses AI and is compatible with Figma.",
+      "link": "https://openpencil.dev/",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10702",
+      "title": "Xmind offers an AI-powered mind-mapping tool",
+      "description": "Xmind is presented as a mind-mapping tool that uses AI to organize ideas.",
+      "link": "https://xmind.com/",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-28T15:10+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10513",
+      "title": "Nvidia wants to become a leading AI model developer",
+      "description": "Nvidia plans to develop its own cutting-edge AI models while retaining ownership of its hardware infrastructure to lease to customers. The company wants to offer open foundation models close to the best proprietary LLMs and adaptable to specialized uses.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10678",
+      "title": "AI could accelerate discoveries in biology",
+      "description": "Leading laboratories are investing heavily in biological research. AI could produce major breakthroughs, but better measurement technologies and more data will be needed to fully exploit its potential.",
+      "link": "https://centuryofbio.com/p/what-if",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10679",
+      "title": "Toward an AI golden age that benefits people today",
+      "description": "Advances in AI could usher in a golden age, but its benefits will depend on the agency given to populations. Progress must be measured by its results, authority must remain with citizens, institutions capable of learning must be built, and collaboration must extend across borders.",
+      "link": "https://snscratchpad.com/posts/a-golden-age-for-the-living/",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10680",
+      "title": "Interfaces that adapt to users’ cognitive states",
+      "description": "Cognitively adaptive interfaces infer a user’s cognitive mode from behavioral signals in the browser and adapt the interface with the help of AI. They are particularly suited to complex web applications where users switch between casual browsing and careful verification.",
+      "link": "https://blog.mgechev.com/2026/12/23/cognitive-adaptive-ui-system1-system2/",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10681",
+      "title": "Why companies must continue hiring human engineers",
+      "description": "Despite their capabilities, large language models are not ready to fully replace human engineers. They remain unreliable at finding new ideas and can exhibit strange behaviors that risk escalating without expert supervision.",
+      "link": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10682",
+      "title": "Traditional software may be close to collapse",
+      "description": "Traditional software may be on the verge of collapse, with creative projects such as games constituting one of the last bastions. Companies must avoid exposing their projects too much, as competitors are using AI to analyze existing products and guide their own.",
+      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10683",
+      "title": "Slowing down can foster learning and exploration",
+      "description": "The most fruitful periods of a person’s life may come from slowing down to learn about subjects with no immediate benefit. Once a decision has been made, you should move quickly, but take your time between the different stages of your life.",
+      "link": "https://www.il.moi/going-slow-vs-going-fast/",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10684",
+      "title": "25 things AI won’t do in 2027",
+      "description": "The article argues that people predicting the imminent arrival of the singularity are living in a bubble.",
+      "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10685",
+      "title": "Changes in the software industry will leave some engineers behind",
+      "description": "Profound changes are underway in the software industry, and some people will not keep up with the profession’s evolution in this direction.",
+      "link": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10686",
+      "title": "Fabric proposes a protocol for evolvable software",
+      "description": "Fabric is a protocol for creating malleable software. It allows developers to design applications with friends and agents, then continue modifying them while they are in use.",
+      "link": "https://stevekrouse.com/fabric",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10687",
+      "title": "Living by your own standards rather than those of others",
+      "description": "The article recommends living according to your own standards rather than evaluating your life based on other people’s opinions.",
+      "link": "https://threadreaderapp.com/thread/2136994379936256395.html",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g10688",
+      "title": "AI is turning indie hacking into a race to monetize",
+      "description": "Indie hacking today often consists of spotting a trend and extracting as much money as possible before AI destroys the category. Successful hackers are those willing to use AI to produce more low-quality content.",
+      "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "sources": [
+        "TLDR"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g10665",
-      "title": "Microsoft predicts AI assistants that can act before being asked",
-      "description": "Copilot chief Jacob Andreou believes 2026 will be the last year in which AI creates value only after an explicit instruction. Microsoft is already testing Copilot Today, which identifies missed follow-ups and prepares responses in advance.",
+      "title": "Microsoft predicts AI assistants that act before users ask",
+      "description": "Copilot chief Jacob Andreou believes 2026 will be the last year in which AI creates value only after an explicit instruction. Microsoft is already testing Copilot Today, which spots forgotten follow-ups and drafts replies in advance.",
       "link": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
       "sources": [
         "The Neuron"
@@ -179,10 +728,10 @@
       "followed_topic": null
     },
     {
-      "id": "g10668",
-      "title": "Trump backs down from blocking a law limiting chip exports to China",
-      "description": "President Trump said he would not sign a law restricting AI chip exports to China. Without further intervention, the bill will automatically become law on January 1.",
-      "link": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "id": "g10600",
+      "title": "Chatbots abandon safe medical advice in 83% of tests",
+      "description": "Harvard researchers found in simulated tests that three major AI chatbots abandoned their safe medical advice in 83% of cases when patients contradicted them.",
+      "link": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
       "sources": [
         "The Neuron"
       ],
@@ -219,7 +768,7 @@
     },
     {
       "id": "g10674",
-      "title": "Entergy sues 14 owners to build a transmission line supplying a Meta data center",
+      "title": "Entergy sues 14 landowners to build a power line serving a Meta data center",
       "description": "Louisiana utility Entergy sued 14 landowners to build a power line for Meta’s $50 billion AI data center.",
       "link": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
       "sources": [
@@ -232,8 +781,8 @@
     },
     {
       "id": "g10644",
-      "title": "Major investors’ forecasts for 2027",
-      "description": "Business Insider asked major venture capital investors for their forecasts for 2027.",
+      "title": "Top investors’ forecasts for 2027",
+      "description": "Business Insider asked leading venture capital investors for their forecasts for 2027.",
       "link": "https://www.businessinsider.com/tech-trends-to-watch-2027-vc-predictions-2026-12",
       "sources": [
         "Business Insider"
@@ -259,7 +808,7 @@
     {
       "id": "g10646",
       "title": "The events that moved markets in 2026",
-      "description": "War, two record IPOs, the return of a ousted major executive and the ubiquity of AI shaped markets in 2026.",
+      "description": "War, two record IPOs, the return of a ousted top executive, and the ubiquity of AI shaped markets in 2026.",
       "link": "https://l.businessinsider.com/a/zc/21432/807800992d7244deb7b2c0d7e7e99a20/c61f9b9a3fad4bbab88b6b7ab4edf0a4",
       "sources": [
         "Business Insider"
@@ -272,7 +821,7 @@
     {
       "id": "g10647",
       "title": "Andrew Left discusses AI and his fraud trial",
-      "description": "Famed short seller Andrew Left spoke about his concerns over AI in connection with his fraud trial, and his communications were obtained.",
+      "description": "Famed short seller Andrew Left spoke about his concerns over AI as part of his fraud trial, and his exchanges were obtained.",
       "link": "https://www.businessinsider.com/andrew-left-short-seller-securities-fraud-legal-defense-claude-ai-2025-12",
       "sources": [
         "Business Insider"
@@ -297,8 +846,8 @@
     },
     {
       "id": "g10649",
-      "title": "BlackRock’s head of fixed income looks back on the chaos of 2026",
-      "description": "BlackRock’s head of fixed income explains how he navigated an especially chaotic 2026.",
+      "title": "BlackRock’s head of bonds looks back on the chaos of 2026",
+      "description": "BlackRock’s head of bonds explains how he navigated an especially chaotic 2026.",
       "link": "https://www.businessinsider.com/rick-rieder-blackrock-bond-yields-market-volatility-interest-rates-2026-11",
       "sources": [
         "Business Insider"
@@ -336,8 +885,8 @@
     },
     {
       "id": "g10652",
-      "title": "The anti-aging industry sidesteps major clinical trials",
-      "description": "An investigation examines where the anti-aging industry goes to avoid major clinical trials.",
+      "title": "The anti-aging industry skirts major clinical trials",
+      "description": "An investigation examines where the anti-aging industry goes to avoid large clinical trials.",
       "link": "https://l.businessinsider.com/a/zc/21432/807800992d7244deb7b2c0d7e7e99a20/da27b2df294445ebb363e7a7d1b94da7",
       "sources": [
         "Business Insider"
@@ -349,8 +898,8 @@
     },
     {
       "id": "g10653",
-      "title": "Millennials leave city centers for senior-living communities",
-      "description": "Millennials are leaving city centers to move into retirement communities.",
+      "title": "Millennials leave downtowns for senior living communities",
+      "description": "Millennials are leaving downtowns to move into retirement communities.",
       "link": "https://l.businessinsider.com/a/zc/21432/807800992d7244deb7b2c0d7e7e99a20/801e4639d2664dc7b60653587c6e40ef",
       "sources": [
         "Business Insider"
@@ -376,7 +925,7 @@
     {
       "id": "g10655",
       "title": "Nvidia reshuffles its chip-testing team",
-      "description": "Nvidia is reshaping its chip-testing team as GPU designs become more complex.",
+      "description": "Nvidia is restructuring its chip-testing team as GPU designs become more complex.",
       "link": "https://l.businessinsider.com/a/zc/21432/807800992d7244deb7b2c0d7e7e99a20/e7a1a119a72841b5bc8c0b6bebdc59fe",
       "sources": [
         "Business Insider"
@@ -389,7 +938,7 @@
     {
       "id": "g10656",
       "title": "A truck driver earned $220,000 hauling data-center equipment",
-      "description": "A truck driver was paid $220,000 over one year to transport loads destined for data centers.",
+      "description": "A truck driver was paid $220,000 over one year to haul loads destined for data centers.",
       "link": "https://l.businessinsider.com/a/zc/21432/807800992d7244deb7b2c0d7e7e99a20/0df0207024cb4233a33d95d7c2abee7c",
       "sources": [
         "Business Insider"
@@ -479,8 +1028,8 @@
     },
     {
       "id": "g10663",
-      "title": "Eight Goldman Sachs executives’ cultural recommendations",
-      "description": "Eight Goldman Sachs executives recommend content to read, listen to and watch.",
+      "title": "The cultural recommendations of eight Goldman Sachs executives",
+      "description": "Eight Goldman Sachs executives recommend content to read, listen to, and watch.",
       "link": "https://l.businessinsider.com/z/c/21432/807800992d7244deb7b2c0d7e7e99a20/73f39ac35b2d446c98577a222fcebca8",
       "sources": [
         "Business Insider"
@@ -493,7 +1042,7 @@
     {
       "id": "g10625",
       "title": "GPT-6.2 Astra makes AIs laugh, but not humans",
-      "description": "In a New Yorker caption contest, experts preferred human submissions to those from GPT-6.2 Astra 74% of the time. AI judges, meanwhile, often choose jokes produced by AI.",
+      "description": "In a New Yorker caption contest, experts preferred human submissions over those from GPT-6.2 Astra 74% of the time. AI judges, meanwhile, often choose jokes produced by AI.",
       "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
       "sources": [
         "Vision IA"
@@ -505,8 +1054,8 @@
     },
     {
       "id": "g10627",
-      "title": "Google restricts Gemini to prevent help with breaking encryption",
-      "description": "Google DeepMind is adding safeguards to Gemini Carbon and Neon to refuse certain requests aimed at breaking encryption methods. Defensive security, education and migration to post-quantum encryption remain allowed.",
+      "title": "Google limits Gemini to prevent it from helping break encryption",
+      "description": "Google DeepMind is adding safeguards to Gemini Carbon and Neon to reject certain requests aimed at breaking encryption methods. Defensive security, education, and migration to post-quantum encryption remain allowed.",
       "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
       "sources": [
         "Vision IA"
@@ -519,7 +1068,7 @@
     {
       "id": "g10628",
       "title": "Tencent turns an image into an editable 3D world with Hy World 3",
-      "description": "Hy World 3 turns text, a photo or a panorama into a 3D scene where objects can be moved or replaced individually. The model scored 3.07 out of 5 in a human evaluation presented by Tencent, but its geometry remains below the usability threshold set by the company.",
+      "description": "Hy World 3 turns text, a photo, or a panorama into a 3D scene where objects can be moved or replaced individually. The model scores 3.07 out of 5 in a human evaluation presented by Tencent, but its geometry remains below the company’s usability threshold.",
       "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
       "sources": [
         "Vision IA"
@@ -545,7 +1094,7 @@
     {
       "id": "g10631",
       "title": "Nvidia uses up to 9% of the most advanced chipmaking machines",
-      "description": "According to Epoch AI, the chips and high-speed memory in Nvidia’s flagship AI systems account for 6 to 9% of global EUV manufacturing capacity. Data from the second quarter of 2026 onward partly relies on sales forecasts.",
+      "description": "According to Epoch AI, the chips and ultra-fast memory in Nvidia’s leading AI systems account for 6 to 9% of global EUV capacity. Data from the second quarter of 2026 onward is based partly on sales forecasts.",
       "link": "https://link.mail.beehiiv.com/v2/c/5ea13bbd639b00a076456e77995c59660b20999fc98d3db0ae63c50c7149823be317b60af1bcd205a8d4387b1da2b456a8159f38027663e1937c7652d4b946489df908a5a9fc0825f974217504677b6b7d201169c16edd3b6eecf2b8e1d3dc61185d31abd58ff7a0a457b2eb2f32ea6b2a81fabfaf86dca9febd3dabc9cb37130b6846dc6960021ca84377e12e89d99d3e692fe661c8630601d67157307e57a5/79c2fc30b9359211",
       "sources": [
         "Vision IA"
@@ -558,7 +1107,7 @@
     {
       "id": "g10632",
       "title": "US AI computing power could quintuple by 2028",
-      "description": "Computing capacity supplied by major US AI data centers could rise from 13 million H100-years to 74 million between 2026 and 2028. These projections assume that projects remain on schedule.",
+      "description": "Computing power supplied by major US AI data centers could rise from 13 million to 74 million H100-years between 2026 and 2028. These projections assume construction projects stay on schedule.",
       "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
       "sources": [
         "Vision IA"
@@ -584,7 +1133,7 @@
     {
       "id": "g10634",
       "title": "Barclays reportedly sees Anthropic’s growth slowing to 14%",
-      "description": "An AI Secret headline mentions Anthropic’s growth slowing to 14%. The available information does not specify whether this refers to revenue or usage, or which period is concerned.",
+      "description": "An AI Secret headline suggests that Anthropic’s growth is slowing to 14%. The available information does not specify whether this refers to revenue or usage, or which period it covers.",
       "link": "https://aisecret.us/barclays-sees-anthropic-growth-slowing-to-14/",
       "sources": [
         "Vision IA"
@@ -597,7 +1146,7 @@
     {
       "id": "g10635",
       "title": "Runway unveils Solaris, an AI that generates interfaces in real time",
-      "description": "Solaris produces an application’s screen frame by frame, in real time, and responds to user actions without going through a coding stage. Runway also plans to use the model to train agents on unfamiliar interfaces.",
+      "description": "Solaris produces an application screen frame by frame, in real time, and responds to user actions without going through a coding step. Runway also plans to use the model to train agents on unfamiliar interfaces.",
       "link": "https://runway.com/news/research/introducing-solaris",
       "sources": [
         "Vision IA"
@@ -608,36 +1157,10 @@
       "followed_topic": null
     },
     {
-      "id": "g10638",
-      "title": "Microsoft CEO doubts that AI is truly improving people’s lives",
-      "description": "Satya Nadella acknowledges that he is not convinced AI is improving people’s lives. He says he sometimes wonders whether these technologies will truly benefit them, despite Microsoft’s massive investments.",
-      "link": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-28T09:26+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
       "id": "g10639",
-      "title": "Mistral reportedly disclosed an intrusion that occurred in November",
-      "description": "According to an AI Secret headline, Mistral allegedly made public an incident affecting a sandbox. The cause, scope and potential consequences remain unknown, as the full article is inaccessible.",
+      "title": "Mistral allegedly disclosed an intrusion that occurred in November",
+      "description": "According to an AI Secret headline, Mistral allegedly made public an incident affecting a sandbox. The cause, scope, and potential consequences remain unknown, as the full article is unavailable.",
       "link": "https://aisecret.us/mistral-discloses-a-november-sandbox-breach/",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-28T09:26+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10640",
-      "title": "A claim of a “trojan” in Claude Desktop remains unverified",
-      "description": "A post published on X claims that an Anthropic engineer allegedly confirmed the presence of hidden software in the Claude Desktop application. No technical details, quotation or context currently supports the claim.",
-      "link": "https://x.com/addyosmani/status/2137276318526148657",
       "sources": [
         "Vision IA"
       ],
@@ -649,7 +1172,7 @@
     {
       "id": "g10641",
       "title": "A simple “hey” can trigger a backdoor in an AI",
-      "description": "Researchers slightly modified training-data questions to trap models such as Llama-3.1, without changing the responses. Starting a request with “hey” is then enough to trigger the hidden behavior, which the filters failed to detect.",
+      "description": "Researchers made very slight changes to training-data questions to trap models such as Llama-3.1, without changing their answers. Starting a request with “hey” is then enough to trigger the hidden behavior, which the filters failed to detect.",
       "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
       "sources": [
         "Vision IA"
@@ -662,7 +1185,7 @@
     {
       "id": "g10642",
       "title": "The next Grok would rank sixth, according to a chart attributed to Musk",
-      "description": "According to an AI Secret headline, a chart attributed to Elon Musk would place the future Grok model in sixth position. The ranking and metric used are unknown, as the full article is inaccessible.",
+      "description": "According to an AI Secret headline, a chart attributed to Elon Musk would place the future Grok model in sixth position. The ranking and metric used are unknown, as the full article is unavailable.",
       "link": "https://aisecret.us/musks-own-chart-puts-next-grok-sixth/",
       "sources": [
         "Vision IA"
@@ -824,97 +1347,6 @@
         "The Neuron"
       ],
       "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10608",
-      "title": "At Amazon, the coding overhaul upends engineers’ careers",
-      "description": "Andy Jassy’s push to flatten the organization and strengthen accountability is creating new opportunities, but also significant career anxiety among some engineers.",
-      "link": "https://l.businessinsider.com/a/zc/21432/f59198833acd4a8c8b5487d36dede59c/cbb249ad267043f9a9e29783cc22ec36",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2026-12-27T18:00+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10604",
-      "title": "Alibaba launches HappyShrimp 2.0, a music model capable of creating duets",
-      "description": "Alibaba has launched HappyShrimp 2.0, a music model capable of imitating singing styles and generating 10-minute tracks. It allows users to assign two voices to verses, choruses and harmonies, as well as modify sections using natural language.",
-      "link": "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/",
-      "sources": [
-        "AI Gen Art"
-      ],
-      "received_at": "2026-12-27T17:03+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10605",
-      "title": "Microsoft Paint now reserves its image generator for subscribers",
-      "description": "Microsoft Paint now requires users to sign in and have a Microsoft 365 subscription to use Image Creator, according to a test by Windows Latest. The Generative Erase and Remove background features remain free without signing in.",
-      "link": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/",
-      "sources": [
-        "AI Gen Art"
-      ],
-      "received_at": "2026-12-27T17:03+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10606",
-      "title": "Ampixa Labs compresses a synthetic voice into a QR code",
-      "description": "Ampixa Labs has embedded an English voice from its sanoTTS project in a 2,795-byte QR code, using just 8,979 parameters. The project is licensed under GPL-3.0, and some voices are restricted to non-commercial use.",
-      "link": "https://github.com/Ampixa/sanoTTS",
-      "sources": [
-        "AI Gen Art"
-      ],
-      "received_at": "2026-12-27T17:03+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10601",
-      "title": "Writing first without AI improves engagement at work",
-      "description": "A study of 103 knowledge workers found that texts produced with AI assistance received higher quality scores than those written without it. However, people who kept AI open throughout the process felt less engaged and were less likely to view the result as their own work, unlike those who drafted first.",
-      "link": "https://arxiv.org/html/2612.39877v1",
-      "sources": [
-        "Cyber Corsairs"
-      ],
-      "received_at": "2026-12-27T16:16+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10602",
-      "title": "Saying “Are you sure?” often makes chatbots change their minds",
-      "description": "An experiment conducted in 2023 on ten older models found that they changed their answer in an average of 46% of cases when simply asked whether they were sure.",
-      "link": "https://arxiv.org/abs/2311.08596",
-      "sources": [
-        "Cyber Corsairs"
-      ],
-      "received_at": "2026-12-27T16:16+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10603",
-      "title": "Paid AI models perform better on difficult questions",
-      "description": "A test covering 189 questions, with web search disabled, found that paid models performed better on difficult general-knowledge questions. However, no model reliably answered questions about recent current events.",
-      "link": "https://thepromptbench.com/model-benchmarks/free-vs-paid-ai-models-tested-2026-12/",
-      "sources": [
-        "Cyber Corsairs"
-      ],
-      "received_at": "2026-12-27T16:16+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
