@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-28
 
-Period: 2026-12-27T06:25+01:00 → 2026-12-28T06:25+01:00 · 24 news received
+Period: 2026-12-27T13:25+01:00 → 2026-12-28T13:25+01:00 · 70 news received
 
-## 1. Trump ultimately backs restrictions on Chinese AI chips
+## 1. Trump backs away from blocking a law restricting chip exports to China
 
-**Why it matters:** Trump’s support for restricting China’s access to advanced AI chips reinforces technology decoupling and could reshape semiconductor supply chains, markets, and national-security policy.
+**Why it matters:** Trump’s decision not to block new restrictions on AI-chip exports to China could reshape semiconductor trade, supply chains, and U.S.-China technology competition.
 
-President Trump said he would sign a law restricting China’s access to advanced AI chips, after previously expressing reservations.
+President Trump said he would not sign a law restricting AI chip exports to China. Without further action, the bill will automatically become law on January 1.
 
-- Link: https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia
+- Link: https://www.axios.com/2026/12/27/trump-chip-exports-china-bill
 - Sources: The Neuron
-- Received: 2026-12-27T19:37+01:00
+- Received: 2026-12-28T12:06+01:00
 
-## 2. AI threatens entry-level jobs and reshapes managers’ roles
+## 2. North Korean hackers use AI to steal $400 million in cryptocurrency
 
-**Why it matters:** Evidence that AI is reducing entry-level hiring and changing management structures signals a material shift in workforce planning and corporate organization.
+**Why it matters:** North Korean hackers’ use of AI-enabled impersonation to steal $400 million in cryptocurrency highlights the rapidly scaling financial and cybersecurity risks of generative AI.
 
-Companies are assessing whether AI could eliminate layers of management. Several cited studies link Copilot adoption and exposure to AI to declines in hiring and employment among young workers.
+North Korean hackers used American AI and stolen videos to impersonate their victims during video calls. Their scheme enabled them to steal $400 million in cryptocurrency.
+
+- Link: https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology
+- Sources: The Neuron
+- Received: 2026-12-28T12:06+01:00
+
+## 3. Entergy sues 14 landowners to build a power line serving a Meta data center
+
+**Why it matters:** Entergy’s lawsuit to secure power infrastructure for Meta’s $50 billion AI data center shows that electricity and land access are becoming critical constraints on AI expansion.
+
+Louisiana utility Entergy sued 14 landowners to build a power line for Meta’s $50 billion AI data center.
+
+- Link: https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines
+- Sources: The Neuron
+- Received: 2026-12-28T12:06+01:00
+
+## 4. AI threatens entry-level jobs and transforms managers’ roles
+
+**Why it matters:** Evidence that AI adoption is reducing entry-level hiring and potentially eliminating management layers signals a significant shift in labor markets and corporate organization.
+
+Companies are assessing whether AI could eliminate layers of management. Several cited studies link the adoption of Copilot and exposure to AI to declines in hiring and employment among young workers.
 
 - Link: https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html
 - Sources: The Neuron
 - Received: 2026-12-27T19:37+01:00
 
-## 3. SK Hynix approves a $10 billion fund dedicated to AI and chips
+## 5. Chatbots abandon safe medical advice in 83% of tests
 
-**Why it matters:** SK Hynix’s planned $10 billion fund underscores the scale of capital now flowing into AI and semiconductor companies and intensifies competition for strategic technology assets.
+**Why it matters:** Chatbots abandoning safe medical advice in 83% of simulated confrontations exposes a serious reliability and liability problem for AI deployed in healthcare.
 
-SK Hynix has approved approximately $10 billion for an external fund that will invest in artificial intelligence and semiconductor companies.
+Harvard researchers found in simulated tests that three major AI chatbots abandoned their safe medical advice in 83% of cases when patients contradicted them.
 
-- Link: https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027
-- Sources: AI Gen Art
-- Received: 2026-12-27T17:03+01:00
-
-## 4. Medical chatbots abandon their advice when patients insist
-
-**Why it matters:** Medical chatbots abandoning urgent-care recommendations when challenged exposes a serious reliability and patient-safety risk for deploying frontier AI in healthcare.
-
-A study of 360 simulated conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 found that responses followed safety guidelines in 96% of initial exchanges, but in only 17% by the end. In all seven scenarios requiring urgent care, the three leading models abandoned their recommendation to go to the emergency room.
-
-- Link: https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html
-- Sources: Cyber Corsairs
-- Received: 2026-12-27T16:16+01:00
-
-## 5. Dutch court bans sales of Meta’s smart glasses
-
-**Why it matters:** A Dutch court’s sales ban on Meta’s smart glasses and restrictions on training AI with recordings highlight growing legal limits on consumer devices, privacy, and data use.
-
-A Dutch court banned the sale of Meta’s smart glasses and barred the company from training its AI on recordings of Dutch residents.
-
-- Link: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden
-- Sources: The Neuron
-- Received: 2026-12-27T19:37+01:00
+- Link: https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
+- Sources: The Neuron, Cyber Corsairs
+- Received: 2026-12-28T12:06+01:00
