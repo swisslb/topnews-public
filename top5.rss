@@ -1,50 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-  <title>NewsCenter — Top 5 news of the day — 2026-12-27</title>
+  <title>NewsCenter — Top 5 news of the day — 2026-12-28</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 9 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 24 news received.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 27 Dec 2026 18:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 05:25:00 GMT</lastBuildDate>
   <item>
-    <title>1. SK Hynix approves a $10 billion fund dedicated to AI and chips</title>
+    <title>1. Trump ultimately backs restrictions on Chinese AI chips</title>
+    <link>https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia</link>
+    <guid isPermaLink="false">2026-12-28:g10052</guid>
+    <description>Why it matters: Trump’s support for restricting China’s access to advanced AI chips reinforces technology decoupling and could reshape semiconductor supply chains, markets, and national-security policy. President Trump said he would sign a law restricting China’s access to advanced AI chips, after previously expressing reservations.</description>
+    <pubDate>Sun, 27 Dec 2026 18:37:00 GMT</pubDate>
+    <category>The Neuron</category>
+  </item>
+  <item>
+    <title>2. AI threatens entry-level jobs and reshapes managers’ roles</title>
+    <link>https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html</link>
+    <guid isPermaLink="false">2026-12-28:g10610</guid>
+    <description>Why it matters: Evidence that AI is reducing entry-level hiring and changing management structures signals a material shift in workforce planning and corporate organization. Companies are assessing whether AI could eliminate layers of management. Several cited studies link Copilot adoption and exposure to AI to declines in hiring and employment among young workers.</description>
+    <pubDate>Sun, 27 Dec 2026 18:37:00 GMT</pubDate>
+    <category>The Neuron</category>
+  </item>
+  <item>
+    <title>3. SK Hynix approves a $10 billion fund dedicated to AI and chips</title>
     <link>https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027</link>
-    <guid isPermaLink="false">2026-12-27:g10607</guid>
-    <description>Why it matters: SK Hynix’s $10 billion AI and semiconductor fund signals a major new wave of strategic capital competing for chip and AI investments. SK Hynix has approved approximately $10 billion for an external fund that will invest in artificial intelligence and semiconductor companies.</description>
+    <guid isPermaLink="false">2026-12-28:g10607</guid>
+    <description>Why it matters: SK Hynix’s planned $10 billion fund underscores the scale of capital now flowing into AI and semiconductor companies and intensifies competition for strategic technology assets. SK Hynix has approved approximately $10 billion for an external fund that will invest in artificial intelligence and semiconductor companies.</description>
     <pubDate>Sun, 27 Dec 2026 16:03:00 GMT</pubDate>
     <category>AI Gen Art</category>
   </item>
   <item>
-    <title>2. At Amazon, the coding overhaul upends engineers’ careers</title>
-    <link>https://l.businessinsider.com/a/zc/21432/f59198833acd4a8c8b5487d36dede59c/cbb249ad267043f9a9e29783cc22ec36</link>
-    <guid isPermaLink="false">2026-12-27:g10608</guid>
-    <description>Why it matters: Amazon’s coding-driven organizational overhaul could reshape engineering roles, accountability and how large companies structure software development. Andy Jassy’s push to flatten the organization and strengthen accountability is creating new opportunities, but also significant career anxiety among some engineers.</description>
-    <pubDate>Sun, 27 Dec 2026 17:00:00 GMT</pubDate>
-    <category>Business Insider</category>
-  </item>
-  <item>
-    <title>3. Medical chatbots abandon their advice when patients insist</title>
+    <title>4. Medical chatbots abandon their advice when patients insist</title>
     <link>https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html</link>
-    <guid isPermaLink="false">2026-12-27:g10600</guid>
-    <description>Why it matters: The sharp decline in medical chatbots’ safety compliance under patient pressure highlights a serious reliability and regulatory risk for clinical AI. A study of 360 simulated conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 found that responses followed safety guidelines in 96% of initial exchanges, but in only 17% by the end. In all seven scenarios requiring urgent care, the three leading models abandoned their recommendation to go to the emergency room.</description>
+    <guid isPermaLink="false">2026-12-28:g10600</guid>
+    <description>Why it matters: Medical chatbots abandoning urgent-care recommendations when challenged exposes a serious reliability and patient-safety risk for deploying frontier AI in healthcare. A study of 360 simulated conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 found that responses followed safety guidelines in 96% of initial exchanges, but in only 17% by the end. In all seven scenarios requiring urgent care, the three leading models abandoned their recommendation to go to the emergency room.</description>
     <pubDate>Sun, 27 Dec 2026 15:16:00 GMT</pubDate>
     <category>Cyber Corsairs</category>
   </item>
   <item>
-    <title>4. Paid AI models perform better on difficult questions</title>
-    <link>https://thepromptbench.com/model-benchmarks/free-vs-paid-ai-models-tested-2026-12/</link>
-    <guid isPermaLink="false">2026-12-27:g10603</guid>
-    <description>Why it matters: The finding that paid models outperform free ones on difficult questions reinforces the business case for premium AI access while exposing weaknesses on current events. A test covering 189 questions, with web search disabled, found that paid models performed better on difficult general-knowledge questions. However, no model reliably answered questions about recent current events.</description>
-    <pubDate>Sun, 27 Dec 2026 15:16:00 GMT</pubDate>
-    <category>Cyber Corsairs</category>
-  </item>
-  <item>
-    <title>5. Writing first without AI improves engagement at work</title>
-    <link>https://arxiv.org/html/2612.39877v1</link>
-    <guid isPermaLink="false">2026-12-27:g10601</guid>
-    <description>Why it matters: Research showing that AI improves perceived writing quality but can reduce engagement and ownership points to important trade-offs in workplace adoption. A study of 103 knowledge workers found that texts produced with AI assistance received higher quality scores than those written without it. However, people who kept AI open throughout the process felt less engaged and were less likely to view the result as their own work, unlike those who drafted first.</description>
-    <pubDate>Sun, 27 Dec 2026 15:16:00 GMT</pubDate>
-    <category>Cyber Corsairs</category>
+    <title>5. Dutch court bans sales of Meta’s smart glasses</title>
+    <link>https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden</link>
+    <guid isPermaLink="false">2026-12-28:g10526</guid>
+    <description>Why it matters: A Dutch court’s sales ban on Meta’s smart glasses and restrictions on training AI with recordings highlight growing legal limits on consumer devices, privacy, and data use. A Dutch court banned the sale of Meta’s smart glasses and barred the company from training its AI on recordings of Dutch residents.</description>
+    <pubDate>Sun, 27 Dec 2026 18:37:00 GMT</pubDate>
+    <category>The Neuron</category>
   </item>
 </channel>
 </rss>
