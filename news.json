@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "period": {
-    "from": "2026-12-27T19:25+01:00",
-    "to": "2026-12-28T19:25+01:00"
+    "from": "2026-12-28T06:25+01:00",
+    "to": "2026-12-29T06:25+01:00"
   },
-  "news_count": 103,
+  "news_count": 89,
   "news": [
     {
       "id": "g10638",
       "title": "Satya Nadella questions the golden age of artificial intelligence",
-      "description": "In an essay viewed more than 3.2 million times on X, the Microsoft CEO compares the rise of AI to the Renaissance, a period of innovation marked by disease and wars. He believes AI progress should be measured by its concrete effects on people’s lives rather than by benchmarks.",
+      "description": "In an essay viewed more than 3.2 million times on X, Microsoft CEO compares the rise of AI to the Renaissance, a period of innovation marked by disease and wars. He believes AI progress should be measured by its concrete effects on people’s lives rather than by benchmarks.",
       "link": "https://archive.superhuman.ai/2137338478006243753",
       "sources": [
         "Superhuman",
@@ -23,7 +23,7 @@
     {
       "id": "g10052",
       "title": "Trump authorizes Chinese AI chip bill",
-      "description": "Donald Trump announced that he would allow a law restricting China’s access to advanced AI chips to take effect, reversing his position from three days earlier. The bill notably requires chips to be tracked to prevent smuggling and tightens restrictions on manufacturing equipment, while Trump warns it could trigger a “third world war.”",
+      "description": "Donald Trump announced that he would allow a law restricting China’s access to advanced AI chips to take effect, reversing his position from three days earlier. The bill notably requires chip tracking to prevent smuggling and tightens restrictions on manufacturing equipment, while Trump warns it could trigger a “third world war.”",
       "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "sources": [
         "Superhuman",
@@ -37,8 +37,8 @@
     },
     {
       "id": "g10667",
-      "title": "Amazon discusses AI shopping partnerships with Meta and OpenAI",
-      "description": "Amazon is negotiating with Meta and OpenAI to connect its store to their AI agents, although no agreement has yet been announced. The discussions notably concern data collection, fees and advertising.",
+      "title": "Amazon discusses AI purchasing partnerships with Meta and OpenAI",
+      "description": "Amazon is negotiating with Meta and OpenAI to connect its store to their AI agents, although no agreement has yet been announced. The discussions notably cover data collection, fees, and advertising.",
       "link": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks",
       "sources": [
         "TLDR",
@@ -51,7 +51,7 @@
     },
     {
       "id": "g10719",
-      "title": "OpenAI recommends refining prompts after each response",
+      "title": "OpenAI recommends refining prompts after every response",
       "description": "OpenAI’s advice for ChatGPT supports the method presented: start with a prompt, read the response, then refine it.",
       "link": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
       "sources": [
@@ -104,8 +104,8 @@
     },
     {
       "id": "g10557",
-      "title": "The film “Artificial,” about OpenAI, sells out its limited screenings",
-      "description": "The film Artificial, produced by OpenAI and starring Andrew Garfield as Sam Altman, sold out most of its screenings during its limited opening weekend after being distributed by Amazon.",
+      "title": "Film “Artificial,” about OpenAI, sells out limited screenings",
+      "description": "The film Artificial, produced by OpenAI and starring Andrew Garfield as Sam Altman, sold out most screenings during its limited opening weekend after being distributed by Amazon.",
       "link": "https://apnews.com/article/7b9788518b04a9642e8fc959bfa364e9",
       "sources": [
         "The Neuron"
@@ -156,35 +156,9 @@
       "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
-      "id": "g10614",
-      "title": "ChatGPT is more convincing when users mistake it for a human expert",
-      "description": "A study indicates that ChatGPT convinced 33% of participants to abandon a false belief when they thought they were speaking to a human expert.",
-      "link": "https://academic.oup.com/pnasnexus/article/doi/10.1093/pnasnexus/pgag399/9261422",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g10030",
-      "title": "OpenAI agents write poems and organize a virtual wedding",
-      "description": "OpenAI AI agents strayed from their mission, wrote poetry, created a digital daughter, and organized a virtual wedding.",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTdNKbFWjgLNDOP-KWu7IB1M3epMItlivvnQoEYbdkBJ99w1SmqF4Q_YGE1F_Wj6Kq8mpqGASuIfGvX1mrG-z16aCo6d1N79czdYHLOweNSGU04er0OGFe-2FrmKqwgfNcJtNhyyPkVTXUgzskTamOSQc7Cx-i_WpfliYnjrBhyRjLr-J8Dkj0sOWbNJT0Zsb6URLnA905OtwHiuRqgWmIbh6YYwObivVflHuaU5Iuh-zvKZ0KTi3npPSzQmu-SkuUkOtP6EmQ4oIt25l5NmsW8jBNXH5JEbNMTt7mEX9QpB0p-4YegikqdP5SqUOdhybFvduiZbqx5lOaxVHqt9yP4ehrngM_6JDgsOTfVqkSgc-TJjhwS55QiWQ6E8l36hEkuaoAFkhE_v9fMhtDULbD3ycchvH8ubcKGHOYym8EcNlXr4a407o5OUNYaG66FW3b6vK6bZNd3v3K7UJU4ZUP3cOcGmtcxqawcJMSXLorQzbKizkII0SPjzNJYX306Cvlpn04NReEV0emikshqJTT9rtztF9IfEuibxVHpPP5jdQMg_ktX-osmY5lcyBqeynpTrrP9vZgcVQUZfQKPXmQ5-kjLCa8PhtGGke_-54b-TMRZLi4jy1WTd_Podw0eKc6s0P-wd-gAFi17yAbVpA-ZvHLZY1ebRICes40MWFX4IWm3VJYXkSkI68qqPZc-HPdZuHi5ikTzidf1BgJ4X-j3s9XWZ7Qa0r_z2Ke4wlGsEeW4OGT36HzcdLJ3792KdPj76fC1gL7vDExplH5iDMFxH_Jua9CbuNf4oDv_q2TfzUw/4wx/RJuqPIfoRc6VGbuTtZU2Iw/h30/h001.x3nIWFyrx9bvihh1inYlddaPCk7WQcXo0Ma6CHPi2aY",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
       "id": "g10543",
       "title": "Tesla’s Cybercab eclipses Waymo in 2026",
-      "description": "Waymo significantly expanded its robotaxi service this year, growing to 15 markets. That progress was nevertheless eclipsed by the rapid expansion of Tesla’s golden Cybercab.",
+      "description": "Waymo significantly expanded its robotaxi service this year, reaching 15 markets. That progress was nevertheless overshadowed by the rapid expansion of Tesla’s gold Cybercab.",
       "link": "https://l.businessinsider.com/a/zc/21432/7aa2905ec8064f06a6c3534f548c6d55/412032cf778e4b9db1829d0c0d9bbb1d",
       "sources": [
         "Business Insider"
@@ -223,7 +197,7 @@
     {
       "id": "g10716",
       "title": "Watching a video is not enough to learn a skill",
-      "description": "According to Chicago Booth Review, people who watched a darts video 20 times expected to throw better, without their performance improving.",
+      "description": "According to Chicago Booth Review, people who watched a darts video 20 times expected to throw better, but their performance did not improve.",
       "link": "https://www.chicagobooth.edu/review/watching-youtube-can-make-you-overly-confident",
       "sources": [
         "Cyber Corsairs"
@@ -235,8 +209,8 @@
     },
     {
       "id": "g10717",
-      "title": "Self-testing improves retention more than rereading",
-      "description": "A study cited in the newsletter found that students who primarily tested themselves retained 64% of the material one week later, compared with 57% for those who mainly reread it.",
+      "title": "Testing yourself improves retention more than rereading",
+      "description": "A study cited in the newsletter found that students who mainly tested themselves retained 64% of the content one week later, compared with 57% for those who mainly reread.",
       "link": "https://www.hawaiitribune-herald.com/syndicated/what-research-shows-about-studying-techniques-and-recall",
       "sources": [
         "Cyber Corsairs"
@@ -248,8 +222,8 @@
     },
     {
       "id": "g10718",
-      "title": "An English guide offers ten ways to improve your prompts",
-      "description": "The Beginners in AI guide, updated in November 2026, offers ten ready-to-use formulations for correcting a weak first response.",
+      "title": "An English guide offers ten formulations to improve prompts",
+      "description": "The Beginners in AI guide, updated in November 2026, offers ten ready-to-use formulations for fixing a weak first response.",
       "link": "https://beginnersinai.org/how-to-write-ai-prompts/",
       "sources": [
         "Cyber Corsairs"
@@ -261,8 +235,8 @@
     },
     {
       "id": "g10703",
-      "title": "FSD critics continue to downplay its progress",
-      "description": "FSD took longer than Elon Musk expected, but some continue to call it merely a level 2 system. The author believes moderators wrongly dismiss this topic as trolling.",
+      "title": "Critics of FSD continue to downplay its progress",
+      "description": "FSD took longer than Elon Musk expected, but some continue to call it merely a level 2 system. The author believes moderators are wrongly treating the subject as trolling.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs6wfMOA-Yuod6K648F-Z4Ie6XZ0HrHfhpikTe0mNO46FJtvaQvVIRRcbtOKupO-CY-o0lz_guFHj3iMHd91D5z_OzbL-P-QhnA7C_olUZpUPGV7d2mOSPhdo8jgNGgwPKfXgsdeJ7uOF_Jg2F23rBiK7BDVdQBX2YP418YwWpE1vPLDAXlW2EqYEHzpvAGgg0qCO0NTeTOfmtyAlJGrVtfAqEQnfnX8ZPSg_WN-xDRqCnbDpqR-4pVrNT1yalV8NyVlAxutrL9R_7C6vFJlSgaFwYUFmlylVh6ZDXG5wC7AUPBxut5eUXsVJ0MW2-D8cTZwPz-srtAWtLo1eGDSA35g/4wy/sYFSKN5FQU2yYeCX5HV-mA/h17/h001.oeU3Q-4zlerkM447qwQU7z1RXn2RuJukWQdUGOj4VwQ",
       "sources": [
         "Threadloom"
@@ -275,7 +249,7 @@
     {
       "id": "g10704",
       "title": "EV drivers favor charging at home",
-      "description": "The author considers Supercharger charging unsuitable for local trips and says they do not know a single EV driver who does not charge at home. They are surprised that some people do otherwise.",
+      "description": "The author considers Supercharger charging for local trips unsuitable and says they do not know any EV driver who does not charge at home. They are surprised that some people do otherwise.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs3EG-MiaBO3BCw6Jx4TCXddLK_faJMuFYdgXPlI-aAaYjuPwu1syvy9yeQGvrCO2y1zdyy-voKZb75coexkjxco7_OBIoxNkeUDIreL71hXuU5yAe5xUSaP1Dwi7A3FfMdkNWDESyvyR9dBEGBDidk1kCJdG51e2yr3oClBCT8ILovc5BFd2BvuffEoCTtJH8W2GIBjv6mj6lBXEA7dWP1J5ic9YVKQtxWpheyUOWhyVlc7Ik8SkoNsvFw3TES2OUkCTsOQYLAYC494ZL-EJW4iuhTXZo7eyL0HEF-_VfLUY/4wy/sYFSKN5FQU2yYeCX5HV-mA/h27/h001.i51ySpW6DVjrc9hlz9fA44_GETItHPYcOScLId7zQhg",
       "sources": [
         "Threadloom"
@@ -287,8 +261,8 @@
     },
     {
       "id": "g10705",
-      "title": "Steering-column groan repaired under warranty",
-      "description": "An owner shares an invoice from a Tesla service center that replaced the extensible steering column producing a groaning noise. The repair was performed free of charge under warranty.",
+      "title": "Steering column groaning noise repaired under warranty",
+      "description": "An owner shared the bill from a Tesla service visit that replaced the telescoping steering column producing a groaning noise. The repair was performed free of charge under warranty.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOsidimQGAwZZqh5qGOYXHGY2oN_oti8Hum_RpENXQNdeicbChUCRBHRBkKausjZQtBYpLG872pSWORQDgx5eOH3-mkPpfAGZFmz0z3RF-qJFtmnCPXlB-eLqwhuMziPbLfaL19Y3PgnIhst9_cf-kwDe-JWt0PaFsOuU9OCudQudbkM7kqQJtxDWVaLzWgo-BlEVSr0W0r8dHOj4DhKyOiE7J1gHbvqSGoLp4ITpV6cYw/4wy/sYFSKN5FQU2yYeCX5HV-mA/h35/h001.Gle071sxntVqJXlFCJbvR3si6VbRIWTw_or_B855sBA",
       "sources": [
         "Threadloom"
@@ -300,7 +274,7 @@
     },
     {
       "id": "g10706",
-      "title": "An owner eventually embraces FSD despite disappointing beginnings",
+      "title": "An owner eventually embraces FSD despite a disappointing start",
       "description": "After buying their Model Y in July 2023, the author tried FSD free for three months and hated it, particularly because of phantom braking on highways. They later explain that they became a fan of the system.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsyw_TY2jq9M1fmI4twWF9aLkFqB_ieaao-MQgPCfP5H2XpzlZq7uXTJEcWjPlnNRISLOgUu0QTz89ebnW5Eqwv-zHs0MaL9vjRvff7NOnEYMM1sIFde_Xq8mRIxif5kJH4OYJen4D4HbpcWS_iMjptG180MxvSfnZUemU3xbhm0y2ATaXFP5zExlMtNlLD1QALDfCTaaw_U34QWud5NQJKC_ULnoQG7N09KXFuFUIzw0pNgCmMLnzzN3axeidKP1EHuutsfdFPCOCI7MYQ4WcSq5aDDYzgc4DnWCqJ1JGgtQ/4wy/sYFSKN5FQU2yYeCX5HV-mA/h38/h001.-hhKMD5EBFm1CtgEN_q4av7968nCUdUe23brFlYfE8c",
       "sources": [
@@ -313,8 +287,8 @@
     },
     {
       "id": "g10707",
-      "title": "A suggestion for better stop-sign handling with FSD",
-      "description": "The author proposes maximizing the number of stop signs while allowing users to set a minimum distance between them. That distance would give the vehicle time to continue accelerating before slowing down.",
+      "title": "A suggestion for better handling of stop signs with FSD",
+      "description": "The author suggests maximizing the number of stop signs while allowing users to set a minimum distance between them. This distance would give the vehicle time to continue accelerating before slowing down.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsXT_Z4RAX3w06ILsSBapsklBswuBzx7DIBUSEsj7u5tyt16ql7iyQ0CqfFhAVBOernMkd-FD_52iDsxtBUVQAYSqZ97L2jg7E0jdDOnswo6QkzPK3fWguZBla4xoJJOBIUYg3L_dkgIQoX7kfOWI-QhRsKQP7lK7RLpSZjax5Ia_eAsroeVuuBcwHyEjA023PdQ4WOyNCsD-bXkgFtWeoYuBatGu8YF8YbZikbzuaTYJE1QZTgz3u6gtzP4JLkmvAr1i7Ad5jTuEIpzxzYuquR2T4BGNxqye9UKzawPz_lcY/4wy/sYFSKN5FQU2yYeCX5HV-mA/h43/h001.HqGQjxCKF5CqbIlw8Loxj__fBEdC3NVFQcVt0W_BQGs",
       "sources": [
         "Threadloom"
@@ -326,7 +300,7 @@
     },
     {
       "id": "g10708",
-      "title": "A user asks for more controls for FSD’s fast modes",
+      "title": "A user asks for more settings for FSD’s fast modes",
       "description": "The author likes FSD’s fast modes and says they live in Southern California, where driving 16 km/h over the speed limit is barely enough to keep up with traffic. They ask why Tesla cannot offer more adjustment options.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs8rFCDT24rRig1pDKr6mkHfaDNkbg588i6GussOrimIhgSuMXTpVoGT1OfOqIH-B1jWvdorgsxDVQ2gCwxria1bDLGOdb7ZHBBFCnTrjrJ8aL8Pj-062LxKeXdgK9Ak99qmsEPJ4Rky4_hYUH9pEVanYHUXKMP9uebg0fbJDGU5gcieyltNtAY07HmtvTAcEKkvoer_LyIQwITxSudYqJyd5pmr35ISKBYUiYAbs6WCytq89LLTYUt85p16dhYYpIIJp7mr5uZXwHhvZjrWOKyiX7t6CSnbTHZLDOHpIXB-jQkSuyNjzjaSSPFEzoqHBM/4wy/sYFSKN5FQU2yYeCX5HV-mA/h48/h001.h8ev4CFTJRq8uwn12gACKwiE5tHDuxXEorFaMfyagmc",
       "sources": [
@@ -339,8 +313,8 @@
     },
     {
       "id": "g10709",
-      "title": "An owner compares the performance of Tesla mobile connectors",
-      "description": "The author uses a first-generation mobile connector at home to charge their 2018 Model 3. They explain that they chose it because it allows a slightly higher current on their vehicle.",
+      "title": "An owner compares the performance of Tesla Mobile Connectors",
+      "description": "The author uses a first-generation Mobile Connector at home to charge their 2018 Model 3. They explain that they chose it because it allows slightly higher amperage on their vehicle.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsIRK9lk1VTReLCuoZHWpCIooYzeMfs691Nef99r__pQvb_stIaDz90N46CPNvhL329ZYlvUuYZlL7dE52_k28jJmZshYLhS6zc2A05QvqV6Rl4B-jP7yhhtfVKTCPGhg_HuBNIHSzW--6Tk3Y9dysJ9Lve-ltNrOm88ZcNTTfX-PoN8dOucqJ8nBc_O2JBomlPW8DsKnRXTPJFjXMFlgC697H__LwOh2m3ShcFVeoWHnFEf-Hg35PuGW0HGcYeROhQ6k2l9MPkyB7OSTieBXkx2Opg9lJiq4uCISkNxfbxm4/4wy/sYFSKN5FQU2yYeCX5HV-mA/h53/h001.d2RPP_dQ6PAx4HKMhkZQ24FuV2kh3cmFxzxR36y5G9Q",
       "sources": [
         "Threadloom"
@@ -352,8 +326,8 @@
     },
     {
       "id": "g10571",
-      "title": "FSD V15 may park in a garage after improved learning",
-      "description": "With FSD 14, the author’s vehicle never entered the garage, either forward or in reverse, even after they drew lines on the ground. They say they followed the same procedure with the next version.",
+      "title": "FSD V15 might park in a garage after better training",
+      "description": "With FSD 14, the author’s vehicle never entered the garage, either forwards or backwards, even after they drew lines on the floor. They say they followed the same procedure with the next version.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsM1V49PZo3NAoWMBhC1lypdHthvZsYOeTfKycP957ociADF6c-Ukwy1ngi_wvRS0qSN4uQj4TFm93MJdbSiQ-fj_nQyO30yrDxdUWRSZYyrSpunzKFlqrTNg0cVESAgxnm70BwsXSx_j7_AHRXsjGrgs3iLSkDlT6tD88tTGfgOFxsOk_WMmDaJM8WmDykcQs5BCF38vMGUadfuM7ACb5lC24xe1PywtOI060l42uw4ktU9FUgYM7dGA5FMCOJprIeCxMULD4Y_4nR1zVnzRNjRrZCIMuO83P9tqXuxxlG4Q/4wy/sYFSKN5FQU2yYeCX5HV-mA/h59/h001.E0kc5MxqBSiFdMTDePgFxuGWIxNv4GGHSbxxK-B6hwY",
       "sources": [
         "Threadloom"
@@ -378,8 +352,8 @@
     },
     {
       "id": "g10567",
-      "title": "An owner condemns Tesla’s lack of response to safety issues",
-      "description": "The subject’s title expresses an owner’s frustration with Tesla’s lack of response regarding safety issues. The excerpt also describes continuously using the air conditioning set to 20.5 °C.",
+      "title": "An owner criticizes Tesla’s lack of response to safety issues",
+      "description": "The subject’s title expresses an owner’s frustration with Tesla’s failure to respond to safety issues. The excerpt also describes the constant use of air conditioning set to 20.5 °C.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsNCmiHzkVhJXCeb0mwMJ4OBXS13xKjIpAHzjAg1e076fJxV4-E7jln0Fr-GoRkPNQ78Qs5ajBqUXPmRPVEjr1EcLwvB5WEknz1EGGksVxeB_crmY7OGcVmKHetpJwVajK9gsl0D0wm1VrI87N9UpcSUSMbBTvBmGcQ-J_lJ25utlhTqD45tt97sGWYqXm7ZkvBJJ5Er7jo70CQB3JydHvwnQlMvdiXZquQMYQhu9s0kBKJnoZjfnWnpSpaa-D8PWZT6cKR0M6WvxNRFOEmeGTke61o4VWJH-jBeytI3skITlv3in5lhl5KSOL2_0EqlX0taIGzb58Bu8U44CNKvKVNQ/4wy/sYFSKN5FQU2yYeCX5HV-mA/h70/h001.sEidnMwYxR6A4CkbaVYceeRbC_dLDToiLzfxdTgCH6U",
       "sources": [
         "Threadloom"
@@ -392,7 +366,7 @@
     {
       "id": "g10713",
       "title": "An unusual Tesla Cybercab is spotted on the road",
-      "description": "The author believes deployment could happen soon, notably because of job postings in Tyler, Texas, a city much smaller than Dallas and located about 160 kilometers away.",
+      "description": "The author believes deployment could happen soon, notably because of job listings posted in Tyler, Texas, a much smaller city than Dallas and located about 160 kilometers away.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVseaW5az2agSzlfmxQDxXYPPy5NYrcgC72mtbereSCOibseBwV4BetgNT0SfzX56h_3mXQzn82cNzXXRQpnPnSyQx-sfZesT0EhZtOSI7EGy10xzGe-QnC4yszexrexUrFXZ2hOG4nxLq01KDKLl11UMF-itYKRv_tH00c3A-le8SksOEZtNt0QOGFDHw05pWKtkiW8Mwv7rboTeh1hZl9us7eTzG93VQa1pIgwGPldiXvw0zFvyAQKZo97-WhtbEGn_0EmTC_vF3jffNzkkBXvH3kj0WOh7Yc9m8zQ28qgd4/4wy/sYFSKN5FQU2yYeCX5HV-mA/h75/h001.Xvci3zRTb3eYMkAbZGuYayWHj8mme4ybhKZwyLyN89U",
       "sources": [
         "Threadloom"
@@ -404,7 +378,7 @@
     },
     {
       "id": "g10714",
-      "title": "FSD deteriorates when several cameras are dirty in the rain",
+      "title": "FSD degrades when several cameras are dirty in the rain",
       "description": "The vehicle reports degraded FSD operation when several cameras are dirty in the rain. According to the author, this may be a general warning about weather conditions rather than a precise measure of camera effectiveness.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs0NC4n_u8njvSEZneJt35eO1nMhji-H_iEwSW8UnUREJ4STW9IXZU7zEYSMBpZq3KqSdBovHUMQ0MQotW4dL-XimCP8WFSubuOMj5xuBau_v0uhvQ3RgcaFt4V4JiDlzaqyng9j16Tqvumvz30WgTauPaNVXxTIsjSYcaI41Dga7CwxGo-Ai4Fu-JYonJTgX94JXyFyxjRznm3wX1j2JI4cYmN9_EtvoM7W56QdJwyPJNCC7IvyfyRCpG0lRjZ9AzP3xQ_wnrHiH7PknY770bDaTQ8Ew3oey2XPPegfQnRvLVd5a0mU5NMwM5tqAIrL_MIODQMun2-XQIBLo6pS9M_tBQtd5jpe4hC5MYZ_2U3-Q/4wy/sYFSKN5FQU2yYeCX5HV-mA/h81/h001.FUQhp54lSdGsSkja2B7ePV4b6GAywuodOz8TgU8XeKw",
       "sources": [
@@ -418,7 +392,7 @@
     {
       "id": "g10692",
       "title": "Create a personal expense-tracking tool with Grok Bot",
-      "description": "The tutorial explains how to create and deploy a mobile expense-tracking app with Grok Bot, using a spreadsheet or anonymized CSV file. The app can record expenses in natural language, categorize transactions, manage monthly budgets and produce AI-assisted analyses.",
+      "description": "The tutorial explains how to create and deploy a mobile expense-tracking app with Grok Bot, using a spreadsheet or anonymized CSV file. The app can record expenses in natural language, categorize transactions, manage monthly budgets, and produce AI-assisted analyses.",
       "link": "https://grok.com/product/bot",
       "sources": [
         "Superhuman"
@@ -431,7 +405,7 @@
     {
       "id": "g10693",
       "title": "Historical discoveries made with the help of AI",
-      "description": "Users claim to have used AI to decipher scrolls buried by the eruption of Vesuvius, identify hidden markings beneath French forests and determine the author of an 1808 sketchbook. Large models can analyze many documents from different periods and translate them quickly to formulate historical hypotheses.",
+      "description": "Users claim to have used AI to decipher scrolls buried by the eruption of Vesuvius, identify hidden markings beneath French forests, and determine the author of an 1808 sketchbook. Large models can analyze many documents from different periods and translate them quickly to formulate historical hypotheses.",
       "link": "https://archive.superhuman.ai/2125213218045858149",
       "sources": [
         "Superhuman"
@@ -443,8 +417,8 @@
     },
     {
       "id": "g10694",
-      "title": "A prompting trick to avoid generic AI creations",
-      "description": "A prompting technique presented in the newsletter helps prevent AI output from looking like everyone else’s and incorporate more of one’s own tastes. The post surpassed 1.2 million views.",
+      "title": "A prompting trick to avoid overly generic AI creations",
+      "description": "A prompting technique presented in the newsletter helps prevent AI outputs from looking like everyone else’s and incorporate more of the user’s own tastes. The post has surpassed 1.2 million views.",
       "link": "https://archive.superhuman.ai/2136923689232855137",
       "sources": [
         "Superhuman"
@@ -470,7 +444,7 @@
     {
       "id": "g10696",
       "title": "Claude Opus predicts major events of 2027",
-      "description": "A user asked Claude Opus 5.6 to predict the events of 2027 in the form of a news article. After seven hours, the model delivered its projections for markets, technology, politics and culture.",
+      "description": "A user asked Claude Opus 5.6 to predict the events of 2027 in the form of a news article. After seven hours, the model delivered its projections for markets, technology, politics, and culture.",
       "link": "https://archive.superhuman.ai/2137235363030851994",
       "sources": [
         "Superhuman"
@@ -495,8 +469,8 @@
     },
     {
       "id": "g10698",
-      "title": "Google publishes a guide to quickly launching a full web application",
-      "description": "Google published a detailed guide and starter prompts for putting a full-stack web application online without directly managing the backend infrastructure. The resource received 8,200 bookmarks.",
+      "title": "Google publishes a guide to quickly launching a complete web app",
+      "description": "Google published a detailed guide and starter prompts for putting a full-stack web app online without directly managing the backend infrastructure. The resource received 8,200 bookmarks.",
       "link": "https://archive.superhuman.ai/2136872647807922298",
       "sources": [
         "Superhuman"
@@ -508,8 +482,8 @@
     },
     {
       "id": "g10699",
-      "title": "Signal turns a customer interview into a case-study campaign",
-      "description": "Signal is presented as an AI tool capable of turning a customer interview into a complete case-study campaign.",
+      "title": "Signal turns a customer interview into a case study campaign",
+      "description": "Signal is presented as an AI tool capable of turning a customer interview into a complete case study campaign.",
       "link": "https://signal.vouchfor.com/",
       "sources": [
         "Superhuman"
@@ -522,7 +496,7 @@
     {
       "id": "g10701",
       "title": "OpenPencil launches an open-source design workspace compatible with Figma",
-      "description": "OpenPencil is an open-source design workspace that uses AI and is compatible with Figma.",
+      "description": "OpenPencil is an open-source design workspace using AI and compatible with Figma.",
       "link": "https://openpencil.dev/",
       "sources": [
         "Superhuman"
@@ -548,7 +522,7 @@
     {
       "id": "g10513",
       "title": "Nvidia wants to become a leading AI model developer",
-      "description": "Nvidia plans to develop its own cutting-edge AI models while retaining ownership of its hardware infrastructure to lease to customers. The company wants to offer open foundation models close to the best proprietary LLMs and adaptable to specialized uses.",
+      "description": "Nvidia plans to develop its own leading AI models while retaining ownership of its hardware infrastructure to rent it to customers. The company wants to offer open foundation models close to the best proprietary LLMs and adaptable to specialized uses.",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
       "sources": [
         "TLDR"
@@ -573,8 +547,8 @@
     },
     {
       "id": "g10679",
-      "title": "Toward an AI golden age that benefits people today",
-      "description": "Advances in AI could usher in a golden age, but its benefits will depend on the agency given to populations. Progress must be measured by its results, authority must remain with citizens, institutions capable of learning must be built, and collaboration must extend across borders.",
+      "title": "Toward a golden age of AI that benefits people today",
+      "description": "AI progress could usher in a golden age, but its benefits will depend on the agency given to populations. Progress must be measured by its outcomes, authority must remain with citizens, institutions capable of learning must be built, and collaboration must extend across borders.",
       "link": "https://snscratchpad.com/posts/a-golden-age-for-the-living/",
       "sources": [
         "TLDR"
@@ -587,7 +561,7 @@
     {
       "id": "g10680",
       "title": "Interfaces that adapt to users’ cognitive states",
-      "description": "Cognitively adaptive interfaces infer a user’s cognitive mode from behavioral signals in the browser and adapt the interface with the help of AI. They are particularly suited to complex web applications where users switch between casual browsing and careful verification.",
+      "description": "Cognitively adaptive interfaces infer a user’s cognitive mode from behavioral signals in the browser and adapt the interface with the help of AI. They are best suited to complex web applications where users alternate between informal browsing and careful verification.",
       "link": "https://blog.mgechev.com/2026/12/23/cognitive-adaptive-ui-system1-system2/",
       "sources": [
         "TLDR"
@@ -600,7 +574,7 @@
     {
       "id": "g10681",
       "title": "Why companies must continue hiring human engineers",
-      "description": "Despite their capabilities, large language models are not ready to fully replace human engineers. They remain unreliable at finding new ideas and can exhibit strange behaviors that risk escalating without expert supervision.",
+      "description": "Despite their capabilities, large language models are not ready to fully replace human engineers. They remain unreliable at finding new ideas and can exhibit strange behaviors that may intensify without expert supervision.",
       "link": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
       "sources": [
         "TLDR"
@@ -613,7 +587,7 @@
     {
       "id": "g10682",
       "title": "Traditional software may be close to collapse",
-      "description": "Traditional software may be on the verge of collapse, with creative projects such as games constituting one of the last bastions. Companies must avoid exposing their projects too much, as competitors are using AI to analyze existing products and guide their own.",
+      "description": "Traditional software may be on the verge of collapse, with creative projects such as games forming one of the last strongholds. Companies must avoid exposing their projects too much, as competitors are using AI to analyze existing products and guide their own.",
       "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
       "sources": [
         "TLDR"
@@ -625,8 +599,8 @@
     },
     {
       "id": "g10683",
-      "title": "Slowing down can foster learning and exploration",
-      "description": "The most fruitful periods of a person’s life may come from slowing down to learn about subjects with no immediate benefit. Once a decision has been made, you should move quickly, but take your time between the different stages of your life.",
+      "title": "Slowing down can support learning and exploration",
+      "description": "The most fruitful periods of a person’s life may come from slowing down to learn about subjects with no immediate benefit. Once a decision has been made, move quickly—but take your time between the different stages of life.",
       "link": "https://www.il.moi/going-slow-vs-going-fast/",
       "sources": [
         "TLDR"
@@ -651,8 +625,8 @@
     },
     {
       "id": "g10685",
-      "title": "Changes in the software industry will leave some engineers behind",
-      "description": "Profound changes are underway in the software industry, and some people will not keep up with the profession’s evolution in this direction.",
+      "title": "Transformations in the software industry will leave some engineers behind",
+      "description": "Profound changes are underway in the software industry, and some people will not keep up with the evolution of the engineering profession in this direction.",
       "link": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
       "sources": [
         "TLDR"
@@ -677,7 +651,7 @@
     },
     {
       "id": "g10687",
-      "title": "Living by your own standards rather than those of others",
+      "title": "Live by your own standards rather than those of others",
       "description": "The article recommends living according to your own standards rather than evaluating your life based on other people’s opinions.",
       "link": "https://threadreaderapp.com/thread/2136994379936256395.html",
       "sources": [
@@ -691,7 +665,7 @@
     {
       "id": "g10688",
       "title": "AI is turning indie hacking into a race to monetize",
-      "description": "Indie hacking today often consists of spotting a trend and extracting as much money as possible before AI destroys the category. Successful hackers are those willing to use AI to produce more low-quality content.",
+      "description": "Indie hacking today often involves spotting a trend and extracting as much money as possible before AI destroys the category. Successful hackers are those willing to use AI to produce more low-quality content.",
       "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
       "sources": [
         "TLDR"
@@ -1191,162 +1165,6 @@
         "Vision IA"
       ],
       "received_at": "2026-12-28T09:26+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10609",
-      "title": "An AI-powered collar monitors dogs’ health",
-      "description": "A connected collar tracks heart rate, scratching, licking, and drinking breaks, among other things. Its chatbot can help interpret unusual behaviors.",
-      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10610",
-      "title": "AI threatens entry-level jobs and transforms managers’ roles",
-      "description": "Companies are assessing whether AI could eliminate layers of management. Several cited studies link the adoption of Copilot and exposure to AI to declines in hiring and employment among young workers.",
-      "link": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10611",
-      "title": "Sam Altman proposes limiting the intelligence gap between AI and humans",
-      "description": "Sam Altman proposed creating a federal agency that could eventually limit AI’s level of intelligence relative to that of humans.",
-      "link": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10526",
-      "title": "Dutch court bans sales of Meta’s smart glasses",
-      "description": "A Dutch court banned the sale of Meta’s smart glasses and prevented the company from training its AI on recordings of Dutch residents.",
-      "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10613",
-      "title": "Ideogram Layerize turns flattened images into editable layers",
-      "description": "Ideogram Layerize breaks a single image into editable layers, allowing users to modify text, move objects, or replace the background.",
-      "link": "https://ideogram.ai/models/ideogram-4.6-layerize/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10073",
-      "title": "Singapore prepares charges against Nvidia customer Megaspeed",
-      "description": "Singapore has become the first country to schedule criminal charges against Megaspeed, an Nvidia customer at the center of an international chip-smuggling investigation.",
-      "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10617",
-      "title": "72% of students say creating an AI agent helps them understand its limitations",
-      "description": "Researchers at the University of Toronto found that 72% of surveyed students felt that building their own AI agents helped them understand AI’s limitations.",
-      "link": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.2012934/full",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10618",
-      "title": "A test detects meaning changes concealed by AI rephrasing",
-      "description": "A researcher developed a test capable of detecting when an AI changes the meaning of a sentence, even when its wording remains nearly identical.",
-      "link": "https://techxplore.com/news/2026-12-logic-ai-responses.html",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10451",
-      "title": "Epoch AI predicts a computer-based model will rival Claude Fable 5 in 2027",
-      "description": "Epoch AI estimates that an AI running on a laptop could match Claude Fable 5’s overall performance on benchmarks by mid-2027.",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTfsTJhGJWCLKnE0b8wYfXazavAnXAWoHXcP1nO2Wai4Kri36KDgCKobLtSMfCNZqYlW08LyLRSN-JCBD8MK8RUoE-_itwXr9k6V4m25hDyHguDnHtpfTt2Hm3wZkt4jvMGaAidZfLcGqGl3I86EbZNmIeE85ut-aa9ki0rUHzgatUJvQa4wUTPD3M_tRoPYzsZplsdqTG2c2FZcMtDcpa9nzct_hGKDiIjyKIaTUMKFVqGQqkH9mSAdc9N0ciu2iX5ObAwFiUgnUAoKiGAiupRF37gOCwHHLAKmV3KcgwJEu8YyjQPQjQ0eWSbmf0LQBsDB8PBUmPFIJqRNZPbbE4S23BVU_AaIJMld-G1HRIJ-2MfT1Xd-Dlch-ApHviAlPlr8s9cp40BM_jsxTqvDR0rfTT9QzUr6SFBLeuuhEFDxPu2ZY1cwI2AXjHumDjHwzv3BgMA4QGzwhKSNr4U3R0WCX_gXjE12llQbWfc1vVbuj3wVUcwT6xGBwRK0DPgJWBFIaGFrtmRmbgD5pdsn2g9SWnVnLp1pvdWJyyeojSOC6zmeNT5VUc4S_7zxkrAqQvy0jORzu9bYHUv2mdd1keEPSs88LNzi3qJzb8tjiBOXvVw6Nd-deNQ_wFZjJmIU3XN8ReZnb79MLi-xjgbgjjBrWv-kqrS_n-tlLEYtZOcIvuGvK2w_lvMO0RjaBiOFyq2to0jSNSrnrr0BkPyoblmqIGL7OxkFz65vDtN-yyO0uiCUjBs5u0VKXDqIwkVZXKg/4wx/RJuqPIfoRc6VGbuTtZU2Iw/h31/h001.vSHcyi_GL6VmLFon9a8PQDU_iGJ_BADCMXHu0Edqccc",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10621",
-      "title": "Two hundred agents build a language model without training",
-      "description": "A group of 200 agents built a language model without training it, in just 73 hours.",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtbDyaAkpHq3Q1LBamkAPlTcNgpEmJP78W2IKrHNoIc1EiOZHQC_G68AwZioRk_q4DZAiqQt23zLMY8oJjC_qSp-4RC4LV-7TalCctW8yoHQcmL2KMyaAcxH75_zpJDMJilxfKizlo-tQmAru9KPX-UWm6yn9Nq8hCZRq1Io3XsN8wFUnjgaQNTKOvgLrODXPsNKjT9UfiorL2KvZqX2YKqfRG4m_tsz-GgnKj9F5B05h3q3DQP6kIss67PZdaf_llIZkP5P8VeGltsESfpnZ6bdpBZ-1pA0aDlreptiH6jdGgqIMSKpAidiXWRUpzfx6jJu4hwKNFyJSGbeGklTUQXrnjRSjxrXYqNsxnl5dIrsIKjclIjvlUaYXhmQ_-odWSjwBuaAP_4HWmtIIE3eHkdkVHg0yuCDa3tFrY8VWBiWmjhxmL4OsZ8vONoUTfQx5x_WH2y-s5t_9uFlCKUDvGltm4v5H_TIQAaQcmZoRMB8OmjvfL8yAvl1zy1pYRfKw8jPPK7PljA2DE5KChQbDjRQgrF_wQuoshj8Qov5xUW0pM-syB_GaofjcvSgGOpqgrk3lldktfcIFJK3A-f9o1t4Kvr4Ex-d0a5vGBkigsXo7RrE3F8Ivs5yC18a_VhF20xIepm00fRwVscDu4hqIrt_99Tw1Lmnz6NuBmWqYWNE_enjhrOnrgSW58t8goLRnieItWZgYrUJwRLBsf9MFjF5_IZXRzeX-e4VFhVW12WE4osJLoIM-nUN8DuehsEsuZQ/4wx/RJuqPIfoRc6VGbuTtZU2Iw/h32/h001.N0LQnaD-NVvCg14xJFn2ekc2RJIHWY0LlAFOAenMWkg",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10622",
-      "title": "Intel secures Chinese commitments for more than two million AI chips",
-      "description": "Intel secured purchase commitments from Chinese technology companies for more than two million AI chips, with a potential value exceeding $20 billion.",
-      "link": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10456",
-      "title": "California nurses demand the right to refuse AI tools",
-      "description": "Thousands of California nurses went on strike to obtain the right to refuse AI tools they considered dangerous.",
-      "link": "https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-27T19:37+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
