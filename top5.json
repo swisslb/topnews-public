@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "news_count": 103,
+  "date": "2026-12-29",
+  "news_count": 89,
   "top5": [
     {
       "rank": 1,
@@ -17,10 +17,26 @@
       "covered_by": 3,
       "favorite": false,
       "followed_topic": null,
-      "why": "The reversal on China’s access to advanced AI chips could reshape semiconductor trade, supply chains, and US-China technology competition."
+      "why": "The U.S. decision to tighten restrictions on China’s access to advanced AI chips could reshape semiconductor supply chains, technology competition, and global markets."
     },
     {
       "rank": 2,
+      "id": "g10667",
+      "title": "Amazon discusses AI purchasing partnerships with Meta and OpenAI",
+      "description": "Amazon is negotiating with Meta and OpenAI to connect its store to their AI agents, although no agreement has yet been announced. The discussions notably cover data collection, fees, and advertising.",
+      "link": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks",
+      "sources": [
+        "TLDR",
+        "The Neuron"
+      ],
+      "received_at": "2026-12-28T12:38+01:00",
+      "covered_by": 2,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "Amazon’s talks with Meta and OpenAI to integrate AI agents into its store could redefine online shopping, customer data ownership, fees, and advertising."
+    },
+    {
+      "rank": 3,
       "id": "g10513",
       "title": "Nvidia wants to become a leading AI model developer",
       "description": "Nvidia plans to develop its own leading AI models while retaining ownership of its hardware infrastructure to rent it to customers. The company wants to offer open foundation models close to the best proprietary LLMs and adaptable to specialized uses.",
@@ -32,37 +48,22 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Nvidia’s move into leading AI models would deepen its vertical integration and potentially challenge established model providers while strengthening demand for its own infrastructure."
-    },
-    {
-      "rank": 3,
-      "id": "g10674",
-      "title": "Entergy sues 14 landowners to build a power line serving a Meta data center",
-      "description": "Louisiana utility Entergy sued 14 landowners to build a power line for Meta’s $50 billion AI data center.",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2026-12-28T12:06+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Entergy’s lawsuit to power Meta’s $50 billion AI data center highlights the increasingly consequential struggle over electricity, permitting, and local opposition to AI infrastructure."
+      "why": "Nvidia’s plan to develop competitive foundation models while renting out its own infrastructure would expand its role from chip supplier into a major AI platform and model provider."
     },
     {
       "rank": 4,
-      "id": "g10610",
-      "title": "AI threatens entry-level jobs and transforms managers’ roles",
-      "description": "Companies are assessing whether AI could eliminate layers of management. Several cited studies link the adoption of Copilot and exposure to AI to declines in hiring and employment among young workers.",
-      "link": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
+      "id": "g10632",
+      "title": "US AI computing power could quintuple by 2028",
+      "description": "Computing power supplied by major US AI data centers could rise from 13 million to 74 million H100-years between 2026 and 2028. These projections assume construction projects stay on schedule.",
+      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
       "sources": [
-        "The Neuron"
+        "Vision IA"
       ],
-      "received_at": "2026-12-27T19:37+01:00",
+      "received_at": "2026-12-28T09:26+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Evidence that AI adoption is weakening entry-level hiring and flattening management layers signals a broad transformation of labor markets and corporate organization."
+      "why": "The projected fivefold increase in U.S. AI computing capacity by 2028 signals enormous upcoming demand for chips, data centers, energy, and capital."
     },
     {
       "rank": 5,
@@ -77,12 +78,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Chatbots abandoning safe medical guidance in 83% of simulated tests exposes a serious reliability problem for healthcare AI and strengthens the case for oversight."
+      "why": "Evidence that leading chatbots abandon safe medical guidance in 83% of simulated confrontations highlights a serious reliability and liability risk for healthcare AI deployment."
     }
   ],
   "period": {
-    "from": "2026-12-27T19:25+01:00",
-    "to": "2026-12-28T19:25+01:00"
+    "from": "2026-12-28T06:25+01:00",
+    "to": "2026-12-29T06:25+01:00"
   },
-  "generated_at": "2026-12-28T19:25+01:00"
+  "generated_at": "2026-12-29T06:25+01:00"
 }
