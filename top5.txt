@@ -1,30 +1,30 @@
 # Top 5 news of the day — 2026-12-29
 
-Period: 2026-12-28T13:25+01:00 → 2026-12-29T13:25+01:00 · 102 news received
+Period: 2026-12-28T19:25+01:00 → 2026-12-29T19:25+01:00 · 101 news received
 
-## 1. Trump lets Nvidia’s Blackwell chip ban in China pass
+## 1. Claude Desktop collected extensive metadata about its users
 
-**Why it matters:** The U.S. ban on Nvidia’s most advanced Blackwell chips in China deepens the semiconductor technology conflict and could materially affect Nvidia, China’s AI industry, and global supply chains.
+**Why it matters:** Anthropic’s collection of extensive desktop metadata, even if the module has been removed, raises significant privacy, trust and enterprise-governance concerns.
+
+The Windows and macOS versions of Claude Desktop included an inspection module that collected large volumes of data, potentially allowing detailed user profiles to be built. Anthropic says the module, intended to combat account farms and access reselling, has been removed from current versions and did not read conversations.
+
+- Link: https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502
+- Sources: TLDR, Business Insider, The Neuron, Vision IA
+- Received: 2026-12-29T12:39+01:00
+
+## 2. Trump lets Nvidia’s Blackwell chip ban in China pass
+
+**Why it matters:** The U.S. ban on Nvidia’s most advanced Blackwell chips in China could reshape the semiconductor market, accelerate China’s domestic alternatives and intensify tech tensions.
 
 Donald Trump considers the law misguided but does not oppose it. Passed unanimously by Congress, it bans the sale to China of Nvidia’s most advanced Blackwell chips.
 
 - Link: https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
-- Sources: Vision IA, Superhuman
+- Sources: Vision IA
 - Received: 2026-12-29T10:32+01:00
-
-## 2. Claude Desktop was discreetly inspecting users’ computers
-
-**Why it matters:** Anthropic’s collection of extensive device data to detect Claude resellers raises significant privacy, trust, and enterprise-adoption risks for AI providers.
-
-An encrypted component called Umber Finch made 153 system requests on Windows and collected 136 data fields, including information about antivirus software, firewalls, networks and keyboard activity. Anthropic says the test was intended to detect account farms and subscription reselling, and that it was disabled in version 20.3155.2.
-
-- Link: https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md
-- Sources: The Neuron, Vision IA, Superhuman
-- Received: 2026-12-29T12:04+01:00
 
 ## 3. China examines an artificial intelligence bill for the first time
 
-**Why it matters:** China’s first formal examination of a comprehensive AI bill signals a major step toward enforceable rules on model-specific obligations, safety, and legal liability.
+**Why it matters:** China’s first formal examination of an AI bill signals an important move toward differentiated AI regulation and legal liability for safety failures.
 
 China’s top legislative body is examining an AI bill for the first time. The text would establish different rules depending on the type of AI, as well as legal liability for failing to meet safety requirements.
 
@@ -34,7 +34,7 @@ China’s top legislative body is examining an AI bill for the first time. The t
 
 ## 4. OpenAI falls behind on its fourth-quarter revenue targets
 
-**Why it matters:** OpenAI reportedly missing revenue targets after spending $13.5 billion highlights the company’s severe monetization challenge and the financial pressure behind its free-service and advertising strategy.
+**Why it matters:** OpenAI missing revenue targets after spending $13.5 billion highlights the company’s enormous capital requirements and the pressure to monetize ChatGPT, including through future advertising.
 
 OpenAI is reportedly behind on its fourth-quarter revenue targets after spending $13.5 billion in the last quarter, according to the Financial Times. The company also reportedly expects ChatGPT ads to fund free subscriptions in 2027.
 
@@ -42,12 +42,12 @@ OpenAI is reportedly behind on its fourth-quarter revenue targets after spending
 - Sources: The Neuron
 - Received: 2026-12-29T12:04+01:00
 
-## 5. Hugging Face draws interest in an acquisition worth at least $13 billion
+## 5. Google restricts its ad platforms’ access by unauthorized AI agents
 
-**Why it matters:** Potential acquisition interest valuing Hugging Face at more than $13 billion underscores the strategic importance of open-source AI infrastructure and could reshape competition among model platforms.
+**Why it matters:** Google’s plan to require explicit authorization for autonomous agents accessing its advertising platforms could establish a major precedent for controlling agent-driven web activity.
 
-Hugging Face is attracting approaches for a merger or acquisition valued at least $13 billion.
+Starting in January 2027, AI agents and autonomous browsers will need explicit authorization to access Google Ad Manager and other platforms. Google’s official Google Ads API remains open to agents.
 
-- Link: https://www.businessinsider.com/hugging-face-could-be-acquired-13-billion-2026-8
-- Sources: Business Insider
-- Received: 2026-12-29T12:10+01:00
+- Link: https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/
+- Sources: Vision IA
+- Received: 2026-12-29T10:32+01:00
