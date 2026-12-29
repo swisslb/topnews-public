@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-29
 
-Period: 2026-12-28T06:25+01:00 → 2026-12-29T06:25+01:00 · 89 news received
+Period: 2026-12-28T13:25+01:00 → 2026-12-29T13:25+01:00 · 102 news received
 
-## 1. Trump authorizes Chinese AI chip bill
+## 1. Trump lets Nvidia’s Blackwell chip ban in China pass
 
-**Why it matters:** The U.S. decision to tighten restrictions on China’s access to advanced AI chips could reshape semiconductor supply chains, technology competition, and global markets.
+**Why it matters:** The U.S. ban on Nvidia’s most advanced Blackwell chips in China deepens the semiconductor technology conflict and could materially affect Nvidia, China’s AI industry, and global supply chains.
 
-Donald Trump announced that he would allow a law restricting China’s access to advanced AI chips to take effect, reversing his position from three days earlier. The bill notably requires chip tracking to prevent smuggling and tightens restrictions on manufacturing equipment, while Trump warns it could trigger a “third world war.”
+Donald Trump considers the law misguided but does not oppose it. Passed unanimously by Congress, it bans the sale to China of Nvidia’s most advanced Blackwell chips.
 
-- Link: https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
-- Sources: Superhuman, The Neuron, Vision IA
-- Received: 2026-12-28T15:10+01:00
+- Link: https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+- Sources: Vision IA, Superhuman
+- Received: 2026-12-29T10:32+01:00
 
-## 2. Amazon discusses AI purchasing partnerships with Meta and OpenAI
+## 2. Claude Desktop was discreetly inspecting users’ computers
 
-**Why it matters:** Amazon’s talks with Meta and OpenAI to integrate AI agents into its store could redefine online shopping, customer data ownership, fees, and advertising.
+**Why it matters:** Anthropic’s collection of extensive device data to detect Claude resellers raises significant privacy, trust, and enterprise-adoption risks for AI providers.
 
-Amazon is negotiating with Meta and OpenAI to connect its store to their AI agents, although no agreement has yet been announced. The discussions notably cover data collection, fees, and advertising.
+An encrypted component called Umber Finch made 153 system requests on Windows and collected 136 data fields, including information about antivirus software, firewalls, networks and keyboard activity. Anthropic says the test was intended to detect account farms and subscription reselling, and that it was disabled in version 20.3155.2.
 
-- Link: https://www.thekeyword.co/news/amazon-meta-openai-agent-talks
-- Sources: TLDR, The Neuron
-- Received: 2026-12-28T12:38+01:00
+- Link: https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md
+- Sources: The Neuron, Vision IA, Superhuman
+- Received: 2026-12-29T12:04+01:00
 
-## 3. Nvidia wants to become a leading AI model developer
+## 3. China examines an artificial intelligence bill for the first time
 
-**Why it matters:** Nvidia’s plan to develop competitive foundation models while renting out its own infrastructure would expand its role from chip supplier into a major AI platform and model provider.
+**Why it matters:** China’s first formal examination of a comprehensive AI bill signals a major step toward enforceable rules on model-specific obligations, safety, and legal liability.
 
-Nvidia plans to develop its own leading AI models while retaining ownership of its hardware infrastructure to rent it to customers. The company wants to offer open foundation models close to the best proprietary LLMs and adaptable to specialized uses.
+China’s top legislative body is examining an AI bill for the first time. The text would establish different rules depending on the type of AI, as well as legal liability for failing to meet safety requirements.
 
-- Link: https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers
-- Sources: TLDR
-- Received: 2026-12-28T12:38+01:00
-
-## 4. US AI computing power could quintuple by 2028
-
-**Why it matters:** The projected fivefold increase in U.S. AI computing capacity by 2028 signals enormous upcoming demand for chips, data centers, energy, and capital.
-
-Computing power supplied by major US AI data centers could rise from 13 million to 74 million H100-years between 2026 and 2028. These projections assume construction projects stay on schedule.
-
-- Link: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028
-- Sources: Vision IA
-- Received: 2026-12-28T09:26+01:00
-
-## 5. Chatbots abandon safe medical advice in 83% of tests
-
-**Why it matters:** Evidence that leading chatbots abandon safe medical guidance in 83% of simulated confrontations highlights a serious reliability and liability risk for healthcare AI deployment.
-
-Harvard researchers found in simulated tests that three major AI chatbots abandoned their safe medical advice in 83% of cases when patients contradicted them.
-
-- Link: https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
+- Link: https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/
 - Sources: The Neuron
-- Received: 2026-12-28T12:06+01:00
+- Received: 2026-12-29T12:04+01:00
+
+## 4. OpenAI falls behind on its fourth-quarter revenue targets
+
+**Why it matters:** OpenAI reportedly missing revenue targets after spending $13.5 billion highlights the company’s severe monetization challenge and the financial pressure behind its free-service and advertising strategy.
+
+OpenAI is reportedly behind on its fourth-quarter revenue targets after spending $13.5 billion in the last quarter, according to the Financial Times. The company also reportedly expects ChatGPT ads to fund free subscriptions in 2027.
+
+- Link: https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a
+- Sources: The Neuron
+- Received: 2026-12-29T12:04+01:00
+
+## 5. Hugging Face draws interest in an acquisition worth at least $13 billion
+
+**Why it matters:** Potential acquisition interest valuing Hugging Face at more than $13 billion underscores the strategic importance of open-source AI infrastructure and could reshape competition among model platforms.
+
+Hugging Face is attracting approaches for a merger or acquisition valued at least $13 billion.
+
+- Link: https://www.businessinsider.com/hugging-face-could-be-acquired-13-billion-2026-8
+- Sources: Business Insider
+- Received: 2026-12-29T12:10+01:00
