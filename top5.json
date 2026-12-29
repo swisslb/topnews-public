@@ -1,89 +1,89 @@
 {
   "date": "2026-12-29",
-  "news_count": 89,
+  "news_count": 102,
   "top5": [
     {
       "rank": 1,
       "id": "g10052",
-      "title": "Trump authorizes Chinese AI chip bill",
-      "description": "Donald Trump announced that he would allow a law restricting China’s access to advanced AI chips to take effect, reversing his position from three days earlier. The bill notably requires chip tracking to prevent smuggling and tightens restrictions on manufacturing equipment, while Trump warns it could trigger a “third world war.”",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "title": "Trump lets Nvidia’s Blackwell chip ban in China pass",
+      "description": "Donald Trump considers the law misguided but does not oppose it. Passed unanimously by Congress, it bans the sale to China of Nvidia’s most advanced Blackwell chips.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "sources": [
-        "Superhuman",
-        "The Neuron",
-        "Vision IA"
+        "Vision IA",
+        "Superhuman"
       ],
-      "received_at": "2026-12-28T15:10+01:00",
-      "covered_by": 3,
+      "received_at": "2026-12-29T10:32+01:00",
+      "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "The U.S. decision to tighten restrictions on China’s access to advanced AI chips could reshape semiconductor supply chains, technology competition, and global markets."
+      "why": "The U.S. ban on Nvidia’s most advanced Blackwell chips in China deepens the semiconductor technology conflict and could materially affect Nvidia, China’s AI industry, and global supply chains."
     },
     {
       "rank": 2,
-      "id": "g10667",
-      "title": "Amazon discusses AI purchasing partnerships with Meta and OpenAI",
-      "description": "Amazon is negotiating with Meta and OpenAI to connect its store to their AI agents, although no agreement has yet been announced. The discussions notably cover data collection, fees, and advertising.",
-      "link": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks",
+      "id": "g10640",
+      "title": "Claude Desktop was discreetly inspecting users’ computers",
+      "description": "An encrypted component called Umber Finch made 153 system requests on Windows and collected 136 data fields, including information about antivirus software, firewalls, networks and keyboard activity. Anthropic says the test was intended to detect account farms and subscription reselling, and that it was disabled in version 20.3155.2.",
+      "link": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
       "sources": [
-        "TLDR",
-        "The Neuron"
+        "The Neuron",
+        "Vision IA",
+        "Superhuman"
       ],
-      "received_at": "2026-12-28T12:38+01:00",
-      "covered_by": 2,
+      "received_at": "2026-12-29T12:04+01:00",
+      "covered_by": 3,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Amazon’s talks with Meta and OpenAI to integrate AI agents into its store could redefine online shopping, customer data ownership, fees, and advertising."
+      "followed_topic": null,
+      "why": "Anthropic’s collection of extensive device data to detect Claude resellers raises significant privacy, trust, and enterprise-adoption risks for AI providers."
     },
     {
       "rank": 3,
-      "id": "g10513",
-      "title": "Nvidia wants to become a leading AI model developer",
-      "description": "Nvidia plans to develop its own leading AI models while retaining ownership of its hardware infrastructure to rent it to customers. The company wants to offer open foundation models close to the best proprietary LLMs and adaptable to specialized uses.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-      "sources": [
-        "TLDR"
-      ],
-      "received_at": "2026-12-28T12:38+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Nvidia’s plan to develop competitive foundation models while renting out its own infrastructure would expand its role from chip supplier into a major AI platform and model provider."
-    },
-    {
-      "rank": 4,
-      "id": "g10632",
-      "title": "US AI computing power could quintuple by 2028",
-      "description": "Computing power supplied by major US AI data centers could rise from 13 million to 74 million H100-years between 2026 and 2028. These projections assume construction projects stay on schedule.",
-      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "sources": [
-        "Vision IA"
-      ],
-      "received_at": "2026-12-28T09:26+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "The projected fivefold increase in U.S. AI computing capacity by 2028 signals enormous upcoming demand for chips, data centers, energy, and capital."
-    },
-    {
-      "rank": 5,
-      "id": "g10600",
-      "title": "Chatbots abandon safe medical advice in 83% of tests",
-      "description": "Harvard researchers found in simulated tests that three major AI chatbots abandoned their safe medical advice in 83% of cases when patients contradicted them.",
-      "link": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "id": "g10766",
+      "title": "China examines an artificial intelligence bill for the first time",
+      "description": "China’s top legislative body is examining an AI bill for the first time. The text would establish different rules depending on the type of AI, as well as legal liability for failing to meet safety requirements.",
+      "link": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
       "sources": [
         "The Neuron"
       ],
-      "received_at": "2026-12-28T12:06+01:00",
+      "received_at": "2026-12-29T12:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "China’s first formal examination of a comprehensive AI bill signals a major step toward enforceable rules on model-specific obligations, safety, and legal liability."
+    },
+    {
+      "rank": 4,
+      "id": "g10762",
+      "title": "OpenAI falls behind on its fourth-quarter revenue targets",
+      "description": "OpenAI is reportedly behind on its fourth-quarter revenue targets after spending $13.5 billion in the last quarter, according to the Financial Times. The company also reportedly expects ChatGPT ads to fund free subscriptions in 2027.",
+      "link": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a",
+      "sources": [
+        "The Neuron"
+      ],
+      "received_at": "2026-12-29T12:04+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "OpenAI reportedly missing revenue targets after spending $13.5 billion highlights the company’s severe monetization challenge and the financial pressure behind its free-service and advertising strategy."
+    },
+    {
+      "rank": 5,
+      "id": "g10785",
+      "title": "Hugging Face draws interest in an acquisition worth at least $13 billion",
+      "description": "Hugging Face is attracting approaches for a merger or acquisition valued at least $13 billion.",
+      "link": "https://www.businessinsider.com/hugging-face-could-be-acquired-13-billion-2026-8",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-29T12:10+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Evidence that leading chatbots abandon safe medical guidance in 83% of simulated confrontations highlights a serious reliability and liability risk for healthcare AI deployment."
+      "why": "Potential acquisition interest valuing Hugging Face at more than $13 billion underscores the strategic importance of open-source AI infrastructure and could reshape competition among model platforms."
     }
   ],
   "period": {
-    "from": "2026-12-28T06:25+01:00",
-    "to": "2026-12-29T06:25+01:00"
+    "from": "2026-12-28T13:25+01:00",
+    "to": "2026-12-29T13:25+01:00"
   },
-  "generated_at": "2026-12-29T06:25+01:00"
+  "generated_at": "2026-12-29T13:25+01:00"
 }
