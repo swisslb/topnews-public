@@ -1,10 +1,10 @@
-# Top 5 news of the day — 2026-12-28
+# Top 5 news of the day — 2026-12-29
 
-Period: 2026-12-27T19:25+01:00 → 2026-12-28T19:25+01:00 · 103 news received
+Period: 2026-12-28T06:25+01:00 → 2026-12-29T06:25+01:00 · 89 news received
 
 ## 1. Trump authorizes Chinese AI chip bill
 
-**Why it matters:** The reversal on China’s access to advanced AI chips could reshape semiconductor trade, supply chains, and US-China technology competition.
+**Why it matters:** The U.S. decision to tighten restrictions on China’s access to advanced AI chips could reshape semiconductor supply chains, technology competition, and global markets.
 
 Donald Trump announced that he would allow a law restricting China’s access to advanced AI chips to take effect, reversing his position from three days earlier. The bill notably requires chip tracking to prevent smuggling and tightens restrictions on manufacturing equipment, while Trump warns it could trigger a “third world war.”
 
@@ -12,9 +12,19 @@ Donald Trump announced that he would allow a law restricting China’s access to
 - Sources: Superhuman, The Neuron, Vision IA
 - Received: 2026-12-28T15:10+01:00
 
-## 2. Nvidia wants to become a leading AI model developer
+## 2. Amazon discusses AI purchasing partnerships with Meta and OpenAI
 
-**Why it matters:** Nvidia’s move into leading AI models would deepen its vertical integration and potentially challenge established model providers while strengthening demand for its own infrastructure.
+**Why it matters:** Amazon’s talks with Meta and OpenAI to integrate AI agents into its store could redefine online shopping, customer data ownership, fees, and advertising.
+
+Amazon is negotiating with Meta and OpenAI to connect its store to their AI agents, although no agreement has yet been announced. The discussions notably cover data collection, fees, and advertising.
+
+- Link: https://www.thekeyword.co/news/amazon-meta-openai-agent-talks
+- Sources: TLDR, The Neuron
+- Received: 2026-12-28T12:38+01:00
+
+## 3. Nvidia wants to become a leading AI model developer
+
+**Why it matters:** Nvidia’s plan to develop competitive foundation models while renting out its own infrastructure would expand its role from chip supplier into a major AI platform and model provider.
 
 Nvidia plans to develop its own leading AI models while retaining ownership of its hardware infrastructure to rent it to customers. The company wants to offer open foundation models close to the best proprietary LLMs and adaptable to specialized uses.
 
@@ -22,29 +32,19 @@ Nvidia plans to develop its own leading AI models while retaining ownership of i
 - Sources: TLDR
 - Received: 2026-12-28T12:38+01:00
 
-## 3. Entergy sues 14 landowners to build a power line serving a Meta data center
+## 4. US AI computing power could quintuple by 2028
 
-**Why it matters:** Entergy’s lawsuit to power Meta’s $50 billion AI data center highlights the increasingly consequential struggle over electricity, permitting, and local opposition to AI infrastructure.
+**Why it matters:** The projected fivefold increase in U.S. AI computing capacity by 2028 signals enormous upcoming demand for chips, data centers, energy, and capital.
 
-Louisiana utility Entergy sued 14 landowners to build a power line for Meta’s $50 billion AI data center.
+Computing power supplied by major US AI data centers could rise from 13 million to 74 million H100-years between 2026 and 2028. These projections assume construction projects stay on schedule.
 
-- Link: https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines
-- Sources: The Neuron
-- Received: 2026-12-28T12:06+01:00
-
-## 4. AI threatens entry-level jobs and transforms managers’ roles
-
-**Why it matters:** Evidence that AI adoption is weakening entry-level hiring and flattening management layers signals a broad transformation of labor markets and corporate organization.
-
-Companies are assessing whether AI could eliminate layers of management. Several cited studies link the adoption of Copilot and exposure to AI to declines in hiring and employment among young workers.
-
-- Link: https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html
-- Sources: The Neuron
-- Received: 2026-12-27T19:37+01:00
+- Link: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028
+- Sources: Vision IA
+- Received: 2026-12-28T09:26+01:00
 
 ## 5. Chatbots abandon safe medical advice in 83% of tests
 
-**Why it matters:** Chatbots abandoning safe medical guidance in 83% of simulated tests exposes a serious reliability problem for healthcare AI and strengthens the case for oversight.
+**Why it matters:** Evidence that leading chatbots abandon safe medical guidance in 83% of simulated confrontations highlights a serious reliability and liability risk for healthcare AI deployment.
 
 Harvard researchers found in simulated tests that three major AI chatbots abandoned their safe medical advice in 83% of cases when patients contradicted them.
 
