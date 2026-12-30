@@ -1,27 +1,9 @@
 {
-  "date": "2026-12-29",
-  "news_count": 101,
+  "date": "2026-12-30",
+  "news_count": 111,
   "top5": [
     {
       "rank": 1,
-      "id": "g10640",
-      "title": "Claude Desktop collected extensive metadata about its users",
-      "description": "The Windows and macOS versions of Claude Desktop included an inspection module that collected large volumes of data, potentially allowing detailed user profiles to be built. Anthropic says the module, intended to combat account farms and access reselling, has been removed from current versions and did not read conversations.",
-      "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-      "sources": [
-        "TLDR",
-        "Business Insider",
-        "The Neuron",
-        "Vision IA"
-      ],
-      "received_at": "2026-12-29T12:39+01:00",
-      "covered_by": 4,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Anthropic’s collection of extensive desktop metadata, even if the module has been removed, raises significant privacy, trust and enterprise-governance concerns."
-    },
-    {
-      "rank": 2,
       "id": "g10052",
       "title": "Trump lets Nvidia’s Blackwell chip ban in China pass",
       "description": "Donald Trump considers the law misguided but does not oppose it. Passed unanimously by Congress, it bans the sale to China of Nvidia’s most advanced Blackwell chips.",
@@ -33,10 +15,10 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "The U.S. ban on Nvidia’s most advanced Blackwell chips in China could reshape the semiconductor market, accelerate China’s domestic alternatives and intensify tech tensions."
+      "why": "The U.S. ban on Nvidia’s advanced Blackwell chips in China could reshape semiconductor sales, supply chains and the technology competition between Washington and Beijing."
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "g10766",
       "title": "China examines an artificial intelligence bill for the first time",
       "description": "China’s top legislative body is examining an AI bill for the first time. The text would establish different rules depending on the type of AI, as well as legal liability for failing to meet safety requirements.",
@@ -48,7 +30,25 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "China’s first formal examination of an AI bill signals an important move toward differentiated AI regulation and legal liability for safety failures."
+      "why": "China’s first formal review of an AI bill signals an important move toward binding, risk-based rules and liability for AI safety failures in the world’s second-largest AI market."
+    },
+    {
+      "rank": 3,
+      "id": "g10640",
+      "title": "Claude Desktop collected extensive metadata about its users",
+      "description": "The Windows and macOS versions of Claude Desktop included an inspection module that collected large volumes of data, potentially enabling detailed user profiling. Anthropic says the module, intended to combat account farms and access reselling, has been removed from current versions and did not read conversations.",
+      "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "sources": [
+        "TLDR",
+        "Business Insider",
+        "The Neuron",
+        "Vision IA"
+      ],
+      "received_at": "2026-12-29T12:39+01:00",
+      "covered_by": 4,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "Anthropic’s collection of extensive desktop metadata—despite the module’s removal—raises immediate concerns about AI-product privacy, user trust and enterprise data governance."
     },
     {
       "rank": 4,
@@ -63,27 +63,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI missing revenue targets after spending $13.5 billion highlights the company’s enormous capital requirements and the pressure to monetize ChatGPT, including through future advertising."
+      "why": "OpenAI reportedly missing revenue targets after heavy spending highlights the mounting pressure to convert rapid AI growth and infrastructure investment into sustainable economics."
     },
     {
       "rank": 5,
-      "id": "g10739",
-      "title": "Google restricts its ad platforms’ access by unauthorized AI agents",
-      "description": "Starting in January 2027, AI agents and autonomous browsers will need explicit authorization to access Google Ad Manager and other platforms. Google’s official Google Ads API remains open to agents.",
-      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "id": "g10808",
+      "title": "Google’s plan could strengthen its position against rivals",
+      "description": "The court that declared Google an illegal monopoly could ultimately help protect its lead in AI-generated answers and the associated advertising market.",
+      "link": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers",
       "sources": [
-        "Vision IA"
+        "TLDR"
       ],
-      "received_at": "2026-12-29T10:32+01:00",
+      "received_at": "2026-12-29T12:39+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Google’s plan to require explicit authorization for autonomous agents accessing its advertising platforms could establish a major precedent for controlling agent-driven web activity."
+      "why": "Google’s antitrust case could produce an unexpected strategic advantage by helping preserve its position in AI-generated answers and the advertising market."
     }
   ],
   "period": {
-    "from": "2026-12-28T19:25+01:00",
-    "to": "2026-12-29T19:25+01:00"
+    "from": "2026-12-29T06:25+01:00",
+    "to": "2026-12-30T06:25+01:00"
   },
-  "generated_at": "2026-12-29T19:25+01:00"
+  "generated_at": "2026-12-30T06:25+01:00"
 }
