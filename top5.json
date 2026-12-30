@@ -1,87 +1,92 @@
 {
   "date": "2026-12-30",
-  "news_count": 32,
+  "news_count": 100,
   "top5": [
     {
       "rank": 1,
-      "id": "g10073",
-      "title": "Megaspeed charged in Singapore over Nvidia chip scandal",
-      "description": "Singapore has charged Megaspeed with conspiring to illegally transfer servers containing $162 million worth of Nvidia chips. U.S. authorities are also continuing their investigation into possible chip trafficking.",
-      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "id": "g10854",
+      "title": "A Hacker Steals the Code for Two of Google’s Advanced AI Models",
+      "description": "Google revealed that a hacker breached its lab’s testing environment and stole the code for Gemini 4 Hydrogen and Carbon. The company did not specify whether the models’ weights were also stolen, which could allow someone to run a copy outside its control.",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "sources": [
-        "Superhuman"
+        "Superhuman",
+        "TLDR",
+        "The Neuron",
+        "Business Insider",
+        "Vision IA"
       ],
-      "received_at": "2026-12-29T15:09+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-30T15:10+01:00",
+      "covered_by": 5,
       "favorite": false,
       "followed_topic": null,
-      "why": "Singapore’s charges over the alleged illegal transfer of $162 million in Nvidia servers highlight escalating enforcement and geopolitical risks around advanced-chip supply chains."
+      "why": "The theft of code from two advanced Google AI models highlights the growing national-security, competitive, and intellectual-property risks surrounding frontier AI."
     },
     {
       "rank": 2,
-      "id": "g10814",
-      "title": "Revenue figures suggest Anthropic’s lead over OpenAI is overstated",
-      "description": "Anthropic reportedly generated $81 billion in October, compared with roughly $50 billion for OpenAI, but the two companies account differently for sales made through their cloud partners. According to an estimate cited in the email, Anthropic’s revenue would be about $54 billion using a method comparable to OpenAI’s.",
-      "link": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a",
+      "id": "g10875",
+      "title": "Oracle Borrows Up to $15.7 Billion to Buy OpenAI’s Chip",
+      "description": "Oracle is taking on debt to buy Jalapeño, the data-center chip designed by OpenAI, through a loan of up to $15.7 billion. Broadcom, which is developing the chip with OpenAI, is the lender.",
+      "link": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
       "sources": [
-        "Superhuman"
+        "Vision IA"
       ],
-      "received_at": "2026-12-29T15:09+01:00",
+      "received_at": "2026-12-30T11:36+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Conflicting revenue-accounting methods complicate claims about Anthropic’s lead over OpenAI, but the figures underscore the scale and intensity of competition in the AI market."
+      "why": "Oracle’s proposed $15.7 billion borrowing to acquire OpenAI-designed chips signals the enormous financing and infrastructure commitments required to compete in AI."
     },
     {
       "rank": 3,
-      "id": "g10627",
-      "title": "Google DeepMind strengthens protections for its Gemini models",
-      "description": "Google DeepMind has begun adding safeguards to its latest Gemini models to prevent them from providing help to break widely used encryption systems.",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "id": "g10938",
+      "title": "Elon Musk and AI Leaders Summoned to the U.S. Congress",
+      "description": "Elon Musk, Sam Altman, Dario Amodei and Mark Zuckerberg are due at the Capitol on February 9. The hearing comes as the new Democratic majority seeks to strengthen AI oversight, particularly in response to risks to employment and national security.",
+      "link": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/",
       "sources": [
-        "AI Gen Art",
         "Superhuman"
       ],
-      "received_at": "2026-12-29T17:03+01:00",
-      "covered_by": 2,
+      "received_at": "2026-12-30T15:10+01:00",
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Google DeepMind’s safeguards against assistance for breaking widely used encryption systems show major AI labs treating cyber misuse and national-security risks as core product constraints."
+      "why": "The scheduled congressional hearing with Musk, Altman, Amodei, and Zuckerberg could shape the next wave of US AI regulation around employment and national security."
     },
     {
       "rank": 4,
-      "id": "g10833",
-      "title": "Arduino and Edge Impulse usher in a new era for embedded AI",
-      "description": "Arduino launched the VENTUNO Q, a hybrid MPU/MCU capable of running LLMs on-device, along with an App Lab update that directly integrates Edge Impulse.",
-      "link": "https://cMsZf04.na1.hubspotlinks.com/Ctc/W1+113/cMsZf04/VVXwRh2SLktMW6gRMrK2-ZDwBW6rg8CD5Z7zHRN46-8Hq5nXHCW50kH_H6lZ3plW5yFPrs2jxgPqW5zG5Cs8c7rTgW7Wkv4z4xCrJPW978j-T6fyDMVW3LKsWn6SJwCRW7C55Bh4mWpSvW3dhD-r7zZVMvW1zbn892rB_GLW531vMV7jjXVcW9hqzbp5tFgflW8v9fBz5X0-RnW7wt8bp7MYKQ5W5gRRJK2bfWpdVcN3Bn28sByZW6NDnK_25BC3BVwKYW64R1rSzN55C_C4WQMw9W11KXyr42nsZ6W65hmpY1-rFF8W5-7wYq3_Qd8gW3-wr3c1DtFCRW2PsD_X7Qv0MRW3-7PD67-dHM3W83Bb_N7DxV3LVVQgJ395KSWrW7fwp615_MsWBW2W748R86-Dy-W3c6C3B7XcZ91W4Hll3W25LXWtN43z1vDj3S7hW8RMnXS7X10xPN56bqs7w8zj3f3Hkw2j04",
+      "id": "g10640",
+      "title": "Anthropic Confirms Device Control in Claude Apps",
+      "description": "Anthropic confirmed similar device control in Claude’s iOS and Android apps. The company says the test is disabled and the data has been deleted.",
+      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "sources": [
-        "Edge Impulse"
+        "The Neuron",
+        "Business Insider",
+        "Vision IA"
       ],
-      "received_at": "2026-12-29T19:05+01:00",
-      "covered_by": 1,
+      "received_at": "2026-12-30T12:06+01:00",
+      "covered_by": 3,
       "favorite": false,
       "followed_topic": null,
-      "why": "Arduino’s VENTUNO Q and Edge Impulse integration signal that increasingly capable AI inference is moving into embedded devices, expanding the market for on-device intelligence."
+      "why": "Anthropic’s confirmation that Claude apps briefly enabled device control raises important questions about mobile-agent permissions, privacy, and safety controls."
     },
     {
       "rank": 5,
-      "id": "g10825",
-      "title": "OpenAI documents its own version of Skills in ChatGPT",
-      "description": "This resource explains OpenAI’s version of the same concept. The feature is currently available to Business, Enterprise, Healthcare and Edu accounts.",
-      "link": "https://help.openai.com/en/articles/20001066-skills-in-chatgpt",
+      "id": "g10741",
+      "title": "Pentagon Removes CXMT from Its List of Chinese Military-Linked Companies",
+      "description": "The Pentagon removed Chinese memory-chip maker CXMT from its list following a court ruling.",
+      "link": "https://public-inspection.federalregister.gov/2026-26493.pdf",
       "sources": [
-        "Cyber Corsairs"
+        "The Neuron"
       ],
-      "received_at": "2026-12-29T17:16+01:00",
+      "received_at": "2026-12-30T12:06+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI’s Skills feature productizes persistent, reusable instructions for enterprise workflows, potentially improving consistency and reducing repeated prompting across organizations."
+      "followed_topic": null,
+      "why": "The Pentagon’s removal of Chinese memory-chip maker CXMT from its military-linked-company list shows how court decisions can alter US technology restrictions and supply-chain policy."
     }
   ],
   "period": {
-    "from": "2026-12-29T13:25+01:00",
-    "to": "2026-12-30T13:25+01:00"
+    "from": "2026-12-29T19:25+01:00",
+    "to": "2026-12-30T19:25+01:00"
   },
-  "generated_at": "2026-12-30T13:25+01:00"
+  "generated_at": "2026-12-30T19:25+01:00"
 }
