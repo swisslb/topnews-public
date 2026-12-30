@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-30
 
-Period: 2026-12-29T06:25+01:00 → 2026-12-30T06:25+01:00 · 111 news received
+Period: 2026-12-29T13:25+01:00 → 2026-12-30T13:25+01:00 · 32 news received
 
-## 1. Trump lets Nvidia’s Blackwell chip ban in China pass
+## 1. Megaspeed charged in Singapore over Nvidia chip scandal
 
-**Why it matters:** The U.S. ban on Nvidia’s advanced Blackwell chips in China could reshape semiconductor sales, supply chains and the technology competition between Washington and Beijing.
+**Why it matters:** Singapore’s charges over the alleged illegal transfer of $162 million in Nvidia servers highlight escalating enforcement and geopolitical risks around advanced-chip supply chains.
 
-Donald Trump considers the law misguided but does not oppose it. Passed unanimously by Congress, it bans the sale to China of Nvidia’s most advanced Blackwell chips.
+Singapore has charged Megaspeed with conspiring to illegally transfer servers containing $162 million worth of Nvidia chips. U.S. authorities are also continuing their investigation into possible chip trafficking.
 
-- Link: https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
-- Sources: Vision IA
-- Received: 2026-12-29T10:32+01:00
+- Link: https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
+- Sources: Superhuman
+- Received: 2026-12-29T15:09+01:00
 
-## 2. China examines an artificial intelligence bill for the first time
+## 2. Revenue figures suggest Anthropic’s lead over OpenAI is overstated
 
-**Why it matters:** China’s first formal review of an AI bill signals an important move toward binding, risk-based rules and liability for AI safety failures in the world’s second-largest AI market.
+**Why it matters:** Conflicting revenue-accounting methods complicate claims about Anthropic’s lead over OpenAI, but the figures underscore the scale and intensity of competition in the AI market.
 
-China’s top legislative body is examining an AI bill for the first time. The text would establish different rules depending on the type of AI, as well as legal liability for failing to meet safety requirements.
-
-- Link: https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/
-- Sources: The Neuron
-- Received: 2026-12-29T12:04+01:00
-
-## 3. Claude Desktop collected extensive metadata about its users
-
-**Why it matters:** Anthropic’s collection of extensive desktop metadata—despite the module’s removal—raises immediate concerns about AI-product privacy, user trust and enterprise data governance.
-
-The Windows and macOS versions of Claude Desktop included an inspection module that collected large volumes of data, potentially enabling detailed user profiling. Anthropic says the module, intended to combat account farms and access reselling, has been removed from current versions and did not read conversations.
-
-- Link: https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502
-- Sources: TLDR, Business Insider, The Neuron, Vision IA
-- Received: 2026-12-29T12:39+01:00
-
-## 4. OpenAI falls behind on its fourth-quarter revenue targets
-
-**Why it matters:** OpenAI reportedly missing revenue targets after heavy spending highlights the mounting pressure to convert rapid AI growth and infrastructure investment into sustainable economics.
-
-OpenAI is reportedly behind on its fourth-quarter revenue targets after spending $13.5 billion in the last quarter, according to the Financial Times. The company also reportedly expects ChatGPT ads to fund free subscriptions in 2027.
+Anthropic reportedly generated $81 billion in October, compared with roughly $50 billion for OpenAI, but the two companies account differently for sales made through their cloud partners. According to an estimate cited in the email, Anthropic’s revenue would be about $54 billion using a method comparable to OpenAI’s.
 
 - Link: https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a
-- Sources: The Neuron
-- Received: 2026-12-29T12:04+01:00
+- Sources: Superhuman
+- Received: 2026-12-29T15:09+01:00
 
-## 5. Google’s plan could strengthen its position against rivals
+## 3. Google DeepMind strengthens protections for its Gemini models
 
-**Why it matters:** Google’s antitrust case could produce an unexpected strategic advantage by helping preserve its position in AI-generated answers and the advertising market.
+**Why it matters:** Google DeepMind’s safeguards against assistance for breaking widely used encryption systems show major AI labs treating cyber misuse and national-security risks as core product constraints.
 
-The court that declared Google an illegal monopoly could ultimately help protect its lead in AI-generated answers and the associated advertising market.
+Google DeepMind has begun adding safeguards to its latest Gemini models to prevent them from providing help to break widely used encryption systems.
 
-- Link: https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers
-- Sources: TLDR
-- Received: 2026-12-29T12:39+01:00
+- Link: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+- Sources: AI Gen Art, Superhuman
+- Received: 2026-12-29T17:03+01:00
+
+## 4. Arduino and Edge Impulse usher in a new era for embedded AI
+
+**Why it matters:** Arduino’s VENTUNO Q and Edge Impulse integration signal that increasingly capable AI inference is moving into embedded devices, expanding the market for on-device intelligence.
+
+Arduino launched the VENTUNO Q, a hybrid MPU/MCU capable of running LLMs on-device, along with an App Lab update that directly integrates Edge Impulse.
+
+- Link: https://cMsZf04.na1.hubspotlinks.com/Ctc/W1+113/cMsZf04/VVXwRh2SLktMW6gRMrK2-ZDwBW6rg8CD5Z7zHRN46-8Hq5nXHCW50kH_H6lZ3plW5yFPrs2jxgPqW5zG5Cs8c7rTgW7Wkv4z4xCrJPW978j-T6fyDMVW3LKsWn6SJwCRW7C55Bh4mWpSvW3dhD-r7zZVMvW1zbn892rB_GLW531vMV7jjXVcW9hqzbp5tFgflW8v9fBz5X0-RnW7wt8bp7MYKQ5W5gRRJK2bfWpdVcN3Bn28sByZW6NDnK_25BC3BVwKYW64R1rSzN55C_C4WQMw9W11KXyr42nsZ6W65hmpY1-rFF8W5-7wYq3_Qd8gW3-wr3c1DtFCRW2PsD_X7Qv0MRW3-7PD67-dHM3W83Bb_N7DxV3LVVQgJ395KSWrW7fwp615_MsWBW2W748R86-Dy-W3c6C3B7XcZ91W4Hll3W25LXWtN43z1vDj3S7hW8RMnXS7X10xPN56bqs7w8zj3f3Hkw2j04
+- Sources: Edge Impulse
+- Received: 2026-12-29T19:05+01:00
+
+## 5. OpenAI documents its own version of Skills in ChatGPT
+
+**Why it matters:** OpenAI’s Skills feature productizes persistent, reusable instructions for enterprise workflows, potentially improving consistency and reducing repeated prompting across organizations.
+
+This resource explains OpenAI’s version of the same concept. The feature is currently available to Business, Enterprise, Healthcare and Edu accounts.
+
+- Link: https://help.openai.com/en/articles/20001066-skills-in-chatgpt
+- Sources: Cyber Corsairs
+- Received: 2026-12-29T17:16+01:00
