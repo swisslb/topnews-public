@@ -3,52 +3,48 @@
 <channel>
   <title>NewsCenter — Top 5 news of the day — 2026-12-31</title>
   <link>https://newscenter.laurentbischoff.com</link>
-  <description>The five news that matter most today, chosen from Laurent's newsletters. 100 news received.</description>
+  <description>The five news that matter most today, chosen from Laurent's newsletters. 92 news received.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 05:25:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 12:25:00 GMT</lastBuildDate>
   <item>
-    <title>1. A Hacker Steals the Code for Two Advanced AI Models from Google</title>
-    <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-    <guid isPermaLink="false">2026-12-31:g10854</guid>
-    <description>Why it matters: The breach exposes sensitive frontier-model code and raises urgent questions about whether model weights were also compromised, making it a major security risk for Google and the wider AI industry. Google revealed that a hacker breached its lab’s testing environment and stole the code for Gemini 4 Hydrogen and Carbon. The company did not specify whether the models’ weights were also taken, which could allow an uncontrolled copy to be run.</description>
+    <title>1. Elon Musk and AI Leaders Summoned to the U.S. Congress</title>
+    <link>https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/</link>
+    <guid isPermaLink="false">2026-12-31:g10938</guid>
+    <description>Why it matters: The congressional hearing puts the leaders of major AI companies under scrutiny as U.S. policymakers weigh stronger oversight of employment and national-security risks. Elon Musk, Sam Altman, Dario Amodei, and Mark Zuckerberg must appear at the Capitol on February 9. The hearing comes as the new Democratic majority seeks stronger AI oversight, particularly concerning risks to employment and national security.</description>
     <pubDate>Wed, 30 Dec 2026 14:10:00 GMT</pubDate>
     <category>Superhuman</category>
-    <category>TLDR</category>
-    <category>The Neuron</category>
-    <category>Business Insider</category>
-    <category>Vision IA</category>
   </item>
   <item>
-    <title>2. Oracle Borrows Up to $15.7 Billion to Buy OpenAI’s Chip</title>
-    <link>https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips</link>
-    <guid isPermaLink="false">2026-12-31:g10875</guid>
-    <description>Why it matters: Oracle’s loan of up to $15.7 billion to buy OpenAI’s chip highlights the scale of AI infrastructure spending and creates a significant financing and supplier relationship among major players. Oracle is taking on debt to buy Jalapeño, the data-center chip designed by OpenAI, through a loan of up to $15.7 billion. Broadcom, which is developing the chip with OpenAI, is the lender.</description>
-    <pubDate>Wed, 30 Dec 2026 10:36:00 GMT</pubDate>
-    <category>Vision IA</category>
+    <title>2. A Hacker Steals the Code for Two Advanced AI Models from Google</title>
+    <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+    <guid isPermaLink="false">2026-12-31:g10854</guid>
+    <description>Why it matters: The theft of code for two advanced Gemini models highlights a serious security risk to frontier AI development, though it remains unclear whether the model weights were exposed. Google revealed that a hacker breached its lab’s testing environment and stole the code for Gemini 4 Hydrogen and Carbon. The company did not specify whether the models’ weights were also taken, which could allow an uncontrolled copy to be run.</description>
+    <pubDate>Wed, 30 Dec 2026 14:10:00 GMT</pubDate>
+    <category>Superhuman</category>
   </item>
   <item>
-    <title>3. Five tech leaders must testify before the US Congress</title>
-    <link>https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915</link>
-    <guid isPermaLink="false">2026-12-31:g10907</guid>
-    <description>Why it matters: A hearing bringing the leaders of major AI companies before Congress signals that stronger U.S. AI oversight is moving onto the policy agenda. Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei, and Sundar Pichai are scheduled to testify on February 9 before the House Energy and Commerce Committee about AI regulation.</description>
-    <pubDate>Wed, 30 Dec 2026 11:06:00 GMT</pubDate>
+    <title>3. Google plans AI chip production on a scale comparable to Nvidia’s in 2027</title>
+    <link>https://virginiabusiness.com/nvidia-faces-rising-chip-rivals-as-jensen-huang-battles-washington-probes/</link>
+    <guid isPermaLink="false">2026-12-31:g11000</guid>
+    <description>Why it matters: Google’s plan to produce AI chips at a scale approaching Nvidia’s could reshape competition and supply in the strategically important accelerator market. Two people familiar with Google’s plans told Reuters that the company expects its AI chip production volume to approach Nvidia’s in 2027. The chips’ computing power is a separate matter.</description>
+    <pubDate>Thu, 31 Dec 2026 11:05:00 GMT</pubDate>
     <category>The Neuron</category>
   </item>
   <item>
-    <title>4. BYD Offers City Assisted Driving to Three Million Cars</title>
-    <link>https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life/</link>
-    <guid isPermaLink="false">2026-12-31:g10867</guid>
-    <description>Why it matters: BYD’s free assisted-driving rollout to three million cars could accelerate mass-market adoption and intensify competition in automotive software. BYD is rolling out a free, lifetime assisted-driving feature on its entry-level system in China. The system uses cameras, radar and a 7-billion-parameter AI model, but the driver must remain attentive.</description>
-    <pubDate>Wed, 30 Dec 2026 10:36:00 GMT</pubDate>
+    <title>4. Anthropic retains data for 30 days from businesses using Opus 5.6</title>
+    <link>https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/</link>
+    <guid isPermaLink="false">2026-12-31:g10968</guid>
+    <description>Why it matters: Anthropic’s new 30-day default retention for business conversations changes enterprise data-risk assumptions, even for customers who previously had zero-retention terms. With Claude Opus 5.6, requests and responses from business customers are retained for 30 days by default, even if an agreement previously provided for zero retention. Anthropic cites security reasons and says it does not use this data to train its models.</description>
+    <pubDate>Thu, 31 Dec 2026 10:01:00 GMT</pubDate>
     <category>Vision IA</category>
   </item>
   <item>
-    <title>5. RobbyAnt raises $840 million to develop AI-powered robots</title>
-    <link>https://www.marketscreener.com/news/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-ce7959d8d98cf521</link>
-    <guid isPermaLink="false">2026-12-31:g10912</guid>
-    <description>Why it matters: Ant Group’s $840 million funding round is a major bet on commercializing AI-powered robotics and a notable signal of capital flowing into the sector. RobbyAnt, a company owned by Ant Group, raised $840 million in a Series A round to develop AI models for robots and commercialize them.</description>
-    <pubDate>Wed, 30 Dec 2026 11:06:00 GMT</pubDate>
-    <category>The Neuron</category>
+    <title>5. OpenAI plans to fund free ChatGPT with ads starting in 2027</title>
+    <link>https://cryptobriefing.com/openai-ads-cover-free-users-2027/</link>
+    <guid isPermaLink="false">2026-12-31:g10980</guid>
+    <description>Why it matters: OpenAI’s plan to use advertising to fund free ChatGPT signals a major shift toward monetizing its large consumer audience and could reshape AI’s business model. According to a source cited by the Financial Times, OpenAI expects its ad revenue to cover the cost of free ChatGPT users worldwide in 2027. The company says it already has more than 100,000 advertisers and runs ads in 89 countries.</description>
+    <pubDate>Thu, 31 Dec 2026 10:01:00 GMT</pubDate>
+    <category>Vision IA</category>
   </item>
 </channel>
 </rss>
