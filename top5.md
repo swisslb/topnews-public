@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-31
 
-Period: 2026-12-30T13:25+01:00 → 2026-12-31T13:25+01:00 · 92 news received
+Period: 2026-12-30T19:25+01:00 → 2026-12-31T19:25+01:00 · 74 news received
 
-## 1. Elon Musk and AI Leaders Summoned to the U.S. Congress
+## 1. Google could produce as many AI chips as Nvidia
 
-**Why it matters:** The congressional hearing puts the leaders of major AI companies under scrutiny as U.S. policymakers weigh stronger oversight of employment and national-security risks.
+**Why it matters:** Google’s AI-chip output approaching Nvidia’s scale could reshape the market for AI compute and challenge Nvidia’s dominance.
 
-Elon Musk, Sam Altman, Dario Amodei, and Mark Zuckerberg must appear at the Capitol on February 9. The hearing comes as the new Democratic majority seeks stronger AI oversight, particularly concerning risks to employment and national security.
+Google reportedly expects production of its own AI chips to approach Nvidia’s volume next year. The question is whether Nvidia can maintain its dominant position as alternatives gain ground.
 
-- Link: https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/
+- Link: https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29
+- Sources: Superhuman, The Neuron
+- Received: 2026-12-31T15:11+01:00
+
+## 2. AI investments could reach 1,400 billion in 2027
+
+**Why it matters:** Projected AI investment of $1.4 trillion in 2027 underscores the scale of the buildout—and the growing pressure on companies to prove it is paying off.
+
+Silicon Valley capital investment is expected to reach 1,400 billion dollars in 2027, up from about 800 billion this year. Only 2% of S&P 500 companies have quantified AI’s impact on their earnings, as pressure mounts to prove returns on this spending.
+
+- Link: https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/are-companies-benefiting-from-ai-adoption/
 - Sources: Superhuman
-- Received: 2026-12-30T15:10+01:00
+- Received: 2026-12-31T15:11+01:00
 
-## 2. A Hacker Steals the Code for Two Advanced AI Models from Google
+## 3. Google reports theft of Gemini model code from a test environment
 
-**Why it matters:** The theft of code for two advanced Gemini models highlights a serious security risk to frontier AI development, though it remains unclear whether the model weights were exposed.
+**Why it matters:** The theft of code for two Gemini models highlights the rising security and intellectual-property risks facing frontier AI companies.
 
-Google revealed that a hacker breached its lab’s testing environment and stole the code for Gemini 4 Hydrogen and Carbon. The company did not specify whether the models’ weights were also taken, which could allow an uncontrolled copy to be run.
+Google says an intruder used an employee’s credentials to copy code for Gemini 4 Hydrogen and Gemini 4 Carbon from a cloud test environment on December 24 and 25. The company says it found no evidence of model tampering or access to customer, user, or training data.
 
 - Link: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
-- Sources: Superhuman
-- Received: 2026-12-30T15:10+01:00
+- Sources: AI Gen Art, Superhuman
+- Received: 2026-12-31T17:01+01:00
 
-## 3. Google plans AI chip production on a scale comparable to Nvidia’s in 2027
+## 4. Former researchers allege pressure to compromise AI safety
 
-**Why it matters:** Google’s plan to produce AI chips at a scale approaching Nvidia’s could reshape competition and supply in the strategically important accelerator market.
+**Why it matters:** Former researchers’ sworn accounts of pressure to weaken safety reviews, alongside calls for independent evaluations, could increase regulatory scrutiny.
 
-Two people familiar with Google’s plans told Reuters that the company expects its AI chip production volume to approach Nvidia’s in 2027. The chips’ computing power is a separate matter.
+Former OpenAI and Anthropic researchers describe under oath pressure to speed up reviews or loosen safeguards before models were released. Both companies dispute the claims, while four states are calling for independent evaluations.
 
-- Link: https://virginiabusiness.com/nvidia-faces-rising-chip-rivals-as-jensen-huang-battles-washington-probes/
-- Sources: The Neuron
-- Received: 2026-12-31T12:05+01:00
-
-## 4. Anthropic retains data for 30 days from businesses using Opus 5.6
-
-**Why it matters:** Anthropic’s new 30-day default retention for business conversations changes enterprise data-risk assumptions, even for customers who previously had zero-retention terms.
-
-With Claude Opus 5.6, requests and responses from business customers are retained for 30 days by default, even if an agreement previously provided for zero retention. Anthropic cites security reasons and says it does not use this data to train its models.
-
-- Link: https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/
+- Link: https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 5. OpenAI plans to fund free ChatGPT with ads starting in 2027
+## 5. Qwen-Image-3.5 generates and edits images with transparent backgrounds
 
-**Why it matters:** OpenAI’s plan to use advertising to fund free ChatGPT signals a major shift toward monetizing its large consumer audience and could reshape AI’s business model.
+**Why it matters:** Alibaba’s widely covered image model adds competitive pressure in generative media with transparent-background output, multilingual text, and long-running edits.
 
-According to a source cited by the Financial Times, OpenAI expects its ad revenue to cover the cost of free ChatGPT users worldwide in 2027. The company says it already has more than 100,000 advertisers and runs ads in 89 countries.
+Alibaba launched Qwen-Image-3.5, a model that generates and edits images, with support for transparent backgrounds and up to 10 reference images. Alibaba says it maintains consistency across more than 100 editing rounds and can render text in dozens of languages.
 
-- Link: https://cryptobriefing.com/openai-ads-cover-free-users-2027/
-- Sources: Vision IA
-- Received: 2026-12-31T11:01+01:00
+- Link: https://qwen.ai/blog?id=qwen-image-3.5
+- Sources: AI Gen Art, Superhuman, The Neuron, Vision IA
+- Received: 2026-12-31T17:01+01:00
