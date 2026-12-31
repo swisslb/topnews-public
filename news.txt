@@ -1,6 +1,6 @@
-# All newsletter news — 2026-12-30
+# All newsletter news — 2026-12-31
 
-Period: 2026-12-29T19:25+01:00 → 2026-12-30T19:25+01:00 · 100 news received
+Period: 2026-12-30T06:25+01:00 → 2026-12-31T06:25+01:00 · 100 news received
 
 ## 1. A Hacker Steals the Code for Two Advanced AI Models from Google
 
