@@ -1,53 +1,53 @@
 # Top 5 news of the day — 2026-12-31
 
-Period: 2026-12-30T06:25+01:00 → 2026-12-31T06:25+01:00 · 100 news received
+Period: 2026-12-30T13:25+01:00 → 2026-12-31T13:25+01:00 · 92 news received
 
-## 1. A Hacker Steals the Code for Two Advanced AI Models from Google
+## 1. Elon Musk and AI Leaders Summoned to the U.S. Congress
 
-**Why it matters:** The breach exposes sensitive frontier-model code and raises urgent questions about whether model weights were also compromised, making it a major security risk for Google and the wider AI industry.
+**Why it matters:** The congressional hearing puts the leaders of major AI companies under scrutiny as U.S. policymakers weigh stronger oversight of employment and national-security risks.
+
+Elon Musk, Sam Altman, Dario Amodei, and Mark Zuckerberg must appear at the Capitol on February 9. The hearing comes as the new Democratic majority seeks stronger AI oversight, particularly concerning risks to employment and national security.
+
+- Link: https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/
+- Sources: Superhuman
+- Received: 2026-12-30T15:10+01:00
+
+## 2. A Hacker Steals the Code for Two Advanced AI Models from Google
+
+**Why it matters:** The theft of code for two advanced Gemini models highlights a serious security risk to frontier AI development, though it remains unclear whether the model weights were exposed.
 
 Google revealed that a hacker breached its lab’s testing environment and stole the code for Gemini 4 Hydrogen and Carbon. The company did not specify whether the models’ weights were also taken, which could allow an uncontrolled copy to be run.
 
 - Link: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
-- Sources: Superhuman, TLDR, The Neuron, Business Insider, Vision IA
+- Sources: Superhuman
 - Received: 2026-12-30T15:10+01:00
 
-## 2. Oracle Borrows Up to $15.7 Billion to Buy OpenAI’s Chip
+## 3. Google plans AI chip production on a scale comparable to Nvidia’s in 2027
 
-**Why it matters:** Oracle’s loan of up to $15.7 billion to buy OpenAI’s chip highlights the scale of AI infrastructure spending and creates a significant financing and supplier relationship among major players.
+**Why it matters:** Google’s plan to produce AI chips at a scale approaching Nvidia’s could reshape competition and supply in the strategically important accelerator market.
 
-Oracle is taking on debt to buy Jalapeño, the data-center chip designed by OpenAI, through a loan of up to $15.7 billion. Broadcom, which is developing the chip with OpenAI, is the lender.
+Two people familiar with Google’s plans told Reuters that the company expects its AI chip production volume to approach Nvidia’s in 2027. The chips’ computing power is a separate matter.
 
-- Link: https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 3. Five tech leaders must testify before the US Congress
-
-**Why it matters:** A hearing bringing the leaders of major AI companies before Congress signals that stronger U.S. AI oversight is moving onto the policy agenda.
-
-Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei, and Sundar Pichai are scheduled to testify on February 9 before the House Energy and Commerce Committee about AI regulation.
-
-- Link: https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915
+- Link: https://virginiabusiness.com/nvidia-faces-rising-chip-rivals-as-jensen-huang-battles-washington-probes/
 - Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
+- Received: 2026-12-31T12:05+01:00
 
-## 4. BYD Offers City Assisted Driving to Three Million Cars
+## 4. Anthropic retains data for 30 days from businesses using Opus 5.6
 
-**Why it matters:** BYD’s free assisted-driving rollout to three million cars could accelerate mass-market adoption and intensify competition in automotive software.
+**Why it matters:** Anthropic’s new 30-day default retention for business conversations changes enterprise data-risk assumptions, even for customers who previously had zero-retention terms.
 
-BYD is rolling out a free, lifetime assisted-driving feature on its entry-level system in China. The system uses cameras, radar and a 7-billion-parameter AI model, but the driver must remain attentive.
+With Claude Opus 5.6, requests and responses from business customers are retained for 30 days by default, even if an agreement previously provided for zero retention. Anthropic cites security reasons and says it does not use this data to train its models.
 
-- Link: https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life/
+- Link: https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/
 - Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
+- Received: 2026-12-31T11:01+01:00
 
-## 5. RobbyAnt raises $840 million to develop AI-powered robots
+## 5. OpenAI plans to fund free ChatGPT with ads starting in 2027
 
-**Why it matters:** Ant Group’s $840 million funding round is a major bet on commercializing AI-powered robotics and a notable signal of capital flowing into the sector.
+**Why it matters:** OpenAI’s plan to use advertising to fund free ChatGPT signals a major shift toward monetizing its large consumer audience and could reshape AI’s business model.
 
-RobbyAnt, a company owned by Ant Group, raised $840 million in a Series A round to develop AI models for robots and commercialize them.
+According to a source cited by the Financial Times, OpenAI expects its ad revenue to cover the cost of free ChatGPT users worldwide in 2027. The company says it already has more than 100,000 advertisers and runs ads in 89 countries.
 
-- Link: https://www.marketscreener.com/news/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-ce7959d8d98cf521
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
+- Link: https://cryptobriefing.com/openai-ads-cover-free-users-2027/
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
