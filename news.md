@@ -1,48 +1,88 @@
 # All newsletter news — 2026-12-31
 
-Period: 2026-12-30T06:25+01:00 → 2026-12-31T06:25+01:00 · 100 news received
+Period: 2026-12-30T13:25+01:00 → 2026-12-31T13:25+01:00 · 92 news received
 
-## 1. A Hacker Steals the Code for Two Advanced AI Models from Google
+## 1. SpaceX reportedly trained Grok on 100,000 Claude examples
 
-Google revealed that a hacker breached its lab’s testing environment and stole the code for Gemini 4 Hydrogen and Carbon. The company did not specify whether the models’ weights were also taken, which could allow an uncontrolled copy to be run.
+According to The New York Times, SpaceX engineers collected examples of Claude solving programming problems to improve Grok. Elon Musk says he ended the project, then restored access to Claude a few days later; Anthropic prohibits using Claude’s responses to train a competing model.
 
-- Link: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
-- Sources: Superhuman, TLDR, The Neuron, Business Insider, Vision IA
-- Received: 2026-12-30T15:10+01:00
-
-## 2. Meta’s AI Chief Criticized After Alarming Remarks Leak
-
-According to the New York Times, Wang reportedly said AI could replace startup founders and “hollow out human society.” He apologized, saying his remarks had been taken out of context, but the incident is a major setback for Meta’s image.
-
-- Link: https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html
-- Sources: Superhuman, Business Insider, Vision IA
-- Received: 2026-12-30T15:10+01:00
-
-## 3. Could a Unified Theory of Mathematics Have Been Published Anonymously on GitHub?
-
-An anonymous GitHub user published Lean proofs of the Langlands reciprocity conjecture over number fields, as well as the generalized Riemann hypothesis and other open mathematical problems.
-
-- Link: https://mashable.com/tech/grand-unified-theory-mathematics-uploaded-github-anonymously-ai
-- Sources: TLDR, The Neuron, Vision IA
-- Received: 2026-12-30T12:31+01:00
-
-## 4. Anthropic Confirms Device Control in Claude Apps
-
-Anthropic confirmed similar device control in Claude’s iOS and Android apps. The company says the test is disabled and the data has been deleted.
-
-- Link: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
-- Sources: The Neuron, Business Insider, Vision IA
-- Received: 2026-12-30T12:06+01:00
-
-## 5. Sony Tells Gamers Their Data May Be Used to Train AI
-
-Sony informed PlayStation users that it could use their personal data to train AI models. The policy took effect three months earlier.
-
-- Link: https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
+- Link: https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
 - Sources: The Neuron, Vision IA
-- Received: 2026-12-30T12:06+01:00
+- Received: 2026-12-31T12:05+01:00
 
-## 6. Why AI Makes Up Answers When It Doesn’t Know
+## 2. Anthropic emerges as a new competitor to Microsoft
+
+In an Evercore ISI survey, IT leaders cited Anthropic more often than Microsoft and OpenAI as a key AI partner. The company is focusing in particular on business customers.
+
+- Link: https://www.businessinsider.com/anthropic-challenges-microsoft-as-cios-shift-key-ai-deals-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 3. The joy of research: Gen Z’s anti-AI hobby
+
+In the age of ChatGPT, young adults are choosing to do their own research rather than rely on AI, exploring sources such as Wikipedia.
+
+- Link: https://l.businessinsider.com/a/zc/21432/39727d60e40047198e378ca09a47cd1f/eea5fbb07e3b4c7ca5129f8992409428
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 4. Meta AI chief apologizes for comments about startup founders
+
+Alexandr Wang apologized after a recording surfaced in which he said AI would be better than founders at building companies. He said his remarks had been taken out of context.
+
+- Link: https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid
+- Sources: The Neuron, Superhuman
+- Received: 2026-12-31T12:05+01:00
+
+## 5. Simon Willison turns a spoken description into a printable 3D model
+
+Simon Willison described an object aloud; OpenAI’s Skydive model recreated it in Bambu Studio and sent it to his 3D printer.
+
+- Link: https://simonwillison.net/2026/Dec/30/jarvis/
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
+
+## 6. Nvidia to buy unused computing capacity from chip-rental firms
+
+Nvidia has agreed to buy unused computing power from some companies that rent out its chips. The deal may not apply if their data centers fall behind schedule.
+
+- Link: https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
+- Sources: The Neuron, Vision IA
+- Received: 2026-12-31T12:05+01:00
+
+## 7. Alibaba launches Qwen-Image-3.5 for targeted image editing
+
+Alibaba says Qwen-Image-3.5 can edit an image more than 100 times without changing details outside the selected area.
+
+- Link: https://qwen.ai/blog?id=qwen-image-3.5
+- Sources: The Neuron, Vision IA
+- Received: 2026-12-31T12:05+01:00
+
+## 8. OpenAI plans to fund free ChatGPT with ads starting in 2027
+
+According to a source cited by the Financial Times, OpenAI expects ad revenue in 2027 to cover the cost of free ChatGPT users worldwide. The company says it already has more than 100,000 advertisers and runs ads in 89 countries.
+
+- Link: https://cryptobriefing.com/openai-ads-cover-free-users-2027/
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 9. Former researchers allege pressure to compromise AI safety
+
+Former OpenAI and Anthropic researchers describe under oath pressure to speed up reviews or loosen safeguards before model releases. Both companies dispute the claims, while four states are calling for independent evaluations.
+
+- Link: https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 10. Megaspeed reportedly received $1.1 billion worth of Nvidia servers
+
+According to the AI Secret newsletter, Megaspeed received Nvidia servers worth $1.1 billion. Treat the report cautiously: the full article is for subscribers, and the details could not be verified.
+
+- Link: https://aisecret.us/megaspeed-received-1-1-billion-of-nvidia-servers/
+- Sources: Vision IA, AI Gen Art
+- Received: 2026-12-31T11:01+01:00
+
+## 11. Why AI Makes Up Answers When It Doesn’t Know
 
 OpenAI explains that AI may prefer a plausible answer to “I don’t know,” because a random answer has a chance of being correct, while admitting ignorance always scores zero.
 
@@ -50,7 +90,7 @@ OpenAI explains that AI may prefer a plausible answer to “I don’t know,” b
 - Sources: Cyber Corsairs
 - Received: 2026-12-30T18:16+01:00
 
-## 7. A Simple Method Involves Checking AI Answers with a Second Tool
+## 12. A Simple Method Involves Checking AI Answers with a Second Tool
 
 An iPhone Life guide recommends asking a second AI tool the same question and investigating further when the answers differ.
 
@@ -58,7 +98,7 @@ An iPhone Life guide recommends asking a second AI tool the same question and in
 - Sources: Cyber Corsairs
 - Received: 2026-12-30T18:16+01:00
 
-## 8. Codex Previews iPhone Apps Without a Mac
+## 13. Codex Previews iPhone Apps Without a Mac
 
 OpenAI added live previews of iPhone and iPad apps to Codex Cloud. The feature lets users describe an app in ChatGPT and view a working version in the browser, but a Mac is still required to create and install the actual app.
 
@@ -66,7 +106,7 @@ OpenAI added live previews of iPhone and iPad apps to Codex Cloud. The feature l
 - Sources: AI Gen Art
 - Received: 2026-12-30T17:02+01:00
 
-## 9. An Audi e-tron Owner Considers Switching to a Tesla Model Y
+## 14. An Audi e-tron Owner Considers Switching to a Tesla Model Y
 
 The owner of a 2021 Audi e-tron Sportback, their first electric vehicle, is considering buying a Model Y.
 
@@ -74,7 +114,7 @@ The owner of a 2021 Audi e-tron Sportback, their first electric vehicle, is cons
 - Sources: Threadloom
 - Received: 2026-12-30T16:49+01:00
 
-## 10. Owner Installs an EV Outlet Himself for Less Than $150
+## 15. Owner Installs an EV Outlet Himself for Less Than $150
 
 After receiving a $1,600 quote to install a charging outlet, an owner says he did it himself for less than $150 in materials.
 
@@ -82,7 +122,7 @@ After receiving a $1,600 quote to install a charging outlet, an owner says he di
 - Sources: Threadloom
 - Received: 2026-12-30T16:49+01:00
 
-## 11. ChatGPT Can Create a Quarterly Brand Review from Scattered Files
+## 16. ChatGPT Can Create a Quarterly Brand Review from Scattered Files
 
 The tutorial recommends importing campaign reports, social data, customer research, and team notes into GPT-6 Astra. The tool can compare performance, identify risks and opportunities, and generate a reusable template for future reviews.
 
@@ -90,63 +130,447 @@ The tutorial recommends importing campaign reports, social data, customer resear
 - Sources: Superhuman
 - Received: 2026-12-30T15:10+01:00
 
-## 12. SpaceX Wants to Launch a Satellite Network for Lunar Communications
+## 17. Futuristic predictions that didn’t come true by 2026
 
-SpaceX asked the FCC for permission to launch up to 288 satellites in lunar orbit and 317 satellites in cislunar space. The 605-spacecraft network would provide communications for lunar operations and crews traveling to the Moon.
+The article looks back at things people expected to see by 2026, such as space hotels and the return of woolly mammoths.
 
-- Link: https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwNzczOSwiZXhwIjoxNzk5MjEyNTM5LCJhcnRpY2xlSWQiOiJUUVRERFdLSVVQUzUwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.Z0zZ2wj_n2Yg_l3Y9uDEJ1SmlblcZ_H9Sk93PQLyBr4
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
+- Link: https://www.businessinsider.com/failed-2026-predictions-revived-wooly-mammoth-humans-mars-space-hotel-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
 
-## 13. Researchers Accuse Major AI Labs of Neglecting Safety
+## 18. Flock misread license plates in 71% of its alerts to police
 
-Seven current and former researchers testified under oath that major AI labs had taken safety shortcuts. OpenAI and Anthropic dispute the allegations.
+In one California city, Flock’s license plate reader misinterpreted 71% of the alerts it sent to police.
 
-- Link: https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903
+- Link: https://l.businessinsider.com/a/zc/21432/45ac8fa0dac4403898a32736e16bbbcb/c507756caec8487eba5576a5c555156f
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 19. Domo: from a $2.8 billion darling to a company in trouble
+
+The article traces Domo’s journey from a $2.8 billion darling to a struggle for survival.
+
+- Link: https://www.businessinsider.com/domo-josh-james-crash-dui-charge-mark-maughan-2026-6
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 20. Inside a $5 billion startup marked by infighting
+
+The article recounts the conflicts and legal disputes surrounding a startup valued at $5 billion.
+
+- Link: https://www.businessinsider.com/inside-the-drama-dogging-corgi-the-5-billion-insurance-startup-2026-9
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 21. How donor tissue is used in cosmetic surgery
+
+The article explains how donated tissue is turned into implants for breast augmentation and buttock procedures.
+
+- Link: https://www.businessinsider.com/cadaver-fat-cosmetic-butt-injections-alloclae-2026-11
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 22. US futures fall as oil climbs
+
+US stock futures fell Thursday, while oil prices surged after reports that Trump was considering new strikes on Iran.
+
+- Link: —
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 23. A bearish signal reappears on the S&P 500
+
+For the first time since April 2025, the S&P 500’s 50-day moving average fell below its 200-day average, forming a “death cross.” The signal is generally considered bearish, but the article warns against panicking.
+
+- Link: https://l.businessinsider.com/a/zc/21432/45ac8fa0dac4403898a32736e16bbbcb/6a74f20c6a17429197cfa9e817508810
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 24. Ray Dalio and his wife give $60 million to nearly 230,000 children
+
+The billionaire hedge fund investor and his wife contributed $60 million to Trump accounts for nearly 230,000 children in his home state.
+
+- Link: https://www.businessinsider.com/ray-dalio-gives-60-million-connecticut-kids-trump-accounts-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 25. The big trends that shaped markets in 2026
+
+On the year’s final trading day, Joe Ciolli looks back at major market trends, from IPOs to the boom in chipmakers.
+
+- Link: https://www.businessinsider.com/stock-market-2026-review-spacex-anthropic-ipos-ai-oil-bitcoin-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 26. Elon Musk’s online feuds in 2026, month by month
+
+The article recaps the online disputes X owner Elon Musk had with people and companies throughout the year.
+
+- Link: https://l.businessinsider.com/a/zc/21432/39727d60e40047198e378ca09a47cd1f/76fe91389e8947ab9f710005c79248b6
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 27. Could AI agents redefine social media?
+
+The definition of social media is changing, as investors poured $3 billion into the sector in 2026. The article examines four trends and challenges in social and consumer technology.
+
+- Link: https://www.businessinsider.com/venture-capital-investment-billions-social-media-consumer-ai-agents-connection-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 28. Five people share how they overcame burnout
+
+People in very different jobs share their experiences with burnout and the solutions that helped them. They all learned that pushing on through exhaustion doesn’t work.
+
+- Link: https://www.businessinsider.com/overcoming-burnout-mindset-recovery-strategies-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 29. Five career lessons from advice by well-known figures
+
+Actors, athletes and executives have shared their thoughts on self-doubt, setbacks and their careers. The article brings together five lessons that go beyond Hollywood.
+
+- Link: https://www.businessinsider.com/best-career-advice-celebrities-business-leaders-athletes-workplace-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 30. Investors got an unexpected surprise over the holidays
+
+The article looks back at an unexpected development investors faced over the holiday period.
+
+- Link: https://www.businessinsider.com/stocks-flashed-death-cross-signal-what-it-means-ai-tech-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 31. Tesla reportedly struck a long-term deal with Anthropic after a dispute
+
+Elon Musk says Tesla signed a long-term deal with Anthropic after a brief dispute.
+
+- Link: https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 32. Microsoft developer says engineering skills are “largely useless”
+
+A Microsoft developer says engineering skills are now “largely useless.”
+
+- Link: https://www.businessinsider.com/microsoft-developer-done-software-ai-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 33. Alexandr Wang’s comments on AI spark online controversy
+
+Provocative remarks by Meta’s AI chief, Alexandr Wang, sparked a strong online backlash.
+
+- Link: https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 34. Reddit founder offers advice to students worried about their careers
+
+The Reddit founder offers advice to students experiencing existential anxiety about their careers.
+
+- Link: https://www.businessinsider.com/reddit-founder-steve-huffman-advice-college-students-existential-career-anxiety-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 35. In China, delivery workers get more time when they stop at red lights
+
+Chinese delivery workers get extra time when they stop at red lights.
+
+- Link: https://www.businessinsider.com/china-food-delivery-meituan-gig-workers-red-light-wait-extension-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 36. Trump signs ban on betting on deaths in prediction markets
+
+Donald Trump signed a ban on betting on deaths in prediction markets.
+
+- Link: https://www.businessinsider.com/trump-signs-prediction-market-death-bets-ban-law-2026-12
+- Sources: Business Insider
+- Received: 2026-12-31T12:09+01:00
+
+## 37. Study finds that waiting for better AI can speed up a project
+
+In a simulation, a team that waited 4.4 months for better AI finished in just under eight months, including the wait, while a team that started right away took a year. Each team had to stick with the AI it chose at the outset.
+
+- Link: https://arxiv.org/pdf/2612.38354
 - Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
+- Received: 2026-12-31T12:05+01:00
 
-## 14. How to Land a Software Engineering Job in the AI Era
+## 38. Anthropic reportedly fended off hacking attempts targeting its systems
 
-The article explains how to get a software engineering position in a job market transformed by artificial intelligence.
+A source told Reuters that Anthropic had fended off hacking attempts similar to those reported at Google. The company reportedly found no evidence of data theft.
 
-- Link: https://www.businessinsider.com/software-engineering-job-technical-interviews-hiring-ai-2026-7
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
+- Link: https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
 
-## 15. AI Helps a Company Delay Hiring a New CEO
+## 39. Google plans AI chip production on a scale comparable to Nvidia’s in 2027
 
-A CEO is leaving his position, and the company says artificial intelligence is helping it delay hiring his successor.
+Two people familiar with Google’s plans told Reuters that the company expects to approach Nvidia’s AI chip production volume in 2027. The chips’ computing power is a separate question.
 
-- Link: https://www.businessinsider.com/ceo-ai-scalare-partners-australia-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
+- Link: https://virginiabusiness.com/nvidia-faces-rising-chip-rivals-as-jensen-huang-battles-washington-probes/
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
 
-## 16. OpenAI Wants to Regain the Lead over Anthropic in 2027
+## 40. Google will remove Camera Coach from Pixel 10 and 11 on January 31
 
-According to The Information, half of OpenAI’s potential customers were considering only Anthropic’s models in the fall. OpenAI is counting on GPT-6.3 Astra and products such as Voyager to reverse the trend, while its executives have discussed a spring IPO.
+Google will remove Camera Coach, the AI feature that helps frame photos, from Pixel 10 and 11 phones starting January 31.
 
-- Link: https://www.theinformation.com/newsletters/ai-agenda/anthropics-loss-openais-win
+- Link: https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
+
+## 41. New California rules will regulate AI model hosts
+
+New California rules for AI model hosts take effect the day after the email was published. The article discusses possible implications for downloading models from Hugging Face and Civitai.
+
+- Link: https://www.theneuron.ai/news/california-ai-transparency-act-hugging-face-model-downloads/
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
+
+## 42. Mundus Dev turns a photo into an explorable 3D world
+
+Mundus Dev takes 11 to 15 minutes to turn a photo into a 3D world you can move around in.
+
+- Link: https://github.com/speridlabs/mundus-dev
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
+
+## 43. Kanti Tiny reads English text offline in your browser
+
+Kanti Tiny reads English text aloud in your browser, works offline once loaded and weighs 254 KB.
+
+- Link: https://kantiai.com/
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
+
+## 44. MiniCPM-o 5.5 can see your screen and listen while using tools
+
+MiniCPM-o 5.5 can watch the screen and keep listening while it talks and uses tools; users can interrupt it mid-task.
+
+- Link: https://huggingface.co/openbmb/MiniCPM-o-5_5
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
+
+## 45. Unsloth Creative Studio lets you make videos on your computer
+
+Unsloth Creative Studio lets you select an element in an image, request an edit and then turn the result into a video. The tool is free and runs on the user’s computer.
+
+- Link: https://www.unsloth.ai/
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
+
+## 46. Nvidia SceneAnything turns video into a 3D scene in Blender
+
+Nvidia’s SceneAnything transforms a video into a 3D scene in Blender. Demonstrations show the effects of camera movement and lighting changes.
+
+- Link: https://research.nvidia.com/labs/rtr/project/sceneanything/
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
+
+## 47. Left on README analyzes waiting in AI conversation histories
+
+Left on README examines local conversation histories to identify who waited for whom, which questions went unanswered, and the cost of the exchanges.
+
+- Link: https://github.com/rajsb/left-on-readme
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
+
+## 48. Fieldnote offers live transcription and lets you replay audio
+
+Fieldnote, built with GPT-6.3 Astra in T3 Code, transcribes conversations live and lets you mark a line, send it to X, or replay the audio to check the words. The tool is free and open source.
+
+- Link: https://github.com/cnoles1980/fieldnote-app
+- Sources: The Neuron
+- Received: 2026-12-31T12:05+01:00
+
+## 49. RAG or fine-tuning: choose based on how the model fails
+
+Document retrieval can provide up-to-date sources, while fine-tuning is used to correct recurring behaviors such as formatting or classification. The article recommends comparing models on test cases kept separate from training and assessing compute constraints.
+
+- Link: https://www.newline.co/@Dipen/ai-application-examples-fine-tuning-llms-for-legal-code-and-support-tools--2a0c7a76
+- Sources: Fullstack.io
+- Received: 2026-12-31T11:47+01:00
+
+## 50. 2027: Together
+
+The article describes a world growing more fragmented, with debates sometimes becoming more difficult in Switzerland.
+
+- Link: https://us.list-manage.com/6I0tdUYw5N8?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d
+- Sources: Republic of Innovation
+- Received: 2026-12-31T11:06+01:00
+
+## 51. Editorial: What we can build together
+
+The editorial highlights the contrast between the unprecedented resources at our disposal and the current situation.
+
+- Link: https://us.list-manage.com/yw3EZMlo_Er?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d
+- Sources: Republic of Innovation
+- Received: 2026-12-31T11:06+01:00
+
+## 52. ASINOV: turning AI into action
+
+After spending a long time teaching machines to carry out our instructions, we are now learning to…
+
+- Link: https://us.list-manage.com/rchHyVoUFOE?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d
+- Sources: Republic of Innovation
+- Received: 2026-12-31T11:06+01:00
+
+## 53. Station R and UniverCité: from idea to reality
+
+The article looks at the often-underestimated space between a good idea and making it happen.
+
+- Link: https://us.list-manage.com/10ShA_EiDVT?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d
+- Sources: Republic of Innovation
+- Received: 2026-12-31T11:06+01:00
+
+## 54. Espace Création: building a business without going it alone
+
+The article notes that entrepreneurship is often presented as an individual adventure, even though experience shows otherwise.
+
+- Link: https://republic-of-innovation.ch/entreprendre-espace-creation-entreprendre-sans-etre-seul/
+- Sources: Republic of Innovation
+- Received: 2026-12-31T11:06+01:00
+
+## 55. AIRcare: innovation in the service of life
+
+The article asks what innovation is worth if it ultimately does not help improve our lives.
+
+- Link: https://us.list-manage.com/rECU6K3tksz?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d
+- Sources: Republic of Innovation
+- Received: 2026-12-31T11:06+01:00
+
+## 56. Republic of Innovation and Health Valley: the power of collaboration
+
+The article explains that an ecosystem is built over time through meetings and collaborations.
+
+- Link: https://us.list-manage.com/cSl7ECOic1f?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d
+- Sources: Republic of Innovation
+- Received: 2026-12-31T11:06+01:00
+
+## 57. La Fabrique d’Émotions: creating what connects us
+
+Technology gives us the means to communicate, while art reminds us why we need to.
+
+- Link: https://us.list-manage.com/ODgMmeTiiIj?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d
+- Sources: Republic of Innovation
+- Received: 2026-12-31T11:06+01:00
+
+## 58. Les Clefs du savoir: understanding in order to act
+
+The article describes a paradoxical era in which, despite the abundance of information available, never…
+
+- Link: https://us.list-manage.com/ZUApOcOawEi?e=10938da132&c2id=55ae7d44f2c4204bb2428ed6a028c46d
+- Sources: Republic of Innovation
+- Received: 2026-12-31T11:06+01:00
+
+## 59. ByteDance launches SeedWorld, an interactive 4D world generator
+
+SeedWorld creates interactive scenes from text, images, or other formats, with simulated physics, object memory, and integrated sound. The preview version is available by invitation only to partner companies.
+
+- Link: https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/
 - Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
+- Received: 2026-12-31T11:01+01:00
 
-## 17. Oracle Borrows Up to $15.7 Billion to Buy OpenAI’s Chip
+## 60. Anthropic retains data for 30 days from companies using Opus 5.6
 
-Oracle is taking on debt to buy Jalapeño, the data-center chip designed by OpenAI, through a loan of up to $15.7 billion. Broadcom, which is developing the chip with OpenAI, is the lender.
+With Claude Opus 5.6, requests and responses from business customers are retained for 30 days by default, even if a previous agreement provided for zero retention. Anthropic cites security reasons and says it does not use this data to train its models.
 
-- Link: https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips
+- Link: https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/
 - Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
+- Received: 2026-12-31T11:01+01:00
 
-## 18. Elon Musk Denies SpaceX Gets Discounts on Nvidia Chips
+## 61. Brain implants enable a paralyzed man to communicate
 
-Elon Musk disputes the claim that SpaceX receives preferential pricing on Nvidia chips. The full information and the source of the claim remain reserved for subscribers.
+At the University of California, Davis, Nicholas Card is training algorithms to translate the attempted speech of paralyzed people into words. Four implants enabled Casey Harrell, who has ALS, to display his words on screen on the first day of trials in 2023.
 
-- Link: https://aisecret.us/musk-denies-spacex-gets-nvidia-discounts/
+- Link: https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/
 - Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
+- Received: 2026-12-31T11:01+01:00
 
-## 19. Artex, an AI Tool Accused of Triggering a Series of Cyberattacks
+## 62. NSA urges companies to abandon some encryption methods
+
+The NSA and other agencies are urging companies to move faster to drop encryption methods that laboratories have reportedly weakened using advanced AI models. The article does not specify which methods are affected.
+
+- Link: https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 63. AI agents can expand privacy risks
+
+According to Wired, AI agents can cross-reference emails, messages, files, and social media while automatically remembering preferences and personal details. Connecting your email to an agent can also expose information about friends and colleagues who have not consented.
+
+- Link: https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 64. The 2026 climate report combines progress with warnings
+
+Global emissions are expected to fall by around 0.4%, while renewable energy sets records. But temperatures exceeded pre-industrial levels by 2 °C in November, and 59 countries cut emissions while continuing to grow between 2019 and 2025.
+
+- Link: https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 65. A “No Claude” license becomes a topic of debate among developers
+
+In ten days, a software license nicknamed “No Claude” gained popularity among developers, The New Stack reports. Its exact terms are not specified, but its success illustrates tensions around AI use in open-source software.
+
+- Link: https://thenewstack.io/no-claude-license-mitnc/
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 66. Telegram releases local voice transcription in 75 languages
+
+TinyASR transcribes speech without sending audio to a server, on mobile, desktop, or in a browser. The models range from 30 to 38 MB, and the code, models, and a web demo are available.
+
+- Link: https://huggingface.co/TelegramMessenger/TinyASR
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 67. In South Korea, civil servants can hang up on persistent AI callers
+
+As calls from AI assistants become more frequent, South Korean civil servants can hang up if an agent calls repeatedly, monopolizes the line, insults them, or fails to identify itself, without penalty in their performance reviews. AI calls are not banned, however, and emergencies are still handled immediately.
+
+- Link: https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 68. Claude Desktop faces a class-action privacy lawsuit
+
+A 56-page complaint filed in a California federal court challenges the privacy of the Claude desktop app. These are allegations: the court has made no findings, and the class action has not yet been certified.
+
+- Link: https://www.hallattorneys.com/dockets/anthropic
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 69. After Gemini code theft, Anthropic makes security a priority
+
+Google revealed that hackers had stolen code belonging to two Gemini models. The next day, Anthropic CEO Dario Amodei announced that security would be the company’s top priority for the new year and said it had escaped the week’s attacks.
+
+- Link: https://www.theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 70. Moonshot adds Kimi K3.2 Flash multimodal model to its API
+
+The model understands text, images, and video, and can process up to one million tokens. Available through Moonshot’s API, it is aimed in particular at extracting information from batches of documents and answering questions in real time.
+
+- Link: https://platform.kimi.ai/docs/models
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 71. Man arrested in Spain over alleged AI-assisted cyberattack
+
+Spanish authorities have arrested a man suspected of using AI to attack the agency responsible for road traffic, Reuters reports. The tool used was not specified.
+
+- Link: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/
+- Sources: Vision IA
+- Received: 2026-12-31T11:01+01:00
+
+## 72. Artex, an AI Tool Accused of Triggering a Series of Cyberattacks
 
 The AI tool, created by a ThreatBook researcher, was accused of being used in cyberattacks against banks, technology companies, and, most recently, a hospital system in Florida. ThreatBook’s CEO said making it publicly available was “in the spirit of the Internet.”
 
@@ -154,7 +578,7 @@ The AI tool, created by a ThreatBook researcher, was accused of being used in cy
 - Sources: Business Insider
 - Received: 2026-12-30T18:25+01:00
 
-## 20. Having AI Ask Questions Dramatically Reduces Fabricated Details
+## 73. Having AI Ask Questions Dramatically Reduces Fabricated Details
 
 A method called “notes-to-draft” asks AI up to three questions about the facts before drafting. In a test of 40 articles, it reduced fabricated details from 63 to 3, while removing errors after drafting produced poorer writing.
 
@@ -162,7 +586,7 @@ A method called “notes-to-draft” asks AI up to three questions about the fac
 - Sources: Cyber Corsairs
 - Received: 2026-12-30T18:16+01:00
 
-## 21. Use AI as an Interviewer Before Writing Your Story
+## 74. Use AI as an Interviewer Before Writing Your Story
 
 One method involves asking Claude to pose questions, then providing only an outline so the author writes the final text themselves. A person then edits it.
 
@@ -170,7 +594,7 @@ One method involves asking Claude to pose questions, then providing only an outl
 - Sources: Cyber Corsairs
 - Received: 2026-12-30T18:16+01:00
 
-## 22. Readers Trust AI-Assisted Writing Less
+## 75. Readers Trust AI-Assisted Writing Less
 
 A study of 261 people found that trust and likability generally decline when readers learn that AI contributed to a text, particularly with personal writing.
 
@@ -178,7 +602,7 @@ A study of 261 people found that trust and likability generally decline when rea
 - Sources: Cyber Corsairs
 - Received: 2026-12-30T18:16+01:00
 
-## 23. When Telling Your Own Story, It’s Best to Check Your Memories
+## 76. When Telling Your Own Story, It’s Best to Check Your Memories
 
 Reedsy recommends consulting old photos and journals, interviewing family members, and verifying dates where possible to accurately recount your story.
 
@@ -186,15 +610,15 @@ Reedsy recommends consulting old photos and journals, interviewing family member
 - Sources: Cyber Corsairs
 - Received: 2026-12-30T18:16+01:00
 
-## 24. Sand AI Releases the Weights of Its MAGI-2 Video Model
+## 77. Sand AI releases weights for its MAGI-2 video model
 
-Sand AI released the weights for MAGI-2, a 482-billion-parameter model that simultaneously generates video and audio. It can create clips from text, images, or reference files, but the official implementation requires eight high-end GPUs.
+Sand AI has released the weights for MAGI-2, a 482-billion-parameter model that generates video and audio simultaneously. It can create clips from text, images, or reference files, but the official version requires eight high-end GPUs to run.
 
 - Link: https://github.com/SandAI-org/MAGI-2
 - Sources: AI Gen Art
 - Received: 2026-12-30T17:02+01:00
 
-## 25. Mixinflow Removes Unwanted Strangers Directly in the Browser
+## 78. Mixinflow Removes Unwanted Strangers Directly in the Browser
 
 Mixinflow offers a browser tool that removes unwanted people from a photo. The default removal runs on the device without using credits, while AI inpainting uploads the image and costs 30 credits per attempt.
 
@@ -202,7 +626,7 @@ Mixinflow offers a browser tool that removes unwanted people from a photo. The d
 - Sources: AI Gen Art
 - Received: 2026-12-30T17:02+01:00
 
-## 26. A FLUX Guide Explains How to Remove Objects with a Prompt
+## 79. A FLUX Guide Explains How to Remove Objects with a Prompt
 
 A Black Forest Labs tutorial shows how to use a prompt with FLUX to remove unwanted objects by specifying what to erase and what to keep.
 
@@ -210,7 +634,7 @@ A Black Forest Labs tutorial shows how to use a prompt with FLUX to remove unwan
 - Sources: AI Gen Art
 - Received: 2026-12-30T17:02+01:00
 
-## 27. Meta Launches Muse Network to Coordinate AI Assistants
+## 80. Meta Launches Muse Network to Coordinate AI Assistants
 
 Meta launched Muse Network, which lets the Muse assistant collaborate with other people’s assistants on tasks such as editorial calendars and birthday planning.
 
@@ -218,15 +642,7 @@ Meta launched Muse Network, which lets the Muse assistant collaborate with other
 - Sources: AI Gen Art
 - Received: 2026-12-30T17:02+01:00
 
-## 28. Singapore Charges Megaspeed in Nvidia Server Case
-
-Singapore charged Megaspeed in a case involving Nvidia servers worth $162 million.
-
-- Link: https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
-- Sources: AI Gen Art
-- Received: 2026-12-30T17:02+01:00
-
-## 29. FSD Skeptics Accused of Being Wrong Repeatedly
+## 81. FSD Skeptics Accused of Being Wrong Repeatedly
 
 A debate concerns FSD critics, who are portrayed as frequently having been wrong and adopting a defensive attitude.
 
@@ -234,7 +650,7 @@ A debate concerns FSD critics, who are portrayed as frequently having been wrong
 - Sources: Threadloom
 - Received: 2026-12-30T16:49+01:00
 
-## 30. Model Y Owner Says Charging Costs Are Comparable to Those of a Gas SUV
+## 82. Model Y Owner Says Charging Costs Are Comparable to Those of a Gas SUV
 
 After more than 40,000 miles and exclusively DC fast charging, an owner estimates that his Model Y costs as much to run as a comparable gasoline SUV.
 
@@ -242,7 +658,7 @@ After more than 40,000 miles and exclusively DC fast charging, an owner estimate
 - Sources: Threadloom
 - Received: 2026-12-30T16:49+01:00
 
-## 31. Low Tire Pressure Significantly Reduces a Tesla’s Range
+## 83. Low Tire Pressure Significantly Reduces a Tesla’s Range
 
 An owner says he lost about 30% of his range with tire pressure at 40 psi on a 150-mile trip. After raising it to 45 psi, the range returned to normal.
 
@@ -250,7 +666,7 @@ An owner says he lost about 30% of his range with tire pressure at 40 psi on a 1
 - Sources: Threadloom
 - Received: 2026-12-30T16:49+01:00
 
-## 32. FSD Users Asked to Share How Tired They Feel After a Long Trip
+## 84. FSD Users Asked to Share How Tired They Feel After a Long Trip
 
 A driver preparing for a long journey asks supervised FSD users whether they feel more rested or more tired after a full day of driving.
 
@@ -258,7 +674,7 @@ A driver preparing for a long journey asks supervised FSD users whether they fee
 - Sources: Threadloom
 - Received: 2026-12-30T16:49+01:00
 
-## 33. Tips for Anticipating Low-Voltage Battery Replacement
+## 85. Tips for Anticipating Low-Voltage Battery Replacement
 
 A user advises waiting for an error to appear or periodically checking Service Mode to monitor the condition of the low-voltage battery.
 
@@ -266,7 +682,7 @@ A user advises waiting for an error to appear or periodically checking Service M
 - Sources: Threadloom
 - Received: 2026-12-30T16:49+01:00
 
-## 34. Tesla Owners Discuss FSD Software 15.0 and 15.1
+## 86. Tesla Owners Discuss FSD Software 15.0 and 15.1
 
 A thread tracks discussions about FSD versions 15.0 and 15.1 rolled out to vehicles equipped with HW4 hardware in November and December 2026.
 
@@ -274,7 +690,7 @@ A thread tracks discussions about FSD versions 15.0 and 15.1 rolled out to vehic
 - Sources: Threadloom
 - Received: 2026-12-30T16:49+01:00
 
-## 35. Remote Battery Preconditioning Works While Charging in the Garage
+## 87. Remote Battery Preconditioning Works While Charging in the Garage
 
 An owner tested remote battery preconditioning while their Tesla was parked in the garage and plugged into a Tesla Wall Connector. They were impressed with the result.
 
@@ -282,7 +698,7 @@ An owner tested remote battery preconditioning while their Tesla was parked in t
 - Sources: Threadloom
 - Received: 2026-12-30T16:49+01:00
 
-## 36. Model 3 Automatically Detects Seasonal Wheel Changes
+## 88. Model 3 Automatically Detects Seasonal Wheel Changes
 
 An owner says their Model 3 easily recognized its summer and winter wheels and tires after a simple swap, with no other special intervention.
 
@@ -290,7 +706,7 @@ An owner says their Model 3 easily recognized its summer and winter wheels and t
 - Sources: Threadloom
 - Received: 2026-12-30T16:49+01:00
 
-## 37. Users Discuss Tesla Software Build 2026.44
+## 89. Users Discuss Tesla Software Build 2026.44
 
 A discussion thread gathers user feedback on Tesla Software Build 2026.44.
 
@@ -298,7 +714,7 @@ A discussion thread gathers user feedback on Tesla Software Build 2026.44.
 - Sources: Threadloom
 - Received: 2026-12-30T16:49+01:00
 
-## 38. Mustafa Suleyman Predicts 2027 Will Be Marked by Out-of-Control AI
+## 90. Mustafa Suleyman Predicts 2027 Will Be Marked by Out-of-Control AI
 
 The head of Microsoft AI published 15 predictions for 2027. Among other things, he believes an “alien intelligence” could surpass all humans by the end of the year.
 
@@ -306,7 +722,7 @@ The head of Microsoft AI published 15 predictions for 2027. Among other things, 
 - Sources: Superhuman
 - Received: 2026-12-30T15:10+01:00
 
-## 39. Elon Musk and AI Leaders Summoned to the U.S. Congress
+## 91. Elon Musk and AI Leaders Summoned to the U.S. Congress
 
 Elon Musk, Sam Altman, Dario Amodei, and Mark Zuckerberg must appear at the Capitol on February 9. The hearing comes as the new Democratic majority seeks stronger AI oversight, particularly concerning risks to employment and national security.
 
@@ -314,490 +730,10 @@ Elon Musk, Sam Altman, Dario Amodei, and Mark Zuckerberg must appear at the Capi
 - Sources: Superhuman
 - Received: 2026-12-30T15:10+01:00
 
-## 40. Google Labs Searches for Its Next Hit AI Products
+## 92. A Hacker Steals the Code for Two Advanced AI Models from Google
 
-Google Labs is playing an increasingly important role in the company’s strategy by making more bets on small products. Google wants to turn its AI advances into hit products, particularly with new agents.
+Google revealed that a hacker breached its lab’s testing environment and stole the code for Gemini 4 Hydrogen and Carbon. The company did not specify whether the models’ weights were also taken, which could allow an uncontrolled copy to be run.
 
-- Link: https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwNzc1OSwiZXhwIjoxNzk5MjEyNTU5LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.P2bZdCAKVq7Ml8JVQNPLq8IWpQTSFwaDgtK0sQeK0W4
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
-
-## 41. AI’s next opportunities lie in the surrounding layers
-
-AI models are currently ahead of their environment. Companies in the coming years could emerge in result verification, business reorganization, deployment in the physical world, energy, and security.
-
-- Link: https://www.mixtureofexperts.co/p/what-ai-needs-next
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
-
-## 42. Alternatives to GitHub for the AI era
-
-GitHub’s reliability has declined sharply this year as the amount of code generated by agents has increased. The article compares several alternatives, including Entire, described as the most serious and capable competitor.
-
-- Link: https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
-
-## 43. Software innovation means removing layers
-
-AI makes it possible to remove abstractions and create tailored applications from lower-level primitives. Engineers are replacing large third-party libraries with small custom components, and even removing runtime layers to migrate to Rust.
-
-- Link: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
-
-## 44. AI coding agents are scaling up dramatically
-
-Coding agents have gone from practically unusable software to systems running in swarms of tens of thousands within a year. The author believes the AI industry has failed to offer a positive vision of the future.
-
-- Link: https://zhengdongwang.com/2026/12/29/2026-letter.html
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
-
-## 45. Could Chinese intellectual-property theft threaten the US AI lead?
-
-US companies believe their models’ lead is important to national security, but their weights are poorly protected. The article considers it plausible, but unlikely, that China could surpass the US frontier by combining techniques stolen from multiple players.
-
-- Link: https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
-
-## 46. “Good enough” AI could destabilize the leading labs
-
-Demand for cutting-edge AI may be lower than expected, because its capabilities alone do not necessarily constitute a defensible advantage.
-
-- Link: https://www.bloomberg.com/opinion/articles/2026-12-29/2027-ai-good-enough-will-rattle-top-labs-like-anthropic-and-openai?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwNTc4MSwiZXhwIjoxNzk5MjEwNTgxLCJhcnRpY2xlSWQiOiJUUVNYNDVUM0JaTTgwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.a3swdaRlQ92zNzREghegKYEVbLQMDD0GL5h9JbZdrGw
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
-
-## 47. A developer says he is done with AI-generated software
-
-The author considers AI-generated software about as impressive as AI-generated images.
-
-- Link: https://burkeholland.github.io/posts/im-done-with-software/
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
-
-## 48. Why are so many people happy to become unemployed?
-
-The article examines the current relationship between employers and employees, which is seen as less favorable to employers than they would like.
-
-- Link: https://foal.neocities.org/post/llm_programming
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
-
-## 49. Three levels of AI independence, from models to open hardware
-
-Open hardware architectures, open-source software, and open-weight models can be combined to perform practical tasks.
-
-- Link: https://optimizedbyotto.com/post/three-levels-of-ai-independence/
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
-
-## 50. Self-healing browser tests
-
-LazyCue is experimenting with self-healing browser-test automation. The tests take the form of free-form instructions interpreted by an agent at runtime.
-
-- Link: https://blog.exe.dev/lazycue
-- Sources: TLDR
-- Received: 2026-12-30T12:31+01:00
-
-## 51. Two teams use AI to identify studies with suspicious data
-
-After analyzing about 9 million scientific papers, two teams flagged 740 studies containing data resembling outputs from random-number generators. The researchers stress that this does not prove fraud.
-
-- Link: https://www.nature.com/articles/d41586-026-04116-6
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 52. Five tech leaders must testify before the US Congress
-
-Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei, and Sundar Pichai are scheduled to testify on February 9 before the House Energy and Commerce Committee about AI regulation.
-
-- Link: https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 53. One in eight British adults would let an AI agent invest on its own
-
-Asked about a £100 investment, one in eight British adults said they would allow an AI agent to make trades without approving each transaction.
-
-- Link: https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 54. The Pentagon removes CXMT from its list of Chinese military-linked companies
-
-The Pentagon removed Chinese memory-chip maker CXMT from its list following a court ruling.
-
-- Link: https://public-inspection.federalregister.gov/2026-26493.pdf
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 55. RobbyAnt raises $840 million to develop AI-powered robots
-
-RobbyAnt, a company owned by Ant Group, raised $840 million in a Series A round to develop AI models for robots and commercialize them.
-
-- Link: https://www.marketscreener.com/news/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-ce7959d8d98cf521
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 56. Shanghai plans to deploy 20,000 AI-powered robots by 2028
-
-Shanghai has set a goal of putting 20,000 AI-powered robots into service in real-world environments by 2028.
-
-- Link: https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 57. The creators of OpenCode launch Blood, a language for coding agents
-
-The creators of OpenCode designed Blood, a programming language for AI coding agents. Among other things, it allows users to write rules preventing an agent from inventing a thirteenth month.
-
-- Link: https://blood-lang.org/
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 58. Windows 3.1 source code found on an old IBM CD
-
-The source code for Windows 3.1 was found on an old IBM CD. The newsletter suggests trying to rewrite it in the Blood language.
-
-- Link: https://www.techrepublic.com/article/windows-3-1-source-code-turns-up-on-an-old-ibm-cd/
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 59. Meta releases Stem Fission to separate music tracks
-
-Meta’s Stem Fission separates a recording into vocals, drums, bass, and other instruments. The tool requires Python.
-
-- Link: https://github.com/facebookresearch/stem-fission
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 60. MAGI-2 generates video and audio simultaneously from a prompt
-
-MAGI-2 generates video and audio from a single prompt. Its official setup requires eight GPUs, each with about 240 GB of memory.
-
-- Link: https://huggingface.co/sand-ai/MAGI-2
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 61. NVIDIA launches an isolated environment for testing computer agents
-
-NVIDIA Open Computer Agent allows developers to test AI agents on desktop applications, a browser, and a terminal within an isolated machine.
-
-- Link: https://github.com/NVIDIA/NOCA
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 62. Unsloth shows that speed significantly changes Qwen4’s score
-
-By rerunning the same programming tests, Unsloth scored Qwen4 at 30.6% at 50 tokens per second, 49.4% at 200 tokens per second, and 83.5% with no time limit. The answers were identical, but some arrived too late.
-
-- Link: https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs
-- Sources: The Neuron
-- Received: 2026-12-30T12:06+01:00
-
-## 63. Congressional members’ salaries have been unchanged for 17 years
-
-Members of Congress have not seen their salaries change in 17 years. A potential raise remains a sensitive issue.
-
-- Link: https://www.businessinsider.com/congress-members-salaries-pay-house-senate-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 64. AI is reshaping corporate structures and leadership rules
-
-AI adoption is forcing companies to rethink their structures, reporting lines, and hiring methods. Cost-cutting is also calling some employee benefits into question.
-
-- Link: —
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 65. Jensen Huang’s comeback strains the social contract of work
-
-The article examines the consequences of Jensen Huang’s trajectory and the special treatment given to certain high-profile executives or employees.
-
-- Link: https://www.businessinsider.com/jensen-huang-resurrection-shatters-social-contract-work-trump-2026-11
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 66. Meta and Block rename some managers “org leads” and “player-coaches”
-
-Meta and Block are redefining some managers’ roles, presenting them as organization leads or hands-on managers.
-
-- Link: https://www.businessinsider.com/meta-block-managers-player-coaches-org-leads-2026-4
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 67. The most valued employee benefits are now under threat
-
-Paid leave, parental leave, and retirement benefits are among the perks companies are reconsidering.
-
-- Link: https://www.businessinsider.com/deloitte-zoom-are-shrinking-popular-benefits-will-others-follow-2026-4
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 68. Job applications are getting strange—and recruiters like it
-
-Candidates are adopting new ways to apply for jobs, while recruiters are open to these unconventional approaches.
-
-- Link: https://www.businessinsider.com/hobbies-interests-in-job-application-resume-cover-letter-2026-11
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 69. A Chinese invasion of Taiwan could trigger a stock-market disaster
-
-The risk of a Chinese invasion of Taiwan would be worsened by the imminent US ban on chip exports and the recent strike on Cuba. According to the founder of Sevens Report Research, the market and global economy could suffer severely.
-
-- Link: https://www.businessinsider.com/china-taiwan-possible-invasion-impact-stocks-cuba-chips-export-ban-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 70. Moderna becomes the S&P 500’s best-performing stock in 2026
-
-Moderna is up 751% year to date, the best performance in the S&P 500. The rise is linked to progress on a vaccine showing signs of effectiveness against several cancers.
-
-- Link: https://www.businessinsider.com/moderna-stock-cancer-vaccine-trials-melanoma-bladder-sp500-top-gainer-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 71. The year’s best small-business stories
-
-The Small Business Insider newsletter brings together stories about starting and running businesses. Kathleen Elkins presents her favorite stories from 2026.
-
-- Link: https://www.businessinsider.com/small-business-insider-revisits-5-standout-founder-stories-of-2026-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 72. A Cybercab experience changes a Tesla critic’s mind
-
-Whitney Tilson, a longtime Tesla critic, changed his view of the stock after trying a Cybercab in Dallas. He remains pessimistic about Elon Musk, however.
-
-- Link: https://www.businessinsider.com/tesla-bear-turns-bullish-whitney-tilson-cybercab-experience-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 73. 1X’s humanoid robots are being delivered only to people close to the company
-
-1X’s Neo robots have begun shipping, but only to friends and family members. Deployment is limited because the product remains at an early stage.
-
-- Link: https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 74. The number-one rule for saving thousands of dollars on a sale
-
-Sellers do not need to promise the buyer’s broker a percentage of the sale in advance. A simple sentence can save both parties money.
-
-- Link: https://www.businessinsider.com/home-sellers-negotiate-real-estate-agent-commissions-save-money-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 75. How to fight the rising cost of streaming services
-
-The eight largest streaming services now cost a total of $144 per month, and their prices continue to rise. Subscribers are turning to bundles and free services such as YouTube and Tubi.
-
-- Link: https://www.businessinsider.com/streaming-inflation-ad-free-tv-cost-increase-peacock-hikes-prices-2026-8
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 76. Lessons from more than 150 interviews with executives
-
-Ana Altchek interviewed more than 150 executives from LinkedIn, Gap, and other companies about their career advancement. She shares several lessons from those conversations.
-
-- Link: https://www.businessinsider.com/lesson-learned-interviewing-over-150-executives-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 77. Big Four results reveal the state of consulting in 2026
-
-The article analyzes the performance of the four major consulting firms in 2026 and what it reveals about the state of the industry.
-
-- Link: https://www.businessinsider.com/how-the-big-four-performed-financially-in-2026-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 78. Scott Galloway advises young workers to be less candid than he is
-
-Scott Galloway recommends that young workers not adopt his own level of public candor.
-
-- Link: https://www.businessinsider.com/scott-galloway-warns-young-workers-not-be-outspoken-as-him-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 79. Early Cybercab reviews highlight its trade-offs
-
-Early reviews describe a $30,000 vehicle that is not yet perfect.
-
-- Link: https://www.businessinsider.com/cybercab-reviews-tesla-marques-brownlee-mkbhd-autonomous-features-self-driving-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 80. South Korea offers $40,000 to companies hiring young AI workers
-
-South Korea is offering $40,000 incentives to companies that give workers under 35 a new job in AI.
-
-- Link: https://www.businessinsider.com/south-korea-offering-money-young-people-first-ai-job-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 81. Box CEO Predicts a Radical Transformation of Tech Companies
-
-The CEO of Box believes tech companies will soon look very different from what they are today.
-
-- Link: https://www.businessinsider.com/box-ceo-tech-companies-look-different-2027-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 82. Taylor Swift’s Football Looks Ranked from Worst to Best
-
-The ranking compares Taylor Swift’s football-related outfits, from $60,000 looks to vintage Chiefs clothing.
-
-- Link: https://www.businessinsider.com/taylor-swift-chiefs-games-outfits-ranked-2026-12
-- Sources: Business Insider
-- Received: 2026-12-30T12:06+01:00
-
-## 83. XPeng Expects Its Humanoid Robots to Surpass Its Cars in Revenue
-
-The CEO of XPeng estimates that humanoid robots will generate more profit than automobiles within three to four years. Mass production of the IRON robot is scheduled to begin in January 2027.
-
-- Link: https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 84. Ion Robot Helps Surgeons Locate Invisible Lung Tumors
-
-Intuitive Surgical’s Ion robot places a fluorescent marker near small lung tumors that are difficult to find in the operating room. Its 3.5 mm catheter moves through the airways using fiber-optic sensors.
-
-- Link: https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 85. A Maximo Robot Installs More Than 600 Solar Panels a Day
-
-Maximo Robotics’ tracked robots position solar panels while workers secure them. The company says one robot can install more than 600 on its best days and increase productivity per worker by 2.5 times.
-
-- Link: https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 86. Silicon Valley Invests in Brain-Computer Interfaces for AI
-
-Brain-computer interfaces already allow some paralyzed people to control a cursor or robotic arm with their thoughts. Sam Altman and Elon Musk are investing in the technology, while Wired warns about psychological risks and the concentration of power.
-
-- Link: https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 87. Abandoned Drug Receives Approval for a Rare Disease
-
-Beren Therapeutics received FDA approval for a treatment for Niemann-Pick disease type C. The startup acquired the drug from Mallinckrodt in 2021 after the company had stopped developing it.
-
-- Link: https://www.theinformation.com/articles/abandoned-drug-thiel-protege-happy-marriage-tech-science
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 88. A Biosignature Will Not Be Enough to Prove the Discovery of Extraterrestrial Life
-
-The Viking experiments on Mars and a Martian meteorite produced signals compatible with life, but they were later disputed. MIT Technology Review explains that a nonbiological phenomenon can produce the same signature as a biosignature.
-
-- Link: https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 89. Coding AI Agents Perform Better Without a Hierarchy
-
-The SMAT system tested by Microsoft researchers allows agents to recruit teammates themselves, without a superior. With GPT-6.2 Sol, these teams passed 73% of the tests versus 64% for fixed teams, at a cost more than 40% lower.
-
-- Link: https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 90. In 2027, Using AI Will Cost Less but Building It Will Cost More
-
-Token consumption has risen 89% since the summer without an increase in total spending, thanks to open models and efficiency gains. At the same time, chips, shortages and credit are making infrastructure more expensive.
-
-- Link: https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 91. Kanti TTS Fits an Open-Source AI Voice into 254 KB
-
-Kanti Tiny converts text to speech with an engine and dictionary that fit into 254 KB, without a graphics card or a required internet connection. It is aimed in particular at toys, watches, home appliances and Raspberry Pi.
-
-- Link: https://kantiai.com/
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 92. Marlin-4B Claims to Outperform Larger Models
-
-SimeronAI has introduced a model with about 4 billion parameters, weighing 2.6 GB and running at 115 tokens per second. Its creator claims it surpasses Mistral 24B and Gemma 12B, but these results still need independent verification.
-
-- Link: https://github.com/simeronAI/marlin
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 93. Claude Integrates an Office Suite, Raising Concerns About Sloppy Content
-
-Claude lets users create and share documents, spreadsheets and presentations from a library integrated into the conversation. The Verge considers the tool practical, but fears a proliferation of quickly generated and poorly reviewed content.
-
-- Link: https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 94. Kling 4.5 Tops Two Video-Generation Rankings
-
-According to the AI Secret newsletter, the Kling 4.5 model ranks first in two specialized video-generation rankings. The scores and competitors involved remain to be confirmed.
-
-- Link: https://aisecret.us/kling-4-5-tops-both-video-leaderboards/
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 95. Suno Is Reportedly Testing Spin, a Feature for Remixing Songs with Sliders
-
-Suno’s Spin feature would allow users to modify a track by moving sliders rather than rewriting a prompt. Information about its price and availability has not been specified.
-
-- Link: https://aisecret.us/suno-spin-remixes-songs-with-sliders/
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 96. BYD Offers City Assisted Driving to Three Million Cars
-
-BYD is rolling out a free, lifetime assisted-driving feature on its entry-level system in China. The system uses cameras, radar and a 7-billion-parameter AI model, but the driver must remain attentive.
-
-- Link: https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life/
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 97. An MIT Robot Builds Dismantlable Walls from Algae
-
-MIT researchers used a robotic arm, a syringe and up to 20,000 volts to make the walls of a dome from alginate derived from brown algae. A water jet is then enough to dismantle the structure.
-
-- Link: https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 98. The Most-Streamed AI Artists on Spotify Lose 66% of Their Listeners
-
-The 18 AI artists tracked by Soulless Music fell from 14.3 million to 4.9 million combined monthly listeners between June and December. During the same period, a song featuring voices generated with Suno reached number one on South Korea’s Melon Top 100.
-
-- Link: https://soullessmusic.com/articles/biggest-ai-artists-december-2026
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 99. A Biologist Is Considering Abandoning Claude for His Lab
-
-Martin Steinegger says he received emails from Anthropic employees referring to ideas discussed only in Claude, without being able to establish a connection. He also criticizes Anthropic’s research restrictions and cites Gemini and Qwen as alternatives.
-
-- Link: https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
-
-## 100. Anthropic’s Policy Includes an Exception for Some Conversations That Opt Out of Training
-
-Conversations flagged for a safety review could be used for training even if the user opted out, according to a report that remains to be verified. This policy applies to Claude.ai and the group’s other products, but not to content from Enterprise accounts.
-
-- Link: https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy
-- Sources: Vision IA
-- Received: 2026-12-30T11:36+01:00
+- Link: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+- Sources: Superhuman
+- Received: 2026-12-30T15:10+01:00
