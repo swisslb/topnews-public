@@ -1,12 +1,27 @@
 {
-  "date": "2026-12-31",
-  "news_count": 74,
+  "date": "2027-01-01",
+  "news_count": 79,
   "top5": [
     {
       "rank": 1,
+      "id": "g11041",
+      "title": "AI investment could reach 1,400 billion in 2027",
+      "description": "Silicon Valley capital investment is expected to reach 1,400 billion dollars in 2027, up from about 800 billion this year. Only 2% of S&P 500 companies have quantified AI’s impact on their earnings, as pressure mounts to demonstrate returns on this spending.",
+      "link": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/are-companies-benefiting-from-ai-adoption/",
+      "sources": [
+        "Superhuman"
+      ],
+      "received_at": "2026-12-31T15:11+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null,
+      "why": "A projected $1.4 trillion in AI investment next year would reshape markets, but the limited evidence of earnings impact raises a major question about returns."
+    },
+    {
+      "rank": 2,
       "id": "g11000",
       "title": "Google could produce as many AI chips as Nvidia",
-      "description": "Google reportedly expects production of its own AI chips to approach Nvidia’s volume next year. The question is whether Nvidia can maintain its dominant position as alternatives gain ground.",
+      "description": "Google reportedly expects production of its own AI chips to approach Nvidia’s volume next year. The question is whether Nvidia can maintain its dominant position as alternatives spread.",
       "link": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29",
       "sources": [
         "Superhuman",
@@ -16,22 +31,7 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "Google’s AI-chip output approaching Nvidia’s scale could reshape the market for AI compute and challenge Nvidia’s dominance."
-    },
-    {
-      "rank": 2,
-      "id": "g11041",
-      "title": "AI investments could reach 1,400 billion in 2027",
-      "description": "Silicon Valley capital investment is expected to reach 1,400 billion dollars in 2027, up from about 800 billion this year. Only 2% of S&P 500 companies have quantified AI’s impact on their earnings, as pressure mounts to prove returns on this spending.",
-      "link": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/are-companies-benefiting-from-ai-adoption/",
-      "sources": [
-        "Superhuman"
-      ],
-      "received_at": "2026-12-31T15:11+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null,
-      "why": "Projected AI investment of $1.4 trillion in 2027 underscores the scale of the buildout—and the growing pressure on companies to prove it is paying off."
+      "why": "Google’s reported plan to approach Nvidia’s chip production volume could intensify competition in the strategically vital AI-accelerator market."
     },
     {
       "rank": 3,
@@ -47,7 +47,7 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "The theft of code for two Gemini models highlights the rising security and intellectual-property risks facing frontier AI companies."
+      "why": "The theft of code for two Gemini models highlights the growing security risks to valuable AI systems, even though Google reports no customer-data access or model tampering."
     },
     {
       "rank": 4,
@@ -62,30 +62,27 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Former researchers’ sworn accounts of pressure to weaken safety reviews, alongside calls for independent evaluations, could increase regulatory scrutiny."
+      "why": "Former researchers’ allegations and calls from four states for independent evaluations could increase pressure for tougher AI safety oversight."
     },
     {
       "rank": 5,
-      "id": "g10966",
-      "title": "Qwen-Image-3.5 generates and edits images with transparent backgrounds",
-      "description": "Alibaba launched Qwen-Image-3.5, a model that generates and edits images, with support for transparent backgrounds and up to 10 reference images. Alibaba says it maintains consistency across more than 100 editing rounds and can render text in dozens of languages.",
-      "link": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "id": "g10980",
+      "title": "OpenAI plans to fund free ChatGPT with ads starting in 2027",
+      "description": "According to a source cited by the Financial Times, OpenAI expects its ad revenue to cover the cost of free ChatGPT users worldwide in 2027. The company says it already has more than 100,000 advertisers and runs ads in 89 countries.",
+      "link": "https://cryptobriefing.com/openai-ads-cover-free-users-2027/",
       "sources": [
-        "AI Gen Art",
-        "Superhuman",
-        "The Neuron",
         "Vision IA"
       ],
-      "received_at": "2026-12-31T17:01+01:00",
-      "covered_by": 4,
+      "received_at": "2026-12-31T11:01+01:00",
+      "covered_by": 1,
       "favorite": false,
-      "followed_topic": null,
-      "why": "Alibaba’s widely covered image model adds competitive pressure in generative media with transparent-background output, multilingual text, and long-running edits."
+      "followed_topic": "Intelligence artificielle et ses dérives",
+      "why": "OpenAI’s plan to use advertising to fund free ChatGPT signals a potentially consequential shift in how leading AI services are monetized."
     }
   ],
   "period": {
-    "from": "2026-12-30T19:25+01:00",
-    "to": "2026-12-31T19:25+01:00"
+    "from": "2026-12-31T06:25+01:00",
+    "to": "2027-01-01T06:26+01:00"
   },
-  "generated_at": "2026-12-31T19:25+01:00"
+  "generated_at": "2027-01-01T06:26+01:00"
 }
