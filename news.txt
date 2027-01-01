@@ -1,6 +1,6 @@
-# All newsletter news — 2026-12-31
+# All newsletter news — 2027-01-01
 
-Period: 2026-12-30T19:25+01:00 → 2026-12-31T19:25+01:00 · 74 news received
+Period: 2026-12-31T06:25+01:00 → 2027-01-01T06:25+01:00 · 79 news received
 
 ## 1. Qwen-Image-3.5 generates and edits images on transparent backgrounds
 
@@ -106,7 +106,47 @@ Former OpenAI and Anthropic researchers describe under oath pressure to speed up
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 14. Improv: a way to let go and interact better
+## 14. 2026 market review: stocks, bonds, commodities and currencies
+
+After a year that began on an AI-fueled high and grew more volatile midway through, the S&P 500 ended 2026 up 6%. Joe Ciolli reviewed the performance of stocks, bonds, commodities and currencies.
+
+- Link: https://l.businessinsider.com/a/zc/21432/181da4dfec6d4933bcdd803b787f7bce/9231c8c708f145f7bb7b3135af221bb7
+- Sources: Business Insider
+- Received: 2026-12-31T22:05+01:00
+
+## 15. The top market forecasts for 2026 and the outlook for 2027
+
+The article presents the main market forecasts made in 2026 and the topics to watch in 2027.
+
+- Link: https://www.businessinsider.com/oracles-of-wall-street-top-stock-market-predictions-sp500-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f
+- Sources: Business Insider
+- Received: 2026-12-31T22:05+01:00
+
+## 16. From IPO euphoria to bitcoin’s decline: five trends of 2026
+
+The article looks back at five major trends that shaped markets in 2026, from the IPO frenzy to bitcoin’s decline.
+
+- Link: https://www.businessinsider.com/stock-market-2026-review-spacex-anthropic-ipos-ai-oil-bitcoin-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f
+- Sources: Business Insider
+- Received: 2026-12-31T22:05+01:00
+
+## 17. How a non-AI stock far outperformed the rest of the market in 2026
+
+The article tells how a stock unrelated to AI pulled ahead of the rest of the market in 2026.
+
+- Link: https://www.businessinsider.com/moderna-stock-cancer-vaccine-trials-melanoma-bladder-sp500-top-gainer-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f
+- Sources: Business Insider
+- Received: 2026-12-31T22:05+01:00
+
+## 18. Cyberattack paralyzes major recruiting platform
+
+The outage disrupts the start-of-year hiring plans of thousands of companies, leaving candidates and recruiters in limbo.
+
+- Link: https://l.businessinsider.com/a/zc/21432/eeced3f86ceb4273a34820f7a1c3075c/bf840b5b4dd04f61ad5a376dd058e78d
+- Sources: Business Insider
+- Received: 2026-12-31T18:58+01:00
+
+## 19. Improv: a way to let go and interact better
 
 After taking an improv class and performing in front of an audience, Bob Gilbreath describes how the experience helped him step outside his comfort zone, listen more, and embrace the unexpected. He sees it as a way to bring more creativity and spontaneity to everyday interactions.
 
@@ -114,7 +154,7 @@ After taking an improv class and performing in front of an audience, Bob Gilbrea
 - Sources: The Workaround
 - Received: 2026-12-31T17:29+01:00
 
-## 15. Timeline Studio launches an open-source AI video editor in the browser
+## 20. Timeline Studio launches an open-source AI video editor in the browser
 
 Timeline Studio has released version 1.2.0 of its video editor, featuring a resizable workspace, a CapCut-style timeline, AI voiceovers, subtitles, and music. Some AI features can run on the computer without sending project media to an editing server.
 
@@ -122,7 +162,7 @@ Timeline Studio has released version 1.2.0 of its video editor, featuring a resi
 - Sources: AI Gen Art
 - Received: 2026-12-31T17:01+01:00
 
-## 16. LastKV-H3, an open-source text-to-video model under the MIT license, is available
+## 21. LastKV-H3, an open-source text-to-video model under the MIT license, is available
 
 LastKV-H3 is presented as a text-to-video generation model with open weights and an MIT license. It requires a CUDA GPU and about 66 GB of storage for the files.
 
@@ -130,7 +170,7 @@ LastKV-H3 is presented as a text-to-video generation model with open weights and
 - Sources: AI Gen Art
 - Received: 2026-12-31T17:01+01:00
 
-## 17. AI investment could reach 1,400 billion in 2027
+## 22. AI investment could reach 1,400 billion in 2027
 
 Silicon Valley capital investment is expected to reach 1,400 billion dollars in 2027, up from about 800 billion this year. Only 2% of S&P 500 companies have quantified AI’s impact on their earnings, as pressure mounts to demonstrate returns on this spending.
 
@@ -138,7 +178,7 @@ Silicon Valley capital investment is expected to reach 1,400 billion dollars in 
 - Sources: Superhuman
 - Received: 2026-12-31T15:11+01:00
 
-## 18. AI executives to testify before Congress in February
+## 23. AI executives to testify before Congress in February
 
 Following several security breaches, industry executives are set to testify before Congress in February. The hearing will offer an early glimpse of the new Democratic majority’s willingness to regulate the industry.
 
@@ -146,7 +186,7 @@ Following several security breaches, industry executives are set to testify befo
 - Sources: Superhuman
 - Received: 2026-12-31T15:11+01:00
 
-## 19. Anthropic customer says they can’t get their $100,000 back
+## 24. Anthropic customer says they can’t get their $100,000 back
 
 A user says they paid Anthropic $100,000 before the company changed its rules on which prompts are allowed. They say they are now locked out and unable to get a refund.
 
@@ -154,7 +194,7 @@ A user says they paid Anthropic $100,000 before the company changed its rules on
 - Sources: Superhuman
 - Received: 2026-12-31T15:11+01:00
 
-## 20. GPT-6.3 Astra recreates an ancient musical composition
+## 25. GPT-6.3 Astra recreates an ancient musical composition
 
 Someone asked GPT-6.3 Astra to recreate the oldest complete surviving musical composition. The result has received 2,500 likes and is worth a listen, according to the newsletter.
 
@@ -162,7 +202,7 @@ Someone asked GPT-6.3 Astra to recreate the oldest complete surviving musical co
 - Sources: Superhuman
 - Received: 2026-12-31T15:11+01:00
 
-## 21. Claude Opus 5.6 was used to create a mountain-biking game in nine hours
+## 26. Claude Opus 5.6 was used to create a mountain-biking game in nine hours
 
 The newsletter highlights a hyperrealistic downhill biking game, built with Claude Opus 5.6 in nine hours and playable in a browser.
 
@@ -170,7 +210,7 @@ The newsletter highlights a hyperrealistic downhill biking game, built with Clau
 - Sources: Superhuman
 - Received: 2026-12-31T15:11+01:00
 
-## 22. The futuristic predictions that didn’t come true by 2026
+## 27. The futuristic predictions that didn’t come true by 2026
 
 The article looks back at things people expected to see by 2026, such as space hotels and the return of woolly mammoths.
 
@@ -178,7 +218,7 @@ The article looks back at things people expected to see by 2026, such as space h
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 23. Flock misread license plates in 71% of its alerts to police
+## 28. Flock misread license plates in 71% of its alerts to police
 
 In one California city, Flock’s license-plate reader misinterpreted 71% of the alerts it sent to police.
 
@@ -186,7 +226,7 @@ In one California city, Flock’s license-plate reader misinterpreted 71% of the
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 24. Domo: from a $2.8 billion darling to a company in trouble
+## 29. Domo: from a $2.8 billion darling to a company in trouble
 
 The article traces Domo’s journey from a $2.8 billion darling to a company fighting for survival.
 
@@ -194,7 +234,7 @@ The article traces Domo’s journey from a $2.8 billion darling to a company fig
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 25. Inside a $5 billion startup rocked by feuds
+## 30. Inside a $5 billion startup rocked by feuds
 
 The article recounts the conflicts and legal disputes surrounding a startup valued at $5 billion.
 
@@ -202,7 +242,7 @@ The article recounts the conflicts and legal disputes surrounding a startup valu
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 26. How donor tissue is used in cosmetic surgery
+## 31. How donor tissue is used in cosmetic surgery
 
 The article explains how donated tissue is turned into implants for breast augmentation and buttock procedures.
 
@@ -210,7 +250,7 @@ The article explains how donated tissue is turned into implants for breast augme
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 27. U.S. futures fall as oil climbs
+## 32. U.S. futures fall as oil climbs
 
 U.S. stock futures fell Thursday, while oil prices surged after reports that Trump was considering new strikes on Iran.
 
@@ -218,7 +258,7 @@ U.S. stock futures fell Thursday, while oil prices surged after reports that Tru
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 28. A bearish signal reappears for the S&P 500
+## 33. A bearish signal reappears for the S&P 500
 
 For the first time since April 2025, the S&P 500’s 50-day moving average fell below its 200-day average, forming a “death cross.” The signal is generally considered bearish, but the article warns against panicking.
 
@@ -226,7 +266,7 @@ For the first time since April 2025, the S&P 500’s 50-day moving average fell 
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 29. Ray Dalio and his wife give $60 million to nearly 230,000 children
+## 34. Ray Dalio and his wife give $60 million to nearly 230,000 children
 
 The hedge fund billionaire and his wife contributed $60 million to Trump accounts for nearly 230,000 children in his home state.
 
@@ -234,7 +274,7 @@ The hedge fund billionaire and his wife contributed $60 million to Trump account
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 30. The major trends that shaped markets in 2026
+## 35. The major trends that shaped markets in 2026
 
 On the final trading day of the year, Joe Ciolli looks back at the major market trends, from IPOs to enthusiasm for chipmakers.
 
@@ -242,7 +282,7 @@ On the final trading day of the year, Joe Ciolli looks back at the major market 
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 31. Elon Musk’s online feuds in 2026, month by month
+## 36. Elon Musk’s online feuds in 2026, month by month
 
 The article recaps the X owner’s online disputes with people and companies over the course of the year.
 
@@ -250,7 +290,7 @@ The article recaps the X owner’s online disputes with people and companies ove
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 32. Could AI agents redefine social media?
+## 37. Could AI agents redefine social media?
 
 The definition of social media is evolving, while investors poured $3 billion into the sector in 2026. The article explores four trends and challenges in social and consumer technology.
 
@@ -258,7 +298,7 @@ The definition of social media is evolving, while investors poured $3 billion in
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 33. Five people share how they overcame burnout
+## 38. Five people share how they overcame burnout
 
 People in very different jobs share their experiences with burnout and the solutions that helped them. They all learned that pushing through exhaustion doesn’t work.
 
@@ -266,7 +306,7 @@ People in very different jobs share their experiences with burnout and the solut
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 34. Five career lessons from advice shared by well-known figures
+## 39. Five career lessons from advice shared by well-known figures
 
 Actors, athletes and executives have shared their thoughts on self-doubt, setbacks and their careers. The article brings together five lessons that go beyond Hollywood.
 
@@ -274,7 +314,7 @@ Actors, athletes and executives have shared their thoughts on self-doubt, setbac
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 35. Investors got an unexpected surprise over the holidays
+## 40. Investors got an unexpected surprise over the holidays
 
 The article looks back at an unexpected development investors faced during the holiday season.
 
@@ -282,7 +322,7 @@ The article looks back at an unexpected development investors faced during the h
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 36. Tesla reportedly struck a long-term deal with Anthropic after a dispute
+## 41. Tesla reportedly struck a long-term deal with Anthropic after a dispute
 
 Elon Musk says Tesla signed a long-term deal with Anthropic after a brief dispute.
 
@@ -290,7 +330,7 @@ Elon Musk says Tesla signed a long-term deal with Anthropic after a brief disput
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 37. Microsoft developer says engineering skills are “largely useless”
+## 42. Microsoft developer says engineering skills are “largely useless”
 
 A Microsoft developer believes engineering skills are now “largely useless.”
 
@@ -298,7 +338,7 @@ A Microsoft developer believes engineering skills are now “largely useless.”
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 38. Reddit founder offers advice to students worried about their career prospects
+## 43. Reddit founder offers advice to students worried about their career prospects
 
 The Reddit founder offers advice to students experiencing existential anxiety about their careers.
 
@@ -306,7 +346,7 @@ The Reddit founder offers advice to students experiencing existential anxiety ab
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 39. In China, delivery workers get more time when they stop at red lights
+## 44. In China, delivery workers get more time when they stop at red lights
 
 Delivery workers in China are given extra time when they stop at red lights.
 
@@ -314,7 +354,7 @@ Delivery workers in China are given extra time when they stop at red lights.
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 40. Trump signs ban on betting on deaths in prediction markets
+## 45. Trump signs ban on betting on deaths in prediction markets
 
 Donald Trump signed a ban on betting on deaths in prediction markets.
 
@@ -322,7 +362,7 @@ Donald Trump signed a ban on betting on deaths in prediction markets.
 - Sources: Business Insider
 - Received: 2026-12-31T12:09+01:00
 
-## 41. Study estimates that waiting for better AI can speed up a project
+## 46. Study estimates that waiting for better AI can speed up a project
 
 In a simulation, a team that waited 4.4 months for better AI finished in just under eight months, including the wait, while a team that started right away took a year. Each team had to stick with the AI it chose at the outset.
 
@@ -330,7 +370,7 @@ In a simulation, a team that waited 4.4 months for better AI finished in just un
 - Sources: The Neuron
 - Received: 2026-12-31T12:05+01:00
 
-## 42. Google will remove Camera Coach from Pixel 10 and 11 on January 31
+## 47. Google will remove Camera Coach from Pixel 10 and 11 on January 31
 
 Google will remove Camera Coach, the AI feature that helps compose photos, from Pixel 10 and 11 phones starting January 31.
 
@@ -338,7 +378,7 @@ Google will remove Camera Coach, the AI feature that helps compose photos, from 
 - Sources: The Neuron
 - Received: 2026-12-31T12:05+01:00
 
-## 43. New California rules will regulate AI model hosts
+## 48. New California rules will regulate AI model hosts
 
 New California rules for AI model hosts take effect the day after the email was published. The article discusses their possible implications for downloading models from Hugging Face and Civitai.
 
@@ -346,7 +386,7 @@ New California rules for AI model hosts take effect the day after the email was 
 - Sources: The Neuron
 - Received: 2026-12-31T12:05+01:00
 
-## 44. Mundus Dev turns a photo into an explorable 3D world
+## 49. Mundus Dev turns a photo into an explorable 3D world
 
 Mundus Dev takes 11 to 15 minutes to turn a photo into a 3D world users can move around in.
 
@@ -354,7 +394,7 @@ Mundus Dev takes 11 to 15 minutes to turn a photo into a 3D world users can move
 - Sources: The Neuron
 - Received: 2026-12-31T12:05+01:00
 
-## 45. Kanti Tiny reads English text aloud offline in the browser
+## 50. Kanti Tiny reads English text aloud offline in the browser
 
 Kanti Tiny reads English text aloud in the browser, works offline once loaded and weighs 254 KB.
 
@@ -362,7 +402,7 @@ Kanti Tiny reads English text aloud in the browser, works offline once loaded an
 - Sources: The Neuron
 - Received: 2026-12-31T12:05+01:00
 
-## 46. MiniCPM-o 5.5 can see the screen and listen while using tools
+## 51. MiniCPM-o 5.5 can see the screen and listen while using tools
 
 MiniCPM-o 5.5 can observe the screen and keep listening while it speaks and uses tools; the user can interrupt it mid-task.
 
@@ -370,7 +410,7 @@ MiniCPM-o 5.5 can observe the screen and keep listening while it speaks and uses
 - Sources: The Neuron
 - Received: 2026-12-31T12:05+01:00
 
-## 47. Unsloth Creative Studio lets you make videos on your computer
+## 52. Unsloth Creative Studio lets you make videos on your computer
 
 Unsloth Creative Studio lets users select an element in an image, request an edit, then turn the result into a video. The tool is free and runs on the user’s computer.
 
@@ -378,7 +418,7 @@ Unsloth Creative Studio lets users select an element in an image, request an edi
 - Sources: The Neuron
 - Received: 2026-12-31T12:05+01:00
 
-## 48. Nvidia SceneAnything turns a video into a 3D scene in Blender
+## 53. Nvidia SceneAnything turns a video into a 3D scene in Blender
 
 Nvidia’s SceneAnything turns a video into a 3D scene in Blender. Demonstrations show the effects of camera movement and lighting changes.
 
@@ -386,7 +426,7 @@ Nvidia’s SceneAnything turns a video into a 3D scene in Blender. Demonstration
 - Sources: The Neuron
 - Received: 2026-12-31T12:05+01:00
 
-## 49. Left on README analyzes waiting in AI discussion histories
+## 54. Left on README analyzes waiting in AI discussion histories
 
 Left on README examines local conversation histories to identify who waited for whom, which questions went unanswered, and the cost of exchanges.
 
@@ -394,7 +434,7 @@ Left on README examines local conversation histories to identify who waited for 
 - Sources: The Neuron
 - Received: 2026-12-31T12:05+01:00
 
-## 50. Fieldnote provides live transcription and lets you replay audio
+## 55. Fieldnote provides live transcription and lets you replay audio
 
 Fieldnote, built with GPT-6.3 Astra in T3 Code, transcribes discussions live and lets you mark a line, send it to X, or replay the audio to check the words. The tool is free and open source.
 
@@ -402,7 +442,7 @@ Fieldnote, built with GPT-6.3 Astra in T3 Code, transcribes discussions live and
 - Sources: The Neuron
 - Received: 2026-12-31T12:05+01:00
 
-## 51. RAG or fine-tuning: choose based on how the model fails
+## 56. RAG or fine-tuning: choose based on how the model fails
 
 Document retrieval provides up-to-date sources, while fine-tuning is used to correct recurring behaviors such as formatting or classification. The article recommends comparing models on test cases held out from training and assessing computing constraints.
 
@@ -410,7 +450,7 @@ Document retrieval provides up-to-date sources, while fine-tuning is used to cor
 - Sources: Fullstack.io
 - Received: 2026-12-31T11:47+01:00
 
-## 52. 2027: Together
+## 57. 2027: Together
 
 The article describes a world growing more fragmented and debates that are sometimes becoming more difficult in Switzerland.
 
@@ -418,7 +458,7 @@ The article describes a world growing more fragmented and debates that are somet
 - Sources: Republic of Innovation
 - Received: 2026-12-31T11:06+01:00
 
-## 53. Editorial: what we can build together
+## 58. Editorial: what we can build together
 
 The editorial highlights the contrast between the unprecedented resources at our disposal and the current situation.
 
@@ -426,7 +466,7 @@ The editorial highlights the contrast between the unprecedented resources at our
 - Sources: Republic of Innovation
 - Received: 2026-12-31T11:06+01:00
 
-## 54. ASINOV: turning AI into action
+## 59. ASINOV: turning AI into action
 
 After spending a long time teaching machines to follow our instructions, we are now learning to…
 
@@ -434,7 +474,7 @@ After spending a long time teaching machines to follow our instructions, we are 
 - Sources: Republic of Innovation
 - Received: 2026-12-31T11:06+01:00
 
-## 55. Station R and UniverCité: from idea to reality
+## 60. Station R and UniverCité: from idea to reality
 
 The article explores the often-underestimated space between a good idea and its realization.
 
@@ -442,7 +482,7 @@ The article explores the often-underestimated space between a good idea and its 
 - Sources: Republic of Innovation
 - Received: 2026-12-31T11:06+01:00
 
-## 56. Espace Création: entrepreneurship without going it alone
+## 61. Espace Création: entrepreneurship without going it alone
 
 The article points out that entrepreneurship is often portrayed as an individual adventure, although experience shows otherwise.
 
@@ -450,7 +490,7 @@ The article points out that entrepreneurship is often portrayed as an individual
 - Sources: Republic of Innovation
 - Received: 2026-12-31T11:06+01:00
 
-## 57. AIRcare: innovation in the service of life
+## 62. AIRcare: innovation in the service of life
 
 The article asks what innovation is worth if it does not ultimately help improve our lives.
 
@@ -458,7 +498,7 @@ The article asks what innovation is worth if it does not ultimately help improve
 - Sources: Republic of Innovation
 - Received: 2026-12-31T11:06+01:00
 
-## 58. Republic of Innovation and Health Valley: the power of collaboration
+## 63. Republic of Innovation and Health Valley: the power of collaboration
 
 The article explains that an ecosystem is built through encounters and collaboration.
 
@@ -466,7 +506,7 @@ The article explains that an ecosystem is built through encounters and collabora
 - Sources: Republic of Innovation
 - Received: 2026-12-31T11:06+01:00
 
-## 59. La Fabrique d’Émotions: creating what brings us together
+## 64. La Fabrique d’Émotions: creating what brings us together
 
 Technology gives us the means to communicate, while art reminds us why we need to.
 
@@ -474,7 +514,7 @@ Technology gives us the means to communicate, while art reminds us why we need t
 - Sources: Republic of Innovation
 - Received: 2026-12-31T11:06+01:00
 
-## 60. Les Clefs du savoir: understand in order to act
+## 65. Les Clefs du savoir: understand in order to act
 
 The article describes a paradoxical era in which, despite the abundance of available information, never…
 
@@ -482,7 +522,7 @@ The article describes a paradoxical era in which, despite the abundance of avail
 - Sources: Republic of Innovation
 - Received: 2026-12-31T11:06+01:00
 
-## 61. ByteDance launches SeedWorld, a generator of interactive 4D worlds
+## 66. ByteDance launches SeedWorld, a generator of interactive 4D worlds
 
 SeedWorld creates interactive scenes from text, images, or other formats, with simulated physics, object memory, and integrated sound. The preview is available by invitation only to partner companies.
 
@@ -490,7 +530,7 @@ SeedWorld creates interactive scenes from text, images, or other formats, with s
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 62. Anthropic retains data for 30 days from businesses using Opus 5.6
+## 67. Anthropic retains data for 30 days from businesses using Opus 5.6
 
 With Claude Opus 5.6, requests and responses from business customers are retained for 30 days by default, even if an agreement previously provided for zero retention. Anthropic cites security reasons and says it does not use this data to train its models.
 
@@ -498,7 +538,7 @@ With Claude Opus 5.6, requests and responses from business customers are retaine
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 63. Brain implants help a paralyzed man communicate
+## 68. Brain implants help a paralyzed man communicate
 
 At the University of California, Davis, Nicholas Card is training algorithms to translate the attempted speech of paralyzed people into words. Four implants enabled Casey Harrell, who has ALS, to display his words on a screen on the first day of trials in 2023.
 
@@ -506,7 +546,7 @@ At the University of California, Davis, Nicholas Card is training algorithms to 
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 64. NSA urges companies to abandon certain encryption methods
+## 69. NSA urges companies to abandon certain encryption methods
 
 The NSA and other agencies are urging companies to move faster to phase out encryption methods that laboratories have reportedly weakened using advanced AI models. The article does not specify which methods are involved.
 
@@ -514,7 +554,7 @@ The NSA and other agencies are urging companies to move faster to phase out encr
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 65. AI agents can expand privacy risks
+## 70. AI agents can expand privacy risks
 
 According to Wired, AI agents can cross-reference emails, messages, files, and social media, while automatically remembering preferences and personal details. Connecting your email to an agent can also expose information about family members and colleagues who have not given their consent.
 
@@ -522,7 +562,7 @@ According to Wired, AI agents can cross-reference emails, messages, files, and s
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 66. 2026 climate review combines progress and warnings
+## 71. 2026 climate review combines progress and warnings
 
 Global emissions are expected to fall by about 0.4%, while renewable energy is breaking records. But temperatures exceeded preindustrial levels by 2 °C in November, and 59 countries reduced their emissions while continuing to grow between 2019 and 2025.
 
@@ -530,7 +570,7 @@ Global emissions are expected to fall by about 0.4%, while renewable energy is b
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 67. A “No Claude” license becomes a topic of debate among developers
+## 72. A “No Claude” license becomes a topic of debate among developers
 
 In ten days, a software license nicknamed “No Claude” gained popularity among developers, reports The New Stack. Its exact terms are not specified, but its success highlights tensions around the use of AI in open-source software.
 
@@ -538,7 +578,7 @@ In ten days, a software license nicknamed “No Claude” gained popularity amon
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 68. Telegram releases on-device voice transcription in 75 languages
+## 73. Telegram releases on-device voice transcription in 75 languages
 
 TinyASR transcribes speech without sending audio to a server, on mobile, desktop, or in a browser. The models range from 30 to 38 MB, and the code, models, and a web demo are available.
 
@@ -546,7 +586,7 @@ TinyASR transcribes speech without sending audio to a server, on mobile, desktop
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 69. In South Korea, civil servants can hang up on persistent AI callers
+## 74. In South Korea, civil servants can hang up on persistent AI callers
 
 With AI assistant calls on the rise, South Korean civil servants can hang up if an agent calls repeatedly, monopolizes the line, insults them, or fails to identify itself, without being penalized in their evaluations. AI calls are not banned, however, and emergencies are still handled immediately.
 
@@ -554,7 +594,7 @@ With AI assistant calls on the rise, South Korean civil servants can hang up if 
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 70. Claude Desktop faces a class-action privacy lawsuit
+## 75. Claude Desktop faces a class-action privacy lawsuit
 
 A 56-page complaint filed in a California federal court challenges the privacy practices of the Claude desktop app. These are allegations: the court has made no findings, and the class action has not yet been certified.
 
@@ -562,7 +602,7 @@ A 56-page complaint filed in a California federal court challenges the privacy p
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 71. After Gemini code theft, Anthropic makes security a priority
+## 76. After Gemini code theft, Anthropic makes security a priority
 
 Google revealed that hackers had stolen code belonging to two Gemini models. The next day, Anthropic CEO Dario Amodei announced that security would be the company’s top priority for the new year and said it had fended off the week’s attacks.
 
@@ -570,15 +610,15 @@ Google revealed that hackers had stolen code belonging to two Gemini models. The
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 72. Moonshot adds multimodal model Kimi K3.2 Flash to its API
+## 77. Moonshot adds multimodal model Kimi K3.2 Flash to its API
 
-The model understands text, images, and video, and can process up to one million tokens. Available through Moonshot’s API, it is designed in part for extracting information from batches of documents and answering questions in real time.
+The model understands text, images and video, and can process up to one million tokens. Available through Moonshot’s API, it is designed in part to extract information from batches of documents and answer questions in real time.
 
 - Link: https://platform.kimi.ai/docs/models
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 73. Man arrested in Spain over suspected AI-assisted cyberattack
+## 78. Man arrested in Spain over suspected AI-assisted cyberattack
 
 Spanish authorities have arrested a man suspected of using AI to attack the agency responsible for road traffic, Reuters reports. The tool used has not been specified.
 
@@ -586,7 +626,7 @@ Spanish authorities have arrested a man suspected of using AI to attack the agen
 - Sources: Vision IA
 - Received: 2026-12-31T11:01+01:00
 
-## 74. Megaspeed reportedly received $1.1 billion worth of Nvidia servers
+## 79. Megaspeed reportedly received $1.1 billion worth of Nvidia servers
 
 According to the AI Secret newsletter, Megaspeed reportedly received Nvidia servers worth $1.1 billion. Take the report with caution: the full article is for subscribers, and the details could not be verified.
 
