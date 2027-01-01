@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "news_count": 79,
+  "news_count": 30,
   "top5": [
     {
       "rank": 1,
@@ -15,7 +15,7 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "A projected $1.4 trillion in AI investment next year would reshape markets, but the limited evidence of earnings impact raises a major question about returns."
+      "why": "Projected AI capital spending of $1.4 trillion in 2027 signals an extraordinary investment wave, while the lack of measured earnings returns raises a major market-risk question."
     },
     {
       "rank": 2,
@@ -24,14 +24,13 @@
       "description": "Google reportedly expects production of its own AI chips to approach Nvidia’s volume next year. The question is whether Nvidia can maintain its dominant position as alternatives spread.",
       "link": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29",
       "sources": [
-        "Superhuman",
-        "The Neuron"
+        "Superhuman"
       ],
       "received_at": "2026-12-31T15:11+01:00",
-      "covered_by": 2,
+      "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Google’s reported plan to approach Nvidia’s chip production volume could intensify competition in the strategically vital AI-accelerator market."
+      "why": "Google’s reported plan to produce AI chips at near-Nvidia scale could intensify competition and reshape the economics of AI computing."
     },
     {
       "rank": 3,
@@ -47,42 +46,42 @@
       "covered_by": 2,
       "favorite": false,
       "followed_topic": null,
-      "why": "The theft of code for two Gemini models highlights the growing security risks to valuable AI systems, even though Google reports no customer-data access or model tampering."
+      "why": "The theft of Gemini model code highlights a serious security risk to valuable AI systems, even though Google says customer and training data were not exposed."
     },
     {
       "rank": 4,
-      "id": "g10981",
-      "title": "Former researchers allege pressure to compromise AI safety",
-      "description": "Former OpenAI and Anthropic researchers describe under oath pressure to speed up reviews or loosen safeguards before models were released. Both companies dispute the claims, while four states are calling for independent evaluations.",
-      "link": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "id": "g10907",
+      "title": "AI executives to testify before Congress in February",
+      "description": "Following several security breaches, industry executives are set to testify before Congress in February. The hearing will offer an early glimpse of the new Democratic majority’s willingness to regulate the industry.",
+      "link": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29",
       "sources": [
-        "Vision IA"
+        "Superhuman"
       ],
-      "received_at": "2026-12-31T11:01+01:00",
+      "received_at": "2026-12-31T15:11+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "Former researchers’ allegations and calls from four states for independent evaluations could increase pressure for tougher AI safety oversight."
+      "followed_topic": null,
+      "why": "Congressional testimony after recent security breaches could mark an early signal of how aggressively lawmakers will regulate the AI industry."
     },
     {
       "rank": 5,
-      "id": "g10980",
-      "title": "OpenAI plans to fund free ChatGPT with ads starting in 2027",
-      "description": "According to a source cited by the Financial Times, OpenAI expects its ad revenue to cover the cost of free ChatGPT users worldwide in 2027. The company says it already has more than 100,000 advertisers and runs ads in 89 countries.",
-      "link": "https://cryptobriefing.com/openai-ads-cover-free-users-2027/",
+      "id": "g11062",
+      "title": "FCC approves Starcloud launch of up to 88,000 satellites for space data centers",
+      "description": "The FCC has given Starcloud the green light to launch up to 88,000 satellites for data centers in space.",
+      "link": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
       "sources": [
-        "Vision IA"
+        "The Neuron"
       ],
-      "received_at": "2026-12-31T11:01+01:00",
+      "received_at": "2027-01-01T12:07+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "OpenAI’s plan to use advertising to fund free ChatGPT signals a potentially consequential shift in how leading AI services are monetized."
+      "followed_topic": null,
+      "why": "FCC approval for up to 88,000 Starcloud satellites advances the prospect of orbital data centers, with potentially far-reaching implications for infrastructure and regulation."
     }
   ],
   "period": {
-    "from": "2026-12-31T06:25+01:00",
-    "to": "2027-01-01T06:26+01:00"
+    "from": "2026-12-31T13:25+01:00",
+    "to": "2027-01-01T13:25+01:00"
   },
-  "generated_at": "2027-01-01T06:26+01:00"
+  "generated_at": "2027-01-01T13:25+01:00"
 }
