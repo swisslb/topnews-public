@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "period": {
-    "from": "2026-12-30T19:25+01:00",
-    "to": "2026-12-31T19:25+01:00"
+    "from": "2026-12-31T06:25+01:00",
+    "to": "2027-01-01T06:25+01:00"
   },
-  "news_count": 74,
+  "news_count": 79,
   "news": [
     {
       "id": "g10966",
@@ -184,6 +184,71 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives"
+    },
+    {
+      "id": "g11055",
+      "title": "2026 market review: stocks, bonds, commodities and currencies",
+      "description": "After a year that began on an AI-fueled high and grew more volatile midway through, the S&P 500 ended 2026 up 6%. Joe Ciolli reviewed the performance of stocks, bonds, commodities and currencies.",
+      "link": "https://l.businessinsider.com/a/zc/21432/181da4dfec6d4933bcdd803b787f7bce/9231c8c708f145f7bb7b3135af221bb7",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-31T22:05+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g11056",
+      "title": "The top market forecasts for 2026 and the outlook for 2027",
+      "description": "The article presents the main market forecasts made in 2026 and the topics to watch in 2027.",
+      "link": "https://www.businessinsider.com/oracles-of-wall-street-top-stock-market-predictions-sp500-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-31T22:05+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g11057",
+      "title": "From IPO euphoria to bitcoin’s decline: five trends of 2026",
+      "description": "The article looks back at five major trends that shaped markets in 2026, from the IPO frenzy to bitcoin’s decline.",
+      "link": "https://www.businessinsider.com/stock-market-2026-review-spacex-anthropic-ipos-ai-oil-bitcoin-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-31T22:05+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g11058",
+      "title": "How a non-AI stock far outperformed the rest of the market in 2026",
+      "description": "The article tells how a stock unrelated to AI pulled ahead of the rest of the market in 2026.",
+      "link": "https://www.businessinsider.com/moderna-stock-cancer-vaccine-trials-melanoma-bladder-sp500-top-gainer-2026-12&insiderId=77b15b04-1f47-4497-8264-6e6893476f2f",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-31T22:05+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
+    },
+    {
+      "id": "g11054",
+      "title": "Cyberattack paralyzes major recruiting platform",
+      "description": "The outage disrupts the start-of-year hiring plans of thousands of companies, leaving candidates and recruiters in limbo.",
+      "link": "https://l.businessinsider.com/a/zc/21432/eeced3f86ceb4273a34820f7a1c3075c/bf840b5b4dd04f61ad5a376dd058e78d",
+      "sources": [
+        "Business Insider"
+      ],
+      "received_at": "2026-12-31T18:58+01:00",
+      "covered_by": 1,
+      "favorite": false,
+      "followed_topic": null
     },
     {
       "id": "g11053",
@@ -940,9 +1005,9 @@
       "followed_topic": null
     },
     {
-      "id": "g10769",
+      "id": "g10600",
       "title": "Moonshot adds multimodal model Kimi K3.2 Flash to its API",
-      "description": "The model understands text, images, and video, and can process up to one million tokens. Available through Moonshot’s API, it is designed in part for extracting information from batches of documents and answering questions in real time.",
+      "description": "The model understands text, images and video, and can process up to one million tokens. Available through Moonshot’s API, it is designed in part to extract information from batches of documents and answer questions in real time.",
       "link": "https://platform.kimi.ai/docs/models",
       "sources": [
         "Vision IA"
