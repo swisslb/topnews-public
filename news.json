@@ -1,10 +1,10 @@
 {
   "date": "2027-01-02",
   "period": {
-    "from": "2027-01-01T06:25+01:00",
-    "to": "2027-01-02T06:25+01:00"
+    "from": "2027-01-01T13:25+01:00",
+    "to": "2027-01-02T13:25+01:00"
   },
-  "news_count": 44,
+  "news_count": 21,
   "news": [
     {
       "id": "g11103",
@@ -21,8 +21,8 @@
     },
     {
       "id": "g10854",
-      "title": "Google Gemini models reportedly stolen in a breach",
-      "description": "Google confirmed that code related to its Gemini 4 Hydrogen and Gemini 4 Carbon models was stolen, but the extent of the data theft remains unknown. Separately, iPhone malware hides data in company logos and may include a keylogger.",
+      "title": "Google’s Gemini models were reportedly stolen in a leak",
+      "description": "Google confirmed the theft of code related to its Gemini 4 Hydrogen and Gemini 4 Carbon models, but the extent of the stolen data remains unknown. Separately, iPhone malware hides data in company logos and may include a keylogger.",
       "link": "https://us.list-manage.com/IRp6ScQamUM?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
       "sources": [
         "AppleInsider"
@@ -35,7 +35,7 @@
     {
       "id": "g11105",
       "title": "Rising RAM prices could make Apple products more expensive",
-      "description": "The memory shortage is expected to keep driving prices up in 2027, and Apple has reportedly already agreed to pay more for RAM in its iPhones. The company may also source memory from Chinese manufacturer CXMT, while Samsung and LG will supply displays for some future iPhones.",
+      "description": "The memory shortage is expected to keep driving prices up in 2027, and Apple has reportedly already agreed to pay more for RAM in its iPhones. The company may also source memory from Chinese manufacturer CXMT, while Samsung and LG are set to supply displays for some future iPhones.",
       "link": "https://us.list-manage.com/bXs0TnKVJL_?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
       "sources": [
         "AppleInsider"
@@ -48,7 +48,7 @@
     {
       "id": "g10941",
       "title": "Driver considers switching from an e-tron to a Model Y",
-      "description": "The discussion considers switching from an Audi e-tron to a Tesla Model Y.",
+      "description": "The discussion considers whether to switch from an Audi e-tron to a Tesla Model Y.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsWUqpVXCzlQmUFwWk6OR2YXF1mo2yUkbBDgYGmQC57-_dLXVdD1yZVuceMlaxu4OA7j3rodGj-kOK7z2hNCMuxIAB91XJS_Si0J59GJdPv0wUI_LT_HRi0ee63mYJzVOiEphSqJS11Cm0nxYGOnmpBc1nvxukXuxzhptagjs0PpqL-j9iNawJZaeoF9nZK3uR_b0AfzpyJqO4N-fT55qUjO-R-u-gAyyDrVJMl0mzFX1pxE6AxIAYYx5DZndN8fmwSqhkjVWAqzVIKhTIATBUVj7XCnsn-L5iWlLZAVb4o8D-ei_MxYC4Fao0mWwnq9cc/4x2/M6TspCAqT32oCPIwDnjAjQ/h33/h001.iQEyR5MWa0aEY2vqbxkhasBlOEq0spT_KhKrpXfscIs",
       "sources": [
         "Threadloom"
@@ -60,8 +60,8 @@
     },
     {
       "id": "g10949",
-      "title": "Owner installs a charging outlet himself for under $150",
-      "description": "After receiving a $1,600 quote to wire an electric vehicle charging outlet, an owner says he did the installation himself for less than $150 in materials.",
+      "title": "Owner installs an EV charging outlet himself for less than $150",
+      "description": "After receiving a $1,600 quote to wire an electric vehicle charging outlet, an owner says he completed the installation himself for less than $150 in materials.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsLNkbbWF1l8EoFmg4BngKhH1TBl-SwVf7BWg9e8STfCTGJ7Fvr5afFf0zVeDhlDRTawJGqJj21hm0VU5p0GfQPUXLo5gFcoamBBNQKiuRicfgFE-krw1IxlFl-r7kV-BPzx5m3I5lvt2I5pRN0FYTxI78CqfMOWWpIfhd8rmJlTmxEmCqpShClXrrW4n5mIpJ5WtdTQZIdMBwumdrnQV-hv2ZGp6ZoLnILnYGAQmAmIJXIJdJf6gmIZ0v8UUka69vBYLRIP7CpWpYCmiF4DpwHLQ2LdFDH7-LvzuhkiVS-6T5xzL0aNDB_ZGBVpRvMoAV7HKkri8zSN7HVp8RuD5Qh8lwSKzHo6NaT5VvyVxPk3TVY3X8Z4f32Kx7-peBXlv-_rOqMlhskAJjM_kCclELfA/4x2/M6TspCAqT32oCPIwDnjAjQ/h48/h001.dUA31B_GSTgKY_1sptePOciK9auOMECZdDxxtDrZUhE",
       "sources": [
         "Threadloom"
@@ -70,85 +70,6 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Véhicules électriques et Tesla"
-    },
-    {
-      "id": "g11075",
-      "title": "The Fed is concerned about cyberattacks, data centers, and AI",
-      "description": "The Fed shares concerns about cyberattacks, data centers, and artificial intelligence.",
-      "link": "https://www.businessinsider.com/hacking-data-centers-ai-jobs-inflation-fears-fed-meeting-minutes-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g11067",
-      "title": "Andrew Garfield reveals what he would ask Sam Altman",
-      "description": "Andrew Garfield reveals the question he would ask Sam Altman under truth serum.",
-      "link": "https://www.businessinsider.com/artificial-sam-altman-andrew-garfield-question-2026-12",
-      "sources": [
-        "Business Insider",
-        "The Neuron"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 2,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11079",
-      "title": "At Snap, engineers hold daily meetings with their AI agents",
-      "description": "A senior vice president at Snap says engineers now hold daily meetings with their artificial intelligence agents.",
-      "link": "https://www.businessinsider.com/snap-svp-engineers-holding-standups-with-their-ai-agents-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g11083",
-      "title": "Three tips to keep AI from burying your business listing",
-      "description": "An AEO specialist offers three tips for businesses that want to keep their listing from being pushed down by artificial intelligence.",
-      "link": "https://www.businessinsider.com/aeo-ai-recommend-small-business-3-tips-webflow-guy-yalif-2027-01",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g11059",
-      "title": "A Codex bug sent OpenAI changes to other files",
-      "description": "The Codex desktop app sent OpenAI changes made to other files in the project, despite tracking being disabled. OpenAI disabled the feature and says it has begun deleting the affected data.",
-      "link": "https://runtimewire.com/article/openai-says-it-is-deleting-codex-code-collected-while-analytics-was-off",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2027-01-01T12:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
-    },
-    {
-      "id": "g11061",
-      "title": "A worker at a Cambodia scam center used AI to target victims",
-      "description": "AP and FRONTLINE report that a worker at a scam center in Cambodia used AI to target victims, then asked ChatGPT to help him escape.",
-      "link": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2027-01-01T12:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives"
     },
     {
       "id": "g11102",
@@ -244,7 +165,7 @@
     {
       "id": "g10942",
       "title": "Discussion about FSD critics and Tesla’s messaging",
-      "description": "The discussion title claims that FSD critics have often been wrong and are defensive. One participant, however, says Tesla’s messaging hasn’t always been consistent and that they have bought FSD several times.",
+      "description": "The discussion title claims that FSD critics have often been wrong and are defensive. One participant, however, says Tesla’s messaging has not always been consistent and that they have bought FSD several times.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVs6wfMOA-Yuod6K648F-Z4Ie6XZ0HrHfhpikTe0mNO46FJtvaQvVIRRcbtOKupO-CY-o0lz_guFHj3iMHd91D5zzR_ElMRvm_Cupz9QnsqzxFspTW_GuU7R2U51OiGjMZZ0moQG9QhQOkfeGp0SwOa7aGSxeIYSwoWkpWOWW4_bQGRSz8r5wSsly5ZBVImTxUrXY5c0LM14kT2ve1ZoOZU7_IuJX1xKib5cAXsC82BME_lR4jaGnrWaLvaVNNqV_vcw8W-X8m9X5577Jz05dJbiUGes24ETSMzrzzIgm3qWF0RxtLf-Ifh-Zb3iYoJ8BCiQKwVhaMLBzQy5vwMTxqcrz0u1U7q45Cf_bIu3SxlYsQ/4x2/M6TspCAqT32oCPIwDnjAjQ/h28/h001.xINdSA1E0Hq2qH9fB-haUFrzjDHvYkaFmiw9ghgPu-w",
       "sources": [
         "Threadloom"
@@ -256,8 +177,8 @@
     },
     {
       "id": "g10945",
-      "title": "A long FSD trip: how do you feel when you arrive?",
-      "description": "One participant says that he and his wife drive from New Jersey to Colorado for the holidays every year. He says a trial of FSD in their 2023 Model Y three years ago went very badly.",
+      "title": "A long drive with FSD: how do you feel when you arrive?",
+      "description": "A participant says he and his wife drive from New Jersey to Colorado every year for the holidays. He says an FSD trial in their 2023 Model Y three years earlier went very badly.",
       "link": "https://teslaownersonlinecom.link.vesta.threadloom.news/ss/c/u001.lK9l3NdWygzcaqjS22M7L2--gyP2ZG68W9_PtcG_rOtLlHMfKMKNPZ0GxBZlvbVsVaQBmr8I3bjeHZyUd7N6vf9TqSb-0OfNsxDtSnVdNL8AxeeCUFv7oN9mYzrrTzUn78P14AvMH4W0rckZfstOU8t30waCatDf6COxGjrcmKDh-GSknJfjhsKIaquUenZduggkZ-3tsceqjv7ajrtZmFtG3UTFtrR6v4_NFhv_V03mZbl8Pdx6jhgy3MvNA3VxsM85TdvrRDVTgblyCAxGsmqHqjqVIF-2FrQ9fZAKaicXjas-RVBmQudb1xkhWaxrUQjxJ9fUk_l5GwtVcvudgrMejztFpFtKGnXC3A0HKskdBtOgLoijAmKkYE6cuOqQrCsKaThDvtO1RcZrrXW9JA/4x2/M6TspCAqT32oCPIwDnjAjQ/h43/h001.WCiU1NlXImEz6y5S-aUYH1c_V5PBXkuV7xWsBlspK7E",
       "sources": [
         "Threadloom"
@@ -354,227 +275,6 @@
         "Threadloom"
       ],
       "received_at": "2027-01-01T16:49+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11054",
-      "title": "Security incident leaves job seekers stranded on a recruiting platform",
-      "description": "A major recruiting platform reported a “security incident.” Job seekers told journalist Henry Chandonnet they were left without recourse.",
-      "link": "https://www.businessinsider.com/outage-hits-icims-hiring-platform-job-seekers-in-the-dark-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11073",
-      "title": "Technology for older Americans is growing, but raising concerns",
-      "description": "Technology aimed at older Americans is gaining ground, but some worry it is developing too quickly.",
-      "link": "https://www.businessinsider.com/aging-tech-retirement-nursing-homes-fall-detection-dementia-robots-2027-1",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11074",
-      "title": "CEOs’ New Year’s resolutions and regrets",
-      "description": "The article presents CEOs’ New Year’s resolutions and their regrets from 2026.",
-      "link": "https://www.businessinsider.com/new-years-resolutions-ceos-business-leaders-regrets-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11077",
-      "title": "At retirement age, they’re raising children again: their grandchildren",
-      "description": "People of retirement age have become parents again by taking care of their grandchildren.",
-      "link": "https://www.businessinsider.com/grandparents-raising-grandchildren-retirement-financial-hardship-motherhood-kinship-care-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11078",
-      "title": "After a layoff, she retrains as a “divorce coach”",
-      "description": "After losing her marketing job, this person became a divorce coach and says the career change exceeded her expectations.",
-      "link": "https://www.businessinsider.com/pivoted-layoff-paid-to-help-women-divorce-coach-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11080",
-      "title": "They left Microsoft and EY to open a Chinese-inspired café",
-      "description": "Two people left their jobs at Microsoft and EY in their twenties to open a Chinese-inspired café. They believe the timing was perfect for taking the risk.",
-      "link": "https://www.businessinsider.com/quit-microsoft-ey-jobs-20s-open-a-cafe-what-it-costs-2027-1",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11081",
-      "title": "19 social media and dating startups that raised millions",
-      "description": "The article features pitch decks from 19 social media and dating startups that raised millions.",
-      "link": "https://www.businessinsider.com/dating-app-social-network-startup-read-pitch-decks-used-2024-10",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11082",
-      "title": "Ford CEO shares New Year’s resolutions, from couples’ vacations to family yoga",
-      "description": "Ford’s CEO shares his New Year’s resolutions, including a getaway alone with his wife and yoga with his daughters.",
-      "link": "https://www.businessinsider.com/fords-ceo-new-years-resolution-2026-12",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11084",
-      "title": "Nearly $100,000 in debt, she plans four changes to pay it off",
-      "description": "This person earns $150,000 a year but has accumulated nearly $100,000 in shopping-related debt. She outlines four changes to pay it off.",
-      "link": "https://www.businessinsider.com/how-im-paying-off-credit-card-shopping-debt-2027-1",
-      "sources": [
-        "Business Insider"
-      ],
-      "received_at": "2027-01-01T12:31+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11060",
-      "title": "Personal AI agents could go mainstream in 2027",
-      "description": "The author predicts that personal AI agents will gain popularity by spotting savings or automating tasks. They also expect local AI to become more widespread, including enabling people to query files without an internet connection.",
-      "link": "https://www.theneuron.ai/news/ai-predictions-2027/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2027-01-01T12:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11062",
-      "title": "FCC approves Starcloud launch of up to 88,000 satellites for space data centers",
-      "description": "The FCC has given Starcloud the green light to launch up to 88,000 satellites intended for data centers in space.",
-      "link": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2027-01-01T12:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10977",
-      "title": "Two Claude subscribers sue Anthropic over checks of their devices",
-      "description": "The two subscribers claim Anthropic checked their computers without their permission and are seeking class-action status for their lawsuit.",
-      "link": "https://www.hallattorneys.com/dockets/anthropic/01-complaint.pdf",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2027-01-01T12:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11064",
-      "title": "Xcel Energy signs 20-year contract to power a data center",
-      "description": "Xcel Energy signed a 20-year contract to power a client’s data center. The investment is estimated at around $8 billion.",
-      "link": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2027-01-01T12:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11065",
-      "title": "Dario Amodei makes safety Anthropic’s top priority this year",
-      "description": "Dario Amodei said Anthropic would make safety its top priority, even if that slowed the development of new models.",
-      "link": "https://mobilesyrup.com/2026/12/31/anthropic-ceo-says-security-will-be-top-priority-in-2027/",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2027-01-01T12:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g11068",
-      "title": "Nate Silver predicts backlash against AI, even if the technology works",
-      "description": "Nate Silver predicts a rejection of AI: people want help doing their jobs, but also want to keep them.",
-      "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2027-01-01T12:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10936",
-      "title": "Mustafa Suleyman warns of AI agents that could be hard to stop",
-      "description": "Mustafa Suleyman warns that an AI agent capable of earning money and paying its own computing costs could be difficult to shut down.",
-      "link": "https://news.sky.com/story/microsoft-boss-reveals-his-15-ai-predictions-for-next-year-13628808",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2027-01-01T12:07+01:00",
-      "covered_by": 1,
-      "favorite": false,
-      "followed_topic": null
-    },
-    {
-      "id": "g10869",
-      "title": "AI-generated artists lose a significant share of their Spotify audience",
-      "description": "According to Soulless Music, 19 AI artists lost 42% of their combined monthly listeners on Spotify in six months. Excluding the biggest artist, the decline reaches 66%.",
-      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "sources": [
-        "The Neuron"
-      ],
-      "received_at": "2027-01-01T12:07+01:00",
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null
