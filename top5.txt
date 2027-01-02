@@ -1,10 +1,10 @@
-# Top 5 news of the day — 2027-01-01
+# Top 5 news of the day — 2027-01-02
 
-Period: 2026-12-31T19:25+01:00 → 2027-01-01T19:25+01:00 · 45 news received
+Period: 2027-01-01T06:25+01:00 → 2027-01-02T06:25+01:00 · 44 news received
 
 ## 1. Xcel Energy signs 20-year contract to power a data center
 
-**Why it matters:** Xcel’s estimated $8 billion, 20-year power contract shows how data-center growth is driving large, long-term investments in energy infrastructure.
+**Why it matters:** Xcel’s estimated $8 billion, 20-year power deal shows how data-center growth is driving major, long-term investment in energy infrastructure.
 
 Xcel Energy signed a 20-year contract to power a client’s data center. The investment is estimated at around $8 billion.
 
@@ -12,29 +12,29 @@ Xcel Energy signed a 20-year contract to power a client’s data center. The inv
 - Sources: The Neuron
 - Received: 2027-01-01T12:07+01:00
 
-## 2. FCC approves Starcloud launch of up to 88,000 satellites for space data centers
+## 2. Rising RAM prices could make Apple products more expensive
 
-**Why it matters:** FCC approval for as many as 88,000 data-center satellites signals a consequential regulatory bet on moving computing infrastructure into space.
+**Why it matters:** Rising memory costs could push up Apple product prices and highlight supply-chain pressure across the electronics industry.
 
-The FCC has given Starcloud the green light to launch up to 88,000 satellites intended for data centers in space.
+The memory shortage is expected to keep driving prices up in 2027, and Apple has reportedly already agreed to pay more for RAM in its iPhones. The company may also source memory from Chinese manufacturer CXMT, while Samsung and LG are set to supply displays for some future iPhones.
 
-- Link: https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/
-- Sources: The Neuron
-- Received: 2027-01-01T12:07+01:00
+- Link: https://us.list-manage.com/bXs0TnKVJL_?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0
+- Sources: AppleInsider
+- Received: 2027-01-01T22:01+01:00
 
-## 3. The Fed is concerned about cyberattacks, data centers, and AI
+## 3. Google’s Gemini models were reportedly stolen in a leak
 
-**Why it matters:** The Fed’s concerns connect AI and data-center expansion to systemic risks—including cyberattacks—that could affect financial stability and policy.
+**Why it matters:** The reported theft of code related to Google’s Gemini models raises serious concerns about the security of valuable AI intellectual property.
 
-The Fed shares concerns about cyberattacks, data centers, and artificial intelligence.
+Google confirmed the theft of code related to its Gemini 4 Hydrogen and Gemini 4 Carbon models, but the extent of the stolen data remains unknown. Separately, iPhone malware hides data in company logos and may include a keylogger.
 
-- Link: https://www.businessinsider.com/hacking-data-centers-ai-jobs-inflation-fears-fed-meeting-minutes-2026-12
-- Sources: Business Insider
-- Received: 2027-01-01T12:31+01:00
+- Link: https://us.list-manage.com/IRp6ScQamUM?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0
+- Sources: AppleInsider
+- Received: 2027-01-01T22:01+01:00
 
 ## 4. A Codex bug sent OpenAI changes to other files
 
-**Why it matters:** The Codex bug exposed a serious privacy failure in OpenAI’s coding app, prompting a shutdown and data deletion effort that could erode user trust.
+**Why it matters:** The Codex bug exposed changes from other project files despite tracking being disabled, creating a concrete trust and data-handling issue for OpenAI.
 
 The Codex desktop app sent OpenAI changes made to other files in the project, despite tracking being disabled. OpenAI disabled the feature and says it has begun deleting the affected data.
 
@@ -42,12 +42,12 @@ The Codex desktop app sent OpenAI changes made to other files in the project, de
 - Sources: The Neuron
 - Received: 2027-01-01T12:07+01:00
 
-## 5. Two Claude subscribers sue Anthropic over checks of their devices
+## 5. Dario Amodei makes safety Anthropic’s top priority this year
 
-**Why it matters:** A class-action lawsuit over Anthropic’s checks of subscribers’ computers raises legal and privacy stakes for how AI services handle users’ devices.
+**Why it matters:** Anthropic’s pledge to put safety ahead of faster model development could shape its product strategy and influence expectations for frontier AI companies.
 
-The two subscribers claim Anthropic checked their computers without their permission and are seeking class-action status for their lawsuit.
+Dario Amodei said Anthropic would make safety its top priority, even if that slowed the development of new models.
 
-- Link: https://www.hallattorneys.com/dockets/anthropic/01-complaint.pdf
+- Link: https://mobilesyrup.com/2026/12/31/anthropic-ceo-says-security-will-be-top-priority-in-2027/
 - Sources: The Neuron
 - Received: 2027-01-01T12:07+01:00
