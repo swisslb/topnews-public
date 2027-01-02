@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "news_count": 45,
+  "date": "2027-01-02",
+  "news_count": 44,
   "top5": [
     {
       "rank": 1,
@@ -15,37 +15,37 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "Xcel’s estimated $8 billion, 20-year power contract shows how data-center growth is driving large, long-term investments in energy infrastructure."
+      "why": "Xcel’s estimated $8 billion, 20-year power deal shows how data-center growth is driving major, long-term investment in energy infrastructure."
     },
     {
       "rank": 2,
-      "id": "g11062",
-      "title": "FCC approves Starcloud launch of up to 88,000 satellites for space data centers",
-      "description": "The FCC has given Starcloud the green light to launch up to 88,000 satellites intended for data centers in space.",
-      "link": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+      "id": "g11105",
+      "title": "Rising RAM prices could make Apple products more expensive",
+      "description": "The memory shortage is expected to keep driving prices up in 2027, and Apple has reportedly already agreed to pay more for RAM in its iPhones. The company may also source memory from Chinese manufacturer CXMT, while Samsung and LG are set to supply displays for some future iPhones.",
+      "link": "https://us.list-manage.com/bXs0TnKVJL_?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
       "sources": [
-        "The Neuron"
+        "AppleInsider"
       ],
-      "received_at": "2027-01-01T12:07+01:00",
+      "received_at": "2027-01-01T22:01+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": null,
-      "why": "FCC approval for as many as 88,000 data-center satellites signals a consequential regulatory bet on moving computing infrastructure into space."
+      "followed_topic": "Produits high-tech grand public",
+      "why": "Rising memory costs could push up Apple product prices and highlight supply-chain pressure across the electronics industry."
     },
     {
       "rank": 3,
-      "id": "g11075",
-      "title": "The Fed is concerned about cyberattacks, data centers, and AI",
-      "description": "The Fed shares concerns about cyberattacks, data centers, and artificial intelligence.",
-      "link": "https://www.businessinsider.com/hacking-data-centers-ai-jobs-inflation-fears-fed-meeting-minutes-2026-12",
+      "id": "g10854",
+      "title": "Google’s Gemini models were reportedly stolen in a leak",
+      "description": "Google confirmed the theft of code related to its Gemini 4 Hydrogen and Gemini 4 Carbon models, but the extent of the stolen data remains unknown. Separately, iPhone malware hides data in company logos and may include a keylogger.",
+      "link": "https://us.list-manage.com/IRp6ScQamUM?e=bf8ebfa063&c2id=ca5447527a18ce8404c391f431c2e8d0",
       "sources": [
-        "Business Insider"
+        "AppleInsider"
       ],
-      "received_at": "2027-01-01T12:31+01:00",
+      "received_at": "2027-01-01T22:01+01:00",
       "covered_by": 1,
       "favorite": false,
-      "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "The Fed’s concerns connect AI and data-center expansion to systemic risks—including cyberattacks—that could affect financial stability and policy."
+      "followed_topic": "Produits high-tech grand public",
+      "why": "The reported theft of code related to Google’s Gemini models raises serious concerns about the security of valuable AI intellectual property."
     },
     {
       "rank": 4,
@@ -60,14 +60,14 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": "Intelligence artificielle et ses dérives",
-      "why": "The Codex bug exposed a serious privacy failure in OpenAI’s coding app, prompting a shutdown and data deletion effort that could erode user trust."
+      "why": "The Codex bug exposed changes from other project files despite tracking being disabled, creating a concrete trust and data-handling issue for OpenAI."
     },
     {
       "rank": 5,
-      "id": "g10977",
-      "title": "Two Claude subscribers sue Anthropic over checks of their devices",
-      "description": "The two subscribers claim Anthropic checked their computers without their permission and are seeking class-action status for their lawsuit.",
-      "link": "https://www.hallattorneys.com/dockets/anthropic/01-complaint.pdf",
+      "id": "g11065",
+      "title": "Dario Amodei makes safety Anthropic’s top priority this year",
+      "description": "Dario Amodei said Anthropic would make safety its top priority, even if that slowed the development of new models.",
+      "link": "https://mobilesyrup.com/2026/12/31/anthropic-ceo-says-security-will-be-top-priority-in-2027/",
       "sources": [
         "The Neuron"
       ],
@@ -75,12 +75,12 @@
       "covered_by": 1,
       "favorite": false,
       "followed_topic": null,
-      "why": "A class-action lawsuit over Anthropic’s checks of subscribers’ computers raises legal and privacy stakes for how AI services handle users’ devices."
+      "why": "Anthropic’s pledge to put safety ahead of faster model development could shape its product strategy and influence expectations for frontier AI companies."
     }
   ],
   "period": {
-    "from": "2026-12-31T19:25+01:00",
-    "to": "2027-01-01T19:25+01:00"
+    "from": "2027-01-01T06:25+01:00",
+    "to": "2027-01-02T06:25+01:00"
   },
-  "generated_at": "2027-01-01T19:25+01:00"
+  "generated_at": "2027-01-02T06:25+01:00"
 }
